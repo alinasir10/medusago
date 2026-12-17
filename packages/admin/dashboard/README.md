@@ -116,7 +116,6 @@ New keys are inserted next to their neighbors in `en.json`, and existing keys ke
 
 ### Automated sync
 
-The [Admin i18n Sync](../../../.github/workflows/admin-i18n-sync.yml) workflow runs daily. It finds missing translations, translates them with Claude, and opens a PR on the `chore/admin-i18n-sync-translations` branch. It skips runs while a previous sync PR is still open.
 
 ## Resources
 
