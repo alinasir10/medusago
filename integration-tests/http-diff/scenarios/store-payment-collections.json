@@ -245,5 +245,16 @@
     "method": "GET",
     "bearer": "login",
     "path": "/admin/customers/{{customer.customer.id}}?fields=id,email"
+  },
+  {
+    "name": "session_missing_collection",
+    "method": "POST",
+    "path": "/store/payment-collections/paycol_missing/payment-sessions",
+    "headers": {
+      "x-publishable-api-key": "{{pk.api_key.token}}"
+    },
+    "body": {
+      "provider_id": "pp_system_default"
+    }
   }
 ]

@@ -411,6 +411,26 @@
     }
   },
   {
+    "name": "non_return_option",
+    "method": "POST",
+    "path": "/store/returns",
+    "headers": {
+      "x-publishable-api-key": "{{pk.api_key.token}}"
+    },
+    "body": {
+      "order_id": "{{complete.order.id}}",
+      "items": [
+        {
+          "id": "{{complete.order.items.0.id}}",
+          "quantity": 1
+        }
+      ],
+      "return_shipping": {
+        "option_id": "{{so_std.shipping_option.id}}"
+      }
+    }
+  },
+  {
     "name": "create",
     "method": "POST",
     "path": "/store/returns",

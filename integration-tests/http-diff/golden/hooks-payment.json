@@ -22,12 +22,14 @@
   "unknown": {
     "status": 400,
     "headers": {
-      "Content-Type": "text/html; charset=utf-8",
+      "Content-Type": "application/json; charset=utf-8",
       "X-Content-Type-Options": "nosniff",
       "X-Frame-Options": "SAMEORIGIN",
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
-    "body": "Webhook Error: Payment provider pp_stripe is not configured"
+    "body": {
+      "message": "Webhook error"
+    }
   },
   "invalid_json": {
     "status": 400,
