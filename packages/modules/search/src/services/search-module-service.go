@@ -31,6 +31,9 @@ type SearchModuleService struct {
 	eventRoutes  map[string][]string
 	ctx          *utils.Context
 	isWorkerMode bool
+	// seedOnStart mirrors the seed_on_start option (default true): whether a
+	// worker fills new, empty, failed or changed indexes at application start.
+	seedOnStart bool
 }
 
 // keyedLocks mirrors the in-process Locking Module: execute(key, job)
@@ -84,6 +87,7 @@ func NewSearchModuleService(opts modulessdktypes.ServiceOptions) (*SearchModuleS
 		providers:     providerService,
 		// worker_mode mirrors projectConfig.workerMode (MEDUSA_WORKER_MODE).
 		isWorkerMode: os.Getenv("MEDUSA_WORKER_MODE") != "server",
+		seedOnStart:  opts.Options["seed_on_start"] != false,
 	}
 	definitions := coremodulessdk.GetSearchIndexes()
 	s.indexes = utils.NewIndexes()
@@ -189,7 +193,7 @@ func (s *SearchModuleService) OnApplicationStart(ctx context.Context) error {
 }
 
 func (s *SearchModuleService) onApplicationStart(ctx context.Context) error {
-	if s.indexes.Len() == 0 || !s.isWorkerMode {
+	if s.indexes.Len() == 0 || !s.isWorkerMode || !s.seedOnStart {
 		return nil
 	}
 	seeds, err := utils.CreateSeedPlan(ctx, s.ctx)

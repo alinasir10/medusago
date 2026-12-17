@@ -128,6 +128,27 @@ var CreateCompleteReturnValidationStep = composer.CreateStep("create-complete-re
 		return composer.NewStepResponse[any](nil), nil
 	}, nil)
 
+// ValidateReturnShippingOptionStep mirrors validateReturnShippingOptionStep: the
+// shipping option of a return must have an is_return rule whose value is "true".
+var ValidateReturnShippingOptionStep = composer.CreateStep("validate-return-shipping-option",
+	func(ctx composer.StepExecutionContext, in *dal.Record) (composer.StepResponse[any], error) {
+		shipping := rec(g(in, "returnShipping"))
+		if shipping == nil {
+			return composer.NewStepResponse[any](nil), nil
+		}
+		isReturn := false
+		for _, r := range recs(g(rec(g(in, "shippingOption")), "rules")) {
+			if g(r, "attribute") == "is_return" && g(r, "value") == "true" {
+				isReturn = true
+				break
+			}
+		}
+		if !isReturn {
+			return composer.StepResponse[any]{}, invalidData(fmt.Sprintf("Shipping option %v isn't a return shipping option.", g(shipping, "option_id")))
+		}
+		return composer.NewStepResponse[any](nil), nil
+	}, nil)
+
 // CreateAndCompleteReturnOrderWorkflow mirrors createAndCompleteReturnOrderWorkflow.
 var CreateAndCompleteReturnOrderWorkflow = composer.CreateWorkflow("create-complete-return-order",
 	func(e *composer.Execution, input *dal.Record) (*dal.Record, error) {
@@ -166,8 +187,15 @@ var CreateAndCompleteReturnOrderWorkflow = composer.CreateWorkflow("create-compl
 		option, err := remoteOne(e, "return-shipping-option", "shipping_options", vars, []string{
 			"id", "price_type", "name", "provider_id", "calculated_price.calculated_amount", "calculated_price.is_calculated_price_tax_inclusive",
 			"service_zone.fulfillment_set.location.id", "service_zone.fulfillment_set.location.address.*",
+			"rules.attribute", "rules.value",
 		}, false)
 		if err != nil {
+			return nil, err
+		}
+		vin := dal.NewRecord()
+		vin.Set("shippingOption", option)
+		vin.Set("returnShipping", shipping)
+		if _, err := ValidateReturnShippingOptionStep.Run(e, vin); err != nil {
 			return nil, err
 		}
 		shippingMethod, err := prepareCompleteReturnShippingMethod(g(input, "order_id"), shipping, option)

@@ -4,8 +4,10 @@ import (
 	"fmt"
 	"strings"
 
+	cartsteps "github.com/hitkey-io/medusago/packages/core/core-flows/src/cart/steps"
 	cartworkflows "github.com/hitkey-io/medusago/packages/core/core-flows/src/cart/workflows"
 	commonworkflows "github.com/hitkey-io/medusago/packages/core/core-flows/src/common/workflows"
+	lockingsteps "github.com/hitkey-io/medusago/packages/core/core-flows/src/locking/steps"
 	"github.com/hitkey-io/medusago/packages/core/utils/src/common"
 	"github.com/hitkey-io/medusago/packages/core/utils/src/dal"
 	utilsmodulessdk "github.com/hitkey-io/medusago/packages/core/utils/src/modules-sdk"
@@ -150,11 +152,17 @@ func gcCreditLinesForGiftCards(cart *dal.Record, giftCards []*dal.Record, balanc
 // "validate" hook runs after the built-in validations.
 var AddGiftCardToCartWorkflow = composer.CreateWorkflow("add-gift-card-to-cart",
 	func(e *composer.Execution, input AddGiftCardToCartWorkflowInput) ([]any, error) {
-		cartRows, err := gcQueryGraph(e, "get-cart-query", "cart", []string{"id", "currency_code", "total", "gift_cards.code"}, gcRecord("id", input.CartID), false)
+		if _, err := lockingsteps.AcquireLockStep.Run(e, lockingsteps.AcquireLockStepInput{Key: lockingsteps.Key(input.CartID), Timeout: 2, TTL: 10}); err != nil {
+			return nil, err
+		}
+		cartRows, err := gcQueryGraph(e, "get-cart-query", "cart", []string{"id", "completed_at", "currency_code", "total", "gift_cards.code"}, gcRecord("id", input.CartID), true)
 		if err != nil {
 			return nil, err
 		}
 		cart := gcFirst(cartRows)
+		if _, err := cartsteps.ValidateCartStep.Run(e, cart); err != nil {
+			return nil, err
+		}
 		giftCardRows, err := gcQueryGraph(e, "get-gift-card-query", "gift_card", []string{"id", "code", "status", "currency_code", "expires_at"}, gcRecord("code", input.Code), false)
 		if err != nil {
 			return nil, err
@@ -215,6 +223,9 @@ var AddGiftCardToCartWorkflow = composer.CreateWorkflow("add-gift-card-to-cart",
 			return nil, err
 		}
 		if _, err := cartworkflows.RefreshCartItemsWorkflow.RunAsStep(e, cartworkflows.RefreshCartItemsInput{CartID: input.CartID}); err != nil {
+			return nil, err
+		}
+		if _, err := lockingsteps.ReleaseLockStep.Run(e, lockingsteps.ReleaseLockStepInput{Key: lockingsteps.Key(input.CartID)}); err != nil {
 			return nil, err
 		}
 		return creditLines, nil

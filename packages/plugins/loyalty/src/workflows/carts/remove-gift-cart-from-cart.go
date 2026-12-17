@@ -3,8 +3,10 @@ package carts
 import (
 	"fmt"
 
+	cartsteps "github.com/hitkey-io/medusago/packages/core/core-flows/src/cart/steps"
 	cartworkflows "github.com/hitkey-io/medusago/packages/core/core-flows/src/cart/workflows"
 	commonworkflows "github.com/hitkey-io/medusago/packages/core/core-flows/src/common/workflows"
+	lockingsteps "github.com/hitkey-io/medusago/packages/core/core-flows/src/locking/steps"
 	"github.com/hitkey-io/medusago/packages/core/utils/src/common"
 	"github.com/hitkey-io/medusago/packages/core/utils/src/dal"
 	utilsmodulessdk "github.com/hitkey-io/medusago/packages/core/utils/src/modules-sdk"
@@ -72,13 +74,19 @@ type RemoveGiftCardFromCartWorkflowInput struct {
 // link to the cart dismissed, the cart refreshed.
 var RemoveGiftCardFromCartWorkflow = composer.CreateWorkflow("remove-gift-card-from-cart",
 	func(e *composer.Execution, input RemoveGiftCardFromCartWorkflowInput) (any, error) {
+		if _, err := lockingsteps.AcquireLockStep.Run(e, lockingsteps.AcquireLockStepInput{Key: lockingsteps.Key(input.CartID), Timeout: 2, TTL: 10}); err != nil {
+			return nil, err
+		}
 		cartRows, err := gcQueryGraph(e, "get-cart-query", "cart", []string{
-			"id", "credit_lines.id", "credit_lines.reference", "credit_lines.reference_id", "gift_cards.id", "gift_cards.code",
+			"id", "completed_at", "credit_lines.id", "credit_lines.reference", "credit_lines.reference_id", "gift_cards.id", "gift_cards.code",
 		}, gcRecord("id", input.CartID), true)
 		if err != nil {
 			return nil, err
 		}
 		cart := gcFirst(cartRows)
+		if _, err := cartsteps.ValidateCartStep.Run(e, cart); err != nil {
+			return nil, err
+		}
 		giftCardRows, err := gcQueryGraph(e, "get-gift-card-query", "gift_card", []string{"id", "code"}, gcRecord("code", input.Code), false)
 		if err != nil {
 			return nil, err
@@ -106,6 +114,9 @@ var RemoveGiftCardFromCartWorkflow = composer.CreateWorkflow("remove-gift-card-f
 			return nil, err
 		}
 		if _, err := cartworkflows.RefreshCartItemsWorkflow.RunAsStep(e, cartworkflows.RefreshCartItemsInput{CartID: input.CartID}); err != nil {
+			return nil, err
+		}
+		if _, err := lockingsteps.ReleaseLockStep.Run(e, lockingsteps.ReleaseLockStepInput{Key: lockingsteps.Key(input.CartID)}); err != nil {
 			return nil, err
 		}
 		return nil, nil

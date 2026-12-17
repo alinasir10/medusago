@@ -13,9 +13,14 @@ var currencyMultipliers = []struct {
 	power int
 	codes []string
 }{
-	{0, []string{"BIF", "CLP", "DJF", "GNF", "JPY", "KMF", "KRW", "MGA", "PYG", "RWF", "UGX", "VND", "VUV", "XAF", "XOF", "XPF"}},
+	{0, []string{"BIF", "CLP", "DJF", "GNF", "JPY", "KMF", "KRW", "MGA", "PYG", "RWF", "VND", "VUV", "XAF", "XOF", "XPF"}},
 	{3, []string{"BHD", "IQD", "JOD", "KWD", "OMR", "TND"}},
 }
+
+// wholeUnitTwoDecimalCurrencies take two-decimal amounts at Stripe but only
+// accept whole units (an amount ending in 00).
+// https://docs.stripe.com/currencies#special-cases
+var wholeUnitTwoDecimalCurrencies = []string{"ISK", "UGX"}
 
 func getCurrencyMultiplier(currency string) float64 {
 	currency = strings.ToUpper(currency)
@@ -45,6 +50,11 @@ func jsRound(f float64) float64 {
 // of the currency (rounded up to the nearest ten for 3-decimal currencies).
 func GetSmallestUnit(amount any, currency string) int64 {
 	multiplier := getCurrencyMultiplier(currency)
+	for _, c := range wholeUnitTwoDecimalCurrencies {
+		if c == strings.ToUpper(currency) {
+			amount = jsRound(numeric(totals.Convert(amount)))
+		}
+	}
 	amount_ := jsRound(numeric(totals.Mult(amount, multiplier))) / multiplier
 	smallest := numeric(totals.Mult(amount_, multiplier))
 	if multiplier == 1e3 {

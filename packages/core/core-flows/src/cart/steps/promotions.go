@@ -120,6 +120,50 @@ var GetActionsToComputeFromPromotionsStep = composer.CreateStep("get-actions-to-
 				merged.Set(k, v)
 			}
 		}
+		// The additional context can be computed before adjustments were last
+		// updated, so keep the current adjustments of the lines it returns.
+		if in.AdditionalPromotionContext != nil {
+			for _, key := range []string{"items", "shipping_methods"} {
+				contextLines, ok := Get(in.AdditionalPromotionContext, key).([]any)
+				if !ok {
+					if recs, isRecs := Get(in.AdditionalPromotionContext, key).([]*dal.Record); isRecs {
+						contextLines = make([]any, len(recs))
+						for i, r := range recs {
+							contextLines[i] = r
+						}
+						ok = true
+					}
+				}
+				if !ok {
+					continue
+				}
+				current := map[any]*dal.Record{}
+				for _, l := range Records(Get(in.ComputeActionContext, key)) {
+					current[Get(l, "id")] = l
+				}
+				out := make([]any, len(contextLines))
+				for i, cl := range contextLines {
+					line, isRec := cl.(*dal.Record)
+					if !isRec || line == nil {
+						out[i] = cl
+						continue
+					}
+					cur, found := current[Get(line, "id")]
+					if !found {
+						out[i] = line
+						continue
+					}
+					withCurrent := Copy(line)
+					if v, has := cur.Get("adjustments"); has && v != nil {
+						withCurrent.Set("adjustments", v)
+					} else {
+						withCurrent.Delete("adjustments")
+					}
+					out[i] = withCurrent
+				}
+				merged.Set(key, out)
+			}
+		}
 		actions, err := svc.ComputeActions(ctx.Context, in.PromotionCodesToApply, merged, in.Options)
 		if err != nil {
 			return composer.StepResponse[[]*dal.Record]{}, err

@@ -153,6 +153,41 @@ func EnsurePublishableKeyAndSalesChannelMatch(req *medusahttp.MedusaRequest, res
 	return nil
 }
 
+// EnsureSalesChannelInPublishableKeyScope mirrors
+// ensureSalesChannelInPublishableKeyScope: a sales channel id in the body must
+// be in the scope of the publishable key; a request without one is untouched.
+func EnsureSalesChannelInPublishableKeyScope(field string) medusahttp.MiddlewareFunction {
+	return func(req *medusahttp.MedusaRequest, res *medusahttp.MedusaResponse, next medusahttp.NextFunction) error {
+		var ids []any
+		if req.PublishableKeyContext != nil {
+			if v, ok := req.PublishableKeyContext.Get("sales_channel_ids"); ok {
+				ids, _ = v.([]any)
+			}
+		}
+		body, _ := req.ValidatedBody.(*dal.Record)
+		var channel any
+		if body != nil {
+			channel, _ = body.Get(field)
+		}
+		if s, ok := channel.(string); ok && len(ids) > 0 {
+			found := false
+			for _, id := range ids {
+				if id == s {
+					found = true
+				}
+			}
+			if !found {
+				if req.Errors == nil {
+					req.Errors = []any{}
+				}
+				req.Errors = append(req.Errors, fmt.Sprintf("Sales channel ID in payload %s is not associated with the Publishable API Key in the header.", s))
+			}
+		}
+		next(nil)
+		return nil
+	}
+}
+
 func mw(fns ...medusahttp.MiddlewareFunction) []medusahttp.MiddlewareFunction { return fns }
 
 func query() medusahttp.MiddlewareFunction {
@@ -165,7 +200,8 @@ var Middlewares = []medusahttp.MiddlewareRoute{
 	{Methods: []string{"POST"}, Matcher: "/store/carts", Middlewares: mw(
 		httputils.ValidateAndTransformBody(httputils.Schema(StoreCreateCart)), query(),
 		MaybeAttachPublishableKeyScopes, EnsurePublishableKeyAndSalesChannelMatch)},
-	{Methods: []string{"POST"}, Matcher: "/store/carts/:id", Middlewares: mw(httputils.ValidateAndTransformBody(httputils.Schema(StoreUpdateCart)), query())},
+	{Methods: []string{"POST"}, Matcher: "/store/carts/:id", Middlewares: mw(httputils.ValidateAndTransformBody(httputils.Schema(StoreUpdateCart)), query(),
+		EnsureSalesChannelInPublishableKeyScope("sales_channel_id"))},
 	{Methods: []string{"POST"}, Matcher: "/store/carts/:id/line-items", Middlewares: mw(httputils.ValidateAndTransformBody(httputils.Schema(StoreAddCartLineItem)), query())},
 	{Methods: []string{"POST"}, Matcher: "/store/carts/:id/line-items/:line_id", Middlewares: mw(httputils.ValidateAndTransformBody(httputils.Schema(StoreUpdateCartLineItem)), query())},
 	{Methods: []string{"DELETE"}, Matcher: "/store/carts/:id/line-items/:line_id", Middlewares: mw(query())},

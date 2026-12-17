@@ -4,6 +4,7 @@ import (
 	"context"
 	"time"
 
+	"github.com/hitkey-io/medusago/packages/core/framework/src/http/middlewares"
 	"github.com/hitkey-io/medusago/packages/core/utils/src/common"
 	"github.com/hitkey-io/medusago/packages/core/utils/src/dal"
 )
@@ -46,30 +47,8 @@ func ValidateTokenIssuedAfterCredentialsUpdate(ctx context.Context, authService 
 		return nil
 	}
 
-	updatedAt := authService.GetCredentialsUpdatedAt(ctx, authProvider, providerIdentity)
-	if updatedAt == nil {
-		return nil
-	}
-
-	iat, ok := numberOf(authContext, "iat")
-	if !ok || iat < float64(updatedAt.Unix()) {
+	if middlewares.IsTokenIssuedBeforeCredentialsUpdate(ctx, authService, authContext, authProvider, providerIdentity) {
 		return common.NewMedusaError(common.MedusaErrorTypes.UNAUTHORIZED, "The token was issued before the credentials were updated")
 	}
 	return nil
-}
-
-func numberOf(r *dal.Record, key string) (float64, bool) {
-	if r == nil {
-		return 0, false
-	}
-	v, _ := r.Get(key)
-	switch n := v.(type) {
-	case float64:
-		return n, true
-	case int:
-		return float64(n), true
-	case int64:
-		return float64(n), true
-	}
-	return 0, false
 }

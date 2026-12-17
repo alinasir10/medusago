@@ -66,6 +66,10 @@ func Authenticate(actorTypes []string, authTypes []string, opts medusahttp.Authe
 		}
 
 		authContext := getAuthContextFromSession(req.Session, authTypes, actorTypes)
+		if authContext != nil && isSessionIssuedBeforeCredentialsUpdate(req, authContext) {
+			req.Session.Data.Delete("auth_context")
+			authContext = nil
+		}
 		if authContext == nil {
 			secret := "supersecret"
 			if c, ok := req.Scope.Resolve(ConfigModuleKey).(config.ConfigModule); ok {

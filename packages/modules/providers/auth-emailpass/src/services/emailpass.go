@@ -3,9 +3,12 @@ package services
 
 import (
 	"context"
+	"crypto/rand"
 	"encoding/base64"
+	"encoding/hex"
 	"errors"
 	"log/slog"
+	"sync"
 	"time"
 
 	authtypes "github.com/hitkey-io/medusago/packages/core/types/src/auth"
@@ -23,7 +26,16 @@ const DisplayName = "Email/Password Authentication"
 type EmailPassAuthService struct {
 	hashConfig ScryptParams
 	logger     *slog.Logger
+	// dummyHash receives the hash checked when an identity has none, so that
+	// refusing an unknown email takes as long as refusing a wrong password.
+	dummyHash     chan string
+	dummyHashOnce sync.Once
+	dummyHashVal  string
 }
+
+// fallbackDummyPasswordHash is a scrypt hash of a random string, made with the
+// default hashConfig. Used when a dummy hash can't be made with the configured one.
+const fallbackDummyPasswordHash = "c2NyeXB0AA8AAAAIAAAAAbILi6nEiqxctyznLIrjCTW8/P2D+ZVsQ4plnATdbvVNloBGa014BvNKMztXSqaJwsJ0QqpYCHOhMTPviPRt4Sc6tPSr8hbtzAJdDg8NQ7P8"
 
 // NewEmailPassAuthService builds the provider from its options
 // (hashConfig: { logN, r, p }).
@@ -40,7 +52,29 @@ func NewEmailPassAuthService(options map[string]any, logger *slog.Logger) *Email
 			hc.P = uint32(v)
 		}
 	}
-	return &EmailPassAuthService{hashConfig: hc, logger: logger}
+	s := &EmailPassAuthService{hashConfig: hc, logger: logger, dummyHash: make(chan string, 1)}
+	go func() {
+		h, err := s.hashPassword(randomString())
+		if err != nil {
+			if logger != nil {
+				logger.Error("Emailpass couldn't generate a dummy password hash: " + err.Error() + ". Using the fallback dummy hash instead.")
+			}
+			h = fallbackDummyPasswordHash
+		}
+		s.dummyHash <- h
+	}()
+	return s
+}
+
+func randomString() string {
+	b := make([]byte, 16)
+	_, _ = rand.Read(b)
+	return hex.EncodeToString(b)
+}
+
+func (s *EmailPassAuthService) dummyPasswordHash() string {
+	s.dummyHashOnce.Do(func() { s.dummyHashVal = <-s.dummyHash })
+	return s.dummyHashVal
 }
 
 func (s *EmailPassAuthService) Identifier() string  { return Identifier }
@@ -141,6 +175,7 @@ func (s *EmailPassAuthService) Authenticate(ctx context.Context, in authtypes.Au
 	identity, err := svc.Retrieve(ctx, email)
 	if err != nil {
 		if isNotFound(err) {
+			s.isPasswordMatch(password, nil)
 			return authtypes.AuthenticationResponse{Error: "Invalid email or password"}, nil
 		}
 		return authtypes.AuthenticationResponse{Error: err.Error()}, nil
@@ -226,27 +261,30 @@ func providerIdentity(identity *dal.Record) *dal.Record {
 	return nil
 }
 
+// isPasswordMatch mirrors isPasswordMatch_. Without a stored hash the password
+// is checked against a dummy hash, so the answer takes as long as for an
+// identity that has a password.
 func (s *EmailPassAuthService) isPasswordMatch(password string, identity *dal.Record) bool {
-	pi := providerIdentity(identity)
-	if pi == nil {
-		return false
+	storedHash, hasStored := "", false
+	if identity != nil {
+		if pi := providerIdentity(identity); pi != nil {
+			pm, _ := pi.Get("provider_metadata")
+			if meta, ok := pm.(*dal.Record); ok {
+				h, _ := meta.Get("password")
+				storedHash, hasStored = h.(string)
+			}
+		}
 	}
-	pm, _ := pi.Get("provider_metadata")
-	meta, ok := pm.(*dal.Record)
-	if !ok {
-		return false
-	}
-	h, _ := meta.Get("password")
-	hash, ok := h.(string)
-	if !ok {
-		return false
+	hash := storedHash
+	if !hasStored {
+		hash = s.dummyPasswordHash()
 	}
 	key, err := base64.StdEncoding.DecodeString(hash)
 	if err != nil {
 		return false
 	}
 	match, err := ScryptVerify(key, password)
-	return err == nil && match
+	return hasStored && err == nil && match
 }
 
 // sanitize mirrors sanitizeAuthIdentity_: a JSON copy without the password.

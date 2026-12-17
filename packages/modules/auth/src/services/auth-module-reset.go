@@ -127,8 +127,14 @@ func (s *AuthModuleService) ConsumePasswordResetToken(ctx context.Context, jti, 
 		if recGet(identity, "provider") != provider || recGet(identity, "entity_id") != entityID {
 			return invalid()
 		}
-		if _, err := tx.Internal("AuthPasswordResetToken").Delete(ctx, []any{recGet(token, "id")}); err != nil {
+		// Concurrent requests can all read the token before one deletes it, so
+		// only the request whose delete removed the row may use it.
+		deleted, err := tx.Internal("AuthPasswordResetToken").Delete(ctx, []any{recGet(token, "id")})
+		if err != nil {
 			return err
+		}
+		if len(deleted) == 0 {
+			return invalid()
 		}
 		out = dal.NewRecord()
 		out.Set("auth_identity_id", recGet(token, "auth_identity_id"))

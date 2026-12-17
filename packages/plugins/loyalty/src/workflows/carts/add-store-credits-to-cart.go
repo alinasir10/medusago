@@ -3,8 +3,10 @@ package carts
 import (
 	"fmt"
 
+	cartutils "github.com/hitkey-io/medusago/packages/core/core-flows/src/cart/utils"
 	cartworkflows "github.com/hitkey-io/medusago/packages/core/core-flows/src/cart/workflows"
 	commonsteps "github.com/hitkey-io/medusago/packages/core/core-flows/src/common/steps"
+	lockingsteps "github.com/hitkey-io/medusago/packages/core/core-flows/src/locking/steps"
 	"github.com/hitkey-io/medusago/packages/core/query/src/query"
 	"github.com/hitkey-io/medusago/packages/core/utils/src/common"
 	"github.com/hitkey-io/medusago/packages/core/utils/src/dal"
@@ -105,6 +107,9 @@ var ValidateCartStep = composer.CreateStep("validate-cart",
 		if cart == nil {
 			return composer.StepResponse[any]{}, scInvalid(fmt.Sprintf("Cart with id %s not found", in.Input.CartID))
 		}
+		if cartutils.Truthy(scGet(cart, "completed_at")) {
+			return composer.StepResponse[any]{}, scInvalid(fmt.Sprintf("Cart %v is already completed.", scGet(cart, "id")))
+		}
 		customerID := scGet(cart, "customer_id")
 		if customerID == nil || customerID == "" {
 			return composer.StepResponse[any]{}, scInvalid("Cart's customer must be set to add store credits")
@@ -168,10 +173,13 @@ var ComputeCreditLineActionsStep = composer.CreateStep("compute-credit-line-acti
 // ("add-store-credits-to-cart"): it returns the created credit lines.
 var AddStoreCreditsToCartWorkflow = composer.CreateWorkflow("add-store-credits-to-cart",
 	func(e *composer.Execution, input AddStoreCreditsToCartWorkflowInput) ([]any, error) {
+		if _, err := lockingsteps.AcquireLockStep.Run(e, lockingsteps.AcquireLockStepInput{Key: lockingsteps.Key(input.CartID), Timeout: 2, TTL: 10}); err != nil {
+			return nil, err
+		}
 		cf := dal.NewRecord()
 		cf.Set("id", input.CartID)
 		cartQuery, err := commonsteps.UseQueryGraphStep.Config("get-cart-query", composer.StepOptions{}).Run(e, commonsteps.UseQueryGraphStepInput{
-			GraphInput: query.GraphInput{Entity: "cart", Fields: []string{"id", "currency_code", "total", "customer_id", "credit_lines.*"}, Filters: cf},
+			GraphInput: query.GraphInput{Entity: "cart", Fields: []string{"id", "completed_at", "currency_code", "total", "customer_id", "credit_lines.*"}, Filters: cf},
 		})
 		if err != nil {
 			return nil, err
@@ -217,6 +225,9 @@ var AddStoreCreditsToCartWorkflow = composer.CreateWorkflow("add-store-credits-t
 		}
 
 		if _, err := cartworkflows.RefreshCartItemsWorkflow.RunAsStep(e, cartworkflows.RefreshCartItemsInput{CartID: input.CartID}); err != nil {
+			return nil, err
+		}
+		if _, err := lockingsteps.ReleaseLockStep.Run(e, lockingsteps.ReleaseLockStepInput{Key: lockingsteps.Key(input.CartID)}); err != nil {
 			return nil, err
 		}
 		return created, nil

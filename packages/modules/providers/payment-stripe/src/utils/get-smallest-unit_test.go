@@ -18,6 +18,12 @@ func TestGetSmallestUnit(t *testing.T) {
 		{0.054, "USD", 5},
 		{0.005104, "USD", 1},
 		{0.004104, "USD", 0},
+		// ISK and UGX are two-decimal amounts in whole units
+		{1000000, "UGX", 100000000},
+		{1000050, "ugx", 100005000},
+		{1000.4, "UGX", 100000},
+		{1000.5, "UGX", 100100},
+		{10.45, "ISK", 1000},
 	}
 	for _, c := range cases {
 		if got := GetSmallestUnit(c.amount, c.currency); got != c.want {
@@ -26,5 +32,11 @@ func TestGetSmallestUnit(t *testing.T) {
 	}
 	if got := GetAmountFromSmallestUnit(float64(5130), "KWD"); got != 5.13 {
 		t.Errorf("GetAmountFromSmallestUnit = %v", got)
+	}
+	if got := GetAmountFromSmallestUnit(float64(100000000), "ugx"); got != 1000000 {
+		t.Errorf("GetAmountFromSmallestUnit(UGX) = %v", got)
+	}
+	if got := GetAmountFromSmallestUnit(float64(10000), "UGX"); got != 100 {
+		t.Errorf("GetAmountFromSmallestUnit(UGX) = %v", got)
 	}
 }

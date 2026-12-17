@@ -4,6 +4,7 @@ package provider_
 import (
 	"context"
 	"fmt"
+	"log/slog"
 	"strings"
 
 	medusahttp "github.com/hitkey-io/medusago/packages/core/framework/src/http"
@@ -61,8 +62,10 @@ func handle(req *medusahttp.MedusaRequest) error {
 // POST mirrors POST: the webhook is processed by a subscriber.
 func POST(req *medusahttp.MedusaRequest, res *medusahttp.MedusaResponse) error {
 	if err := handle(req); err != nil {
-		res.Status(400).Send("Webhook Error: " + err.Error())
-		return nil
+		slog.Error("Payment webhook error: " + err.Error())
+		body := dal.NewRecord()
+		body.Set("message", "Webhook error")
+		return res.Status(400).JSON(body)
 	}
 	res.SendStatus(200)
 	return nil

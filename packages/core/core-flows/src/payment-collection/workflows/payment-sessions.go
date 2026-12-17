@@ -56,11 +56,11 @@ type CreatePaymentSessionsInput struct {
 	Context             *dal.Record
 }
 
-func remoteOne(e *composer.Execution, name, entry string, id any, fields []string) (*dal.Record, error) {
+func remoteOne(e *composer.Execution, name, entry string, id any, fields []string, throwIfNotFound ...bool) (*dal.Record, error) {
 	v := dal.NewRecord()
 	v.Set("id", id)
 	list := false
-	res, err := commonsteps.UseRemoteQueryStep.Config(name, composer.StepOptions{}).Run(e, commonsteps.RemoteStepInput{EntryPoint: entry, Fields: fields, Variables: v, List: &list})
+	res, err := commonsteps.UseRemoteQueryStep.Config(name, composer.StepOptions{}).Run(e, commonsteps.RemoteStepInput{EntryPoint: entry, Fields: fields, Variables: v, List: &list, ThrowIfKeyNotFound: len(throwIfNotFound) > 0 && throwIfNotFound[0]})
 	if err != nil {
 		return nil, err
 	}
@@ -81,7 +81,7 @@ type customerAccountHolder struct {
 // CreatePaymentSessionsWorkflow mirrors createPaymentSessionsWorkflow.
 var CreatePaymentSessionsWorkflow = composer.CreateWorkflow("create-payment-sessions",
 	func(e *composer.Execution, in CreatePaymentSessionsInput) (*dal.Record, error) {
-		collection, err := remoteOne(e, "get-payment-collection", "payment_collection", in.PaymentCollectionID, []string{"id", "amount", "currency_code", "payment_sessions.*", "payment_sessions.payment.id", "payment_sessions.payment.canceled_at", "payment_sessions.payment.captured_at", "payment_sessions.payment.amount", "payment_sessions.payment.raw_amount", "payment_sessions.payment.refunds.raw_amount"})
+		collection, err := remoteOne(e, "get-payment-collection", "payment_collection", in.PaymentCollectionID, []string{"id", "amount", "currency_code", "payment_sessions.*", "payment_sessions.payment.id", "payment_sessions.payment.canceled_at", "payment_sessions.payment.captured_at", "payment_sessions.payment.amount", "payment_sessions.payment.raw_amount", "payment_sessions.payment.refunds.raw_amount"}, true)
 		if err != nil {
 			return nil, err
 		}

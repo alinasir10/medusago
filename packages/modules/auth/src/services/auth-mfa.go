@@ -713,32 +713,52 @@ func (s *AuthModuleService) ConfirmAuthVerification(ctx context.Context, code st
 	if code == "" {
 		return nil, common.NewMedusaError(common.MedusaErrorTypes.INVALID_DATA, "Verification code is required")
 	}
-	svc := s.Internal("AuthVerification")
-	pm := dal.NewRecord()
-	pm.Set("token_hash", utils.HashVerificationToken(code))
-	f := dal.NewRecord()
-	f.Set("provider_metadata", pm)
-	list, err := svc.List(ctx, f, utilsmodulessdk.FindConfig{})
+	// confirmAuthVerification is an @InjectTransactionManager method
+	var out *dal.Record
+	err := s.InTransaction(ctx, func(tx *utilsmodulessdk.MedusaService) error {
+		tokenHash := utils.HashVerificationToken(code)
+		// Lock the verification for the rest of the transaction before reading
+		// it, so concurrent confirms of one code wait here and then see it as used.
+		rows, err := tx.DB().Query(ctx, `select "id" from "auth_verification" where provider_metadata->>'token_hash' = $1 and "deleted_at" is null for update`, tokenHash)
+		if err != nil {
+			return err
+		}
+		rows.Close()
+		if err := rows.Err(); err != nil {
+			return err
+		}
+		svc := tx.Internal("AuthVerification")
+		pm := dal.NewRecord()
+		pm.Set("token_hash", tokenHash)
+		f := dal.NewRecord()
+		f.Set("provider_metadata", pm)
+		list, err := svc.List(ctx, f, utilsmodulessdk.FindConfig{})
+		if err != nil {
+			return err
+		}
+		if len(list) == 0 || recGet(list[0], "verified_at") != nil {
+			return common.NewMedusaError(common.MedusaErrorTypes.NOT_ALLOWED, "Verification code is invalid or already used")
+		}
+		v := list[0]
+		if recGet(v, "code_provider") != codeProvider {
+			return common.NewMedusaError(common.MedusaErrorTypes.NOT_ALLOWED, fmt.Sprintf(`Verification code does not belong to provider "%v"`, codeProvider))
+		}
+		requested, _ := recGet(v, "requested_at").(time.Time)
+		if !requested.Add(verificationTTL).After(time.Now()) {
+			return common.NewMedusaError(common.MedusaErrorTypes.NOT_ALLOWED, "Verification code has expired")
+		}
+		u := dal.NewRecord()
+		u.Set("id", recGet(v, "id"))
+		u.Set("verified_at", time.Now())
+		res, err := svc.Update(ctx, u)
+		if err != nil {
+			return err
+		}
+		out = asRecord(res)
+		return nil
+	})
 	if err != nil {
 		return nil, err
 	}
-	if len(list) == 0 || recGet(list[0], "verified_at") != nil {
-		return nil, common.NewMedusaError(common.MedusaErrorTypes.NOT_ALLOWED, "Verification code is invalid or already used")
-	}
-	v := list[0]
-	if recGet(v, "code_provider") != codeProvider {
-		return nil, common.NewMedusaError(common.MedusaErrorTypes.NOT_ALLOWED, fmt.Sprintf(`Verification code does not belong to provider "%v"`, codeProvider))
-	}
-	requested, _ := recGet(v, "requested_at").(time.Time)
-	if !requested.Add(verificationTTL).After(time.Now()) {
-		return nil, common.NewMedusaError(common.MedusaErrorTypes.NOT_ALLOWED, "Verification code has expired")
-	}
-	u := dal.NewRecord()
-	u.Set("id", recGet(v, "id"))
-	u.Set("verified_at", time.Now())
-	res, err := svc.Update(ctx, u)
-	if err != nil {
-		return nil, err
-	}
-	return asRecord(res), nil
+	return out, nil
 }
