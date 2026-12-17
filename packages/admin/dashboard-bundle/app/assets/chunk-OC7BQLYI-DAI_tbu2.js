@@ -1,1 +1,0 @@
-import{z as e}from"./chunk-NFEK63OE-DDHuZIS6.js";import{n as t}from"./react-CeYnNLGD.js";var n=t(),r=({children:t,showTooltip:r=!1,...i})=>r?(0,n.jsx)(e,{...i,children:t}):t;export{r as t};

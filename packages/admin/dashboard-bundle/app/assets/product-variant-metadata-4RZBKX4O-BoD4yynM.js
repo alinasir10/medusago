@@ -1,0 +1,1 @@
+import{t as e}from"./chunk-KUA2TO5K-DAePEo9c.js";import{Pc as t,mf as n,tc as r,uc as i}from"./index-BEY-x30F.js";var a=n(),o=()=>{let{id:n,variant_id:o}=t(),{variant:s,isPending:c,isError:l,error:u}=r(n,o),{mutateAsync:d,isPending:f}=i(n,o);if(l)throw u;return(0,a.jsx)(e,{metadata:s?.metadata,hook:d,isPending:c,isMutating:f})};export{o as Component};

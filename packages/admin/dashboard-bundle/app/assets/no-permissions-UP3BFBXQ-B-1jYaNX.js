@@ -1,1 +1,0 @@
-export{s as Component}from"./index-Cuou2zrk.js";

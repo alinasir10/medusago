@@ -1,1 +1,0 @@
-import{n as e}from"./react-CeYnNLGD.js";var t=e(),n=()=>(0,t.jsx)(`div`,{className:`flex h-full w-full items-center`,children:(0,t.jsx)(`span`,{className:`text-ui-fg-muted`,children:`-`})});export{n as t};

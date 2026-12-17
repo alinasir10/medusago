@@ -1,0 +1,1 @@
+import{t as e}from"./chunk-KUA2TO5K-DAePEo9c.js";import{Gt as t,Pc as n,Ut as r,mf as i}from"./index-BEY-x30F.js";var a=i(),o=()=>{let{shipping_profile_id:i}=n(),{shipping_profile:o,isPending:s,isError:c,error:l}=r(i),{mutateAsync:u,isPending:d}=t(o?.id);if(c)throw l;return(0,a.jsx)(e,{metadata:o?.metadata,hook:u,isPending:s,isMutating:d})};export{o as Component};

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dl_DZoUm.js";import{Ii as t,Li as n,Nc as r,uf as i}from"./index-BEY-x30F.js";var a=e(i(),1),o=()=>{let{isInstalled:e,isLoading:i}=n(t),o=r();return(0,a.useEffect)(()=>{!i&&!e&&o(-1)},[e,i,o]),e};export{o as t};

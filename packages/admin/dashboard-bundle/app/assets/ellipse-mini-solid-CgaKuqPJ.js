@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-WkwZ5CU-.js";import{t}from"./react-CeYnNLGD.js";var n=e(t()),r=n.forwardRef(({color:e=`currentColor`,...t},r)=>n.createElement(`svg`,{xmlns:`http://www.w3.org/2000/svg`,width:15,height:15,viewBox:`0 0 15 15`,fill:`none`,ref:r,...t},n.createElement(`circle`,{cx:7.5,cy:7.5,r:2,fill:e})));r.displayName=`EllipseMiniSolid`;export{r as t};

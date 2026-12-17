@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-WkwZ5CU-.js";import{a as t,n}from"./chunk-RX6DPJGC-DAjQsMUD.js";import{t as r}from"./react-CeYnNLGD.js";import{p as i}from"./chunk-6KYCQHYJ-235XRsZp.js";var a=e(r(),1),o=()=>{let{isInstalled:e,isLoading:r}=t(n),o=i();return(0,a.useEffect)(()=>{!r&&!e&&o(-1)},[e,r,o]),e};export{o as t};

@@ -1,1 +1,0 @@
-import{D as e}from"./chunk-POUREA6Y-DPl5rzZv.js";import{n as t}from"./chunk-56JWEPQ5-C-bkTSji.js";import{r as n,t as r}from"./chunk-NFEK63OE-DDHuZIS6.js";var i=t(`price-preferences`),a=(t,a)=>{let{canRead:o}=e(),{data:s,...c}=n({queryFn:()=>r.admin.pricePreference.list(t),queryKey:i.list(t),...a,enabled:(a?.enabled??!0)&&o});return{...s,...c}};export{a as n,i as t};

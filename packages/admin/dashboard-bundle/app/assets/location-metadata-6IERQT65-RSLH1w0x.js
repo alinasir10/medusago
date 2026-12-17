@@ -1,0 +1,1 @@
+import{t as e}from"./chunk-KUA2TO5K-DAePEo9c.js";import{Pc as t,ar as n,mf as r,sr as i}from"./index-BEY-x30F.js";var a=r(),o=()=>{let{location_id:r}=t(),{stock_location:o,isPending:s,isError:c,error:l}=n(r,{fields:`id,metadata`}),{mutateAsync:u,isPending:d}=i(r);if(c)throw l;return(0,a.jsx)(e,{metadata:o?.metadata,hook:u,isPending:s,isMutating:d})};export{o as Component};

@@ -1,0 +1,1 @@
+import{el as e}from"./index-BEY-x30F.js";e(`sales_channel_status`,(e,t,n)=>({color:e?`grey`:`green`,label:n(e?`general.disabled`:`general.enabled`)}));
