@@ -825,6 +825,31 @@ func (r *Repository) loadRelationRows(ctx context.Context, parents []*instance, 
 		return strings.Join(ph, ", ")
 	}
 
+	// whereSQL is the populateWhere condition on the loaded rows.
+	whereSQL := func(alias string) string {
+		if len(where) == 0 || where[0] == nil {
+			return ""
+		}
+		cond := ""
+		for _, k := range where[0].Keys() {
+			v, _ := where[0].Get(k)
+			if raw, ok := v.(RawCondition); ok {
+				cond += " and " + raw(alias)
+				continue
+			}
+			column := k
+			if p, ok := target.MetaProperty(k); ok && len(p.FieldNames) > 0 {
+				column = p.FieldNames[0]
+			}
+			if v == nil {
+				cond += fmt.Sprintf(` and %s.%s is null`, alias, quote(column))
+			} else {
+				cond += fmt.Sprintf(` and %s.%s = %s`, alias, quote(column), placeholders([]any{v}))
+			}
+		}
+		return cond
+	}
+
 	var children []*instance
 	seen := map[*instance]bool{}
 	collect := func(inst *instance) {
@@ -843,10 +868,12 @@ func (r *Repository) loadRelationRows(ctx context.Context, parents []*instance, 
 		if len(values) == 0 {
 			return nil, nil
 		}
+		sources := placeholders(values)
 		cond := ""
 		if softDelete {
 			cond = ` and "t1"."deleted_at" is null`
 		}
+		cond += whereSQL(`"t1"`)
 		order := ""
 		if pivot, err := r.Schema.Entity(join.Relation.PivotEntity); err == nil && join.Relation.PivotEntity != "" {
 			order = fmt.Sprintf(` order by "p0".%s asc`, quote(pivot.Meta.PrimaryKey[0]))
@@ -854,7 +881,7 @@ func (r *Repository) loadRelationRows(ctx context.Context, parents []*instance, 
 		sql := fmt.Sprintf(`select "p0".%s as "__pivot_source", "t1".*%s from %s as "p0" inner join %s as "t1" on "p0".%s = "t1".%s where "p0".%s in (%s)%s%s`,
 			quote(join.PivotSourceColumns[0]), extraColumns(formulaColumns(target.Meta.ClassName, "t1", sel)), quote(join.PivotTable), quote(target.Meta.Collection),
 			quote(join.PivotTargetColumns[0]), quote(join.TargetColumns[0]),
-			quote(join.PivotSourceColumns[0]), placeholders(values), cond, order)
+			quote(join.PivotSourceColumns[0]), sources, cond, order)
 		rows, err := queryRows(ctx, r.DB, sql, args...)
 		if err != nil {
 			return nil, err
@@ -891,24 +918,7 @@ func (r *Repository) loadRelationRows(ctx context.Context, parents []*instance, 
 		if softDelete {
 			cond = `"t0"."deleted_at" is null and ` + cond
 		}
-		if len(where) > 0 && where[0] != nil {
-			for _, k := range where[0].Keys() {
-				v, _ := where[0].Get(k)
-				if raw, ok := v.(RawCondition); ok {
-					cond += " and " + raw(`"t0"`)
-					continue
-				}
-				column := k
-				if p, ok := target.MetaProperty(k); ok && len(p.FieldNames) > 0 {
-					column = p.FieldNames[0]
-				}
-				if v == nil {
-					cond += fmt.Sprintf(` and "t0".%s is null`, quote(column))
-				} else {
-					cond += fmt.Sprintf(` and "t0".%s = %s`, quote(column), placeholders([]any{v}))
-				}
-			}
-		}
+		cond += whereSQL(`"t0"`)
 		sql := fmt.Sprintf(`select "t0".*%s from %s as "t0" where %s`, extraColumns(formulaColumns(target.Meta.ClassName, "t0", sel)), quote(target.Meta.Collection), cond)
 		if len(order) > 0 {
 			tr := &Repository{DB: r.DB, Schema: r.Schema, Entity: target}
@@ -1129,12 +1139,12 @@ func (r *Repository) serializeInstance(inst *instance, tree *fieldTree, parents 
 			if err != nil {
 				return err
 			}
-			// The JOINED strategy assigns null to an unmatched to-one
-			// relation (mapJoinedProps) when specific fields of it are
-			// selected; with all its fields (a select of "<relation>.*",
-			// or none) the property stays unassigned, like with the
-			// SELECT_IN strategy.
-			if v == nil && p.Kind == "1:1" && !fkHydrated(p) && (!tree.joined || child.all) {
+			// To-one relations are joined with every strategy, and an
+			// unmatched one is assigned null (mapJoinedProps) when
+			// specific fields of it are selected; with all its fields (a
+			// select of "<relation>.*", or none) the property stays
+			// unassigned.
+			if v == nil && p.Kind == "1:1" && !fkHydrated(p) && child.all {
 				// 1:1 without a match and without its foreign key
 				// selected: MikroORM never assigns the property (m:1
 				// relations always fetch their foreign key)

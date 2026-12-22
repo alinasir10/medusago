@@ -79,7 +79,7 @@ func (s *LocalFileService) baseDir(access string) string {
 }
 
 func (s *LocalFileService) keyDir(fileKey string) string {
-	if strings.HasPrefix(fileKey, "private-") {
+	if strings.HasPrefix(path.Base(fileKey), "private-") {
 		return s.privateUploadDir
 	}
 	return s.uploadDir
@@ -97,6 +97,20 @@ func filePath(baseDir, fileKey string) (string, error) {
 		return "", common.NewMedusaError(common.MedusaErrorTypes.INVALID_DATA, fmt.Sprintf("Invalid file key: %s", fileKey))
 	}
 	return resolved, nil
+}
+
+// createFilePath is the path of a new file, whose directory is created. Both
+// must be inside the base directory.
+func createFilePath(baseDir, dir, fileKey string) (string, error) {
+	d, err := filePath(baseDir, dir)
+	if err != nil {
+		return "", err
+	}
+	p, err := filePath(baseDir, fileKey)
+	if err != nil {
+		return "", err
+	}
+	return p, os.MkdirAll(d, 0o755)
 }
 
 // fileURL mirrors getUploadFileUrl.
@@ -128,10 +142,7 @@ func (s *LocalFileService) Upload(ctx context.Context, file *UploadFile) (FileRe
 	}
 	baseDir := s.baseDir(file.Access)
 	key, dir := s.newKey(file.Filename, file.Access)
-	if err := os.MkdirAll(filepath.Join(baseDir, dir), 0o755); err != nil {
-		return FileResult{}, err
-	}
-	p, err := filePath(baseDir, key)
+	p, err := createFilePath(baseDir, dir, key)
 	if err != nil {
 		return FileResult{}, err
 	}
@@ -208,10 +219,7 @@ func (s *LocalFileService) GetUploadStream(ctx context.Context, data filetypes.P
 	}
 	baseDir := s.baseDir(data.Access)
 	key, dir := s.newKey(data.Filename, data.Access)
-	if err := os.MkdirAll(filepath.Join(baseDir, dir), 0o755); err != nil {
-		return nil, err
-	}
-	p, err := filePath(baseDir, key)
+	p, err := createFilePath(baseDir, dir, key)
 	if err != nil {
 		return nil, err
 	}

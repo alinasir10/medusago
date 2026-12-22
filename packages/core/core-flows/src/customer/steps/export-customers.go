@@ -71,9 +71,6 @@ type ExportCustomersStepOutput struct {
 	Filename string `json:"filename"`
 }
 
-var exportCustomersDefaultFields = []string{"id", "email", "first_name", "last_name", "company_name", "phone", "has_account", "created_by", "created_at", "updated_at", "metadata",
-	"addresses.*", "groups.id", "groups.name", "orders.id", "orders.display_id", "orders.status", "orders.email", "orders.currency_code", "orders.total", "orders.created_at"}
-
 // normalizeCustomerForExport mirrors normalizeCustomerForExport.
 func normalizeCustomerForExport(customer *dal.Record, additional any) any {
 	record := dal.NewRecord()
@@ -104,7 +101,7 @@ var ExportCustomersStep = composer.CreateStep("export-customers",
 			return zero, err
 		}
 		pageSize := commonsteps.BatchSize(in.BatchSize, 50)
-		fields := commonsteps.Deduplicate(append(append([]string{}, exportCustomersDefaultFields...), in.Select...))
+		fields := commonsteps.Deduplicate(append([]string{"id"}, in.Select...))
 		hasHeader, hasWrittenRecord := false, false
 		werr := func() (err error) {
 			defer func() { err = errors.Join(err, stream.File.Close()) }()

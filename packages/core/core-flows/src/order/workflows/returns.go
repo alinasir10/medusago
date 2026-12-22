@@ -642,9 +642,9 @@ var ConfirmReturnReceiveWorkflow = composer.CreateWorkflow("confirm-return-recei
 			}
 			returnedQuantityMap[variantID] = totals.Add(cur, g(d, "quantity"))
 		}
-		itemMap := map[any]any{}
+		itemMap := map[any]*dal.Record{}
 		for _, ri := range retItems {
-			itemMap[g(ri, "item_id")] = g(ri, "id")
+			itemMap[g(ri, "item_id")] = ri
 		}
 		var updateOrder []any
 		itemUpdates := map[any]*dal.Record{}
@@ -659,12 +659,21 @@ var ConfirmReturnReceiveWorkflow = composer.CreateWorkflow("confirm-return-recei
 				continue
 			}
 			u := dal.NewRecord()
-			u.Set("id", itemMap[itemID])
-			u.Set("received_quantity", g(d, "quantity"))
+			// the quantities received by earlier requests are kept
+			returnItem := itemMap[itemID]
+			received, damaged := g(returnItem, "received_quantity"), g(returnItem, "damaged_quantity")
+			if received == nil {
+				received = 0
+			}
+			if damaged == nil {
+				damaged = 0
+			}
+			u.Set("id", g(returnItem, "id"))
+			u.Set("received_quantity", totals.Add(received, g(d, "quantity")))
 			if g(act, "action") == "RECEIVE_DAMAGED_RETURN_ITEM" {
-				u.Set("damaged_quantity", g(d, "quantity"))
+				u.Set("damaged_quantity", totals.Add(damaged, g(d, "quantity")))
 			} else {
-				u.Set("damaged_quantity", 0)
+				u.Set("damaged_quantity", damaged)
 			}
 			itemUpdates[itemID] = u
 			updateOrder = append(updateOrder, itemID)

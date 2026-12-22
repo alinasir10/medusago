@@ -156,6 +156,7 @@ func (s *ProductModuleService) listProducts(ctx context.Context, filters *dal.Re
 	if loadVariantImages {
 		relations = addRelation(addRelation(relations, "variants"), "images")
 	}
+	sortOptions := hasOptionRelations(relations)
 	if filterValues {
 		relations = addRelation(addRelation(relations, "options"), "options.values")
 	}
@@ -177,8 +178,8 @@ func (s *ProductModuleService) listProducts(ctx context.Context, filters *dal.Re
 			return nil, 0, err
 		}
 	}
-	if filterValues {
-		if err := s.filterOptionValues(ctx, rows); err != nil {
+	if sortOptions {
+		if err := s.filterAndSortOptions(ctx, rows); err != nil {
 			return nil, 0, err
 		}
 	}
@@ -302,45 +303,6 @@ func toStrings(v []any) []string {
 		}
 	}
 	return out
-}
-
-// filterOptionValues mirrors filterOptionValues: each option keeps only
-// the values assigned to the product.
-func (s *ProductModuleService) filterOptionValues(ctx context.Context, products []*dal.Record) error {
-	var with []*dal.Record
-	var ids []any
-	for _, p := range products {
-		opts, _ := p.Get("options")
-		if len(records(opts)) == 0 {
-			continue
-		}
-		with = append(with, p)
-		if id := str(p, "id"); id != "" {
-			ids = append(ids, id)
-		}
-	}
-	if len(ids) == 0 {
-		return nil
-	}
-	allowed, err := s.getOptionValueIDsByProductIDs(ctx, ids)
-	if err != nil {
-		return err
-	}
-	for _, p := range with {
-		ok := allowed[str(p, "id")]
-		opts, _ := p.Get("options")
-		for _, o := range records(opts) {
-			vals, _ := o.Get("values")
-			kept := []*dal.Record{}
-			for _, v := range records(vals) {
-				if ok[str(v, "id")] {
-					kept = append(kept, v)
-				}
-			}
-			o.Set("values", kept)
-		}
-	}
-	return nil
 }
 
 // listProductVariants mirrors listProductVariants /

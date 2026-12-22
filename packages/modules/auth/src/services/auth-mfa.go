@@ -7,8 +7,8 @@ import (
 	"os"
 	"time"
 
-	cachetypes "github.com/hitkey-io/medusago/packages/core/types/src/cache"
 	lockingtypes "github.com/hitkey-io/medusago/packages/core/types/src/locking"
+	"github.com/hitkey-io/medusago/packages/core/utils/src/caching"
 	"github.com/hitkey-io/medusago/packages/core/utils/src/common"
 	"github.com/hitkey-io/medusago/packages/core/utils/src/dal"
 	utilsmodulessdk "github.com/hitkey-io/medusago/packages/core/utils/src/modules-sdk"
@@ -18,7 +18,7 @@ import (
 // MFA mirrors the MFA part of AuthModuleService with the built-in "totp"
 // and "recovery_code" providers and the default options: the encryption
 // key comes from AUTH_MFA_ENCRYPTION_KEY (defineConfig), challenges live
-// 300s with 5 attempts in the cache module (Modules.CACHE),
+// 300s with 5 attempts in the caching module (Modules.CACHING),
 // disable_policy "session", 10 recovery codes.
 
 const (
@@ -29,7 +29,10 @@ const (
 	challengeTTLSeconds  = 300
 	challengeMaxAttempt  = 5
 	defaultRecoveryCodes = 10
-	verificationTTL      = 900 * time.Second
+	// failed code checks allowed per auth identity and how long they count
+	identityMaxFailedAttempts        = 10
+	identityFailedAttemptsTTLSeconds = 900
+	verificationTTL                  = 900 * time.Second
 )
 
 func mfaEncryptionKey() (string, error) {
@@ -40,15 +43,25 @@ func mfaEncryptionKey() (string, error) {
 	return key, nil
 }
 
-// getCache mirrors getCache_: the cache module is required for the MFA
-// challenges.
-func (s *AuthModuleService) getCache() (cachetypes.ICacheService, error) {
+// getCaching mirrors getCaching_: the caching module holds the MFA
+// challenges and the failed attempts.
+func (s *AuthModuleService) getCaching() (caching.Module, error) {
+	return s.cachingModule("Caching module dependency is required when using MFA challenges")
+}
+
+func (s *AuthModuleService) cachingModule(message string) (caching.Module, error) {
 	if s.container != nil {
-		if c, ok := s.container.Resolve(utilsmodulessdk.CACHE).(cachetypes.ICacheService); ok {
+		if c, ok := s.container.Resolve(utilsmodulessdk.CACHING).(caching.Module); ok {
 			return c, nil
 		}
 	}
-	return nil, common.NewMedusaError(common.MedusaErrorTypes.INVALID_ARGUMENT, "Cache module dependency is required when using MFA challenges")
+	return nil, common.NewMedusaError(common.MedusaErrorTypes.INVALID_ARGUMENT, message)
+}
+
+// cacheState caches a value without tags, so no event invalidates it.
+func cacheState(ctx context.Context, c caching.Module, key string, value any, ttlSeconds float64) error {
+	ttl, off := int(ttlSeconds), false
+	return c.Set(ctx, caching.SetOptions{Key: key, Data: value, TTL: &ttl, Tags: []string{}, HasOptions: true, AutoInvalidate: &off})
 }
 
 // jsDate mirrors new Date(value) for a cached date (a Date in memory, an
@@ -68,11 +81,11 @@ func jsDate(v any) any {
 // retrieveMfaChallenge mirrors retrieveMfaChallenge_: nil when the challenge
 // is not cached.
 func (s *AuthModuleService) retrieveMfaChallenge(ctx context.Context, id string) (*dal.Record, error) {
-	cache, err := s.getCache()
+	cache, err := s.getCaching()
 	if err != nil {
 		return nil, err
 	}
-	v, err := cache.Get(ctx, challengeKey(id))
+	v, err := cache.Get(ctx, caching.GetOptions{Key: challengeKey(id)})
 	if err != nil {
 		return nil, err
 	}
@@ -103,11 +116,11 @@ func (s *AuthModuleService) setMfaChallenge(ctx context.Context, c *dal.Record, 
 	if ttl < 1 {
 		return nil
 	}
-	cache, err := s.getCache()
+	cache, err := s.getCaching()
 	if err != nil {
 		return err
 	}
-	return cache.Set(ctx, challengeKey(recGet(c, "id")), cloneRecord(c), &ttl)
+	return cacheState(ctx, cache, challengeKey(recGet(c, "id")), cloneRecord(c), ttl)
 }
 
 func cloneRecord(r *dal.Record) *dal.Record {
@@ -177,7 +190,10 @@ func (s *AuthModuleService) canVerify(ctx context.Context, method string, authId
 	return false, mfaMethodError(method)
 }
 
-func verifyTotpFactor(factor *dal.Record, code string) (bool, error) {
+// verifyTotpFactor mirrors verifyCode_ of the totp provider: a code is
+// accepted once. Its time step is stored on the factor, and codes from that
+// time step or an earlier one are rejected after that.
+func (s *AuthModuleService) verifyTotpFactor(ctx context.Context, factor *dal.Record, code string) (bool, error) {
 	key, err := mfaEncryptionKey()
 	if err != nil {
 		return false, err
@@ -188,7 +204,22 @@ func verifyTotpFactor(factor *dal.Record, code string) (bool, error) {
 	if err != nil {
 		return false, err
 	}
-	return utils.VerifyTotpCode(secret, code, totpDigits, totpPeriod, totpWindow, time.Now()), nil
+	step, ok := utils.FindTotpTimeStep(secret, code, totpDigits, totpPeriod, totpWindow, time.Now())
+	if !ok {
+		return false, nil
+	}
+	if last, used := recGet(meta, "last_used_time_step").(float64); used && float64(step) <= last {
+		return false, nil
+	}
+	pm := cloneRecord(meta)
+	pm.Set("last_used_time_step", float64(step))
+	u := dal.NewRecord()
+	u.Set("id", recGet(factor, "id"))
+	u.Set("provider_metadata", pm)
+	if _, err := s.Internal("AuthMfaFactor").Update(ctx, u); err != nil {
+		return false, err
+	}
+	return true, nil
 }
 
 // verifyMethod mirrors provider.verify.
@@ -203,7 +234,7 @@ func (s *AuthModuleService) verifyMethod(ctx context.Context, method string, aut
 		if err != nil || len(list) == 0 {
 			return false, err
 		}
-		return verifyTotpFactor(list[0], code)
+		return s.verifyTotpFactor(ctx, list[0], code)
 	case "recovery_code":
 		f := dal.NewRecord()
 		f.Set("auth_identity_id", authIdentityID)
@@ -352,7 +383,7 @@ func (s *AuthModuleService) VerifyAuthMfa(ctx context.Context, id, authIdentityI
 		if recGet(factor, "status") == "disabled" {
 			return common.NewMedusaError(common.MedusaErrorTypes.NOT_ALLOWED, "Disabled MFA factors cannot be verified")
 		}
-		valid, err := verifyTotpFactor(factor, code)
+		valid, err := (&AuthModuleService{MedusaService: tx}).verifyTotpFactor(ctx, factor, code)
 		if err != nil {
 			return err
 		}
@@ -421,8 +452,9 @@ func (s *AuthModuleService) DisableAuthMfa(ctx context.Context, id any) (*dal.Re
 	return serializeFactor(asRecord(res)), nil
 }
 
-// GenerateAuthMfaRecoveryCodes mirrors generateAuthMfaRecoveryCodes.
-func (s *AuthModuleService) GenerateAuthMfaRecoveryCodes(ctx context.Context, authIdentityID any, count *int) ([]string, error) {
+// GenerateAuthMfaRecoveryCodes mirrors generateAuthMfaRecoveryCodes: with a
+// method or a code, the code is verified first.
+func (s *AuthModuleService) GenerateAuthMfaRecoveryCodes(ctx context.Context, authIdentityID any, count *int, method, code string) ([]string, error) {
 	// no @EmitEvents upstream: the auth module writes emit no events
 	ctx = dal.WithoutEmit(ctx)
 	n := defaultRecoveryCodes
@@ -432,11 +464,16 @@ func (s *AuthModuleService) GenerateAuthMfaRecoveryCodes(ctx context.Context, au
 	if n < 1 || n > 50 {
 		return nil, common.NewMedusaError(common.MedusaErrorTypes.INVALID_DATA, "Recovery code count must be between 1 and 50")
 	}
+	if err := s.retrieveAuthIdentityExists(ctx, authIdentityID); err != nil {
+		return nil, err
+	}
+	if method != "" || code != "" {
+		if err := s.assertValidMfaCode(ctx, authIdentityID, method, code); err != nil {
+			return nil, err
+		}
+	}
 	var codes []string
 	err := s.InTransaction(ctx, func(tx *utilsmodulessdk.MedusaService) error {
-		if _, err := tx.Internal("AuthIdentity").Retrieve(ctx, authIdentityID, utilsmodulessdk.FindConfig{}); err != nil {
-			return err
-		}
 		f := dal.NewRecord()
 		f.Set("auth_identity_id", authIdentityID)
 		existing, err := tx.Internal("AuthMfaRecoveryCode").List(ctx, f, utilsmodulessdk.FindConfig{Select: []string{"id"}})
@@ -512,6 +549,70 @@ func (s *AuthModuleService) availableMfaChallengeMethods(ctx context.Context, au
 
 func challengeKey(id any) string { return fmt.Sprintf("auth:mfa:challenge:%v", id) }
 
+// identityLockKey mirrors getMfaIdentityLockKey_.
+func identityLockKey(authIdentityID any) string {
+	return fmt.Sprintf("auth:mfa:identity:%v", authIdentityID)
+}
+
+// assertValidMfaCode mirrors assertValidMfaCode_.
+func (s *AuthModuleService) assertValidMfaCode(ctx context.Context, authIdentityID any, method, code string) error {
+	valid := false
+	if method != "" && code != "" {
+		locking, err := s.getLocking()
+		if err != nil {
+			return err
+		}
+		out, err := locking.Execute(ctx, []string{identityLockKey(authIdentityID)}, func(ctx context.Context) (any, error) {
+			return s.verifyMfaCode(ctx, authIdentityID, method, code)
+		}, lockingtypes.ExecuteArgs{})
+		if err != nil {
+			return err
+		}
+		valid, _ = out.(bool)
+	}
+	if !valid {
+		return common.NewMedusaError(common.MedusaErrorTypes.NOT_ALLOWED, "Invalid MFA verification code")
+	}
+	return nil
+}
+
+// verifyMfaCode mirrors verifyMfaCode_: the code is checked unless the auth
+// identity had too many failed checks lately, across all its challenges.
+// Callers must hold the auth identity's lock (identityLockKey).
+func (s *AuthModuleService) verifyMfaCode(ctx context.Context, authIdentityID any, method, code string) (bool, error) {
+	cache, err := s.getCaching()
+	if err != nil {
+		return false, err
+	}
+	key := fmt.Sprintf("auth:mfa:failed_attempts:%v", authIdentityID)
+	v, err := cache.Get(ctx, caching.GetOptions{Key: key})
+	if err != nil {
+		return false, err
+	}
+	failed := 0.0
+	if r, ok := v.(*dal.Record); ok {
+		failed, _ = recGet(r, "count").(float64)
+	}
+	if failed >= identityMaxFailedAttempts {
+		return false, common.NewMedusaError(common.MedusaErrorTypes.NOT_ALLOWED, "Too many failed MFA attempts. Try again later.")
+	}
+	valid, err := s.verifyMethod(ctx, method, authIdentityID, code)
+	if err != nil {
+		return false, err
+	}
+	if !valid {
+		count := dal.NewRecord()
+		count.Set("count", failed+1)
+		return false, cacheState(ctx, cache, key, count, identityFailedAttemptsTTLSeconds)
+	}
+	if failed > 0 {
+		if err := cache.Clear(ctx, caching.ClearOptions{Key: key}); err != nil {
+			return false, err
+		}
+	}
+	return true, nil
+}
+
 // createAuthMfaChallenge mirrors createAuthMfaChallenge_.
 func (s *AuthModuleService) createAuthMfaChallenge(ctx context.Context, authIdentityID any, authProvider any, metadata any) (*dal.Record, error) {
 	// no @EmitEvents upstream: the auth module writes emit no events
@@ -547,14 +648,22 @@ func (s *AuthModuleService) createAuthMfaChallenge(ctx context.Context, authIden
 func (s *AuthModuleService) VerifyAuthMfaChallenge(ctx context.Context, id, method, code string, authIdentityID any) (*dal.Record, error) {
 	// no @EmitEvents upstream: the auth module writes emit no events
 	ctx = dal.WithoutEmit(ctx)
-	// The challenge is verified under a lock keyed like its cache entry, so
-	// concurrent requests can't share an attempt.
+	found, err := s.requireMfaChallenge(ctx, id)
+	if err != nil {
+		return nil, err
+	}
+	identity := recGet(found, "auth_identity_id")
+	if authIdentityID != nil && authIdentityID != "" && identity != authIdentityID {
+		return nil, challengeNotFound(id)
+	}
+	// Locked per auth identity, not per challenge, so parallel requests on
+	// different challenges can't race the identity's failed attempt count.
 	locking, err := s.getLocking()
 	if err != nil {
 		return nil, err
 	}
-	out, err := locking.Execute(ctx, []string{challengeKey(id)}, func(ctx context.Context) (any, error) {
-		return s.verifyAuthMfaChallengeLocked(ctx, id, method, code, authIdentityID)
+	out, err := locking.Execute(ctx, []string{identityLockKey(identity)}, func(ctx context.Context) (any, error) {
+		return s.verifyAuthMfaChallengeLocked(ctx, id, method, code)
 	}, lockingtypes.ExecuteArgs{})
 	if err != nil {
 		return nil, err
@@ -574,16 +683,22 @@ func (s *AuthModuleService) getLocking() (lockingtypes.ILockingModule, error) {
 	return nil, common.NewMedusaError(common.MedusaErrorTypes.INVALID_ARGUMENT, "Locking module dependency is required when using MFA challenges")
 }
 
-func (s *AuthModuleService) verifyAuthMfaChallengeLocked(ctx context.Context, id, method, code string, authIdentityID any) (*dal.Record, error) {
+func challengeNotFound(id string) error {
+	return common.NewMedusaError(common.MedusaErrorTypes.NOT_FOUND, fmt.Sprintf(`MFA challenge with id "%s" was not found`, id))
+}
+
+func (s *AuthModuleService) requireMfaChallenge(ctx context.Context, id string) (*dal.Record, error) {
 	c, err := s.retrieveMfaChallenge(ctx, id)
+	if err == nil && c == nil {
+		err = challengeNotFound(id)
+	}
+	return c, err
+}
+
+func (s *AuthModuleService) verifyAuthMfaChallengeLocked(ctx context.Context, id, method, code string) (*dal.Record, error) {
+	c, err := s.requireMfaChallenge(ctx, id)
 	if err != nil {
 		return nil, err
-	}
-	if c == nil {
-		return nil, common.NewMedusaError(common.MedusaErrorTypes.NOT_FOUND, fmt.Sprintf(`MFA challenge with id "%s" was not found`, id))
-	}
-	if authIdentityID != nil && authIdentityID != "" && recGet(c, "auth_identity_id") != authIdentityID {
-		return nil, common.NewMedusaError(common.MedusaErrorTypes.NOT_FOUND, fmt.Sprintf(`MFA challenge with id "%s" was not found`, id))
 	}
 	notAllowed := func(m string) error { return common.NewMedusaError(common.MedusaErrorTypes.NOT_ALLOWED, m) }
 	if recGet(c, "completed_at") != nil {
@@ -607,7 +722,7 @@ func (s *AuthModuleService) verifyAuthMfaChallengeLocked(ctx context.Context, id
 	if !supported {
 		return nil, common.NewMedusaError(common.MedusaErrorTypes.INVALID_DATA, fmt.Sprintf(`MFA challenge does not support method "%s"`, method))
 	}
-	valid, err := s.verifyMethod(ctx, method, recGet(c, "auth_identity_id"), code)
+	valid, err := s.verifyMfaCode(ctx, recGet(c, "auth_identity_id"), method, code)
 	if err != nil {
 		return nil, err
 	}

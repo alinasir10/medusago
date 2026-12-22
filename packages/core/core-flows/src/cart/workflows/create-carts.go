@@ -37,6 +37,9 @@ var prepareCartToCreateStep = composer.CreateStep("prepare-cart-to-create",
 			data.Set("email", Coalesce(Get(d.input, "email"), Get(c, "email")))
 		}
 		data.Set("sales_channel_id", Get(d.salesChannel, "id"))
+		if code := Str(Rec(d.input, "shipping_address"), "country_code"); !steps.IsCountryInRegion(d.region, code) {
+			return composer.StepResponse[*dal.Record]{}, steps.CountryNotInRegionError(d.region, code)
+		}
 		countries := Records(Get(d.region, "countries"))
 		if !Truthy(Get(d.input, "shipping_address")) && len(countries) == 1 {
 			a := dal.NewRecord()

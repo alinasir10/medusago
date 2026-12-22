@@ -119,12 +119,16 @@ func (s *InventoryModuleService) ensureInventoryLevels(ctx context.Context, data
 		return nil, common.NewMedusaError(common.MedusaErrorTypes.NOT_FOUND, strings.Join(missing, ", "))
 	}
 	if validateQuantity {
+		// items of the same level share its available quantity
+		requested := adjustments{}
 		for _, d := range data {
 			if d.allowBackorder {
 				continue
 			}
 			level := byItemLocation[d.inventoryItemID][d.locationID]
-			if totals.Lt(bn(level, "available_quantity"), d.quantity) {
+			quantity := totals.Add(requested.current(d.inventoryItemID, d.locationID), d.quantity)
+			requested.set(d.inventoryItemID, d.locationID, quantity)
+			if totals.Lt(bn(level, "available_quantity"), quantity) {
 				return nil, common.NewMedusaError(common.MedusaErrorTypes.NOT_ALLOWED, fmt.Sprintf("Not enough stock available for item %s at location %s", d.inventoryItemID, d.locationID))
 			}
 		}

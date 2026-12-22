@@ -211,7 +211,7 @@ func (s *PaymentModuleService) RefundPayment(ctx context.Context, data *dal.Reco
 		refunded := sumAmounts(active, "raw_amount")
 		total := totals.Add(refunded, amount)
 		code, _ := get(payment, "currency_code").(string)
-		if totals.Lt(totals.Sub(captured, total), totals.Mult(CurrencyEpsilon(code), -1)) {
+		if totals.Lte(totals.Sub(captured, total), totals.Mult(CurrencyEpsilon(code), -1)) {
 			return invalidData("You cannot refund more than what is captured on the payment.")
 		}
 		if resume != nil {
@@ -284,9 +284,11 @@ func (s *PaymentModuleService) RefundPayment(ctx context.Context, data *dal.Reco
 		if _, err := s.Internal("Refund").Update(ctx, u); err != nil {
 			return nil, err
 		}
-		if err := s.maybeUpdatePaymentCollection(ctx, get(payment, "payment_collection_id")); err != nil {
-			return nil, err
-		}
+	}
+	// Also runs on a replay: the original attempt may have failed after the
+	// refund succeeded but before the collection totals were updated.
+	if err := s.maybeUpdatePaymentCollection(ctx, get(payment, "payment_collection_id")); err != nil {
+		return nil, err
 	}
 	return s.Internal("Payment").Retrieve(ctx, get(payment, "id"), utilsmodulessdk.FindConfig{Relations: []string{"refunds"}})
 }

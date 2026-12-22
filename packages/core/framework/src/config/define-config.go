@@ -8,6 +8,12 @@ import (
 	modulessdk "github.com/hitkey-io/medusago/packages/core/utils/src/modules-sdk"
 )
 
+// AuthVerificationConfig is an entry of authVerificationsPerActor.
+type AuthVerificationConfig struct {
+	EntityType   string `json:"entity_type" yaml:"entity_type"`
+	AuthProvider string `json:"auth_provider" yaml:"auth_provider"`
+}
+
 // HttpConfig mirrors projectConfig.http.
 type HttpConfig struct {
 	StoreCors    string `json:"storeCors" yaml:"storeCors"`
@@ -21,6 +27,10 @@ type HttpConfig struct {
 	StoreRelationsLimit int    `json:"storeRelationsLimit" yaml:"storeRelationsLimit"`
 	// AuthMethodsPerActor lists the auth providers allowed per actor type.
 	AuthMethodsPerActor map[string][]string `json:"authMethodsPerActor" yaml:"authMethodsPerActor"`
+	// AuthVerificationsPerActor lists, per actor type, the auth providers
+	// whose entity (such as an email) must be verified before an actor token
+	// is issued.
+	AuthVerificationsPerActor map[string][]AuthVerificationConfig `json:"authVerificationsPerActor" yaml:"authVerificationsPerActor"`
 	// RequireActorAssociation, per auth provider.
 	RequireActorAssociation map[string]bool `json:"requireActorAssociation" yaml:"requireActorAssociation"`
 	RestrictedFields        struct {
@@ -384,7 +394,7 @@ func defaultModules(featureFlags map[string]any) []ModuleConfig {
 			ID:      "postgres",
 			Options: map[string]any{"engine": "native"},
 		}),
-		mod(modulessdk.CACHE),
+		mod(modulessdk.CACHING),
 		mod(modulessdk.EVENT_BUS),
 		mod(modulessdk.WORKFLOW_ENGINE),
 		mod(modulessdk.LOCKING),

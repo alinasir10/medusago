@@ -121,9 +121,10 @@ func (s *GoogleAuthService) ValidateCallback(ctx context.Context, req authtypes.
 		return authtypes.AuthenticationResponse{Error: "No code provided"}, nil
 	}
 	stateKey, _ := get(req.Query, "state")
-	key, _ := stateKey.(string)
+	key, isString := stateKey.(string)
 	var state *dal.Record
-	if key != "" {
+	// a missing state is looked up too: the caching module rejects it
+	if isString || stateKey == nil {
 		var err error
 		if state, err = svc.GetState(ctx, key); err != nil {
 			return authtypes.AuthenticationResponse{}, err

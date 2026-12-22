@@ -7,6 +7,7 @@ import (
 	medusahttp "github.com/hitkey-io/medusago/packages/core/framework/src/http"
 	"github.com/hitkey-io/medusago/packages/core/utils/src/dal"
 	utilsmodulessdk "github.com/hitkey-io/medusago/packages/core/utils/src/modules-sdk"
+	adminutils "github.com/hitkey-io/medusago/packages/medusa/src/api/admin/utils"
 )
 
 type previewer interface {
@@ -21,7 +22,7 @@ func GET(req *medusahttp.MedusaRequest, res *medusahttp.MedusaResponse) error {
 		return err
 	}
 	out := dal.NewRecord()
-	out.Set("order", order)
+	out.Set("order", adminutils.StripOrderTransferTokens(order))
 	return res.Status(200).JSON(out)
 }
 

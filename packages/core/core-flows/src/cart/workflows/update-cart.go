@@ -1,7 +1,6 @@
 package workflows
 
 import (
-	"fmt"
 	"strings"
 
 	"github.com/hitkey-io/medusago/packages/core/core-flows/src/cart/steps"
@@ -10,7 +9,6 @@ import (
 	"github.com/hitkey-io/medusago/packages/core/query/src/joiner"
 	"github.com/hitkey-io/medusago/packages/core/query/src/query"
 	"github.com/hitkey-io/medusago/packages/core/utils/src/caching"
-	"github.com/hitkey-io/medusago/packages/core/utils/src/common"
 	"github.com/hitkey-io/medusago/packages/core/utils/src/dal"
 	utilsmodulessdk "github.com/hitkey-io/medusago/packages/core/utils/src/modules-sdk"
 	"github.com/hitkey-io/medusago/packages/core/workflows-sdk/src/utils/composer"
@@ -38,16 +36,16 @@ var prepareCartToUpdateStep = composer.CreateStep("prepare-cart-to-update",
 		data.Set("region_id", Get(d.region, "id"))
 		regionIsNew := Get(d.region, "id") != Get(Rec(d.cartToUpdate, "region"), "id")
 		sa := Rec(d.input, "shipping_address")
-		if code := Str(sa, "country_code"); code != "" {
+		if code := Str(sa, "country_code"); code != "" && len(Records(Get(d.region, "countries"))) > 0 {
 			var country *dal.Record
 			for _, c := range Records(Get(d.region, "countries")) {
-				if Str(c, "iso_2") == code {
+				if strings.EqualFold(Str(c, "iso_2"), code) {
 					country = c
 					break
 				}
 			}
 			if country == nil {
-				return composer.StepResponse[*dal.Record]{}, common.NewMedusaError(common.MedusaErrorTypes.INVALID_DATA, fmt.Sprintf("Country with code %s is not within region %v", code, Get(d.region, "name")))
+				return composer.StepResponse[*dal.Record]{}, steps.CountryNotInRegionError(d.region, code)
 			}
 			a := Copy(sa)
 			a.Set("country_code", Get(country, "iso_2"))

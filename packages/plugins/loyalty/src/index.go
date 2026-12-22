@@ -19,7 +19,7 @@ const Name = "@medusajs/loyalty-plugin"
 // Plugin is the plugin definition.
 var Plugin = &plugins.Definition{
 	Name:    Name,
-	Version: "2.23.2",
+	Version: "2.25.1",
 	// src/modules is read in directory order
 	Modules: []plugins.Module{
 		{Dir: "loyalty", Exports: &loyalty.Module.ModuleExports},

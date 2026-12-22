@@ -5,6 +5,7 @@ import (
 	medusahttp "github.com/hitkey-io/medusago/packages/core/framework/src/http"
 	httputils "github.com/hitkey-io/medusago/packages/core/framework/src/http/utils"
 	"github.com/hitkey-io/medusago/packages/core/utils/src/dal"
+	adminutils "github.com/hitkey-io/medusago/packages/medusa/src/api/admin/utils"
 )
 
 // GET mirrors GET /admin/orders/:id/changes.
@@ -24,9 +25,12 @@ func GET(req *medusahttp.MedusaRequest, res *medusahttp.MedusaResponse) error {
 		return err
 	}
 	out := dal.NewRecord()
-	data := r.Data
-	if data == nil {
-		data = []any{}
+	data := make([]any, len(r.Data))
+	for i, row := range r.Data {
+		data[i] = row
+		if change, ok := row.(*dal.Record); ok {
+			data[i] = adminutils.StripOrderTransferTokens(change)
+		}
 	}
 	out.Set("order_changes", data)
 	return res.Status(200).JSON(out)

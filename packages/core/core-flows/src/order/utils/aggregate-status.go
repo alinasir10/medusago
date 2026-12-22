@@ -71,7 +71,7 @@ func GetLastPaymentStatus(order *dal.Record) string {
 	for _, pc := range pcs {
 		captured := get(pc, "captured_amount")
 		amount := get(pc, "amount")
-		if totals.Gt(captured, 0) || (amount != nil && totals.Eq(amount, 0)) {
+		if totals.Gt(captured, 0) || (amount != nil && totals.Eq(amount, 0) && get(pc, "status") != "canceled") {
 			if totals.Lte(totals.Sub(amount, captured), epsilon) {
 				status["captured"]++
 			} else {

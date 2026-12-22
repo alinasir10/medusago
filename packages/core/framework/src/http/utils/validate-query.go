@@ -2,6 +2,7 @@ package utils
 
 import (
 	"fmt"
+	"log/slog"
 	"strings"
 
 	medusahttp "github.com/hitkey-io/medusago/packages/core/framework/src/http"
@@ -181,6 +182,11 @@ func ValidateAndTransformQuery(schema *zod.Schema, qc QueryConfig) medusahttp.Mi
 		}
 		if err != nil {
 			return err
+		}
+		if len(prepared.RemovedFields) > 0 && req.Scope != nil {
+			if logger, ok := req.Scope.Resolve(common.ContainerRegistrationKeys.LOGGER).(*slog.Logger); ok {
+				logger.Debug(fmt.Sprintf("Fields removed from the query on %s %s because they aren't allowed: %s", req.Method, req.URL.Path, strings.Join(prepared.RemovedFields, ", ")))
+			}
 		}
 		if req.StoreRelationsLimit != 0 {
 			limit := req.StoreRelationsLimit

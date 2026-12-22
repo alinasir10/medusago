@@ -205,6 +205,25 @@ func (q *Queue) GetJob(ctx context.Context, jobID string) (*Job, error) {
 	return jobFromJSON(q, data, jobID), nil
 }
 
+// GetActive mirrors queue.getActive(): the jobs being processed.
+func (q *Queue) GetActive(ctx context.Context) ([]*Job, error) {
+	ids, err := q.client.LRange(ctx, q.keys["active"], 0, -1).Result()
+	if err != nil {
+		return nil, err
+	}
+	var out []*Job
+	for _, id := range ids {
+		job, err := q.GetJob(ctx, id)
+		if err != nil {
+			return nil, err
+		}
+		if job != nil {
+			out = append(out, job)
+		}
+	}
+	return out, nil
+}
+
 // Remove mirrors queue.remove(jobId, { removeChildren: true }): 1 when the
 // job was removed, 0 when it is locked.
 func (q *Queue) Remove(ctx context.Context, jobID string) (int64, error) {

@@ -31,7 +31,7 @@ var UpdatePriceSetsStep = composer.CreateStep("update-price-sets",
 			}
 			f := dal.NewRecord()
 			f.Set("id", ids)
-			prev, err := svc.ListBySuffix(ctx.Context, "PriceSets", f, utilsmodulessdk.FindConfig{})
+			prev, err := svc.ListBySuffix(ctx.Context, "PriceSets", f, utilsmodulessdk.FindConfig{Relations: []string{"prices", "prices.price_rules"}})
 			if err != nil {
 				return composer.StepResponse[[]*dal.Record]{}, err
 			}

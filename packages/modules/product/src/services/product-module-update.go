@@ -24,7 +24,7 @@ func (s *ProductModuleService) UpdateProducts(ctx context.Context, idOrSelector 
 		if err != nil {
 			return err
 		}
-		if err := t.filterOptionValues(ctx, products); err != nil {
+		if err := t.filterAndSortOptions(ctx, products); err != nil {
 			return err
 		}
 		out = products
@@ -134,13 +134,25 @@ func (s *ProductModuleService) updateProducts(ctx context.Context, input []*dal.
 		}
 		var linkPairs []optionPair
 		linkPairs, unlinkPairs, expected = computeOptionLinkChanges(data, originals)
+		optionIDsByProduct := map[string][]string{}
 		for _, p := range data {
+			if ids, _ := p.Get("option_ids"); ids != nil {
+				ranked := []string{}
+				for _, id := range list(ids) {
+					ranked = append(ranked, fmt.Sprint(id))
+				}
+				optionIDsByProduct[strOf(p, "id")] = ranked
+			}
 			p.Delete("option_ids")
 		}
 		if len(linkPairs) > 0 {
 			if err := s.addProductOptionToProduct(ctx, linkPairs); err != nil {
 				return nil, err
 			}
+		}
+		// newly linked options are appended, so rank them after linking
+		if err := s.rankProductOptions(ctx, optionIDsByProduct); err != nil {
+			return nil, err
 		}
 		dal.FlushEvents(s.db)
 	}

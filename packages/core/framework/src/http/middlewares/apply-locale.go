@@ -13,7 +13,11 @@ func NormalizeLocale(locale string) string { return common.NormalizeLocale(local
 func ApplyLocale(req *medusahttp.MedusaRequest, res *medusahttp.MedusaResponse, next medusahttp.NextFunction) error {
 	if req.Query != nil {
 		if v, ok := req.Query.Get("locale"); ok {
-			if s, ok := v.(string); ok && s != "" {
+			s, ok := v.(string)
+			if !ok && v != nil {
+				return common.NewMedusaError(common.MedusaErrorTypes.INVALID_DATA, "Invalid locale query parameter. Expected a single string.")
+			}
+			if s != "" {
 				req.Locale = NormalizeLocale(s)
 				req.Query.Delete("locale")
 				next(nil)

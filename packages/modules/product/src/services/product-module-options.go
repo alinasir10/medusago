@@ -562,6 +562,14 @@ type ProductOptionProductValueUpdate struct {
 	ProductOptionID string
 	Add             []any
 	Remove          []any
+	// Ranks is the rank of each of the option's values, keyed by the option
+	// values (nil when not given). Only allowed for exclusive options.
+	Ranks *dal.Record
+}
+
+// HasChanges reports whether the update changes the option's values.
+func (u ProductOptionProductValueUpdate) HasChanges() bool {
+	return len(u.Add) > 0 || len(u.Remove) > 0 || u.Ranks != nil
 }
 
 // UpdateProductOptionValuesOnProduct mirrors
@@ -569,7 +577,7 @@ type ProductOptionProductValueUpdate struct {
 func (s *ProductModuleService) UpdateProductOptionValuesOnProduct(ctx context.Context, updates []ProductOptionProductValueUpdate) error {
 	var effective []ProductOptionProductValueUpdate
 	for _, u := range updates {
-		if len(u.Add) > 0 || len(u.Remove) > 0 {
+		if u.HasChanges() {
 			effective = append(effective, u)
 		}
 	}
@@ -578,6 +586,9 @@ func (s *ProductModuleService) UpdateProductOptionValuesOnProduct(ctx context.Co
 	}
 	return s.InTransaction(ctx, func(tx *utilsmodulessdk.MedusaService) error {
 		t := &ProductModuleService{MedusaService: tx, db: tx.DB()}
+		if err := t.validateOptionValuesCanBeRankedOnProduct(ctx, effective); err != nil {
+			return err
+		}
 		var or []any
 		for _, u := range effective {
 			r := dal.NewRecord()
@@ -678,7 +689,7 @@ func (s *ProductModuleService) UpdateProductOptionValuesOnProduct(ctx context.Co
 				return err
 			}
 		}
-		return nil
+		return t.rankOptionValues(ctx, effective)
 	})
 }
 

@@ -49,6 +49,9 @@ type Relationship struct {
 	Args          map[string]any
 	PrimaryKeyArr []string
 	ForeignKeyArr []string
+	// SourceEntity is the entity an extends entry declared the relationship
+	// on: relationships are indexed per service, so it is the only record.
+	SourceEntity string
 }
 
 // RelationshipMap maps an alias to one or more relationships, keeping the

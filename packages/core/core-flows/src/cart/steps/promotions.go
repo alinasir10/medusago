@@ -339,6 +339,7 @@ var UpdateCartPromotionsStep = composer.CreateStep("update-cart-promotions",
 			existingMap[Get(l, "promotion_id")] = true
 		}
 		var toCreate, toDismiss []*dal.Record
+		targetPromotionIDs := map[any]bool{}
 		if len(in.PromoCodes) > 0 {
 			codes := make([]any, len(in.PromoCodes))
 			for i, c := range in.PromoCodes {
@@ -352,17 +353,26 @@ var UpdateCartPromotionsStep = composer.CreateStep("update-cart-promotions",
 			}
 			for _, p := range Records(rows) {
 				link := promoLink(in.ID, Get(p, "id"))
-				if action == PromotionActionAdd || action == PromotionActionReplace {
+				switch action {
+				case PromotionActionReplace:
+					targetPromotionIDs[Get(p, "id")] = true
+					if !existingMap[Get(p, "id")] {
+						toCreate = append(toCreate, link)
+					}
+				case PromotionActionAdd:
 					toCreate = append(toCreate, link)
-				}
-				if action == PromotionActionRemove && existingMap[Get(p, "id")] {
-					toDismiss = append(toDismiss, link)
+				case PromotionActionRemove:
+					if existingMap[Get(p, "id")] {
+						toDismiss = append(toDismiss, link)
+					}
 				}
 			}
 		}
 		if action == PromotionActionReplace {
 			for _, l := range Records(existing) {
-				toDismiss = append(toDismiss, promoLink(Get(l, "cart_id"), Get(l, "promotion_id")))
+				if !targetPromotionIDs[Get(l, "promotion_id")] {
+					toDismiss = append(toDismiss, promoLink(Get(l, "cart_id"), Get(l, "promotion_id")))
+				}
 			}
 		}
 		link := commonsteps.LinkOf(ctx.Container)

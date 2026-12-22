@@ -333,15 +333,25 @@ func handleExpands(ctx context.Context, items []any, plan *QueryPlan, fetcher Da
 				continue
 			}
 			var order []string
-			byPk := map[string][]*pathCtx{}
+			byFetchTarget := map[string][]*pathCtx{}
 			for _, c := range ctxs {
-				if _, ok := byPk[c.field]; !ok {
-					order = append(order, c.field)
+				joinKey := c.relationship.PrimaryKey
+				if c.relationship.Inverse {
+					joinKey = c.relationship.ForeignKey
 				}
-				byPk[c.field] = append(byPk[c.field], c)
+				entity := ""
+				if c.expand.ServiceConfig != nil {
+					entity = c.expand.ServiceConfig.Entity
+				}
+				key := strings.Join([]string{c.field, entity, c.relationship.Entity, joinKey}, "\x00")
+				if _, ok := byFetchTarget[key]; !ok {
+					order = append(order, key)
+				}
+				byFetchTarget[key] = append(byFetchTarget[key], c)
 			}
-			for _, pk := range order {
-				cs := byPk[pk]
+			for _, key := range order {
+				cs := byFetchTarget[key]
+				pk := cs[0].field
 				var unionIDs []any
 				var unionFields []string
 				var unionArgs []Arg
@@ -505,12 +515,14 @@ func applyShortcuts(items []any, parsed *ExpandMap, shortcuts []ShortcutSpec) {
 				if rec, ok := it.(*dal.Record); ok {
 					v, _ := rec.Get(prop)
 					if sub, isList := v.([]any); isList {
-						out = append(out, sub...)
-					} else {
+						for _, s := range sub {
+							if s != nil {
+								out = append(out, s)
+							}
+						}
+					} else if v != nil {
 						out = append(out, v)
 					}
-				} else {
-					out = append(out, nil)
 				}
 			}
 			return out

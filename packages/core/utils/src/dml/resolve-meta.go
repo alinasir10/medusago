@@ -231,7 +231,7 @@ func (d *deriver) createEntity(e *Entity) (*ormMeta, error) {
 				hasID = true
 			}
 			defineProperty(m, p)
-			if !p.Field.Computed && p.Name == "deleted_at" {
+			if !p.Field.Computed && p.Name == "deleted_at" && !e.NoDeletedAtIndex {
 				// SPECIAL_PROPERTIES.deleted_at
 				if err := m.applyEntityIndexes(pn.tableName, []Index{{On: []string{"deleted_at"}, Where: "deleted_at IS NULL"}}); err != nil {
 					return nil, err

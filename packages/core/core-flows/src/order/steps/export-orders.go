@@ -102,9 +102,7 @@ var ExportOrdersStep = composer.CreateStep("export-orders",
 			return zero, err
 		}
 		pageSize := commonsteps.BatchSize(in.BatchSize, 50)
-		fields := commonsteps.Deduplicate(append(append([]string{}, in.Select...), "id", "status", "items.*", "customer.*", "shipping_address.*",
-			"payment_collections.status", "payment_collections.amount", "payment_collections.captured_amount", "payment_collections.refunded_amount",
-			"fulfillments.packed_at", "fulfillments.shipped_at", "fulfillments.delivered_at", "fulfillments.canceled_at"))
+		fields := commonsteps.Deduplicate(append([]string{"id"}, in.Select...))
 		hasHeader := false
 		werr := func() (err error) {
 			defer func() { err = errors.Join(err, stream.File.Close()) }()
@@ -132,8 +130,12 @@ var ExportOrdersStep = composer.CreateStep("export-orders",
 				rows := make([]any, len(res.Data))
 				for i, o := range res.Data {
 					order, _ := o.(*dal.Record)
-					order.Set("payment_status", orderutils.GetLastPaymentStatus(order))
-					order.Set("fulfillment_status", orderutils.GetLastFulfillmentStatus(order))
+					if get(order, "payment_collections") != nil {
+						order.Set("payment_status", orderutils.GetLastPaymentStatus(order))
+					}
+					if get(order, "fulfillments") != nil {
+						order.Set("fulfillment_status", orderutils.GetLastFulfillmentStatus(order))
+					}
 					order.Delete("version")
 					order.Delete("payment_collections")
 					order.Delete("fulfillments")

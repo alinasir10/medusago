@@ -152,4 +152,7 @@ var AuthMfaDisableFactorRequest = zod.Object(
 )
 
 // AuthMfaGenerateRecoveryCodesRequest mirrors AuthMfaGenerateRecoveryCodesRequest.
-var AuthMfaGenerateRecoveryCodesRequest = zod.Object(zod.F("count", zod.Number().Int().Min(1).Max(50).Optional()))
+var AuthMfaGenerateRecoveryCodesRequest = zod.Object(
+	zod.F("method", zod.String().Min(1)),
+	zod.F("code", zod.String().Min(1)),
+	zod.F("count", zod.Number().Int().Min(1).Max(50).Optional()))

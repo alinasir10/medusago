@@ -15,10 +15,10 @@ import (
 )
 
 // The Redis provider's storage format and tag invalidation (upstream
-// redis-cache.ts): entries are hashes { data, options } where data is a
-// format byte (0 plain, 1 gzip) followed by the JSON; tag indexes are sets
-// of hashed tags; clear with options only removes the entries whose
-// autoInvalidate is not false.
+// redis-cache.ts): entries are hashes whose data is a format byte (0 plain, 1
+// gzip) followed by the JSON; they record the versions of their hashed tags;
+// clear with options only invalidates the entries whose autoInvalidate is not
+// false.
 func TestRedisCachingProvider(t *testing.T) {
 	url := os.Getenv("MEDUSA_TEST_REDIS_URL")
 	if url == "" {
@@ -53,14 +53,16 @@ func TestRedisCachingProvider(t *testing.T) {
 	if raw, _ := rc.HGet(ctx, prefix+"big", "data").Bytes(); raw[0] != 1 {
 		t.Fatalf("big data not compressed")
 	}
-	if o := rc.HGet(ctx, prefix+"big", "options").Val(); o != `{"autoInvalidate":false}` {
-		t.Fatalf("options %q", o)
+	list := loaders.Hasher("Product:list:*")
+	fields := rc.HGetAll(ctx, prefix+"big").Val()
+	if fields["fmt"] != "2" || fields["auto"] != "0" || fields["tags"] != `["`+list+`"]` || fields["w"] == "" {
+		t.Fatalf("fields %v", fields)
 	}
-	if o := rc.HGet(ctx, prefix+"small", "options").Val(); o != `{}` {
-		t.Fatalf("options %q", o)
+	if auto := rc.HGet(ctx, prefix+"small", "auto").Val(); auto != "1" {
+		t.Fatalf("auto %q", auto)
 	}
-	if members := rc.SMembers(ctx, prefix+"tag:"+loaders.Hasher("Product:list:*")).Val(); len(members) != 2 {
-		t.Fatalf("tag index %v", members)
+	if n := rc.Exists(ctx, prefix+"tv:"+list, prefix+"tvm:"+list, prefix+"gens").Val(); n != 3 {
+		t.Fatalf("%d version keys", n)
 	}
 	got, err := p.Get(ctx, "big", nil)
 	if err != nil || got.(*dal.Record).Keys()[0] != "text" {
@@ -81,17 +83,11 @@ func TestRedisCachingProvider(t *testing.T) {
 	if v, _ := p.Get(ctx, "big", nil); v == nil {
 		t.Fatalf("big cleared")
 	}
-	if rc.Exists(ctx, prefix+"tags:small").Val() != 0 {
-		t.Fatalf("reverse index of small kept")
-	}
 	// explicit clear without options removes everything matching
 	if err := p.Clear(ctx, types.ProviderClearOptions{Tags: []string{"Product:list:*"}}); err != nil {
 		t.Fatal(err)
 	}
 	if v, _ := p.Get(ctx, "big", nil); v != nil {
 		t.Fatalf("big not cleared")
-	}
-	if n := len(rc.Keys(ctx, prefix+"*").Val()); n != 0 {
-		t.Fatalf("%d keys left", n)
 	}
 }

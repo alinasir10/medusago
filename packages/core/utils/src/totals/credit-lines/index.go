@@ -48,7 +48,7 @@ func CalculateCreditLinesTotal(creditLines []totals.Object, includesTax bool, ta
 			total = totals.Add(total, amount)
 		}
 	}
-	if totals.Lte(totals.Abs(total), CurrencyEpsilon(currencyCode)) {
+	if totals.Lte(totals.Abs(total), totals.MedusaEpsilon) {
 		return totals.Convert(0), totals.Convert(0), totals.Convert(0)
 	}
 	return total, subtotal, taxTotal

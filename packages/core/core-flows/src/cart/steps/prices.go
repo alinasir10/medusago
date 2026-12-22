@@ -2,6 +2,7 @@ package steps
 
 import (
 	"context"
+	"slices"
 	"sort"
 	"strings"
 
@@ -10,6 +11,7 @@ import (
 	"github.com/hitkey-io/medusago/packages/core/utils/src/caching"
 	"github.com/hitkey-io/medusago/packages/core/utils/src/dal"
 	utilsmodulessdk "github.com/hitkey-io/medusago/packages/core/utils/src/modules-sdk"
+	"github.com/hitkey-io/medusago/packages/core/utils/src/totals"
 	"github.com/hitkey-io/medusago/packages/core/workflows-sdk/src/utils/composer"
 )
 
@@ -136,13 +138,34 @@ var ConfirmInventoryStep = composer.CreateStep("confirm-inventory-step",
 		svc, _ := ctx.Container.Resolve(utilsmodulessdk.INVENTORY).(interface {
 			ConfirmInventory(ctx context.Context, inventoryItemID any, locationIDs []any, quantity any) (bool, error)
 		})
-		ok := true
+		// line items of the same inventory item share its stock
+		type requestedInventory struct {
+			itemID      any
+			quantity    any
+			locationIDs []any
+		}
+		var requested []*requestedInventory
+		byItem := map[any]*requestedInventory{}
 		for _, it := range items {
 			if it.AllowBackorder {
 				continue
 			}
-			q := multiply(it.Quantity, it.RequiredQuantity)
-			covered, err := svc.ConfirmInventory(ctx.Context, it.InventoryItemID, it.LocationIDs, q)
+			r := byItem[it.InventoryItemID]
+			if r == nil {
+				r = &requestedInventory{itemID: it.InventoryItemID, quantity: 0, locationIDs: []any{}}
+				byItem[it.InventoryItemID] = r
+				requested = append(requested, r)
+			}
+			r.quantity = totals.Add(r.quantity, multiply(it.Quantity, it.RequiredQuantity))
+			for _, id := range it.LocationIDs {
+				if !slices.Contains(r.locationIDs, id) {
+					r.locationIDs = append(r.locationIDs, id)
+				}
+			}
+		}
+		ok := true
+		for _, r := range requested {
+			covered, err := svc.ConfirmInventory(ctx.Context, r.itemID, r.locationIDs, r.quantity)
 			if err != nil {
 				return composer.StepResponse[any]{}, err
 			}

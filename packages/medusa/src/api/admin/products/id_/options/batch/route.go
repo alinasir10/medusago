@@ -38,8 +38,13 @@ func POST(req *medusahttp.MedusaRequest, res *medusahttp.MedusaResponse) error {
 			u.Add, _ = add.([]any)
 			rem, _ := r.Get("remove")
 			u.Remove, _ = rem.([]any)
+			ranks, _ := r.Get("ranks")
+			u.Ranks, _ = ranks.(*dal.Record)
 			in.Update = append(in.Update, u)
 		}
+	}
+	if v, ok := body.Get("ranks"); ok {
+		in.Ranks, _ = v.(*dal.Record)
 	}
 	if _, err := workflows.CreateAndLinkProductOptionsToProductWorkflow.Run(req.Ctx(), req.Scope, in); err != nil {
 		return err

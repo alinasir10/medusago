@@ -207,7 +207,10 @@ var AddToCartWorkflow = composer.CreateWorkflow("add-to-cart",
 
 // RefreshCartItemsInput mirrors RefreshCartItemsWorkflowInput.
 type RefreshCartItemsInput struct {
-	CartID              string
+	CartID string
+	// Cart is the cart, if already retrieved: it is not fetched again to
+	// upsert the tax lines.
+	Cart                *dal.Record
 	PromoCodes          []string
 	PromoCodesDefined   bool
 	ForceRefresh        bool
@@ -216,6 +219,9 @@ type RefreshCartItemsInput struct {
 	ForceTaxCalculation bool
 	AdditionalData      *dal.Record
 	Locale              string
+	// SkipShippingMethodsRefresh skips refreshing the shipping methods when no
+	// line item promotion adjustment changed.
+	SkipShippingMethodsRefresh bool
 }
 
 // RefreshCartItemsWorkflow mirrors refreshCartItemsWorkflow.
@@ -249,19 +255,19 @@ var RefreshCartItemsWorkflow = composer.CreateWorkflow("refresh-cart-items",
 				return nil, err
 			}
 		}
-		refetched, err := fetchCart(e, "refetch-cart", in.CartID, CartFieldsForRefreshSteps, false)
-		if err != nil {
-			return nil, err
-		}
 		if in.ForceRefresh {
 			if _, err := UpdateTaxLinesWorkflow.RunAsStep(e, UpdateTaxLinesInput{CartID: in.CartID}); err != nil {
 				return nil, err
 			}
 		}
 		if !in.ForceRefresh && (len(in.Items) > 0 || len(in.ShippingMethods) > 0) {
-			if _, err := UpsertTaxLinesWorkflow.RunAsStep(e, UpsertTaxLinesInput{Cart: refetched, Items: in.Items, ShippingMethods: in.ShippingMethods, ForceTaxCalculation: in.ForceTaxCalculation}); err != nil {
+			if _, err := UpsertTaxLinesWorkflow.RunAsStep(e, UpsertTaxLinesInput{CartID: in.CartID, Cart: in.Cart, Items: in.Items, ShippingMethods: in.ShippingMethods, ForceTaxCalculation: in.ForceTaxCalculation}); err != nil {
 				return nil, err
 			}
+		}
+		refetched, err := fetchCart(e, "refetch-cart", in.CartID, CartFieldsForRefreshSteps, false)
+		if err != nil {
+			return nil, err
 		}
 		codes := in.PromoCodes
 		if !in.PromoCodesDefined {
@@ -276,13 +282,23 @@ var RefreshCartItemsWorkflow = composer.CreateWorkflow("refresh-cart-items",
 				}
 			}
 		}
-		if _, err := UpdateCartPromotionsWorkflow.RunAsStep(e, UpdateCartPromotionsInput{CartID: in.CartID, PromoCodes: codes, Action: steps.PromotionActionReplace, AdditionalData: in.AdditionalData}); err != nil {
+		if _, err := UpdateCartPromotionsWorkflow.RunAsStep(e, UpdateCartPromotionsInput{
+			CartID: in.CartID, Cart: refetched, PromoCodes: codes, Action: steps.PromotionActionReplace,
+			SkipShippingMethodsRefresh: in.SkipShippingMethodsRefresh && !in.ForceRefresh && len(in.Items) == 0 && !in.PromoCodesDefined,
+			AdditionalData:             in.AdditionalData,
+		}); err != nil {
 			return nil, err
 		}
 		if in.Locale != "" {
 			if _, err := steps.UpdateCartItemsTranslationsStep.Run(e, steps.UpdateCartItemsTranslationsStepInput{CartID: in.CartID, Locale: in.Locale, Items: Records(Get(refetched, "items"))}); err != nil {
 				return nil, err
 			}
+		}
+		afterIn := dal.NewRecord()
+		afterIn.Set("cart_id", in.CartID)
+		afterIn.Set("additional_data", in.AdditionalData)
+		if err := composer.CreateHook(e, "afterPromotionsApplied", afterIn); err != nil {
+			return nil, err
 		}
 		beforeIn := dal.NewRecord()
 		beforeIn.Set("input", in)
@@ -297,6 +313,8 @@ var RefreshCartItemsWorkflow = composer.CreateWorkflow("refresh-cart-items",
 		}
 		return refetched, nil
 	})
+
+var refreshShippingMethodsCartFields = Deduplicate(CartFieldsForCalculateShippingOptionsPrices, []string{"completed_at", "sales_channel_id", "item_total", "total", "shipping_methods.*", "shipping_methods.shipping_option_id", "shipping_methods.data", "items.requires_shipping"})
 
 // RefreshShippingMethodsInput mirrors RefreshCartShippingMethodsWorkflowInput.
 type RefreshShippingMethodsInput struct {
@@ -320,7 +338,7 @@ var RefreshCartShippingMethodsWorkflow = composer.CreateWorkflow("refresh-cart-s
 			if id == "" {
 				id = Str(in.Cart, "id")
 			}
-			return fetchCart(e, "get-cart", id, []string{"id", "sales_channel_id", "currency_code", "region_id", "shipping_methods.*", "shipping_address.city", "shipping_address.country_code", "shipping_address.province", "shipping_methods.shipping_option_id", "shipping_methods.data", "total", "items.requires_shipping", "items.variant.product.shipping_profile.id"}, true)
+			return fetchCart(e, "get-cart", id, refreshShippingMethodsCartFields, true)
 		})
 		if err != nil {
 			return nil, err
@@ -363,7 +381,7 @@ var RefreshCartShippingMethodsWorkflow = composer.CreateWorkflow("refresh-cart-s
 	})
 
 func refreshShippingMethods(e *composer.Execution, cart *dal.Record, input []*dal.Record, additionalData *dal.Record) (bool, error) {
-	options, err := ListShippingOptionsForCartWithPricingWorkflow.RunAsStep(e, PricedOptionsInput{CartID: Str(cart, "id"), Options: input, AdditionalData: additionalData})
+	options, err := ListShippingOptionsForCartWithPricingWorkflow.RunAsStep(e, PricedOptionsInput{CartID: Str(cart, "id"), Cart: cart, Options: input, AdditionalData: additionalData})
 	if err != nil {
 		return false, err
 	}
@@ -393,14 +411,20 @@ func refreshShippingMethods(e *composer.Execution, cart *dal.Record, input []*da
 			toRemove = append(toRemove, Get(m, "id"))
 			continue
 		}
+		// only the shipping methods whose option changed are updated
+		taxInclusive := Truthy(Get(Rec(so, "calculated_price"), "is_calculated_price_tax_inclusive"))
+		amountChanged := !totals.Eq(Get(m, "amount"), price) || Truthy(Get(m, "is_tax_inclusive")) != taxInclusive
+		if !amountChanged && Get(m, "name") == Get(so, "name") {
+			continue
+		}
 		u := dal.NewRecord()
 		u.Set("id", Get(m, "id"))
 		u.Set("shipping_option_id", Get(so, "id"))
 		u.Set("name", Get(so, "name"))
-		u.Set("amount", Get(Rec(so, "calculated_price"), "calculated_amount"))
-		u.Set("is_tax_inclusive", Get(Rec(so, "calculated_price"), "is_calculated_price_tax_inclusive"))
+		u.Set("amount", price)
+		u.Set("is_tax_inclusive", taxInclusive)
 		toUpdate = append(toUpdate, u)
-		if !totals.Eq(Get(m, "amount"), Get(u, "amount")) || Get(m, "is_tax_inclusive") != Get(u, "is_tax_inclusive") {
+		if amountChanged {
 			hasAmountChanges = true
 		}
 	}
@@ -426,14 +450,12 @@ type UpsertTaxLinesInput struct {
 	ForceTaxCalculation bool
 }
 
-var upsertTaxLinesCartFields = []string{"id", "locale", "currency_code", "email", "region.id", "region.automatic_taxes", "items.id", "items.variant_id", "items.product_id", "items.product.is_giftcard", "items.product_title", "items.product_description", "items.product_subtitle", "items.product_type", "items.product_type_id", "items.product_collection", "items.product_handle", "items.variant_sku", "items.variant_barcode", "items.variant_title", "items.title", "items.quantity", "items.unit_price", "items.tax_lines.id", "items.tax_lines.description", "items.tax_lines.code", "items.tax_lines.rate", "items.tax_lines.provider_id", "shipping_methods.tax_lines.id", "shipping_methods.tax_lines.description", "shipping_methods.tax_lines.code", "shipping_methods.tax_lines.rate", "shipping_methods.tax_lines.provider_id", "shipping_methods.shipping_option_id", "shipping_methods.amount", "customer.id", "customer.email", "customer.metadata", "customer.groups.id", "shipping_address.id", "shipping_address.address_1", "shipping_address.address_2", "shipping_address.city", "shipping_address.postal_code", "shipping_address.country_code", "shipping_address.region_code", "shipping_address.province", "shipping_address.metadata"}
-
 // UpsertTaxLinesWorkflow mirrors upsertTaxLinesWorkflow.
 var UpsertTaxLinesWorkflow = composer.CreateWorkflow("upsert-tax-lines",
 	func(e *composer.Execution, in UpsertTaxLinesInput) (any, error) {
 		cart := in.Cart
 		fetched, err := composer.When(e, "should-fetch-cart", cart == nil, func() (*dal.Record, error) {
-			return fetchCart(e, "fetch-cart", in.CartID, upsertTaxLinesCartFields, true)
+			return fetchCart(e, "fetch-cart", in.CartID, CartFieldsForRefreshSteps, true)
 		})
 		if err != nil {
 			return nil, err

@@ -5,6 +5,7 @@ import (
 	"context"
 	"fmt"
 	"log/slog"
+	"net/url"
 	"os"
 	"path/filepath"
 	"regexp"
@@ -16,7 +17,8 @@ import (
 
 // CreateOptions mirrors the arguments of dbCreate.
 type CreateOptions struct {
-	// DB is the --db flag (empty: DB_NAME of .env or medusa-<directory>).
+	// DB is the --db flag (empty: DB_NAME of .env, the database of
+	// DATABASE_URL or medusa-<directory>).
 	DB          string
 	Directory   string
 	Interactive bool
@@ -59,8 +61,18 @@ func promptInput(message, defaultValue string) string {
 	return line
 }
 
-// Create mirrors dbCreate: it creates the database named by --db, DB_NAME or
-// medusa-<directory name> on the PostgreSQL server of DATABASE_URL, and
+// databaseOf returns the database named in the connection string itself
+// (ParseConnectionString falls back to the environment and the user name).
+func databaseOf(connectionString string) string {
+	u, err := url.Parse(connectionString)
+	if err != nil || u.Scheme == "" {
+		return ""
+	}
+	return strings.TrimPrefix(u.Path, "/")
+}
+
+// Create mirrors dbCreate: it creates the database named by --db, DB_NAME,
+// DATABASE_URL or medusa-<directory name> on the PostgreSQL server of DATABASE_URL, and
 // records DB_NAME in the .env file. It never exits the process.
 func Create(ctx context.Context, opts CreateOptions) bool {
 	logger := opts.Logger
@@ -86,23 +98,26 @@ func Create(ctx context.Context, opts CreateOptions) bool {
 		return false
 	}
 
+	connConfig, err := pg.ParseConnectionString(dbConnectionString)
+	if err != nil {
+		logger.Error("Unable to establish database connection because of the following error")
+		logger.Error(err.Error())
+		return false
+	}
+
 	if dbName == "" {
 		defaultValue, ok := envEditor.Get("DB_NAME")
 		if !ok {
-			defaultValue = "medusa-" + slugify(filepath.Base(opts.Directory))
+			defaultValue = databaseOf(dbConnectionString)
+			if defaultValue == "" {
+				defaultValue = "medusa-" + slugify(filepath.Base(opts.Directory))
+			}
 		}
 		if opts.Interactive && stdinIsTerminal() {
 			dbName = promptInput("Enter the database name", defaultValue)
 		} else {
 			dbName = defaultValue
 		}
-	}
-
-	connConfig, err := pg.ParseConnectionString(dbConnectionString)
-	if err != nil {
-		logger.Error("Unable to establish database connection because of the following error")
-		logger.Error(err.Error())
-		return false
 	}
 
 	// Connect without a database name (the server default, the user name),

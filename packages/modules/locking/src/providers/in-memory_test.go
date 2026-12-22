@@ -33,8 +33,14 @@ func TestInMemoryAcquireRelease(t *testing.T) {
 	if ok, _ := p.Release(ctx, []string{"k"}, lockingtypes.ReleaseArgs{OwnerID: &other}); ok {
 		t.Fatal("released another owner's lock")
 	}
-	// undefined owner releases any lock
-	if ok, _ := p.Release(ctx, []string{"k", "n"}, lockingtypes.ReleaseArgs{}); !ok {
+	// a release without owner only releases a lock without owner
+	if ok, _ := p.Release(ctx, []string{"k"}, lockingtypes.ReleaseArgs{}); ok {
+		t.Fatal("released an owned lock without its owner")
+	}
+	if ok, _ := p.Release(ctx, []string{"n"}, lockingtypes.ReleaseArgs{}); !ok {
+		t.Fatal("release")
+	}
+	if ok, _ := p.Release(ctx, []string{"k"}, lockingtypes.ReleaseArgs{OwnerID: &owner}); !ok {
 		t.Fatal("release")
 	}
 	if ok, _ := p.Release(ctx, []string{"k"}, lockingtypes.ReleaseArgs{}); ok {

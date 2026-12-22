@@ -168,16 +168,7 @@ var ExportInventoryItemsStep = composer.CreateStep("export-inventory-items",
 			return zero, err
 		}
 		pageSize := commonsteps.BatchSize(in.BatchSize, 50)
-		fields := commonsteps.Deduplicate(append([]string{"id", "sku", "variants.id", "variants.title", "variants.barcode", "variants.ean", "variants.upc"}, in.Select...))
-		hasLevels := false
-		for _, f := range fields {
-			if strings.Contains(f, "location_levels") {
-				hasLevels = true
-			}
-		}
-		if !hasLevels {
-			fields = append(fields, "location_levels.*")
-		}
+		fields := commonsteps.Deduplicate(append([]string{"id"}, in.Select...))
 		hasHeader := false
 		werr := func() (err error) {
 			defer func() { err = errors.Join(err, stream.File.Close()) }()

@@ -161,6 +161,13 @@ func (s *PromotionModuleService) RegisterUsage(ctx context.Context, actions []*d
 				return common.NewMedusaError(common.MedusaErrorTypes.NOT_ALLOWED, fmt.Sprintf("Promotion %v is not active.", get(inactive[0], "code")))
 			}
 		}
+		// the usage counted so far, by earlier promotions of the same campaign too
+		budgetUsed := func(id string) any {
+			if b := budgets[id]; b != nil {
+				return b.used
+			}
+			return nil
+		}
 		codeUsed := map[string]bool{}
 		var promotionOrder []string
 		promotionUsed := map[string]float64{}
@@ -212,7 +219,7 @@ func (s *PromotionModuleService) RegisterUsage(ctx context.Context, actions []*d
 				if codeUsed[code] {
 					continue
 				}
-				newUsed := totals.Add(orZero(get(budget, "used")), 1)
+				newUsed := totals.Add(orZero(budgetUsed(bid)), 1)
 				if hasLimit && totals.Gt(newUsed, limit) {
 					return common.NewMedusaError(common.MedusaErrorTypes.NOT_ALLOWED, "Promotion usage exceeds the budget limit.")
 				}
@@ -229,7 +236,7 @@ func (s *PromotionModuleService) RegisterUsage(ctx context.Context, actions []*d
 				if err := t.registerCampaignBudgetUsageByAttribute(ctx, get(budget, "id"), attributeValue, 1, limit); err != nil {
 					return err
 				}
-				budgets[bid] = &budgetData{id: get(budget, "id"), used: totals.Add(orZero(get(budget, "used")), 1)}
+				budgets[bid] = &budgetData{id: get(budget, "id"), used: totals.Add(orZero(budgetUsed(bid)), 1)}
 				codeUsed[code] = true
 			case "spend_by_attribute":
 				data := budgets[bid]
@@ -353,6 +360,13 @@ func (s *PromotionModuleService) RevertUsage(ctx context.Context, actions []*dal
 			}
 			return v
 		}
+		// the usage counted so far, by earlier promotions of the same campaign too
+		budgetUsed := func(id string) any {
+			if b := budgets[id]; b != nil {
+				return b.used
+			}
+			return nil
+		}
 		codeUsed := map[string]bool{}
 		var promotionOrder []string
 		promotionUsed := map[string]float64{}
@@ -396,7 +410,7 @@ func (s *PromotionModuleService) RevertUsage(ctx context.Context, actions []*dal
 				if codeUsed[code] {
 					continue
 				}
-				budgets[bid] = &budgetData{id: get(budget, "id"), used: nonNegative(totals.Sub(orZero(get(budget, "used")), 1))}
+				budgets[bid] = &budgetData{id: get(budget, "id"), used: nonNegative(totals.Sub(orZero(budgetUsed(bid)), 1))}
 				codeUsed[code] = true
 			case "use_by_attribute":
 				if codeUsed[code] {
@@ -409,7 +423,7 @@ func (s *PromotionModuleService) RevertUsage(ctx context.Context, actions []*dal
 				if err := t.revertCampaignBudgetUsageByAttribute(ctx, get(budget, "id"), attributeValue, 1); err != nil {
 					return err
 				}
-				budgets[bid] = &budgetData{id: get(budget, "id"), used: nonNegative(totals.Sub(orZero(get(budget, "used")), 1))}
+				budgets[bid] = &budgetData{id: get(budget, "id"), used: nonNegative(totals.Sub(orZero(budgetUsed(bid)), 1))}
 				codeUsed[code] = true
 			case "spend_by_attribute":
 				data := budgets[bid]

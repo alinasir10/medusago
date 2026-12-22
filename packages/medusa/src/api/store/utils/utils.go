@@ -96,6 +96,11 @@ func GraphListRoute(entity, key string, published, zeroMeta bool) medusahttp.Rou
 		if data == nil {
 			data = []any{}
 		}
+		if published {
+			if err := FilterProductsBySalesChannels(req, data); err != nil {
+				return err
+			}
+		}
 		out := dal.NewRecord()
 		out.Set(key, data)
 		for _, p := range [][2]string{{"count", "count"}, {"offset", "skip"}, {"limit", "take"}} {
@@ -128,6 +133,11 @@ func GraphRetrieveRoute(entity, key, notFound string, published bool) medusahttp
 		}
 		if len(r.Data) == 0 {
 			return common.NewMedusaError(common.MedusaErrorTypes.NOT_FOUND, fmt.Sprintf(notFound, req.Params["id"]))
+		}
+		if published {
+			if err := FilterProductsBySalesChannels(req, r.Data[0]); err != nil {
+				return err
+			}
 		}
 		out := dal.NewRecord()
 		out.Set(key, r.Data[0])

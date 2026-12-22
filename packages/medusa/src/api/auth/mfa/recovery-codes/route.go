@@ -28,22 +28,18 @@ func POST(req *medusahttp.MedusaRequest, res *medusahttp.MedusaResponse) error {
 			count = &c
 		}
 	}
-	codes, err := svc.GenerateAuthMfaRecoveryCodes(req.Ctx(), mfa.AuthIdentityID(req), count)
+	// Replacing recovery codes needs a current code, so a stolen token alone
+	// can't mint codes that get past MFA.
+	b := mfa.Body(req)
+	codes, err := svc.GenerateAuthMfaRecoveryCodes(req.Ctx(), mfa.AuthIdentityID(req), count, mfa.Str(b, "method"), mfa.Str(b, "code"))
 	if err != nil {
 		return err
 	}
-	data := dal.NewRecord()
-	data.Set("auth_identity_id", mfa.AuthIdentityID(req))
-	data.Set("count", float64(len(codes)))
-	if err := mfa.Emit(req.Ctx(), req, "auth.mfa_recovery_codes_generated", data); err != nil {
+	if err := mfa.EmitRecoveryCodesGenerated(req, len(codes)); err != nil {
 		return err
 	}
-	list := make([]any, len(codes))
-	for i, c := range codes {
-		list[i] = c
-	}
 	out := dal.NewRecord()
-	out.Set("recovery_codes", list)
+	out.Set("recovery_codes", mfa.CodeList(codes))
 	return res.Status(200).JSON(out)
 }
 

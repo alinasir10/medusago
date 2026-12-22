@@ -411,6 +411,10 @@ func (s *SearchModuleService) ListIndexes(ctx context.Context) ([]*dal.Record, e
 	if err != nil {
 		return nil, err
 	}
+	lastSyncedAt, err := s.lastSyncedAt(ctx, records, versionsByIndexID)
+	if err != nil {
+		return nil, err
+	}
 	for _, definition := range definitions {
 		record, hasRecord := byName[definition.Name]
 		var active *utils.VersionRecord
@@ -433,7 +437,41 @@ func (s *SearchModuleService) ListIndexes(ctx context.Context) ([]*dal.Record, e
 		r.Set("provider", provider)
 		r.Set("status", status)
 		r.Set("fields", utils.ListIndexedFields(definition.Fields))
+		var syncedAt any
+		if active != nil {
+			syncedAt = lastSyncedAt[active.ID]
+		}
+		r.Set("last_synced_at", syncedAt)
 		out = append(out, r)
+	}
+	return out, nil
+}
+
+// lastSyncedAt maps the active versions to the completion date of their latest
+// finished sync.
+func (s *SearchModuleService) lastSyncedAt(ctx context.Context, records []utils.IndexRecord, versionsByIndexID map[string][]utils.VersionRecord) (map[string]any, error) {
+	out := map[string]any{}
+	ids := []any{}
+	for _, record := range records {
+		for _, version := range versionsByIndexID[record.ID] {
+			if record.ActiveVersion != nil && version.Version == *record.ActiveVersion {
+				ids = append(ids, version.ID)
+			}
+		}
+	}
+	where := dal.NewRecord()
+	where.Set("search_index_version_id", ids)
+	where.Set("status", utils.SyncDone)
+	syncs, err := s.ctx.SyncService.List(ctx, where, modulessdk.FindConfig{Order: []dal.OrderBy{{Field: "completed_at", Direction: "DESC"}}})
+	if err != nil {
+		return nil, err
+	}
+	for _, sync := range syncs {
+		id, _ := sync.Get("search_index_version_id")
+		versionID, _ := id.(string)
+		if _, ok := out[versionID]; !ok {
+			out[versionID], _ = sync.Get("completed_at")
+		}
 	}
 	return out, nil
 }

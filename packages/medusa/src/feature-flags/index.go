@@ -16,6 +16,11 @@ var IndexEngine = ff.FlagSettings{Key: "index_engine", DefaultVal: false, EnvKey
 // ViewConfigurations mirrors view-configurations.ts.
 var ViewConfigurations = ff.FlagSettings{Key: "view_configurations", DefaultVal: false, EnvKey: "MEDUSA_FF_VIEW_CONFIGURATIONS"}
 
+// WorkflowEngineV2 mirrors workflow-engine-v2.ts. The second workflow engine is
+// not available here, so the flag is listed but can't be enabled (see
+// loaders).
+var WorkflowEngineV2 = ff.FlagSettings{Key: "workflow_engine_v2", DefaultVal: false, EnvKey: "MEDUSA_FF_WORKFLOW_ENGINE_V2"}
+
 // All lists the flags in discovery order (backend-hmr.ts, caching.ts,
-// index-engine.ts, view-configurations.ts).
-var All = []ff.FlagSettings{BackendHmr, Caching, IndexEngine, ViewConfigurations}
+// index-engine.ts, view-configurations.ts, workflow-engine-v2.ts).
+var All = []ff.FlagSettings{BackendHmr, Caching, IndexEngine, ViewConfigurations, WorkflowEngineV2}

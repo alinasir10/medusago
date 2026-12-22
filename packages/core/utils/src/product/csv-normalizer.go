@@ -311,10 +311,19 @@ func parseVariantPriceColumn(name string, rowNumber int) (iso string, region *st
 
 func variantPrices(row Row, columns []string, rowNumber int, out *dal.Record, ctx *Context) error {
 	var priceColumns []string
+	hasPriceColumns := false
 	for _, c := range columns {
-		if strings.HasPrefix(c, "variant price ") && isPresent(get(row, c)) {
+		if !strings.HasPrefix(c, "variant price ") {
+			continue
+		}
+		hasPriceColumns = true
+		if isPresent(get(row, c)) {
 			priceColumns = append(priceColumns, c)
 		}
+	}
+	// Without price columns, an existing variant keeps its stored prices
+	if !hasPriceColumns && isPresent(get(out, "id")) {
+		return nil
 	}
 	prices, _ := get(out, "prices").([]any)
 	if prices == nil {

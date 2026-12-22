@@ -40,12 +40,12 @@ func GET(req *medusahttp.MedusaRequest, res *medusahttp.MedusaResponse) error {
 	if v, ok := filters.Get("application_method_target_type"); ok && v != nil && v != "" {
 		filters.Delete("application_method_target_type")
 	}
-	r, err := httputils.QueryOf(req.Scope).Graph(req.Ctx(), query.GraphInput{Entity: cfg.EntryPoint, Fields: []string{cfg.LabelAttr, cfg.ValueAttr}, Filters: filters, Pagination: req.QueryConfig.Pagination}, joiner.Options{})
+	r, err := httputils.QueryOf(req.Scope).Graph(req.Ctx(), query.GraphInput{Entity: cfg.EntryPoint, Fields: cfg.ValueFields(), Filters: filters, Pagination: req.QueryConfig.Pagination}, joiner.Options{})
 	if err != nil {
 		return err
 	}
 	out := dal.NewRecord()
-	out.Set("values", labelValues(r.Data, cfg.LabelAttr, cfg.ValueAttr))
+	out.Set("values", labelValues(r.Data, cfg))
 	var count, skip, take any
 	var hasCount, hasSkip, hasTake bool
 	if r.Metadata != nil {
@@ -78,15 +78,15 @@ func errTypeError(msg string) error { return typeError(msg) }
 // Route is the route file.
 var Route = medusahttp.Route{GET: GET}
 
-func labelValues(rows []any, labelAttr, valueAttr string) []any {
+func labelValues(rows []any, cfg promoutils.QueryConfiguration) []any {
 	values := make([]any, 0, len(rows))
 	for _, row := range rows {
 		rr, _ := row.(*dal.Record)
 		v := dal.NewRecord()
 		var label, value any
 		if rr != nil {
-			label, _ = rr.Get(labelAttr)
-			value, _ = rr.Get(valueAttr)
+			label = cfg.ValueLabel(rr)
+			value, _ = rr.Get(cfg.ValueAttr)
 		}
 		v.Set("label", label)
 		v.Set("value", value)

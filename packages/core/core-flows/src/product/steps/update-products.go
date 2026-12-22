@@ -1,10 +1,14 @@
 package steps
 
 import (
+	"fmt"
+	"slices"
+
 	"github.com/hitkey-io/medusago/packages/core/utils/src/common"
 	"github.com/hitkey-io/medusago/packages/core/utils/src/dal"
 	utilsmodulessdk "github.com/hitkey-io/medusago/packages/core/utils/src/modules-sdk"
 	"github.com/hitkey-io/medusago/packages/core/workflows-sdk/src/utils/composer"
+	"github.com/hitkey-io/medusago/packages/modules/product/src/services"
 )
 
 // UpdateProductsStepInput mirrors UpdateProductsStepInput: either
@@ -69,8 +73,8 @@ func updateProductsCompensation(prev []*dal.Record, targetOptionIDs *dal.Record)
 }
 
 // UpdateProductsStep mirrors updateProductsStep. The compensation reverts
-// the scalar fields with upsertProducts (option link reconciliation is not
-// ported yet).
+// the scalar fields with upsertProducts, then the option links and their
+// order.
 var UpdateProductsStep = composer.CreateStep("update-products",
 	func(ctx composer.StepExecutionContext, in UpdateProductsStepInput) (composer.StepResponse[[]*dal.Record], error) {
 		svc := ProductService(ctx.Container)
@@ -181,6 +185,92 @@ var UpdateProductsStep = composer.CreateStep("update-products",
 			}
 			rest[i] = r
 		}
-		_, err := ProductService(ctx.Container).UpsertProducts(ctx.Context, rest)
-		return err
+		if _, err := ProductService(ctx.Container).UpsertProducts(ctx.Context, rest); err != nil {
+			return err
+		}
+		targets, _ := recordValue(data, "targetOptionIdsByProductId").(*dal.Record)
+		return restoreOptionLinks(ctx, prev, targets)
 	})
+
+func recordValue(v any, key string) any {
+	r, _ := v.(*dal.Record)
+	if r == nil {
+		return nil
+	}
+	x, _ := r.Get(key)
+	return x
+}
+
+// restoreOptionLinks reconciles the option links by diffing the prior
+// associations against the option_ids the update targeted.
+func restoreOptionLinks(ctx composer.StepExecutionContext, prev []*dal.Record, targets *dal.Record) error {
+	if targets == nil || targets.Len() == 0 {
+		return nil
+	}
+	svc := ProductService(ctx.Container)
+	var unlink, relink []services.ProductOptionProductPair
+	var relinkOptionIDs []any
+	var priorOrders []*dal.Record
+	for _, product := range prev {
+		id := fmt.Sprint(recordValue(product, "id"))
+		target := recordValue(targets, id)
+		if target == nil {
+			continue
+		}
+		targetIDs := map[string]bool{}
+		for _, t := range anyList(target) {
+			targetIDs[fmt.Sprint(t)] = true
+		}
+		priorIDs := map[string]bool{}
+		order := []any{}
+		for _, o := range anyList(recordValue(product, "options")) {
+			optionID := fmt.Sprint(recordValue(o, "id"))
+			priorIDs[optionID] = true
+			order = append(order, optionID)
+			if targetIDs[optionID] {
+				continue
+			}
+			// options the update dropped are restored and linked again with
+			// the exact values the product had
+			values := []any{}
+			for _, v := range anyList(recordValue(o, "values")) {
+				values = append(values, recordValue(v, "id"))
+			}
+			relink = append(relink, services.ProductOptionProductPair{ProductID: id, ProductOptionID: optionID, ValueIDs: values, HasValueIDs: true})
+			if !slices.Contains(relinkOptionIDs, any(optionID)) {
+				relinkOptionIDs = append(relinkOptionIDs, optionID)
+			}
+		}
+		// options the update added are unlinked
+		for _, t := range anyList(target) {
+			if optionID := fmt.Sprint(t); !priorIDs[optionID] {
+				unlink = append(unlink, services.ProductOptionProductPair{ProductID: id, ProductOptionID: optionID})
+			}
+		}
+		u := optionIDsUpdate(order)
+		u.Set("id", id)
+		priorOrders = append(priorOrders, u)
+	}
+	if len(unlink) > 0 {
+		if _, err := svc.RemoveProductOptionFromProduct(ctx.Context, unlink); err != nil {
+			return err
+		}
+	}
+	if len(relink) > 0 {
+		// restoring un-soft-deletes orphaned exclusive options; noop otherwise
+		if _, err := svc.Internal("ProductOption").Restore(ctx.Context, relinkOptionIDs); err != nil {
+			return err
+		}
+		if err := svc.AddProductOptionToProduct(ctx.Context, relink); err != nil {
+			return err
+		}
+	}
+	// The update ranked the options it kept, and options linked again are placed
+	// last: put the products' options back in their prior order.
+	if len(priorOrders) > 0 {
+		if _, err := svc.UpsertProducts(ctx.Context, priorOrders); err != nil {
+			return err
+		}
+	}
+	return nil
+}

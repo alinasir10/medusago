@@ -47,7 +47,7 @@ func UnflattenObjectKeys(flattened *dal.Record) *dal.Record {
 		return result
 	}
 	for _, key := range flattened.Keys() {
-		if strings.Contains(key, ".") {
+		if strings.Contains(key, ".") || common.IsUnsafePathSegment(key) {
 			continue
 		}
 		v, _ := flattened.Get(key)
@@ -64,6 +64,9 @@ func UnflattenObjectKeys(flattened *dal.Record) *dal.Record {
 		}
 		value, _ := flattened.Get(key)
 		keys := strings.Split(key, ".")
+		if common.HasUnsafePathSegment(keys) {
+			continue
+		}
 		current := result
 		for i, part := range keys {
 			if i == len(keys)-1 {

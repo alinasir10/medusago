@@ -190,8 +190,13 @@ func (p *projectCreator) handleError(err error) {
 func (p *projectCreator) showSuccessMessage() {
 	nl := "\n"
 	command := "go run . develop"
-	msg := fmt.Sprintf("Change to the `%s` directory to explore your MedusaGo project.%s%sStart your MedusaGo application again with the following command:%s%s%s%s",
-		p.projectName, nl, nl, nl, nl, "cd apps/backend && "+command, nl+nl)
+	setup := ""
+	if p.options.SkipDB {
+		setup = "The database wasn't set up because you used --skip-db. Before starting the application, add DATABASE_URL to `apps/backend/.env`, then run the following command in `apps/backend`:" +
+			nl + nl + "go run . db:setup" + nl + nl
+	}
+	msg := fmt.Sprintf("Change to the `%s` directory to explore your MedusaGo project.%s%s%sStart your MedusaGo application again with the following command:%s%s%s%s",
+		p.projectName, nl, nl, setup, nl, nl, "cd apps/backend && "+command, nl+nl)
 	if p.inviteToken != "" {
 		msg += fmt.Sprintf("After you start the MedusaGo application, you can create an admin user with the URL http://localhost:9000/app/invite?token=%s&first_run=true%s", p.inviteToken, nl+nl)
 	}

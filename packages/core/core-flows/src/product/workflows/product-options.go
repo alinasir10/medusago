@@ -112,6 +112,10 @@ type LinkProductOptionsInput struct {
 	Add       []any
 	Remove    []string
 	Update    []services.ProductOptionProductValueUpdate
+	// Ranks is the rank of each of the product's options, keyed by the
+	// options' titles, applied after the options are added and removed (nil
+	// when not given).
+	Ranks *dal.Record
 }
 
 // CreateAndLinkProductOptionsToProductWorkflow mirrors
@@ -161,6 +165,12 @@ var CreateAndLinkProductOptionsToProductWorkflow = composer.CreateWorkflow("crea
 		}
 		if _, err := SetProductProductOptionsWorkflow.RunAsStep(e, SetProductProductOptionsInput{ProductID: input.ProductID, Add: add, Remove: input.Remove, Update: input.Update}); err != nil {
 			return nil, err
+		}
+		// when("ranking-product-options")
+		if input.Ranks != nil {
+			if _, err := steps.SetProductOptionRanksStep.Run(e, steps.SetProductOptionRanksStepInput{ProductID: input.ProductID, Ranks: input.Ranks}); err != nil {
+				return nil, err
+			}
 		}
 		ev := dal.NewRecord()
 		ev.Set("id", input.ProductID)

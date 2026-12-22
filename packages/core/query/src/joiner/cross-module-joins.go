@@ -16,6 +16,8 @@ type hop struct {
 	property      string
 	serviceConfig *ServiceConfig
 	entity        string
+	// parentEntity is the entity this hop starts from.
+	parentEntity  string
 	relationship  *Relationship
 	internal      *InternalRelation
 	internalTrail []string
@@ -119,7 +121,7 @@ func resolvePathHops(rootConfig *ServiceConfig, pathSegments []string, catalog *
 					hopEntity = e
 				}
 			}
-			relationship := catalog.GetEntityRelationship(currentConfig, realSegment, hopEntity)
+			relationship := catalog.GetEntityRelationshipFrom(currentConfig, realSegment, hopEntity, entity)
 			if relationship == nil {
 				return nil
 			}
@@ -131,7 +133,7 @@ func resolvePathHops(rootConfig *ServiceConfig, pathSegments []string, catalog *
 				return nil
 			}
 			hops = append(hops, hop{kind: "relationship", property: realSegment, relationship: relationship, serviceConfig: nextConfig,
-				entity: hopEntity, internalTrail: append([]string{}, internalTrail...)})
+				entity: hopEntity, parentEntity: entity, internalTrail: append([]string{}, internalTrail...)})
 			internalTrail = nil
 			currentConfig = nextConfig
 			entity = hopEntity
@@ -303,7 +305,11 @@ func resolveFkHopParts(h hop, position *chainPosition, rootConfig *ServiceConfig
 	fkSegments := strings.Split(relationship.ForeignKey, ".")
 	column := fkSegments[len(fkSegments)-1]
 	prefix := strings.Join(fkSegments[:len(fkSegments)-1], ".")
-	if prefix != strings.Join(h.internalTrail, ".") {
+	// The prefix matches the internal hops traversed to reach this position;
+	// an unprefixed FK declared on the entity those hops reached lives on that
+	// entity's table.
+	declaredOnParent := prefix == "" && relationship.SourceEntity != "" && relationship.SourceEntity == h.parentEntity
+	if prefix != strings.Join(h.internalTrail, ".") && !declaredOnParent {
 		return nil
 	}
 	if strings.Contains(column, ",") || !isSimpleKey(relationship.PrimaryKey) {

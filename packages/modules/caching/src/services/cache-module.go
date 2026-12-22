@@ -56,8 +56,9 @@ func NewCachingModuleService(providers *CacheProviderService, defaultProviderID 
 }
 
 // OnApplicationStart mirrors onApplicationStart: the strategy gets the
-// merged schema of the loaded modules' joiner configs.
-func (s *CachingModuleService) OnApplicationStart(joinerConfigs []*joiner.ModuleJoinerConfig, eventBus any) error {
+// merged schema of the loaded modules' joiner configs. invalidate is the
+// feature flag "caching".
+func (s *CachingModuleService) OnApplicationStart(joinerConfigs []*joiner.ModuleJoinerConfig, eventBus any, invalidate bool) error {
 	var schemas []string
 	for _, c := range joinerConfigs {
 		if c != nil {
@@ -68,12 +69,13 @@ func (s *CachingModuleService) OnApplicationStart(joinerConfigs []*joiner.Module
 	if err != nil {
 		return err
 	}
-	s.strategy.OnApplicationStart(schema, joinerConfigs, eventBus)
+	s.strategy.OnApplicationStart(schema, joinerConfigs, eventBus, invalidate)
 	return nil
 }
 
 // OnApplicationShutdown mirrors onApplicationShutdown.
 func (s *CachingModuleService) OnApplicationShutdown(ctx context.Context) error {
+	s.strategy.OnApplicationShutdown()
 	return s.providers.Shutdown(ctx)
 }
 

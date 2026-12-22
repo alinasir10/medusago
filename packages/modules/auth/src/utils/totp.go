@@ -89,15 +89,21 @@ func GenerateTotpCode(secret string, digits, period int, at time.Time) (string, 
 
 var digitsRe = regexp.MustCompile(`^\d+$`)
 
-// VerifyTotpCode mirrors verifyTotpCode: the codes of the time steps within
-// window*period seconds around now are accepted.
+// VerifyTotpCode mirrors verifyTotpCode.
 func VerifyTotpCode(secret, code string, digits, period, window int, at time.Time) bool {
+	_, ok := FindTotpTimeStep(secret, code, digits, period, window, at)
+	return ok
+}
+
+// FindTotpTimeStep mirrors findTotpTimeStep: the RFC 6238 time step the code
+// matches within window*period seconds around now (false: no match).
+func FindTotpTimeStep(secret, code string, digits, period, window int, at time.Time) (int64, bool) {
 	if code == "" || !digitsRe.MatchString(code) || len(code) != digits {
-		return false
+		return 0, false
 	}
 	key, err := DecodeBase32(secret)
 	if err != nil {
-		return false
+		return 0, false
 	}
 	epoch := at.Unix()
 	tolerance := int64(window * period)
@@ -108,10 +114,10 @@ func VerifyTotpCode(secret, code string, digits, period, window int, at time.Tim
 	}
 	for c := first; c <= last; c++ {
 		if hmac.Equal([]byte(hotp(key, uint64(c), digits)), []byte(code)) {
-			return true
+			return c, true
 		}
 	}
-	return false
+	return 0, false
 }
 
 // encodeURIComponent mirrors JavaScript's encodeURIComponent.

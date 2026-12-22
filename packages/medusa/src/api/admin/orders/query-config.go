@@ -22,10 +22,10 @@ var DefaultAdminRetrieveOrderChangesFields = []string{"id", "order_id", "return_
 var DefaultAdminOrderItemsFields = []string{"id", "order_id", "item_id", "version", "*item"}
 
 // RetrieveOrderChangesTransformQueryConfig mirrors retrieveOrderChangesTransformQueryConfig.
-var RetrieveOrderChangesTransformQueryConfig = httputils.QueryConfig{Defaults: DefaultAdminRetrieveOrderChangesFields}
+var RetrieveOrderChangesTransformQueryConfig = httputils.QueryConfig{Defaults: DefaultAdminRetrieveOrderChangesFields, Entity: "order_change"}
 
 // ListOrderItemsQueryConfig mirrors listOrderItemsQueryConfig.
-var ListOrderItemsQueryConfig = httputils.QueryConfig{Defaults: DefaultAdminOrderItemsFields, DefaultLimit: 100, IsList: true}
+var ListOrderItemsQueryConfig = httputils.QueryConfig{Defaults: DefaultAdminOrderItemsFields, DefaultLimit: 100, IsList: true, Entity: "order_item"}
 
 // ListShippingOptionsQueryConfig mirrors listShippingOptionsQueryConfig.
 var ListShippingOptionsQueryConfig = httputils.QueryConfig{DefaultLimit: 100, IsList: true}

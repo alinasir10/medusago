@@ -6,6 +6,7 @@ import (
 	"strings"
 
 	commonsteps "github.com/hitkey-io/medusago/packages/core/core-flows/src/common/steps"
+	lockingsteps "github.com/hitkey-io/medusago/packages/core/core-flows/src/locking/steps"
 	ordersteps "github.com/hitkey-io/medusago/packages/core/core-flows/src/order/steps"
 	orderpayments "github.com/hitkey-io/medusago/packages/core/core-flows/src/order/workflows/payments"
 	paymentsteps "github.com/hitkey-io/medusago/packages/core/core-flows/src/payment/steps"
@@ -134,13 +135,21 @@ var validateRefundPaymentExceedsCapturedAmountStep = composer.CreateStep("valida
 		captured := sum(recs(g(in.Payment, "captures")), "raw_amount")
 		refunded := sum(recs(g(in.Payment, "refunds")), "raw_amount")
 		total := totals.Add(refunded, in.RefundAmount)
-		if totals.Lt(totals.Sub(captured, total), totals.Mult(currencyEpsilon(g(in.Payment, "currency_code")), -1)) {
+		if totals.Lte(totals.Sub(captured, total), totals.Mult(currencyEpsilon(g(in.Payment, "currency_code")), -1)) {
 			return composer.StepResponse[any]{}, common.NewMedusaError(common.MedusaErrorTypes.INVALID_DATA, "You are not allowed to refund more than the captured amount")
 		}
 		return composer.NewStepResponse[any](nil), nil
 	}, nil)
 
-// RefundPaymentWorkflow mirrors refundPaymentWorkflow.
+const (
+	orderLockTimeoutSeconds = 30
+	orderLockTTLSeconds     = 120
+)
+
+// RefundPaymentWorkflow mirrors refundPaymentWorkflow: the order's refund
+// credit line is created before the refund at the payment provider, which
+// can't be undone. If the credit line can't be created, no funds move; if the
+// provider refund fails, the credit line is rolled back.
 var RefundPaymentWorkflow = composer.CreateWorkflow("refund-payment-workflow",
 	func(e *composer.Execution, input *dal.Record) (*dal.Record, error) {
 		payment, err := remote(e, "", "payment", []string{"id", "payment_collection_id", "currency_code", "amount", "raw_amount", "captures.raw_amount", "refunds.raw_amount"},
@@ -163,6 +172,13 @@ var RefundPaymentWorkflow = composer.CreateWorkflow("refund-payment-workflow",
 			return nil, err
 		}
 		orderID := g(asRec(g(opc, "order")), "id")
+		// Held until the refund is recorded, so no other order change is confirmed
+		// between the credit line and the provider refund. Otherwise a failed
+		// provider refund would roll back that change instead of the credit line.
+		orderLockKey, _ := orderID.(string)
+		if _, err := lockingsteps.AcquireLockStep.Run(e, lockingsteps.AcquireLockStepInput{Key: lockingsteps.Key(orderLockKey), Timeout: orderLockTimeoutSeconds, TTL: orderLockTTLSeconds}); err != nil {
+			return nil, err
+		}
 		order, err := remote(e, "order", "order", []string{"id", "summary", "total", "currency_code", "region_id"}, kv("id", orderID), true)
 		if err != nil {
 			return nil, err
@@ -206,10 +222,6 @@ var RefundPaymentWorkflow = composer.CreateWorkflow("refund-payment-workflow",
 			return nil, err
 		}
 		isReplay := refundTransaction != nil && g(refundTransaction, "id") != nil
-		refundPayment, err := paymentsteps.RefundPaymentStep.Run(e, input)
-		if err != nil {
-			return nil, err
-		}
 		summary := asRec(g(order, "summary"))
 		pending := g(summary, "raw_pending_difference")
 		if pending == nil {
@@ -234,15 +246,25 @@ var RefundPaymentWorkflow = composer.CreateWorkflow("refund-payment-workflow",
 				creditLineAmount = 0
 			}
 		}
+		if !isReplay && totals.Gt(creditLineAmount, 0) {
+			if _, err := orderpayments.CreateOrderRefundCreditLinesWorkflow.RunAsStep(e, orderpayments.CreateOrderRefundCreditLinesInput{
+				OrderID: g(order, "id"), Amount: creditLineAmount, Reference: g(refundReason, "label"), ReferenceID: g(refundReason, "code"),
+			}); err != nil {
+				return nil, err
+			}
+		}
+		// The provider refund can't be compensated, so it runs after every step
+		// that can fail on the order's state.
+		refundPayment, err := paymentsteps.RefundPaymentStep.Run(e, input)
+		if err != nil {
+			return nil, err
+		}
 		if orderID != nil {
 			var tx []*dal.Record
 			for _, r := range recs(g(refundPayment, "refunds")) {
-				amount := g(input, "amount")
+				amount := g(r, "raw_amount")
 				if amount == nil {
-					amount = g(r, "raw_amount")
-					if amount == nil {
-						amount = g(r, "amount")
-					}
+					amount = g(r, "amount")
 				}
 				t := dal.NewRecord()
 				t.Set("order_id", orderID)
@@ -260,12 +282,8 @@ var RefundPaymentWorkflow = composer.CreateWorkflow("refund-payment-workflow",
 				return nil, err
 			}
 		}
-		if !isReplay && totals.Gt(creditLineAmount, 0) {
-			if _, err := orderpayments.CreateOrderRefundCreditLinesWorkflow.RunAsStep(e, orderpayments.CreateOrderRefundCreditLinesInput{
-				OrderID: g(order, "id"), Amount: creditLineAmount, Reference: g(refundReason, "label"), ReferenceID: g(refundReason, "code"),
-			}); err != nil {
-				return nil, err
-			}
+		if _, err := lockingsteps.ReleaseLockStep.Run(e, lockingsteps.ReleaseLockStepInput{Key: lockingsteps.Key(orderLockKey)}); err != nil {
+			return nil, err
 		}
 		if !isReplay {
 			if _, err := commonsteps.EmitEventStep.Run(e, commonsteps.EmitEventStepInput{EventName: "payment.refunded", Data: kv("id", g(payment, "id"))}); err != nil {
@@ -288,7 +306,7 @@ var validatePaymentsRefundStep = composer.CreateStep("validate-payments-refund-s
 			captured := sum(recs(g(p, "captures")), "raw_amount")
 			refunded := sum(recs(g(p, "refunds")), "raw_amount")
 			total := totals.Add(refunded, amounts[g(p, "id")])
-			if totals.Lt(totals.Sub(captured, total), totals.Mult(currencyEpsilon(g(p, "currency_code")), -1)) {
+			if totals.Lte(totals.Sub(captured, total), totals.Mult(currencyEpsilon(g(p, "currency_code")), -1)) {
 				return composer.StepResponse[any]{}, common.NewMedusaError(common.MedusaErrorTypes.INVALID_DATA,
 					fmt.Sprintf("Payment with id %v is trying to refund amount greater than the refundable amount", g(p, "id")))
 			}

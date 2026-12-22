@@ -196,7 +196,7 @@ var UpdateProductOptionValuesOnProductStep = composer.CreateStep("update-product
 	func(ctx composer.StepExecutionContext, updates []services.ProductOptionProductValueUpdate) (composer.StepResponse[any], error) {
 		var effective []services.ProductOptionProductValueUpdate
 		for _, u := range updates {
-			if len(u.Add) > 0 || len(u.Remove) > 0 {
+			if u.HasChanges() {
 				effective = append(effective, u)
 			}
 		}
@@ -204,7 +204,7 @@ var UpdateProductOptionValuesOnProductStep = composer.CreateStep("update-product
 			return composer.NewStepResponse[any](nil, any([]services.ProductOptionProductValueUpdate{})), nil
 		}
 		svc := ProductService(ctx.Container)
-		snapshot := func() (map[string]map[string]bool, error) {
+		snapshot := func() (map[string]map[string]bool, map[string]*dal.Record, error) {
 			var ids []any
 			seen := map[string]bool{}
 			for _, u := range effective {
@@ -217,9 +217,10 @@ var UpdateProductOptionValuesOnProductStep = composer.CreateStep("update-product
 			f.Set("id", ids)
 			products, err := svc.ListBySuffix(ctx.Context, "Products", f, utilsmodulessdk.FindConfig{Relations: []string{"options.values"}})
 			if err != nil {
-				return nil, err
+				return nil, nil, err
 			}
 			out := map[string]map[string]bool{}
+			ranks := map[string]*dal.Record{}
 			for _, p := range products {
 				pid, _ := p.Get("id")
 				opts, _ := p.Get("options")
@@ -230,26 +231,32 @@ var UpdateProductOptionValuesOnProductStep = composer.CreateStep("update-product
 					}
 					oid, _ := or.Get("id")
 					set := map[string]bool{}
+					valueRanks := dal.NewRecord()
 					vs, _ := or.Get("values")
 					for _, v := range anyList(vs) {
 						if vr, ok := v.(*dal.Record); ok {
 							id, _ := vr.Get("id")
 							set[fmt.Sprint(id)] = true
+							if rank, _ := vr.Get("rank"); rank != nil {
+								value, _ := vr.Get("value")
+								valueRanks.Set(fmt.Sprint(value), rank)
+							}
 						}
 					}
 					out[fmt.Sprint(pid)+"_"+fmt.Sprint(oid)] = set
+					ranks[fmt.Sprint(pid)+"_"+fmt.Sprint(oid)] = valueRanks
 				}
 			}
-			return out, nil
+			return out, ranks, nil
 		}
-		before, err := snapshot()
+		before, ranksBefore, err := snapshot()
 		if err != nil {
 			return composer.StepResponse[any]{}, err
 		}
 		if err := svc.UpdateProductOptionValuesOnProduct(ctx.Context, effective); err != nil {
 			return composer.StepResponse[any]{}, err
 		}
-		after, err := snapshot()
+		after, _, err := snapshot()
 		if err != nil {
 			return composer.StepResponse[any]{}, err
 		}
@@ -267,8 +274,12 @@ var UpdateProductOptionValuesOnProductStep = composer.CreateStep("update-product
 					adds = append(adds, id)
 				}
 			}
-			if len(adds) > 0 || len(removes) > 0 {
-				comp = append(comp, services.ProductOptionProductValueUpdate{ProductID: u.ProductID, ProductOptionID: u.ProductOptionID, Add: adds, Remove: removes})
+			inverse := services.ProductOptionProductValueUpdate{ProductID: u.ProductID, ProductOptionID: u.ProductOptionID, Add: adds, Remove: removes}
+			if u.Ranks != nil {
+				inverse.Ranks = ranksBefore[key]
+			}
+			if inverse.HasChanges() {
+				comp = append(comp, inverse)
 			}
 		}
 		return composer.NewStepResponse[any](nil, any(comp)), nil

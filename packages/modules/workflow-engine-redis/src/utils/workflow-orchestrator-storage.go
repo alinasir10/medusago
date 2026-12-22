@@ -199,6 +199,16 @@ func (s *RedisDistributedTransactionStorage) processScheduledJob(ctx context.Con
 	jobID, _ := mustGet(data, "jobId").(string)
 	s.logger.Debug(fmt.Sprintf("executing scheduled job %s from queue %s", jobID, s.opts.JobQueueName))
 	scheduledFor := time.UnixMilli(job.Timestamp).UTC().Format("2006-01-02T15:04:05.000Z")
+	if options, _ := mustGet(data, "schedulerOptions").(*bullmq.Obj); options == nil || mustGet(options, "concurrency") != "allow" {
+		earlier, err := s.hasEarlierActiveExecution(ctx, job, jobID)
+		if err != nil {
+			return nil, err
+		}
+		if earlier {
+			s.logger.Debug(fmt.Sprintf("Skipping scheduled workflow %s because its previous execution is still running.", jobID))
+			return nil, nil
+		}
+	}
 	input := dal.NewRecord()
 	input.Set("scheduledFor", scheduledFor)
 	_, _, err := composer.RunByID(ctx, s.opts.Container, jobID, input, composer.RunOptions{})
@@ -211,6 +221,31 @@ func (s *RedisDistributedTransactionStorage) processScheduledJob(ctx context.Con
 		return nil, err
 	}
 	return nil, nil
+}
+
+// hasEarlierActiveExecution mirrors hasEarlierActiveExecution: whether another
+// run of the same scheduled workflow, started before this one, is active.
+func (s *RedisDistributedTransactionStorage) hasEarlierActiveExecution(ctx context.Context, job *bullmq.Job, jobID string) (bool, error) {
+	startedAt := func(j *bullmq.Job) int64 {
+		if j.ProcessedOn != 0 {
+			return j.ProcessedOn
+		}
+		return j.Timestamp
+	}
+	active, err := s.jobQueue.GetActive(ctx)
+	if err != nil {
+		return false, err
+	}
+	for _, other := range active {
+		data, _ := other.Data.(*bullmq.Obj)
+		if other.ID == job.ID || data == nil || mustGet(data, "jobId") != jobID {
+			continue
+		}
+		if a, b := startedAt(other), startedAt(job); a < b || a == b && other.ID < job.ID {
+			return true, nil
+		}
+	}
+	return false, nil
 }
 
 func mustGet(o *bullmq.Obj, k string) any {

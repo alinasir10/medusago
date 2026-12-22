@@ -111,6 +111,10 @@ func collapseLeadingSlashes(s string) string {
 	return s
 }
 
+// StaticFilesContentSecurityPolicy mirrors STATIC_FILES_CONTENT_SECURITY_POLICY:
+// uploaded files are served sandboxed.
+const StaticFilesContentSecurityPolicy = "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+
 func serveStaticFile(req *MedusaRequest, res *MedusaResponse, full string, info os.FileInfo) error {
 	f, err := os.Open(full)
 	if err != nil {
@@ -119,6 +123,8 @@ func serveStaticFile(req *MedusaRequest, res *MedusaResponse, full string, info 
 	defer f.Close()
 	w := res.Handoff()
 	h := w.Header()
+	// next to the policy of the security headers, when there is one
+	h.Add("Content-Security-Policy", StaticFilesContentSecurityPolicy)
 	h.Set("Accept-Ranges", "bytes")
 	h.Set("Cache-Control", "public, max-age=0")
 	// etag(stat): W/"<size hex>-<mtime ms hex>"

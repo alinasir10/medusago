@@ -19,6 +19,7 @@ var (
 var (
 	RetrieveConfig              = httputils.QueryConfig{Defaults: DefaultAdminInventoryItemFields, Entity: "inventory_item"}
 	ListConfig                  = httputils.QueryConfig{Defaults: DefaultAdminInventoryItemFields, IsList: true, Entity: "inventory_item"}
+	ExportConfig                = httputils.QueryConfig{Defaults: append(append([]string{}, DefaultAdminInventoryItemFields...), "variants.id", "variants.title", "variants.barcode", "variants.ean", "variants.upc"), IsList: true, Entity: "inventory_item"}
 	RetrieveLocationLevelConfig = httputils.QueryConfig{Defaults: DefaultAdminLocationLevelFields, Entity: "inventory_level"}
 	ListLocationLevelsConfig    = httputils.QueryConfig{Defaults: DefaultAdminLocationLevelFields, IsList: true, Entity: "inventory_level"}
 )
@@ -56,7 +57,7 @@ var AdminGetInventoryLocationLevelsParams = utils.CreateFindParams(utils.FindPar
 // Middlewares mirrors adminInventoryRoutesMiddlewares (reads).
 var Middlewares = []medusahttp.MiddlewareRoute{
 	{Methods: []string{"GET"}, Matcher: "/admin/inventory-items", Middlewares: []medusahttp.MiddlewareFunction{httputils.ValidateAndTransformQuery(AdminGetInventoryItemsParams, ListConfig)}},
-	{Methods: []string{"POST"}, Matcher: "/admin/inventory-items/export", Middlewares: []medusahttp.MiddlewareFunction{httputils.ValidateAndTransformQuery(AdminGetInventoryItemsParams, ListConfig)}},
+	{Methods: []string{"POST"}, Matcher: "/admin/inventory-items/export", Middlewares: []medusahttp.MiddlewareFunction{httputils.ValidateAndTransformQuery(AdminGetInventoryItemsParams, ExportConfig)}},
 	{Methods: []string{"GET"}, Matcher: "/admin/inventory-items/:id", Middlewares: []medusahttp.MiddlewareFunction{httputils.ValidateAndTransformQuery(utils.CreateSelectParams(), RetrieveConfig)}},
 	{Methods: []string{"GET"}, Matcher: "/admin/inventory-items/:id/location-levels", Middlewares: []medusahttp.MiddlewareFunction{httputils.ValidateAndTransformQuery(AdminGetInventoryLocationLevelsParams, ListLocationLevelsConfig)}},
 }

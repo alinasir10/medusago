@@ -12,7 +12,7 @@ import (
 )
 
 // LoadProviders mirrors the providers loader: the built in memory provider
-// when in_memory.enable is set (default provider "cache-memory"), the
+// when in_memory.enable is set or no provider is configured (default provider "cache-memory"), the
 // configured providers, the default one (is_default, or the only one). It
 // returns the registry and the default provider id.
 func LoadProviders(configured []modulessdk.ProviderInstance, opts types.CachingModuleOptions, logger *slog.Logger) (*services.CacheProviderService, string, error) {
@@ -21,7 +21,12 @@ func LoadProviders(configured []modulessdk.ProviderInstance, opts types.CachingM
 	}
 	registry := services.NewCacheProviderService(logger)
 	defaultProvider := ""
-	if opts.InMemoryEnabled {
+	hasConfiguredProviders := len(configured) > 0
+	inMemoryEnabled := !hasConfiguredProviders
+	if opts.InMemoryEnabled != nil {
+		inMemoryEnabled = *opts.InMemoryEnabled
+	}
+	if inMemoryEnabled {
 		registry.Register(providers.MemoryIdentifier, providers.NewMemoryCachingProvider(logger, Hasher, opts.InMemory))
 		defaultProvider = providers.MemoryIdentifier
 	}
@@ -44,10 +49,12 @@ func LoadProviders(configured []modulessdk.ProviderInstance, opts types.CachingM
 		}
 	}
 	if !hasDefaultProvider {
-		if !opts.InMemoryEnabled {
+		if !inMemoryEnabled {
 			return nil, "", errors.New("[caching-module]: No providers have been configured and the built in memory cache has not been enabled.")
 		}
-		logger.Warn(fmt.Sprintf(`[caching-module]: No default caching provider defined. Using "%s" as default.`, defaultProvider))
+		if hasConfiguredProviders {
+			logger.Warn(fmt.Sprintf(`[caching-module]: No default caching provider defined. Using "%s" as default.`, defaultProvider))
+		}
 	}
 	return registry, defaultProvider, nil
 }

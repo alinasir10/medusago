@@ -340,6 +340,9 @@ func InitializeWithOptions(ctx context.Context, cfg config.ConfigModule, opts Op
 			opts.Directory = cwd
 		}
 	}
+	if err := config.ValidateDatabaseURL(cfg); err != nil {
+		return nil, err
+	}
 	pool, err := pgxpool.New(ctx, cfg.ProjectConfig.DatabaseURL)
 	if err != nil {
 		return nil, err
@@ -352,6 +355,10 @@ func InitializeWithOptions(ctx context.Context, cfg config.ConfigModule, opts Op
 	flagRouter := ff.NewFlagRouter()
 	for _, f := range featureflags.All {
 		ff.RegisterFeatureFlag(f, cfg.FeatureFlags, flagRouter)
+	}
+	if flagRouter.IsFeatureEnabled(featureflags.WorkflowEngineV2.Key) {
+		logger.Warn(fmt.Sprintf("The %q feature flag is not supported: the default workflow engine is used.", featureflags.WorkflowEngineV2.Key))
+		flagRouter.SetFlag(featureflags.WorkflowEngineV2.Key, false)
 	}
 	c.Register(common.ContainerRegistrationKeys.FEATURE_FLAG_ROUTER, flagRouter)
 
@@ -414,7 +421,7 @@ func InitializeWithOptions(ctx context.Context, cfg config.ConfigModule, opts Op
 	if search, ok := c.Resolve(utilsmodulessdk.SEARCH).(query.SearchService); ok {
 		q.SetSearchModule(search)
 	}
-	// @Cached resolves the caching module (feature flag "caching")
+	// @Cached resolves the caching module (used with the feature flag "caching")
 	if cm, ok := c.Resolve(utilsmodulessdk.CACHING).(caching.Module); ok {
 		q.SetCaching(cm, flagRouter.IsFeatureEnabled(featureflags.Caching.Key))
 	}

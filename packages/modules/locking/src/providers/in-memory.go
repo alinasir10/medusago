@@ -158,8 +158,8 @@ func (p *InMemoryLockingProvider) acquire(keys []string, ownerID *string, expire
 	}
 }
 
-// Release mirrors release: a lock is deleted when the owner matches (any
-// owner when undefined).
+// Release mirrors release: a lock is deleted when the owner matches (no owner
+// only matches a lock acquired without one).
 func (p *InMemoryLockingProvider) Release(ctx context.Context, keys []string, args lockingtypes.ReleaseArgs) (bool, error) {
 	p.mu.Lock()
 	defer p.mu.Unlock()
@@ -170,7 +170,7 @@ func (p *InMemoryLockingProvider) Release(ctx context.Context, keys []string, ar
 			success = false
 			continue
 		}
-		if args.OwnerID != nil && !sameOwner(lock.ownerID, args.OwnerID) {
+		if (args.OwnerID != nil || lock.ownerID != nil) && !sameOwner(lock.ownerID, args.OwnerID) {
 			success = false
 			continue
 		}

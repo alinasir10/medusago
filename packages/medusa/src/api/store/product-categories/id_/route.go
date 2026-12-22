@@ -2,14 +2,16 @@
 package id_
 
 import (
+	"fmt"
+
 	medusahttp "github.com/hitkey-io/medusago/packages/core/framework/src/http"
 	"github.com/hitkey-io/medusago/packages/core/query/src/query"
+	"github.com/hitkey-io/medusago/packages/core/utils/src/common"
 	"github.com/hitkey-io/medusago/packages/core/utils/src/dal"
 	storeutils "github.com/hitkey-io/medusago/packages/medusa/src/api/store/utils"
 )
 
-// GET mirrors GET (upstream checks the data array, so a missing category
-// is answered with {}).
+// GET mirrors GET.
 func GET(req *medusahttp.MedusaRequest, res *medusahttp.MedusaResponse) error {
 	f := dal.NewRecord()
 	f.Set("id", req.Params["id"])
@@ -23,10 +25,14 @@ func GET(req *medusahttp.MedusaRequest, res *medusahttp.MedusaResponse) error {
 	if err != nil {
 		return err
 	}
-	out := dal.NewRecord()
-	if len(r.Data) > 0 {
-		out.Set("product_category", r.Data[0])
+	if len(r.Data) == 0 {
+		return common.NewMedusaError(common.MedusaErrorTypes.NOT_FOUND, fmt.Sprintf("Product category with id: %s was not found", req.Params["id"]))
 	}
+	if err := storeutils.FilterProductsBySalesChannels(req, r.Data[0]); err != nil {
+		return err
+	}
+	out := dal.NewRecord()
+	out.Set("product_category", r.Data[0])
 	return res.JSON(out)
 }
 

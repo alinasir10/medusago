@@ -22,6 +22,7 @@ type Subscriber = eventbus.Subscriber
 // LocalEventBusService mirrors LocalEventBusService: in-process
 // subscribers, grouped (staged) events per event group id.
 type LocalEventBusService struct {
+	eventbus.InProcessSubscribers
 	mu           sync.Mutex
 	subscribers  map[string][]Subscriber
 	interceptors []*Interceptor
@@ -117,6 +118,7 @@ func (s *LocalEventBusService) Emit(ctx context.Context, messages []composer.Mes
 			s.mu.Unlock()
 			continue
 		}
+		s.runInProcess(m)
 		// options.delay (ms) postpones the publication
 		if d := delayOf(m.Options); d > 0 {
 			m := m
@@ -131,6 +133,13 @@ func (s *LocalEventBusService) Emit(ctx context.Context, messages []composer.Mes
 		s.publish(m, false, "")
 	}
 	return nil
+}
+
+// runInProcess runs the in-process subscribers of a published message.
+func (s *LocalEventBusService) runInProcess(m composer.Message) {
+	if s.HasInProcessSubscribers() {
+		s.RunInProcessSubscribers(s.logger, Event{Name: m.Name, Data: m.Data, Metadata: withMeta(m.Metadata, "published_at")})
+	}
 }
 
 func delayOf(options *dal.Record) time.Duration {
@@ -183,6 +192,9 @@ func (s *LocalEventBusService) ReleaseGroupedEvents(_ context.Context, id string
 	delete(s.grouped, id)
 	s.mu.Unlock()
 	for _, m := range events {
+		s.runInProcess(m)
+	}
+	for _, m := range events {
 		s.publish(m, true, id)
 	}
 	return nil
@@ -211,4 +223,7 @@ func (s *LocalEventBusService) ClearGroupedEvents(_ context.Context, id string, 
 }
 
 // Wait waits for the in-flight deliveries.
-func (s *LocalEventBusService) Wait() { s.wg.Wait() }
+func (s *LocalEventBusService) Wait() {
+	s.wg.Wait()
+	s.WaitInProcess()
+}

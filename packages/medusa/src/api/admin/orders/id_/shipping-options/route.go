@@ -9,7 +9,16 @@ import (
 
 // GET mirrors GET /admin/orders/:id/shipping-options.
 func GET(req *medusahttp.MedusaRequest, res *medusahttp.MedusaResponse) error {
-	options, err := workflows.ListShippingOptionsForOrderWorkflow.Run(req.Ctx(), req.Scope, req.Params["id"])
+	in := workflows.ListShippingOptionsForOrderInput{OrderID: req.Params["id"]}
+	if req.FilterableFields != nil {
+		isReturn, _ := req.FilterableFields.Get("is_return")
+		in.IsReturn, _ = isReturn.(bool)
+		location, _ := req.FilterableFields.Get("stock_location_id")
+		in.StockLocationID, _ = location.(string)
+		profile, _ := req.FilterableFields.Get("shipping_profile_id")
+		in.ShippingProfileID, _ = profile.(string)
+	}
+	options, err := workflows.ListShippingOptionsForOrderWorkflow.Run(req.Ctx(), req.Scope, in)
 	if err != nil {
 		return err
 	}

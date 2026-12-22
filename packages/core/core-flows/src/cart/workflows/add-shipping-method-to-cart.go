@@ -1,6 +1,8 @@
 package workflows
 
 import (
+	"slices"
+
 	"github.com/hitkey-io/medusago/packages/core/core-flows/src/cart/steps"
 	. "github.com/hitkey-io/medusago/packages/core/core-flows/src/cart/utils"
 	commonsteps "github.com/hitkey-io/medusago/packages/core/core-flows/src/common/steps"
@@ -48,7 +50,7 @@ var AddShippingMethodToCartWorkflow = composer.CreateWorkflow("add-shipping-meth
 		for _, o := range in.Options {
 			optionIDs = append(optionIDs, Get(o, "id"))
 		}
-		options, err := ListShippingOptionsForCartWithPricingWorkflow.RunAsStep(e, PricedOptionsInput{CartID: Str(cart, "id"), Options: in.Options, AdditionalData: in.AdditionalData})
+		options, err := ListShippingOptionsForCartWithPricingWorkflow.RunAsStep(e, PricedOptionsInput{CartID: Str(cart, "id"), Cart: cart, Options: in.Options, AdditionalData: in.AdditionalData})
 		if err != nil {
 			return nil, err
 		}
@@ -141,7 +143,18 @@ var AddShippingMethodToCartWorkflow = composer.CreateWorkflow("add-shipping-meth
 		if err != nil {
 			return nil, err
 		}
-		if _, err := RefreshCartItemsWorkflow.RunAsStep(e, RefreshCartItemsInput{CartID: Str(cart, "id"), ShippingMethods: created, AdditionalData: in.AdditionalData}); err != nil {
+		updatedShippingMethods := []any{}
+		for _, sm := range Records(Get(cart, "shipping_methods")) {
+			if !slices.Contains(colliding, Get(sm, "id")) {
+				updatedShippingMethods = append(updatedShippingMethods, sm)
+			}
+		}
+		for _, sm := range created {
+			updatedShippingMethods = append(updatedShippingMethods, sm)
+		}
+		updatedCart := Copy(cart)
+		updatedCart.Set("shipping_methods", updatedShippingMethods)
+		if _, err := RefreshCartItemsWorkflow.RunAsStep(e, RefreshCartItemsInput{CartID: Str(cart, "id"), Cart: updatedCart, ShippingMethods: created, SkipShippingMethodsRefresh: true, AdditionalData: in.AdditionalData}); err != nil {
 			return nil, err
 		}
 		ev := dal.NewRecord()

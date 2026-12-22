@@ -56,31 +56,32 @@ var ProcessPaymentWorkflow = composer.CreateWorkflow(ProcessPaymentWorkflowID,
 			return nil, err
 		}
 		sessions := recs(sessionRes.Data)
-		// A session that does not exist leaves the filter undefined: it
-		// matches every row, and the result is ignored below.
 		var paymentCollectionID any
 		if len(sessions) > 0 {
 			paymentCollectionID = g(sessions[0], "payment_collection_id")
 		}
-		cartPCFilters := dal.NewRecord()
-		if paymentCollectionID != nil {
-			cartPCFilters.Set("payment_collection_id", paymentCollectionID)
-		}
-		cartPCRes, err := graph("cart-payment-query", "cart_payment_collection", []string{"cart_id"}, cartPCFilters, true)
-		if err != nil {
-			return nil, err
+		// when("cart-payment-query-when-payment-collection")
+		var cartPCRes commonsteps.QueryGraphResult
+		if truthy(paymentCollectionID) {
+			cartPCRes, err = graph("cart-payment-query", "cart_payment_collection", []string{"cart_id"}, kv("payment_collection_id", paymentCollectionID), true)
+			if err != nil {
+				return nil, err
+			}
 		}
 		cartPaymentCollection := recs(cartPCRes.Data)
 		// A webhook action without a session id, or with the id of a session
-		// that no longer exists, cannot be tied to a cart: the query above
-		// would resolve to an arbitrary one, so its result is ignored.
+		// that no longer exists, cannot be tied to a cart.
 		var cartID any
 		if truthy(sessionID) && len(sessions) > 0 && len(cartPaymentCollection) > 0 {
 			cartID = g(cartPaymentCollection[0], "cart_id")
 		}
-		orderRes, err := graph("cart-order-query", "order_cart", []string{"id"}, kv("cart_id", cartID), false)
-		if err != nil {
-			return nil, err
+		// when("cart-order-query-when-cart")
+		var orderRes commonsteps.QueryGraphResult
+		if truthy(cartID) {
+			orderRes, err = graph("cart-order-query", "order_cart", []string{"id"}, kv("cart_id", cartID), false)
+			if err != nil {
+				return nil, err
+			}
 		}
 		order := asRec(orderRes.Data)
 

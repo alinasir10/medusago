@@ -13,7 +13,7 @@ import (
 // Defaults mirrors defaults.
 var Defaults = []string{"id", "title", "is_exclusive", "values.*", "created_at", "updated_at", "metadata"}
 
-var allowed = storeutils.BuildAllowedFields(Defaults, []string{"values.id", "values.value"})
+var allowed = storeutils.BuildAllowedFields(Defaults, []string{"values.id", "values.value", "values.rank"})
 
 // Query configs.
 var (

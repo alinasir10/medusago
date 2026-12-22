@@ -16,17 +16,39 @@ import (
 func POST(req *medusahttp.MedusaRequest, res *medusahttp.MedusaResponse) error {
 	svc := mfa.AuthService(req)
 	b := mfa.Body(req)
-	challenge, err := svc.VerifyAuthMfaChallenge(req.Ctx(), req.Params["id"], mfa.Str(b, "method"), mfa.Str(b, "code"), mfa.AuthIdentityID(req))
+	id := req.Params["id"]
+	// Only the token issued by the login that created the challenge can
+	// complete it, not another login of the same identity.
+	if req.AuthString("mfa_challenge_id") != id {
+		return common.NewMedusaError(common.MedusaErrorTypes.NOT_FOUND, fmt.Sprintf(`MFA challenge with id "%s" was not found`, id))
+	}
+	identity, err := svc.Internal("AuthIdentity").Retrieve(req.Ctx(), mfa.AuthIdentityID(req), utilsmodulessdk.FindConfig{Relations: []string{"provider_identities"}})
+	if err != nil {
+		return err
+	}
+	actorType := req.AuthString("actor_type")
+	authProvider := req.AuthString("auth_provider")
+	// Checked before the code, so a token from before a password update can't
+	// use up the code.
+	if err := authutils.ValidateTokenIssuedAfterCredentialsUpdate(req.Ctx(), svc, req.AuthContext, identity, authProvider); err != nil {
+		return err
+	}
+	if authProvider != "" {
+		required, verification, err := authutils.ValidateVerification(req.Ctx(), req.Scope, actorType, authProvider, identity)
+		if err != nil {
+			return err
+		}
+		if required && !authutils.IsVerified(verification) {
+			return common.NewMedusaError(common.MedusaErrorTypes.UNAUTHORIZED, "Verification is required before completing the MFA challenge")
+		}
+	}
+	challenge, err := svc.VerifyAuthMfaChallenge(req.Ctx(), id, mfa.Str(b, "method"), mfa.Str(b, "code"), mfa.AuthIdentityID(req))
 	if err != nil {
 		return err
 	}
 	aid, _ := challenge.Get("auth_identity_id")
 	if aid == nil || aid == "" {
 		return common.NewMedusaError(common.MedusaErrorTypes.INVALID_DATA, "MFA challenge is missing an auth identity")
-	}
-	identity, err := svc.Internal("AuthIdentity").Retrieve(req.Ctx(), aid, utilsmodulessdk.FindConfig{Relations: []string{"provider_identities"}})
-	if err != nil {
-		return err
 	}
 	challengeProvider, _ := challenge.Get("auth_provider")
 	if p, ok := challengeProvider.(string); ok && p != "" {
@@ -41,14 +63,8 @@ func POST(req *medusahttp.MedusaRequest, res *medusahttp.MedusaResponse) error {
 			return common.NewMedusaError(common.MedusaErrorTypes.INVALID_DATA, fmt.Sprintf(`Auth identity does not have a provider identity for "%s"`, p))
 		}
 	}
-	actorType := req.AuthString("actor_type")
-	authProvider := req.AuthString("auth_provider")
 	if authProvider == "" {
 		authProvider, _ = challengeProvider.(string)
-	}
-	// a password reset invalidates the tokens issued before it
-	if err := authutils.ValidateTokenIssuedAfterCredentialsUpdate(req.Ctx(), svc, req.AuthContext, identity, authProvider); err != nil {
-		return err
 	}
 	enabled := true
 	completed, _ := challenge.Get("completed_at")

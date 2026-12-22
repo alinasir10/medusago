@@ -58,6 +58,7 @@ type subscriberDescriptor struct {
 // the subscribers of whichever instance's worker takes them; grouped events
 // are staged in the Redis list staging:<eventGroupId> until released.
 type RedisEventBusService struct {
+	eventbus.InProcessSubscribers
 	logger       *slog.Logger
 	client       *ioredis.Client
 	queueName    string
@@ -179,6 +180,7 @@ func (s *RedisEventBusService) OnApplicationShutdown(context.Context) error {
 		s.worker = nil
 	}
 	s.wg.Wait()
+	s.WaitInProcess()
 	return s.client.Close()
 }
 
@@ -246,6 +248,13 @@ func (s *RedisEventBusService) EmitWithOptions(ctx context.Context, messages []c
 			groupOrder = append(groupOrder, gid)
 		}
 		groups[gid] = append(groups[gid], m)
+	}
+	// In-process subscribers are not counted below: an event only they
+	// subscribe to is not queued.
+	if s.HasInProcessSubscribers() {
+		for _, m := range toEmit {
+			s.RunInProcessSubscribers(s.logger, eventbus.Event{Name: m.Name, Data: m.Data, Metadata: eventbus.WithPublishedAtMetadata(m.Metadata)})
+		}
 	}
 	var withSubscribers []composer.Message
 	for _, m := range toEmit {
@@ -422,6 +431,7 @@ func (s *RedisEventBusService) ReleaseGroupedEvents(ctx context.Context, eventGr
 		return err
 	}
 	// interceptors are called before the grouped events are emitted
+	var published []eventbus.Event
 	for _, e := range events {
 		var payload any
 		var metadata *dal.Record
@@ -437,7 +447,9 @@ func (s *RedisEventBusService) ReleaseGroupedEvents(ctx context.Context, eventGr
 			}
 		}
 		s.callInterceptors(eventbus.Message{Name: e.name, Data: payload, Metadata: metadata}, true, eventGroupID)
+		published = append(published, eventbus.Event{Name: e.name, Data: payload, Metadata: eventbus.WithPublishedAtMetadata(eventbus.ParseEventMetadataDates(metadata))})
 	}
+	s.RunInProcessSubscribers(s.logger, published...)
 	var jobs []bullmq.BulkJob
 	for _, e := range events {
 		if !s.hasSubscribers(e.name) {
@@ -631,7 +643,10 @@ func callSubscriber(ctx context.Context, sub eventbus.Subscriber, e eventbus.Eve
 }
 
 // Wait waits for the jobs being processed by this instance (tests).
-func (s *RedisEventBusService) Wait() { s.wg.Wait() }
+func (s *RedisEventBusService) Wait() {
+	s.wg.Wait()
+	s.WaitInProcess()
+}
 
 func secondsDuration(n int) time.Duration { return time.Duration(n) * time.Second }
 

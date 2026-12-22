@@ -333,7 +333,47 @@ func (s *StripeBase) InitiatePayment(ctx context.Context, input *dal.Record) (*d
 
 // AuthorizePayment mirrors authorizePayment.
 func (s *StripeBase) AuthorizePayment(ctx context.Context, input *dal.Record) (*dal.Record, error) {
-	return s.GetPaymentStatus(ctx, input)
+	data := rec(get(input, "data"))
+	if id, _ := get(data, "id").(string); id != "" {
+		return s.GetPaymentStatus(ctx, input)
+	}
+	// The session can miss the intent id and the intent carries the session
+	// id in its metadata, so it is looked up by that.
+	id, err := s.findPaymentIntentIDBySessionID(ctx, get(rec(get(input, "context")), "session_id"))
+	if err != nil {
+		return nil, err
+	}
+	withID := dal.NewRecord()
+	if data != nil {
+		for _, k := range data.Keys() {
+			v, _ := data.Get(k)
+			withID.Set(k, v)
+		}
+	}
+	withID.Set("id", id)
+	return s.GetPaymentStatus(ctx, kv("data", withID, "context", get(input, "context")))
+}
+
+func (s *StripeBase) findPaymentIntentIDBySessionID(ctx context.Context, sessionID any) (any, error) {
+	id, _ := sessionID.(string)
+	if id == "" {
+		return nil, nil
+	}
+	res, err := s.stripe.Request(ctx, http.MethodGet, "payment_intents/search", kv("query", fmt.Sprintf("metadata['session_id']:'%s'", id), "limit", float64(1)), RequestOptions{})
+	if err != nil {
+		return nil, err
+	}
+	switch list := get(res, "data").(type) {
+	case []any:
+		if len(list) > 0 {
+			return get(rec(list[0]), "id"), nil
+		}
+	case []*dal.Record:
+		if len(list) > 0 {
+			return get(list[0], "id"), nil
+		}
+	}
+	return nil, nil
 }
 
 // CancelPayment mirrors cancelPayment.
@@ -381,10 +421,31 @@ func (s *StripeBase) CapturePayment(ctx context.Context, input *dal.Record) (*da
 	return kv("data", intent), nil
 }
 
-// DeletePayment mirrors deletePayment: a succeeded intent can't be
-// canceled, but its session can still be deleted.
+// DeletePayment mirrors deletePayment: a succeeded intent can't be canceled.
+// Its session may only be deleted once the money was refunded (the
+// refund-and-recreate compensation): otherwise the succeeded webhook may
+// still be in flight, and the session is the only link to the payment.
 func (s *StripeBase) DeletePayment(ctx context.Context, input *dal.Record) (*dal.Record, error) {
-	return s.cancelPaymentIntent(ctx, input, []string{types.IntentCanceled, types.IntentSucceeded})
+	result, err := s.cancelPaymentIntent(ctx, input, []string{types.IntentCanceled, types.IntentSucceeded})
+	if err != nil {
+		return nil, err
+	}
+	if get(rec(get(result, "data")), "status") != types.IntentSucceeded {
+		return result, nil
+	}
+	id, _ := get(rec(get(input, "data")), "id").(string)
+	intent, err := s.stripe.Request(ctx, http.MethodGet, "payment_intents/"+id, kv("expand", []any{"latest_charge"}), RequestOptions{})
+	if err != nil {
+		return nil, err
+	}
+	if refunded, _ := get(rec(get(intent, "latest_charge")), "refunded").(bool); refunded {
+		return kv("data", intent), nil
+	}
+	return nil, s.buildError("An error occurred in deletePayment", common.NewMedusaError(
+		common.MedusaErrorTypes.NOT_ALLOWED,
+		fmt.Sprintf("PaymentIntent %s succeeded and wasn't refunded, so its payment session can't be deleted", id),
+		common.MedusaErrorCodes.PAYMENT_SESSION_ALREADY_PAID,
+	))
 }
 
 // RefundPayment mirrors refundPayment.
@@ -701,7 +762,8 @@ func (s *StripeBase) ConstructWebhookEvent(payload *dal.Record) (*dal.Record, er
 	return event, nil
 }
 
-// buildError mirrors buildError: `${message}: ${error.message}. ${detail}`.
+// buildError mirrors buildError: `${message}: ${error.message}. ${detail}`;
+// a Medusa error keeps its type and code.
 func (s *StripeBase) buildError(message string, err error) error {
 	detail := ""
 	var se *StripeError
@@ -710,7 +772,12 @@ func (s *StripeBase) buildError(message string, err error) error {
 			detail = jsString(d)
 		}
 	}
-	return errors.New(strings.TrimSpace(fmt.Sprintf("%s: %s. %s", message, err.Error(), detail)))
+	full := strings.TrimSpace(fmt.Sprintf("%s: %s. %s", message, err.Error(), detail))
+	var me *common.MedusaError
+	if errors.As(err, &me) {
+		return common.NewMedusaError(me.Type, full, me.Code)
+	}
+	return errors.New(full)
 }
 
 func jsString(v any) string {

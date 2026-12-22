@@ -3,6 +3,8 @@ package services
 import (
 	"context"
 	"fmt"
+	"math"
+	"strconv"
 	"strings"
 
 	"github.com/hitkey-io/medusago/packages/core/utils/src/common"
@@ -61,6 +63,11 @@ func validateApplicationMethodAttributes(data *dal.Record, promotion *dal.Record
 		value = v
 	}
 	maxQuantity := or(get(data, "max_quantity"), get(am, "max_quantity"))
+	// an explicit null clears the stored value, so don't fall back to it
+	lineItemMinQuantity, given := data.Get("line_item_min_quantity")
+	if !given {
+		lineItemMinQuantity = get(am, "line_item_min_quantity")
+	}
 	allocation := or(get(data, "allocation"), get(am, "allocation"))
 	targetSelectionStrategy := or(get(data, "target_selection_strategy"), get(am, "target_selection_strategy"))
 
@@ -87,6 +94,17 @@ func validateApplicationMethodAttributes(data *dal.Record, promotion *dal.Record
 		}
 		if totals.Lt(maxQuantity, applyToQuantity) {
 			return badData("max_quantity (%s) must be greater than or equal to apply_to_quantity (%s) for BUYGET promotions.", jsNum(maxQuantity), jsNum(applyToQuantity))
+		}
+	}
+	if isPresent(lineItemMinQuantity) {
+		if get(promotion, "type") == "buyget" {
+			return badData("application_method.line_item_min_quantity is not allowed for Promotion type of buyget, use buy_rules_min_quantity instead")
+		}
+		if targetType != "items" {
+			return badData("application_method.line_item_min_quantity is only allowed when application_method.target_type is 'items'")
+		}
+		if n, err := strconv.ParseFloat(jsNum(lineItemMinQuantity), 64); err != nil || n != math.Trunc(n) || n < 1 {
+			return badData("application_method.line_item_min_quantity should be an integer greater than or equal to 1")
 		}
 	}
 	if allocation == "across" && isPresent(maxQuantity) {
@@ -521,6 +539,12 @@ func (s *PromotionModuleService) UpdatePromotions(ctx context.Context, data []*d
 			if a := get(m, "allocation"); jsTruthy(a) && !contains(allowedAllocationForQuantity, a) {
 				m.Set("max_quantity", nil)
 				exMethod.Set("max_quantity", nil)
+			}
+			// line_item_min_quantity only applies to items: it is dropped when
+			// the target type changes away
+			if t := get(m, "target_type"); jsTruthy(t) && t != "items" {
+				m.Set("line_item_min_quantity", nil)
+				exMethod.Set("line_item_min_quantity", nil)
 			}
 			if err := validateApplicationMethodAttributes(m, ex); err != nil {
 				return err

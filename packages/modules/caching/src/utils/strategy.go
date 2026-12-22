@@ -30,7 +30,18 @@ type DefaultCacheStrategy struct {
 
 	mu     sync.RWMutex
 	parser *CacheInvalidationParser
+
+	// the tags of the next clear and its completion
+	flushMu     sync.Mutex
+	pendingTags []string
+	pendingSeen map[string]bool
+	pending     chan struct{}
+	lastFlush   chan struct{}
+	running     sync.WaitGroup
 }
+
+// maxTagsPerClear keeps each clear's Lua script on the Redis provider short.
+const maxTagsPerClear = 1000
 
 // NewDefaultCacheStrategy mirrors the constructor.
 func NewDefaultCacheStrategy(module Clearer, hasher func(string) string, logger *slog.Logger) *DefaultCacheStrategy {
@@ -50,26 +61,33 @@ func (s *DefaultCacheStrategy) ObjectHash(input any) (string, error) {
 }
 
 // OnApplicationStart mirrors onApplicationStart: the parser over the merged
-// schema and the joiner configs, and the invalidation on every event of the
-// event bus through a "*" subscriber only, so invalidation runs where the
-// event bus runs subscribers (once per event). Upstream no longer registers
-// the handler as an interceptor too (2.23).
-func (s *DefaultCacheStrategy) OnApplicationStart(schema *graphql.Schema, joinerConfigs []*joiner.ModuleJoinerConfig, bus any) {
+// schema and the joiner configs, and, with the feature flag "caching", the
+// invalidation on every event of the event bus. It runs in-process on the
+// emitting instance, so events nothing else subscribes to never reach the
+// event bus's queue.
+func (s *DefaultCacheStrategy) OnApplicationStart(schema *graphql.Schema, joinerConfigs []*joiner.ModuleJoinerConfig, bus any, invalidate bool) {
 	s.mu.Lock()
 	s.parser = NewCacheInvalidationParser(schema, joinerConfigs)
 	s.mu.Unlock()
-	if sub, ok := bus.(eventbus.Subscribable); ok {
-		sub.Subscribe("*", func(ctx context.Context, ev eventbus.Event) error {
-			s.HandleEvent(ctx, ev.Name, ev.Data)
-			return nil
-		})
+	if !invalidate {
+		return
 	}
+	eventbus.SubscribeInProcess(bus, "*", func(ctx context.Context, ev eventbus.Event) error {
+		s.HandleEvent(ctx, ev.Name, ev.Data)
+		return nil
+	})
 }
+
+// OnApplicationShutdown mirrors onApplicationShutdown: the running
+// invalidations end first.
+func (s *DefaultCacheStrategy) OnApplicationShutdown() { s.running.Wait() }
 
 // HandleEvent mirrors the event handler: the entity of each id of the
 // event data ("<module>.<entity>.<operation>") is invalidated with the
 // operation.
 func (s *DefaultCacheStrategy) HandleEvent(ctx context.Context, name string, data any) {
+	s.running.Add(1)
+	defer s.running.Done()
 	parts := strings.Split(name, ".")
 	operation := parts[len(parts)-1]
 	entityType := parts[len(parts)-1]
@@ -112,9 +130,53 @@ func (s *DefaultCacheStrategy) HandleEvent(ctx context.Context, name string, dat
 			tags = append(tags, t...)
 		}
 	}
+	s.queueInvalidation(context.WithoutCancel(ctx), tags)
+}
+
+// queueInvalidation mirrors queueInvalidation: the tags join the next clear,
+// which starts as soon as the previous one is done, so the events handled
+// meanwhile (the rest of a group release) share a single clear. It returns
+// once that clear has run.
+func (s *DefaultCacheStrategy) queueInvalidation(ctx context.Context, tags []string) {
+	s.flushMu.Lock()
+	if s.pendingSeen == nil {
+		s.pendingSeen = map[string]bool{}
+	}
+	for _, t := range tags {
+		if !s.pendingSeen[t] {
+			s.pendingSeen[t] = true
+			s.pendingTags = append(s.pendingTags, t)
+		}
+	}
+	done := s.pending
+	if done == nil {
+		done = make(chan struct{})
+		previous := s.lastFlush
+		s.pending, s.lastFlush = done, done
+		go func() {
+			defer close(done)
+			if previous != nil {
+				<-previous
+			}
+			s.flush(ctx)
+		}()
+	}
+	s.flushMu.Unlock()
+	<-done
+}
+
+func (s *DefaultCacheStrategy) flush(ctx context.Context) {
+	s.flushMu.Lock()
+	tags := s.pendingTags
+	s.pendingTags, s.pendingSeen, s.pending = nil, nil, nil
+	s.flushMu.Unlock()
 	t := true
-	if err := s.module.Clear(context.WithoutCancel(ctx), caching.ClearOptions{Tags: tags, Options: true, AutoInvalidate: &t}); err != nil {
-		s.logger.Warn("cache invalidation failed: " + err.Error())
+	for i := 0; i < len(tags); i += maxTagsPerClear {
+		batch := tags[i:min(i+maxTagsPerClear, len(tags))]
+		if err := s.module.Clear(ctx, caching.ClearOptions{Tags: batch, Options: true, AutoInvalidate: &t}); err != nil {
+			// logged once for the batch instead of once per event
+			s.logger.Error("Failed to invalidate cache tags: " + err.Error())
+		}
 	}
 }
 

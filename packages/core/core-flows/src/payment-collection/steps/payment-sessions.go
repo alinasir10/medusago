@@ -127,6 +127,15 @@ var ValidatePaymentSessionsDeletableStep = composer.CreateStep("validate-payment
 		return composer.NewStepResponse[any](nil), nil
 	}, nil)
 
+// isTerminalDeleteError reports whether a provider error fails the step
+// instead of being skipped, because the session must not be replaced, eg. its
+// payment already succeeded. The error reaches the caller as is, so clients
+// can react to its code.
+func isTerminalDeleteError(err error) bool {
+	me, ok := common.AsMedusaError(err)
+	return ok && me.Code == common.MedusaErrorCodes.PAYMENT_SESSION_ALREADY_PAID
+}
+
 // DeletePaymentSessionsStep mirrors deletePaymentSessionsStep.
 var DeletePaymentSessionsStep = composer.CreateStep("delete-payment-sessions",
 	func(ctx composer.StepExecutionContext, ids []any) (composer.StepResponse[[]any], error) {
@@ -146,11 +155,18 @@ var DeletePaymentSessionsStep = composer.CreateStep("delete-payment-sessions",
 		}
 		var deleted []*dal.Record
 		var deletedIDs []any
+		var terminalErr error
 		for _, id := range ids {
-			if err := svc.DeletePaymentSession(ctx.Context, id); err == nil {
+			err := svc.DeletePaymentSession(ctx.Context, id)
+			if err == nil {
 				deleted = append(deleted, byID[id])
 				deletedIDs = append(deletedIDs, id)
+			} else if terminalErr == nil && isTerminalDeleteError(err) {
+				terminalErr = err
 			}
+		}
+		if terminalErr != nil {
+			return composer.StepResponse[[]any]{}, terminalErr
 		}
 		if deletedIDs == nil {
 			deletedIDs = []any{}

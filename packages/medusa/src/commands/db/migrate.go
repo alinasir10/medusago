@@ -123,8 +123,8 @@ func resolveMigrations(cfg config.ConfigModule) ([]moduleMigrations, error) {
 
 // connect opens the pool of projectConfig.databaseUrl.
 func connect(ctx context.Context, cfg config.ConfigModule) (*pgxpool.Pool, error) {
-	if cfg.ProjectConfig.DatabaseURL == "" {
-		return nil, fmt.Errorf("databaseUrl is not configured (set DATABASE_URL)")
+	if err := config.ValidateDatabaseURL(cfg); err != nil {
+		return nil, err
 	}
 	return pgxpool.New(ctx, cfg.ProjectConfig.DatabaseURL)
 }

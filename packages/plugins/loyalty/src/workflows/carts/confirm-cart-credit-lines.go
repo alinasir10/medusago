@@ -55,6 +55,31 @@ var ValidateGiftCardsNotExpiredStep = composer.CreateStep("validate-gift-cards-n
 		return composer.NewStepResponse[any](nil), nil
 	}, nil)
 
+// ValidateCreditAccountsCurrencyStepInput mirrors
+// ValidateCreditAccountsCurrencyStepInput.
+type ValidateCreditAccountsCurrencyStepInput struct {
+	Cart                *dal.Record   `json:"cart"`
+	AccountIDs          []any         `json:"accountIds"`
+	StoreCreditAccounts []*dal.Record `json:"storeCreditAccounts"`
+}
+
+// ValidateCreditAccountsCurrencyStep mirrors
+// validateCreditAccountsCurrencyStep: every account debited for the cart must
+// exist and be in the cart's currency.
+var ValidateCreditAccountsCurrencyStep = composer.CreateStep("validate-credit-accounts-currency",
+	func(ctx composer.StepExecutionContext, in ValidateCreditAccountsCurrencyStepInput) (composer.StepResponse[any], error) {
+		currencies := map[any]any{}
+		for _, account := range in.StoreCreditAccounts {
+			currencies[scGet(account, "id")] = scGet(account, "currency_code")
+		}
+		for _, id := range in.AccountIDs {
+			if currency, ok := currencies[id]; !ok || currency != scGet(in.Cart, "currency_code") {
+				return composer.StepResponse[any]{}, scInvalid(fmt.Sprintf("Store credit account (%v) currency does not match cart currency", id))
+			}
+		}
+		return composer.NewStepResponse[any](nil), nil
+	}, nil)
+
 // ConfirmCartCreditLinesWorkflowInput mirrors
 // ConfirmCartCreditLinesWorkflowInput.
 type ConfirmCartCreditLinesWorkflowInput struct {
@@ -126,6 +151,23 @@ var ConfirmCartCreditLinesWorkflow = composer.CreateWorkflow("confirm-cart-credi
 				d.Set("note", "Store credit usage")
 			}
 			debits = append(debits, d)
+		}
+		accountIDs := make([]any, len(debits))
+		for i, d := range debits {
+			accountIDs[i] = scGet(d, "account_id")
+		}
+		af := dal.NewRecord()
+		af.Set("id", accountIDs)
+		debitedAccounts, err := commonsteps.UseQueryGraphStep.Config("get-debited-store-credit-accounts-query", composer.StepOptions{}).Run(e, commonsteps.UseQueryGraphStepInput{
+			GraphInput: query.GraphInput{Entity: "store_credit_account", Fields: []string{"id", "currency_code"}, Filters: af},
+		})
+		if err != nil {
+			return nil, err
+		}
+		if _, err := ValidateCreditAccountsCurrencyStep.Run(e, ValidateCreditAccountsCurrencyStepInput{
+			Cart: cart, AccountIDs: accountIDs, StoreCreditAccounts: scRecords(debitedAccounts.Data),
+		}); err != nil {
+			return nil, err
 		}
 		if _, err := scworkflows.DebitAccountsWorkflow.RunAsStep(e, debits); err != nil {
 			return nil, err

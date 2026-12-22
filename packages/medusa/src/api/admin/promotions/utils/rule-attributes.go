@@ -35,6 +35,7 @@ func attribute(id, value, label string) *dal.Record {
 func ruleAttributes() []*dal.Record {
 	return []*dal.Record{
 		attribute("customer_group", "customer.groups.id", "Customer Group"),
+		attribute("customer", "customer.id", "Customer"),
 		attribute("region", "region.id", "Region"),
 		attribute("country", "shipping_address.country_code", "Country"),
 		attribute("sales_channel", "sales_channel_id", "Sales Channel"),
@@ -85,21 +86,88 @@ func RuleAttributesMap(promotionType, methodType, targetType any) map[string][]*
 // QueryConfiguration mirrors one entry of ruleQueryConfigurations.
 type QueryConfiguration struct {
 	EntryPoint, LabelAttr, ValueAttr string
+	// LabelFormatter builds the label from more than LabelAttr, when it alone
+	// cannot tell two values apart.
+	LabelFormatter *LabelFormatter
+}
+
+// LabelFormatter mirrors labelFormatter: Fields are retrieved in addition to
+// the label and value attributes.
+type LabelFormatter struct {
+	Fields []string
+	Format func(row *dal.Record) any
+}
+
+// ValueFields mirrors getRuleValueFields.
+func (c QueryConfiguration) ValueFields() []string {
+	fields := []string{c.LabelAttr, c.ValueAttr}
+	if c.LabelFormatter != nil {
+		fields = append(fields, c.LabelFormatter.Fields...)
+	}
+	return fields
+}
+
+// ValueLabel mirrors getRuleValueLabel.
+func (c QueryConfiguration) ValueLabel(row *dal.Record) any {
+	if c.LabelFormatter != nil {
+		if label := c.LabelFormatter.Format(row); label != nil {
+			return label
+		}
+	}
+	if row == nil {
+		return nil
+	}
+	label, _ := row.Get(c.LabelAttr)
+	return label
+}
+
+// formatCustomerLabel mirrors formatCustomerLabel: a customer's email is only
+// unique per has_account, so a guest and a registered customer can share it,
+// and the label says which one has no account, e.g.
+// "jane@example.com (Jane Doe, no account)".
+func formatCustomerLabel(row *dal.Record) any {
+	str := func(key string) string {
+		v, _ := row.Get(key)
+		s, _ := v.(string)
+		return s
+	}
+	var names, details []string
+	for _, k := range []string{"first_name", "last_name"} {
+		if v := str(k); v != "" {
+			names = append(names, v)
+		}
+	}
+	if len(names) > 0 {
+		details = append(details, strings.Join(names, " "))
+	}
+	if hasAccount, _ := row.Get("has_account"); hasAccount != true {
+		details = append(details, "no account")
+	}
+	identifier, _ := row.Get("email")
+	if identifier == nil {
+		identifier, _ = row.Get("id")
+	}
+	if len(details) == 0 {
+		return identifier
+	}
+	return fmt.Sprintf("%v (%s)", identifier, strings.Join(details, ", "))
 }
 
 // RuleQueryConfigurations mirrors ruleQueryConfigurations.
 var RuleQueryConfigurations = map[string]QueryConfiguration{
-	"region":               {"region", "name", "id"},
-	"currency_code":        {"currency", "name", "code"},
-	"customer_group":       {"customer_group", "name", "id"},
-	"sales_channel":        {"sales_channel", "name", "id"},
-	"country":              {"country", "display_name", "iso_2"},
-	"product":              {"product", "title", "id"},
-	"product_category":     {"product_category", "name", "id"},
-	"product_collection":   {"product_collection", "title", "id"},
-	"product_type":         {"product_type", "value", "id"},
-	"product_tag":          {"product_tag", "value", "id"},
-	"shipping_option_type": {"shipping_option_type", "label", "id"},
+	"region":         {EntryPoint: "region", LabelAttr: "name", ValueAttr: "id"},
+	"currency_code":  {EntryPoint: "currency", LabelAttr: "name", ValueAttr: "code"},
+	"customer_group": {EntryPoint: "customer_group", LabelAttr: "name", ValueAttr: "id"},
+	"customer": {EntryPoint: "customer", LabelAttr: "email", ValueAttr: "id",
+		LabelFormatter: &LabelFormatter{Fields: []string{"first_name", "last_name", "has_account"}, Format: formatCustomerLabel}},
+	"sales_channel":        {EntryPoint: "sales_channel", LabelAttr: "name", ValueAttr: "id"},
+	"country":              {EntryPoint: "country", LabelAttr: "display_name", ValueAttr: "iso_2"},
+	"product":              {EntryPoint: "product", LabelAttr: "title", ValueAttr: "id"},
+	"product_category":     {EntryPoint: "product_category", LabelAttr: "name", ValueAttr: "id"},
+	"product_collection":   {EntryPoint: "product_collection", LabelAttr: "title", ValueAttr: "id"},
+	"product_type":         {EntryPoint: "product_type", LabelAttr: "value", ValueAttr: "id"},
+	"product_tag":          {EntryPoint: "product_tag", LabelAttr: "value", ValueAttr: "id"},
+	"shipping_option_type": {EntryPoint: "shipping_option_type", LabelAttr: "label", ValueAttr: "id"},
 }
 
 // ValidateRuleType mirrors validateRuleType.

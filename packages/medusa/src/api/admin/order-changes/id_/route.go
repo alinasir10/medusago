@@ -9,6 +9,7 @@ import (
 	"github.com/hitkey-io/medusago/packages/core/query/src/query"
 	"github.com/hitkey-io/medusago/packages/core/utils/src/dal"
 	"github.com/hitkey-io/medusago/packages/medusa/src/api/admin/orders"
+	adminutils "github.com/hitkey-io/medusago/packages/medusa/src/api/admin/utils"
 )
 
 // POST mirrors POST /admin/order-changes/:id.
@@ -38,7 +39,8 @@ func POST(req *medusahttp.MedusaRequest, res *medusahttp.MedusaResponse) error {
 	}
 	out := dal.NewRecord()
 	if len(r.Data) > 0 {
-		out.Set("order_change", r.Data[0])
+		change, _ := r.Data[0].(*dal.Record)
+		out.Set("order_change", adminutils.StripOrderTransferTokens(change))
 	}
 	return res.Status(200).JSON(out)
 }

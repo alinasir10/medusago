@@ -12,11 +12,15 @@ import (
 // DefaultAdminCustomerFields mirrors defaultAdminCustomerFields.
 var DefaultAdminCustomerFields = []string{"id", "company_name", "first_name", "last_name", "email", "phone", "metadata", "has_account", "created_by", "created_at", "updated_at", "deleted_at"}
 
+// DefaultAdminExportCustomerFields mirrors defaultAdminExportCustomerFields.
+var DefaultAdminExportCustomerFields = []string{"id", "email", "first_name", "last_name", "company_name", "phone", "has_account", "created_by", "created_at", "updated_at", "metadata",
+	"addresses.*", "groups.id", "groups.name", "orders.id", "orders.display_id", "orders.status", "orders.email", "orders.currency_code", "orders.total", "orders.created_at"}
+
 // Query configs.
 var (
 	RetrieveConfig = httputils.QueryConfig{Defaults: DefaultAdminCustomerFields, Entity: "customer"}
 	ListConfig     = httputils.QueryConfig{Defaults: DefaultAdminCustomerFields, IsList: true, Entity: "customer"}
-	ExportConfig   = httputils.QueryConfig{Defaults: DefaultAdminCustomerFields, IsList: true, Entity: "customer"}
+	ExportConfig   = httputils.QueryConfig{Defaults: DefaultAdminExportCustomerFields, IsList: true, Entity: "customer"}
 )
 
 // AdminExportCustomer mirrors AdminExportCustomer.

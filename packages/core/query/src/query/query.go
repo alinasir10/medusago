@@ -274,7 +274,7 @@ func mergeInitialData(items []any, initialData []any) []any {
 func unflattenObjectKeys(flattened *dal.Record) *dal.Record {
 	result := dal.NewRecord()
 	for _, key := range flattened.Keys() {
-		if strings.Contains(key, ".") {
+		if strings.Contains(key, ".") || common.IsUnsafePathSegment(key) {
 			continue
 		}
 		v, _ := flattened.Get(key)
@@ -286,6 +286,9 @@ func unflattenObjectKeys(flattened *dal.Record) *dal.Record {
 		}
 		value, _ := flattened.Get(key)
 		parts := strings.Split(key, ".")
+		if common.HasUnsafePathSegment(parts) {
+			continue
+		}
 		current := result
 		for i, part := range parts {
 			if i == len(parts)-1 {

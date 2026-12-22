@@ -57,8 +57,10 @@ type MemoryCacheModuleOptions struct {
 
 // CachingModuleOptions mirrors CachingModuleOptions (ttl, in_memory).
 type CachingModuleOptions struct {
-	TTL             *int
-	InMemoryEnabled bool
+	TTL *int
+	// InMemoryEnabled is in_memory.enable: unset, the in memory provider is
+	// used when no provider is configured.
+	InMemoryEnabled *bool
 	InMemory        MemoryCacheModuleOptions
 }
 
@@ -81,7 +83,9 @@ func OptionsFromMap(m map[string]any) CachingModuleOptions {
 	var o CachingModuleOptions
 	o.TTL = intOpt(m, "ttl")
 	if im, ok := m["in_memory"].(map[string]any); ok {
-		o.InMemoryEnabled, _ = im["enable"].(bool)
+		if b, ok := im["enable"].(bool); ok {
+			o.InMemoryEnabled = &b
+		}
 		o.InMemory.TTL = intOpt(im, "ttl")
 		o.InMemory.MaxKeys = intOpt(im, "maxKeys")
 		o.InMemory.CheckPeriod = intOpt(im, "checkPeriod")

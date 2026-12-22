@@ -287,7 +287,7 @@ func (s *ProductModuleService) CreateProducts(ctx context.Context, data []*dal.R
 		if err != nil {
 			return err
 		}
-		if err := t.filterOptionValues(ctx, products); err != nil {
+		if err := t.filterAndSortOptions(ctx, products); err != nil {
 			return err
 		}
 		out = products
@@ -512,15 +512,18 @@ func (s *ProductModuleService) createProducts(ctx context.Context, data []*dal.R
 	var pairs []optionPair
 	for i, pid := range productIDs {
 		opts, _ := hydrated[i].Get("options")
+		newOptionIDs := optionIDsByProduct[pid]
+		// Options are linked, and so ranked, in the order they are passed,
+		// whether they are existing options or options created with the product.
 		for _, o := range list(opts) {
 			opt := recordOf(o)
 			if id := strOf(opt, "id"); id != "" {
 				vids, _ := opt.Get("value_ids")
 				pairs = append(pairs, optionPair{productID: pid, optionID: id, valueIDs: list(vids), hasValueIDs: vids != nil})
+			} else if len(newOptionIDs) > 0 {
+				pairs = append(pairs, optionPair{productID: pid, optionID: newOptionIDs[0]})
+				newOptionIDs = newOptionIDs[1:]
 			}
-		}
-		for _, id := range optionIDsByProduct[pid] {
-			pairs = append(pairs, optionPair{productID: pid, optionID: id})
 		}
 	}
 	if len(pairs) > 0 {
@@ -793,6 +796,9 @@ func (s *ProductModuleService) createOptions(ctx context.Context, data []*dal.Re
 					if rank, ok := ranks.Get(strOf(vo, "value")); ok {
 						vo.Set("rank", rank)
 					}
+				} else {
+					// without ranks, values are ranked in the order they are passed
+					vo.Set("rank", j)
 				}
 				out[j] = vo
 			}
@@ -830,11 +836,23 @@ func (s *ProductModuleService) addProductOptionToProduct(ctx context.Context, pa
 	if err := s.canAssignProductOptionToProduct(ctx, pairs, optionIDs); err != nil {
 		return err
 	}
+	productIDs := make([]string, len(pairs))
+	for i, p := range pairs {
+		productIDs[i] = p.productID
+	}
+	// options are placed after the product's options, in the order they are
+	// passed
+	nextRank, err := s.nextOptionRanks(ctx, productIDs)
+	if err != nil {
+		return err
+	}
 	ppos := make([]*dal.Record, len(pairs))
 	for i, p := range pairs {
 		r := dal.NewRecord()
 		r.Set("product_id", p.productID)
 		r.Set("product_option_id", p.optionID)
+		r.Set("rank", nextRank[p.productID])
+		nextRank[p.productID]++
 		ppos[i] = r
 	}
 	created, err := s.Internal("ProductProductOption").Create(ctx, ppos)

@@ -2,6 +2,7 @@ package workflows
 
 import (
 	commonsteps "github.com/hitkey-io/medusago/packages/core/core-flows/src/common/steps"
+	lockingsteps "github.com/hitkey-io/medusago/packages/core/core-flows/src/locking/steps"
 	"github.com/hitkey-io/medusago/packages/core/core-flows/src/payment-collection/steps"
 	"github.com/hitkey-io/medusago/packages/core/query/src/query"
 	"github.com/hitkey-io/medusago/packages/core/utils/src/common"
@@ -81,6 +82,28 @@ type customerAccountHolder struct {
 // CreatePaymentSessionsWorkflow mirrors createPaymentSessionsWorkflow.
 var CreatePaymentSessionsWorkflow = composer.CreateWorkflow("create-payment-sessions",
 	func(e *composer.Execution, in CreatePaymentSessionsInput) (*dal.Record, error) {
+		pcf := dal.NewRecord()
+		pcf.Set("payment_collection_id", in.PaymentCollectionID)
+		cartCollections, err := commonsteps.UseQueryGraphStep.Config("get-cart-payment-collection", composer.StepOptions{}).Run(e, commonsteps.UseQueryGraphStepInput{
+			GraphInput: query.GraphInput{Entity: "cart_payment_collection", Fields: []string{"cart_id"}, Filters: pcf},
+		})
+		if err != nil {
+			return nil, err
+		}
+		// Cart workflows that change the cart's total refresh the payment
+		// collection's amount and delete its sessions while holding the cart's
+		// lock. Holding the same lock while reading the amount and creating the
+		// session keeps a session from being created with an amount that a
+		// concurrent cart update made stale. Noop for an order's payment
+		// collections.
+		var cartID string
+		if list := recs(cartCollections.Data); len(list) > 0 {
+			cartID, _ = g(list[0], "cart_id").(string)
+		}
+		lockOwner := "create-payment-sessions:" + common.RandomUUID()
+		if _, err := lockingsteps.AcquireLockStep.Run(e, lockingsteps.AcquireLockStepInput{Key: lockingsteps.Key(cartID), OwnerID: &lockOwner, Timeout: 5, TTL: 10}); err != nil {
+			return nil, err
+		}
 		collection, err := remoteOne(e, "get-payment-collection", "payment_collection", in.PaymentCollectionID, []string{"id", "amount", "currency_code", "payment_sessions.*", "payment_sessions.payment.id", "payment_sessions.payment.canceled_at", "payment_sessions.payment.captured_at", "payment_sessions.payment.amount", "payment_sessions.payment.raw_amount", "payment_sessions.payment.refunds.raw_amount"}, true)
 		if err != nil {
 			return nil, err
@@ -197,6 +220,7 @@ var CreatePaymentSessionsWorkflow = composer.CreateWorkflow("create-payment-sess
 		if err != nil {
 			return nil, err
 		}
+		session, _ := g(attempt, "session").(*dal.Record)
 		// when("account-holder-not-found"): the provider can lose an account
 		// holder, eg. when the database was copied from a setup that uses
 		// another provider account. The account holder is then replaced, and
@@ -224,9 +248,14 @@ var CreatePaymentSessionsWorkflow = composer.CreateWorkflow("create-payment-sess
 				retryIn.Set(k, v)
 			}
 			retryIn.Set("context", retryCtx)
-			return steps.CreatePaymentSessionStep.Config("create-payment-session-with-replacement-account-holder", composer.StepOptions{}).Run(e, retryIn)
+			session, err = steps.CreatePaymentSessionStep.Config("create-payment-session-with-replacement-account-holder", composer.StepOptions{}).Run(e, retryIn)
+			if err != nil {
+				return nil, err
+			}
 		}
-		session, _ := g(attempt, "session").(*dal.Record)
+		if _, err := lockingsteps.ReleaseLockStep.Run(e, lockingsteps.ReleaseLockStepInput{Key: lockingsteps.Key(cartID), OwnerID: &lockOwner}); err != nil {
+			return nil, err
+		}
 		return session, nil
 	})
 

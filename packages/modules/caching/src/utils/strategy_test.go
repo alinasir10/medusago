@@ -5,6 +5,7 @@ import (
 	"encoding/json"
 	"os"
 	"reflect"
+	"slices"
 	"testing"
 
 	"github.com/hitkey-io/medusago/packages/core/utils/src/caching"
@@ -97,10 +98,17 @@ func TestEventInvalidationTagsMatchUpstream(t *testing.T) {
 	for _, ev := range load(t).Events {
 		rc := &recordingClearer{}
 		s := utils.NewDefaultCacheStrategy(rc, loaders.Hasher, nil)
-		s.OnApplicationStart(nil, nil, nil)
+		s.OnApplicationStart(nil, nil, nil, false)
 		s.HandleEvent(context.Background(), ev.Name, decode(t, ev.Data))
-		if !reflect.DeepEqual(rc.tags, ev.Tags) {
-			t.Errorf("%s: got %v, want %v", ev.Name, rc.tags, ev.Tags)
+		// the tags of a clear are unique
+		want := []string{}
+		for _, tag := range ev.Tags {
+			if !slices.Contains(want, tag) {
+				want = append(want, tag)
+			}
+		}
+		if len(rc.tags) != len(want) || len(want) > 0 && !reflect.DeepEqual(rc.tags, want) {
+			t.Errorf("%s: got %v, want %v", ev.Name, rc.tags, want)
 		}
 	}
 }

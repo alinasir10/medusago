@@ -98,7 +98,10 @@ type UpdateCartPromotionsInput struct {
 	PromoCodes                    []string
 	Action                        string
 	ForceRefreshPaymentCollection bool
-	AdditionalData                *dal.Record
+	// SkipShippingMethodsRefresh skips refreshing the shipping methods when no
+	// line item promotion adjustment changed.
+	SkipShippingMethodsRefresh bool
+	AdditionalData             *dal.Record
 }
 
 // UpdateCartPromotionsValidateInput mirrors updateCartPromotionsValidateInput.
@@ -172,9 +175,13 @@ var UpdateCartPromotionsWorkflow = composer.CreateWorkflow("update-cart-promotio
 		// Shipping prices can depend on the discounted item total, and
 		// shipping adjustments on the shipping price, so recompute once if
 		// shipping changed.
-		shippingRefresh, err := RefreshCartShippingMethodsWorkflow.RunAsStep(e, RefreshShippingMethodsInput{Cart: cart, AdditionalData: in.AdditionalData})
-		if err != nil {
-			return nil, err
+		var shippingRefresh *dal.Record
+		if len(Records(Get(cart, "shipping_methods"))) > 0 &&
+			(!in.SkipShippingMethodsRefresh || Truthy(Get(adjustments, "has_item_adjustment_changes"))) {
+			shippingRefresh, err = RefreshCartShippingMethodsWorkflow.RunAsStep(e, RefreshShippingMethodsInput{Cart: cart, AdditionalData: in.AdditionalData})
+			if err != nil {
+				return nil, err
+			}
 		}
 		var recomputed *dal.Record
 		if Truthy(Get(shippingRefresh, "has_changes")) {

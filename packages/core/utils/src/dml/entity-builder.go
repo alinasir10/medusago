@@ -384,6 +384,14 @@ func (e *Entity) WithIndexes(indexes []Index) *Entity {
 	return e
 }
 
+// SkipDeletedAtIndex mirrors .skipDeletedAtIndex(): the partial index on
+// deleted_at is not created. Tables that are hard deleted never look rows up
+// by that column, and the index is then only write cost.
+func (e *Entity) SkipDeletedAtIndex() *Entity {
+	e.NoDeletedAtIndex = true
+	return e
+}
+
 // transformWhere mirrors transformWhere (build-indexes.ts).
 func transformWhere(where string) string {
 	lower := strings.ToLower(where)

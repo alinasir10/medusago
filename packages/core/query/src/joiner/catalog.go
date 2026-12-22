@@ -140,6 +140,7 @@ func NewGraphCatalog(configs []*joiner.ModuleJoinerConfig, relationMap RelationM
 				bucketOrder = append(bucketOrder, ext.ServiceName)
 			}
 			rel := newRelationship(ext.Relationship)
+			rel.SourceEntity = ext.Entity
 			b.relationships.add(rel.Alias, rel)
 			for name, fa := range ext.FieldAlias {
 				entry := FieldAliasEntry{Path: fa.Path, IsList: fa.IsList, ForwardArgumentsOnPath: fa.ForwardArgumentsOnPath, Entity: ext.Entity}
@@ -240,6 +241,13 @@ func (c *GraphCatalog) GetEntity(entity, prop string) string {
 
 // GetEntityRelationship mirrors getEntityRelationship.
 func (c *GraphCatalog) GetEntityRelationship(parent *ServiceConfig, property, entity string) *Relationship {
+	return c.GetEntityRelationshipFrom(parent, property, entity, "")
+}
+
+// GetEntityRelationshipFrom mirrors getEntityRelationship with a
+// sourceEntity: the relationships declared on that entity are preferred when
+// several share the property.
+func (c *GraphCatalog) GetEntityRelationshipFrom(parent *ServiceConfig, property, entity, sourceEntity string) *Relationship {
 	if parent == nil {
 		return nil
 	}
@@ -249,6 +257,17 @@ func (c *GraphCatalog) GetEntityRelationship(parent *ServiceConfig, property, en
 	}
 	if len(rels) == 1 {
 		return rels[0]
+	}
+	if sourceEntity != "" {
+		var declared []*Relationship
+		for _, r := range rels {
+			if r.SourceEntity == sourceEntity {
+				declared = append(declared, r)
+			}
+		}
+		if len(declared) > 0 {
+			rels = declared
+		}
 	}
 	propEntity := entity
 	if propEntity == "" {

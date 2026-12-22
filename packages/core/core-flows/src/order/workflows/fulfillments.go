@@ -214,7 +214,7 @@ var createFulfillmentValidateOrder = composer.CreateStep("create-fulfillment-val
 
 // CreateOrderFulfillmentWorkflow mirrors createOrderFulfillmentWorkflow.
 var CreateOrderFulfillmentWorkflow = composer.CreateWorkflow("create-order-fulfillment",
-	func(e *composer.Execution, in CreateOrderFulfillmentInput) (*dal.Record, error) {
+	withOrderLock(func(in CreateOrderFulfillmentInput) any { return in.OrderID }, func(e *composer.Execution, in CreateOrderFulfillmentInput) (*dal.Record, error) {
 		input := in.Input
 		order, err := queryOrder(e, "get-order", in.OrderID, createFulfillmentOrderFields)
 		if err != nil {
@@ -392,7 +392,7 @@ var CreateOrderFulfillmentWorkflow = composer.CreateWorkflow("create-order-fulfi
 			return nil, err
 		}
 		return fulfillment, nil
-	})
+	}))
 
 func prepareFulfillmentData(order, input, shippingOption *dal.Record, shippingMethodData any, reservations, orderItems []*dal.Record) (*dal.Record, error) {
 	inputItems := recs(g(input, "items"))
@@ -647,7 +647,7 @@ var createShipmentValidateOrder = composer.CreateStep("create-shipment-validate-
 
 // CreateOrderShipmentWorkflow mirrors createOrderShipmentWorkflow.
 var CreateOrderShipmentWorkflow = composer.CreateWorkflow("create-order-shipment",
-	func(e *composer.Execution, in CreateOrderShipmentInput) (any, error) {
+	withOrderLock(func(in CreateOrderShipmentInput) any { return in.OrderID }, func(e *composer.Execution, in CreateOrderShipmentInput) (any, error) {
 		order, err := queryOrder(e, "get-order", in.OrderID, []string{"id", "status", "region_id", "currency_code", "items.id", "items.quantity",
 			"items.variant.manage_inventory", "items.variant.inventory_items.inventory.id", "items.variant.inventory_items.required_quantity",
 			"fulfillments.*", "fulfillments.items.id", "fulfillments.items.quantity", "fulfillments.items.line_item_id", "fulfillments.items.inventory_item_id"})
@@ -700,7 +700,7 @@ var CreateOrderShipmentWorkflow = composer.CreateWorkflow("create-order-shipment
 		hook.Set("shipment", created)
 		hook.Set("additional_data", g(in.Input, "additional_data"))
 		return nil, composer.CreateHook(e, "shipmentCreated", hook)
-	})
+	}))
 
 // MarkOrderFulfillmentAsDeliveredInput mirrors MarkOrderFulfillmentAsDeliveredWorkflowInput.
 type MarkOrderFulfillmentAsDeliveredInput struct {
@@ -722,7 +722,7 @@ var orderFulfillmentDeliverabilityValidationStep = composer.CreateStep("order-fu
 
 // MarkOrderFulfillmentAsDeliveredWorkflow mirrors markOrderFulfillmentAsDeliveredWorkflow.
 var MarkOrderFulfillmentAsDeliveredWorkflow = composer.CreateWorkflow("mark-order-fulfillment-as-delivered-workflow",
-	func(e *composer.Execution, in MarkOrderFulfillmentAsDeliveredInput) (any, error) {
+	withOrderLock(func(in MarkOrderFulfillmentAsDeliveredInput) any { return in.OrderID }, func(e *composer.Execution, in MarkOrderFulfillmentAsDeliveredInput) (any, error) {
 		ff := dal.NewRecord()
 		ff.Set("id", in.FulfillmentID)
 		isList := false
@@ -750,14 +750,8 @@ var MarkOrderFulfillmentAsDeliveredWorkflow = composer.CreateWorkflow("mark-orde
 		delivery.Set("reference", utilsmodulessdk.FULFILLMENT)
 		delivery.Set("reference_id", g(orderFulfillment, "id"))
 		delivery.Set("items", orderFulfillmentItems(order, orderFulfillment, false, true))
-		if err := acquireLock(e, in.OrderID, 2, 10); err != nil {
-			return nil, err
-		}
 		delivered, err := fulfillmentworkflows.MarkFulfillmentAsDeliveredWorkflow.RunAsStep(e, g(fulfillment, "id"))
 		if err != nil {
-			return nil, err
-		}
-		if err := releaseLock(e, in.OrderID); err != nil {
 			return nil, err
 		}
 		if _, err := ordersteps.RegisterOrderDeliveryStep.Run(e, delivery); err != nil {
@@ -771,7 +765,7 @@ var MarkOrderFulfillmentAsDeliveredWorkflow = composer.CreateWorkflow("mark-orde
 		}
 		_, err = commonsteps.EmitEventStep.Run(e, commonsteps.EmitEventStepInput{EventName: "delivery.created", Data: ev})
 		return nil, err
-	})
+	}))
 
 // CancelOrderFulfillmentInput mirrors CancelOrderFulfillmentWorkflowInput.
 type CancelOrderFulfillmentInput struct {
@@ -810,7 +804,7 @@ var cancelOrderFulfillmentValidateOrder = composer.CreateStep("cancel-fulfillmen
 
 // CancelOrderFulfillmentWorkflow mirrors cancelOrderFulfillmentWorkflow.
 var CancelOrderFulfillmentWorkflow = composer.CreateWorkflow("cancel-order-fulfillment",
-	func(e *composer.Execution, in CancelOrderFulfillmentInput) (any, error) {
+	withOrderLock(func(in CancelOrderFulfillmentInput) any { return in.OrderID }, func(e *composer.Execution, in CancelOrderFulfillmentInput) (any, error) {
 		order, err := queryOrder(e, "get-order", in.OrderID, []string{"id", "status", "items.id", "items.quantity", "items.variant.allow_backorder",
 			"items.variant.manage_inventory", "items.variant.inventory_items.inventory.id", "items.variant.inventory_items.required_quantity",
 			"fulfillments.id", "fulfillments.canceled_at", "fulfillments.shipped_at", "fulfillments.location_id", "fulfillments.items.id",
@@ -951,7 +945,7 @@ var CancelOrderFulfillmentWorkflow = composer.CreateWorkflow("cancel-order-fulfi
 		hook.Set("fulfillment", fulfillment)
 		hook.Set("additional_data", g(in.Input, "additional_data"))
 		return nil, composer.CreateHook(e, "orderFulfillmentCanceled", hook)
-	})
+	}))
 
 var _ = toAnyList
 

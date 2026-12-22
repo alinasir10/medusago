@@ -28,6 +28,8 @@ type TokenInput struct {
 	// MfaEnabled nil = look up the enabled factors.
 	MfaEnabled              *bool
 	MfaChallengeCompletedAt any
+	// MfaChallengeID is the challenge the token can complete.
+	MfaChallengeID any
 	// SkipActorType mirrors skipActorType.
 	SkipActorType bool
 }
@@ -103,6 +105,9 @@ func GenerateJwtTokenForAuthIdentity(ctx context.Context, c Resolver, in TokenIn
 	}
 	payload.Set("mfa_enabled", mfaEnabled)
 	payload.Set("mfa_challenge_completed_at", isoOrNil(in.MfaChallengeCompletedAt))
+	if in.MfaChallengeID != nil && in.MfaChallengeID != "" {
+		payload.Set("mfa_challenge_id", in.MfaChallengeID)
+	}
 	meta := dal.NewRecord()
 	if am != nil {
 		for _, k := range am.Keys() {
@@ -149,8 +154,28 @@ func isoOrNil(v any) any {
 // response body of a successful authentication.
 func GenerateJwtTokenWithChecks(ctx context.Context, c Resolver, authIdentity *dal.Record, mfaChallenge *dal.Record, actorType, authProvider string) (*dal.Record, error) {
 	mfa := mfaChallenge != nil
-	if mfa {
+	required, verification, err := ValidateVerification(ctx, c, actorType, authProvider, authIdentity)
+	if err != nil {
+		return nil, err
+	}
+	if required && !IsVerified(verification) {
+		// The token has no actor until the verification is completed, and the
+		// MFA challenge can only be completed after it.
 		token, err := GenerateJwtTokenForAuthIdentity(ctx, c, TokenInput{AuthIdentity: authIdentity, ActorType: actorType, AuthProvider: authProvider, MfaEnabled: &mfa, SkipActorType: true})
+		if err != nil {
+			return nil, err
+		}
+		out := dal.NewRecord()
+		out.Set("verification_required", true)
+		if verification != nil {
+			out.Set("verification", verification)
+		}
+		out.Set("token", token)
+		return out, nil
+	}
+	if mfa {
+		challengeID, _ := mfaChallenge.Get("id")
+		token, err := GenerateJwtTokenForAuthIdentity(ctx, c, TokenInput{AuthIdentity: authIdentity, ActorType: actorType, AuthProvider: authProvider, MfaEnabled: &mfa, MfaChallengeID: challengeID, SkipActorType: true})
 		if err != nil {
 			return nil, err
 		}

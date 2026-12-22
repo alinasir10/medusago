@@ -1,6 +1,8 @@
 package workflows
 
 import (
+	"strings"
+
 	. "github.com/hitkey-io/medusago/packages/core/core-flows/src/cart/utils"
 	commonsteps "github.com/hitkey-io/medusago/packages/core/core-flows/src/common/steps"
 	commonutils "github.com/hitkey-io/medusago/packages/core/core-flows/src/common/utils"
@@ -20,11 +22,26 @@ var flatRateFields = append(append([]string{}, commonOptionsFields...), "calcula
 
 // PricedOptionsInput mirrors ListShippingOptionsForCartWithPricingWorkflowInput.
 type PricedOptionsInput struct {
-	CartID         string
+	CartID string
+	// Cart avoids fetching the cart when it is already retrieved. Only its
+	// properties used for pricing are kept.
+	Cart           *dal.Record
 	Options        []*dal.Record // { id, data }
 	IsReturn       bool
 	EnabledInStore *bool
 	AdditionalData *dal.Record
+}
+
+// pickCartFieldsForPricing mirrors pickCartFieldsForPricing.
+func pickCartFieldsForPricing(cart *dal.Record) *dal.Record {
+	picked := dal.NewRecord()
+	for _, field := range pricingCartFields {
+		key, _, _ := strings.Cut(field, ".")
+		if v, ok := cart.Get(key); ok && !picked.Has(key) {
+			picked.Set(key, v)
+		}
+	}
+	return picked
 }
 
 func getOK(r *dal.Record, k string) (any, bool) {
@@ -52,18 +69,26 @@ var ListShippingOptionsForCartWithPricingWorkflow = composer.CreateWorkflow("lis
 		for _, o := range in.Options {
 			optionIDs = append(optionIDs, Get(o, "id"))
 		}
-		f := dal.NewRecord()
-		f.Set("id", in.CartID)
-		res, err := commonsteps.UseQueryGraphStep.Config("get-cart", composer.StepOptions{}).Run(e, commonsteps.UseQueryGraphStepInput{
-			GraphInput: query.GraphInput{Entity: "cart", Fields: pricingCartFields, Filters: f},
-			Options:    joiner.Options{ThrowIfKeyNotFound: true},
+		cart, err := composer.When(e, "should-fetch-cart", in.Cart == nil, func() (*dal.Record, error) {
+			f := dal.NewRecord()
+			f.Set("id", in.CartID)
+			res, err := commonsteps.UseQueryGraphStep.Config("get-cart", composer.StepOptions{}).Run(e, commonsteps.UseQueryGraphStepInput{
+				GraphInput: query.GraphInput{Entity: "cart", Fields: pricingCartFields, Filters: f},
+				Options:    joiner.Options{ThrowIfKeyNotFound: true},
+			})
+			if err != nil {
+				return nil, err
+			}
+			if list := Records(res.Data); len(list) > 0 {
+				return list[0], nil
+			}
+			return nil, nil
 		})
 		if err != nil {
 			return nil, err
 		}
-		var cart *dal.Record
-		if list := Records(res.Data); len(list) > 0 {
-			cart = list[0]
+		if in.Cart != nil {
+			cart = pickCartFieldsForPricing(in.Cart)
 		}
 		if _, err := ValidatePresenceOfStep.Run(e, struct {
 			entity *dal.Record
@@ -158,7 +183,33 @@ var ListShippingOptionsForCartWithPricingWorkflow = composer.CreateWorkflow("lis
 		// numbers, matched by the numeric price rules (e.g. item_total)
 		cp.Set("context", commonsteps.JSONRoundTrip(cart))
 		vars.Set("calculated_price", cp)
-		flat, err := commonsteps.UseRemoteQueryStep.Config("shipping-options-query-flat-rate", composer.StepOptions{}).Run(e, commonsteps.RemoteStepInput{EntryPoint: "shipping_options", Fields: flatRateFields, Variables: vars})
+		var flatRate, calculated []*dal.Record
+		err = composer.Parallelize(
+			func() error {
+				if len(flatIDs) == 0 {
+					return nil
+				}
+				flat, err := commonsteps.UseRemoteQueryStep.Config("shipping-options-query-flat-rate", composer.StepOptions{}).Run(e, commonsteps.RemoteStepInput{EntryPoint: "shipping_options", Fields: flatRateFields, Variables: vars})
+				if err == nil {
+					flatRate = Records(flat.Data)
+				}
+				return err
+			},
+			func() error {
+				if len(calcIDs) == 0 {
+					return nil
+				}
+				cvars := dal.NewRecord()
+				cvars.Set("context", ctxRec)
+				cvars.Set("filters", filters)
+				cvars.Set("id", calcIDs)
+				calc, err := commonsteps.UseRemoteQueryStep.Config("shipping-options-query-calculated", composer.StepOptions{}).Run(e, commonsteps.RemoteStepInput{EntryPoint: "shipping_options", Fields: commonOptionsFields, Variables: cvars})
+				if err == nil {
+					calculated = Records(calc.Data)
+				}
+				return err
+			},
+		)
 		if err != nil {
 			return nil, err
 		}
@@ -168,18 +219,8 @@ var ListShippingOptionsForCartWithPricingWorkflow = composer.CreateWorkflow("lis
 		if err != nil {
 			return nil, err
 		}
-		var calculated []*dal.Record
 		var prices []*dal.Record
 		if len(calcIDs) > 0 {
-			cvars := dal.NewRecord()
-			cvars.Set("context", ctxRec)
-			cvars.Set("filters", filters)
-			cvars.Set("id", calcIDs)
-			calc, err := commonsteps.UseRemoteQueryStep.Config("shipping-options-query-calculated", composer.StepOptions{}).Run(e, commonsteps.RemoteStepInput{EntryPoint: "shipping_options", Fields: commonOptionsFields, Variables: cvars})
-			if err != nil {
-				return nil, err
-			}
-			calculated = Records(calc.Data)
 			dataOf := map[any]any{}
 			for _, o := range in.Options {
 				dataOf[Get(o, "id")] = Get(o, "data")
@@ -215,7 +256,7 @@ var ListShippingOptionsForCartWithPricingWorkflow = composer.CreateWorkflow("lis
 			}
 		}
 		var out []*dal.Record
-		for _, o := range Records(flat.Data) {
+		for _, o := range flatRate {
 			price := Rec(o, "calculated_price")
 			r := Copy(o)
 			var amount any

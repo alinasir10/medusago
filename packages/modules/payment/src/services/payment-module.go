@@ -198,7 +198,11 @@ func (s *PaymentModuleService) CreateAccountHolder(ctx context.Context, input *d
 	}
 	provider := fmt.Sprint(get(input, "provider_id"))
 	customer := asRecord(get(c, "customer"))
-	pctx := merge(kv("idempotency_key", get(customer, "id")), c)
+	var idempotencyKey any
+	if id, _ := get(customer, "id").(string); id != "" {
+		idempotencyKey = provider + ":" + id
+	}
+	pctx := merge(kv("idempotency_key", idempotencyKey), c)
 	res, err := s.provider.CreateAccountHolder(ctx, provider, kv("context", pctx))
 	if err != nil {
 		return nil, err
@@ -214,7 +218,12 @@ func (s *PaymentModuleService) CreateAccountHolder(ctx context.Context, input *d
 	row.Set("provider_id", provider)
 	created, err := s.Internal("AccountHolder").Create(ctx, []*dal.Record{row})
 	if err != nil {
-		return nil, err
+		// A concurrent call can insert the same (provider_id, external_id) first.
+		existing, lerr := s.Internal("AccountHolder").List(ctx, kv("provider_id", provider, "external_id", get(res, "id")), utilsmodulessdk.FindConfig{})
+		if lerr != nil || len(existing) == 0 {
+			return nil, err
+		}
+		return existing[0], nil
 	}
 	return created[0], nil
 }
@@ -491,7 +500,7 @@ func (s *PaymentModuleService) AuthorizePaymentSession(ctx context.Context, id s
 	provider := fmt.Sprint(get(session, "provider_id"))
 	res, err := s.provider.AuthorizePayment(ctx, provider, kv(
 		"data", get(session, "data"),
-		"context", merge(kv("idempotency_key", get(session, "id")), context_),
+		"context", merge(merge(kv("idempotency_key", get(session, "id")), context_), kv("session_id", get(session, "id"))),
 	))
 	if err != nil {
 		return nil, err

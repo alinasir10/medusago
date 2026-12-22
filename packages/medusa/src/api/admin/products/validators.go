@@ -229,6 +229,7 @@ var AdminUpdateProductOptionValues = zod.Object(
 	zod.F("product_option_id", zod.String()),
 	zod.F("add", zod.Array(zod.Union(zod.String(), zod.Object(zod.F("value", zod.String())).Strict())).Optional()),
 	zod.F("remove", zod.Array(zod.String()).Optional()),
+	zod.F("ranks", zod.Record(zod.String(), zod.Number().Int()).Optional()),
 )
 
 // AdminLinkProductOptions mirrors AdminLinkProductOptions.
@@ -236,6 +237,7 @@ var AdminLinkProductOptions = zod.Object(
 	zod.F("add", zod.Array(zod.Union(zod.String(), AdminCreateProductOption, AdminLinkProductOptionWithValues)).Optional()),
 	zod.F("remove", zod.Array(zod.String()).Optional()),
 	zod.F("update", zod.Array(AdminUpdateProductOptionValues).Optional()),
+	zod.F("ranks", zod.Record(zod.String(), zod.Number().Int()).Optional()),
 )
 
 // AdminBatchUpdateProduct mirrors AdminBatchUpdateProduct.

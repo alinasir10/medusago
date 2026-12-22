@@ -4,12 +4,10 @@ import (
 	medusahttp "github.com/hitkey-io/medusago/packages/core/framework/src/http"
 	"github.com/hitkey-io/medusago/packages/core/framework/src/http/middlewares"
 	httputils "github.com/hitkey-io/medusago/packages/core/framework/src/http/utils"
-	"github.com/hitkey-io/medusago/packages/core/query/src/joiner"
 	"github.com/hitkey-io/medusago/packages/core/query/src/query"
 	"github.com/hitkey-io/medusago/packages/core/utils/src/dal"
 	storeutils "github.com/hitkey-io/medusago/packages/medusa/src/api/store/utils"
 	productmw "github.com/hitkey-io/medusago/packages/medusa/src/api/utils/middlewares/products"
-	featureflags "github.com/hitkey-io/medusago/packages/medusa/src/feature-flags"
 )
 
 var allowed = storeutils.BuildAllowedFields(DefaultStoreProductFields, AllowedStoreProductExtraFields)
@@ -21,33 +19,6 @@ var (
 )
 
 var productSalesChannelFilter = httputils.CrossModuleFilterOptions{FilterableField: "sales_channel_id", RelationPath: "sales_channels.id"}
-
-// applySalesChannelCrossModuleFilter mirrors applySalesChannelCrossModuleFilter.
-func applySalesChannelCrossModuleFilter(req *medusahttp.MedusaRequest, res *medusahttp.MedusaResponse, next medusahttp.NextFunction) error {
-	if !featureflags.IsPresent(get(req.FilterableFields, "sales_channel_id")) {
-		next(nil)
-		return nil
-	}
-	p := dal.NewRecord()
-	p.Set("skip", float64(0))
-	p.Set("take", float64(1))
-	r, err := httputils.QueryOf(req.Scope).Graph(req.Ctx(), query.GraphInput{Entity: "sales_channels", Fields: []string{"id"}, Pagination: p}, joiner.Options{})
-	if err != nil {
-		return err
-	}
-	count := float64(0)
-	if r.Metadata != nil {
-		if c, ok := r.Metadata.Get("count"); ok {
-			count, _ = c.(float64)
-		}
-	}
-	if !(count > 1) {
-		req.FilterableFields.Delete("sales_channel_id")
-		next(nil)
-		return nil
-	}
-	return httputils.ApplyCrossModuleFilter(productSalesChannelFilter)(req, res, next)
-}
 
 func authenticateCustomer() medusahttp.MiddlewareFunction {
 	return middlewares.Authenticate([]string{"customer"}, []string{"session", "bearer"}, medusahttp.AuthenticateOptions{AllowUnauthenticated: true})
@@ -61,7 +32,7 @@ var Middlewares = []medusahttp.MiddlewareRoute{
 		authenticateCustomer(),
 		httputils.ValidateAndTransformQuery(StoreGetProductsParams, ListProductQueryConfig),
 		productmw.FilterByValidSalesChannels(),
-		applySalesChannelCrossModuleFilter,
+		httputils.ApplyCrossModuleFilter(productSalesChannelFilter),
 		middlewares.ApplyDefaultFilters(published, middlewares.DefaultFilter{Key: "categories", Fn: func(filters *dal.Record, fields []string) any {
 			ids, _ := filters.Get("category_id")
 			filters.Delete("category_id")

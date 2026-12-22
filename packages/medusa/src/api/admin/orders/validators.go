@@ -179,7 +179,11 @@ var AdminCreateOrderCreditLines = zod.Object(
 var AdminAuthorizeOrderPaymentSession = zod.Object(zod.F("payment_session_id", zod.String()))
 
 // AdminGetOrderShippingOptionList mirrors AdminGetOrderShippingOptionList.
-var AdminGetOrderShippingOptionList = zod.Object()
+var AdminGetOrderShippingOptionList = zod.Object(
+	zod.F("is_return", commonvalidators.BooleanString().Optional()),
+	zod.F("stock_location_id", zod.String().Optional()),
+	zod.F("shipping_profile_id", zod.String().Optional()),
+)
 
 // AdminTransferOrder mirrors AdminTransferOrder.
 var AdminTransferOrder = zod.Object(

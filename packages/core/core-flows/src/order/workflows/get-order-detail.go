@@ -26,7 +26,9 @@ type GetOrderDetailInput struct {
 // "get-order") with its payment and fulfillment statuses.
 var GetOrderDetailWorkflow = composer.CreateWorkflow(GetOrderDetailWorkflowID,
 	func(e *composer.Execution, in GetOrderDetailInput) (*dal.Record, error) {
-		fields := deduplicate(append(append([]string{}, in.Fields...), "id", "status", "version", "payment_collections.*", "fulfillments.*"))
+		fields := deduplicate(append(append([]string{}, in.Fields...), "id", "status", "version",
+			"payment_collections.id", "payment_collections.status", "payment_collections.amount", "payment_collections.authorized_amount", "payment_collections.captured_amount", "payment_collections.refunded_amount",
+			"fulfillments.id", "fulfillments.packed_at", "fulfillments.shipped_at", "fulfillments.delivered_at", "fulfillments.canceled_at"))
 		variables := dal.NewRecord()
 		if in.Filters != nil {
 			for _, k := range in.Filters.Keys() {

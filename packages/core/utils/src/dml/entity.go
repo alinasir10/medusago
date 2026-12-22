@@ -86,6 +86,10 @@ type Index struct {
 	Unique bool     `json:"unique,omitempty"`
 	Where  string   `json:"where,omitempty"`
 	Type   string   `json:"type,omitempty"`
+	// Nulls ("first" or "last") orders the nulls of the first column.
+	Nulls string `json:"nulls,omitempty"`
+	// OperatorClass is the operator class of every column.
+	OperatorClass string `json:"operatorClass,omitempty"`
 	// WhereNull mirrors `where: null` given to WithIndexes: the index is not
 	// scoped to the rows that are not soft deleted.
 	WhereNull bool `json:"-"`
@@ -147,7 +151,9 @@ type Entity struct {
 	Indexes    []Index    `json:"indexes,omitempty"`
 	Checks     []Check    `json:"checks,omitempty"`
 	Cascades   Cascades   `json:"cascades"`
-	Meta       EntityMeta `json:"meta"`
+	// NoDeletedAtIndex mirrors .skipDeletedAtIndex().
+	NoDeletedAtIndex bool       `json:"skipDeletedAtIndex,omitempty"`
+	Meta             EntityMeta `json:"meta"`
 }
 
 // Property returns the DML property with the given name.

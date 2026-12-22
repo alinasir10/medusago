@@ -50,3 +50,20 @@ func Str(r *dal.Record, k string) string {
 	s, _ := v.(string)
 	return s
 }
+
+// EmitRecoveryCodesGenerated emits auth.mfa_recovery_codes_generated.
+func EmitRecoveryCodesGenerated(req *medusahttp.MedusaRequest, count int) error {
+	data := dal.NewRecord()
+	data.Set("auth_identity_id", AuthIdentityID(req))
+	data.Set("count", float64(count))
+	return Emit(req.Ctx(), req, "auth.mfa_recovery_codes_generated", data)
+}
+
+// CodeList is the recovery codes as a JSON array.
+func CodeList(codes []string) []any {
+	list := make([]any, len(codes))
+	for i, c := range codes {
+		list[i] = c
+	}
+	return list
+}

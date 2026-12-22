@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"math"
 	"strings"
-	"time"
 
+	"github.com/hitkey-io/medusago/packages/core/utils/src/common"
 	"github.com/hitkey-io/medusago/packages/core/utils/src/dal"
 	searchutils "github.com/hitkey-io/medusago/packages/core/utils/src/search"
 )
@@ -39,11 +39,14 @@ func castScalar(planned *PlannedField, value any) (any, error) {
 	}
 	switch planned.Kind {
 	case "number":
-		var num float64
-		if t, ok := value.(time.Time); ok && planned.IsDate {
-			num = float64(t.UnixMilli())
-		} else {
-			num = searchutils.JSNumber(value)
+		// Plain numbers first: Date.parse("0") or Date.parse("2024") would read
+		// epoch values as a month or year. ISO strings fall through, since
+		// Number() of one is NaN.
+		num := searchutils.JSNumber(value)
+		if s, ok := value.(string); ok && math.IsNaN(num) && planned.IsDate {
+			if t, ok := common.ParseJSDate(s); ok {
+				num = float64(t.UnixMilli())
+			}
 		}
 		if math.IsNaN(num) {
 			return nil, fail(fmt.Sprintf(`Cannot cast filter value for "%s" to a number`, planned.Path))

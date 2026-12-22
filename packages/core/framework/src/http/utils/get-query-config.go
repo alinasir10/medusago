@@ -219,6 +219,8 @@ type PreparedQuery struct {
 	ListConfig        *medusahttp.ListConfig
 	RetrieveConfig    *medusahttp.ListConfig
 	RemoteQueryConfig medusahttp.QueryConfig
+	// RemovedFields are the fields dropped because they aren't allowed.
+	RemovedFields []string
 }
 
 func numberOf(v *dal.Record, key string) (float64, bool) {
@@ -258,21 +260,27 @@ func PrepareListQuery(validated *dal.Record, qc QueryConfig, restricted []string
 	}
 	parsed := ParseFields(fieldsPtr, qc.Defaults)
 
-	var notAllowed []string
-	if len(qc.Allowed) > 0 {
-		notAllowed = allowedFilter(qc.Allowed, parsed)
-	} else if len(restricted) > 0 {
-		notAllowed = restrictedFilter(restricted, parsed)
+	fieldFilter := func(p ParsedFields) []string {
+		if len(qc.Allowed) > 0 {
+			return allowedFilter(qc.Allowed, p)
+		}
+		if len(restricted) > 0 {
+			return restrictedFilter(restricted, p)
+		}
+		return nil
 	}
+	notAllowed := fieldFilter(parsed)
 	for _, f := range notAllowed {
 		parsed.Fields.delete(f)
 		parsed.StarFields.delete(f)
 	}
 	if len(qc.Disallowed) > 0 {
-		for _, f := range disallowedFilter(qc.Disallowed, parsed) {
+		disallowed := disallowedFilter(qc.Disallowed, parsed)
+		for _, f := range disallowed {
 			parsed.Fields.delete(f)
 			parsed.StarFields.delete(f)
 		}
+		notAllowed = append(notAllowed, disallowed...)
 	}
 
 	sel, relations := StringToSelectRelationObject(parsed.Fields.list())
@@ -288,7 +296,9 @@ func PrepareListQuery(validated *dal.Record, qc QueryConfig, restricted []string
 			if strings.HasPrefix(order, "-") {
 				field, dir = order[1:], "DESC"
 			}
-			if len(qc.Allowed) > 0 && !newSet(qc.Allowed).has(field) {
+			// the order field goes through the field filters too
+			orderFields := ParsedFields{Fields: newSet([]string{field}), StarFields: newSet(nil)}
+			if len(fieldFilter(orderFields)) > 0 || len(qc.Disallowed) > 0 && len(disallowedFilter(qc.Disallowed, orderFields)) > 0 {
 				return nil, common.NewMedusaError(common.MedusaErrorTypes.INVALID_DATA, fmt.Sprintf("Order field %s is not valid", field))
 			}
 			if built := BuildOrder(field, dir); built.Len() > 0 {
@@ -315,6 +325,7 @@ func PrepareListQuery(validated *dal.Record, qc QueryConfig, restricted []string
 	}
 	return &PreparedQuery{
 		ListConfig:        lc,
+		RemovedFields:     newSet(notAllowed).list(),
 		RemoteQueryConfig: medusahttp.QueryConfig{Entity: qc.Entity, Fields: fields, Pagination: pagination, WithDeleted: withDeleted},
 	}, nil
 }
@@ -326,6 +337,7 @@ func PrepareRetrieveQuery(validated *dal.Record, qc QueryConfig, restricted []st
 		return nil, err
 	}
 	return &PreparedQuery{
+		RemovedFields:     q.RemovedFields,
 		RetrieveConfig:    &medusahttp.ListConfig{Select: q.ListConfig.Select, Relations: q.ListConfig.Relations},
 		RemoteQueryConfig: medusahttp.QueryConfig{Fields: q.RemoteQueryConfig.Fields, Pagination: dal.NewRecord(), WithDeleted: q.RemoteQueryConfig.WithDeleted},
 	}, nil

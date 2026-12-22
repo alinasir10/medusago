@@ -68,6 +68,9 @@ func transferAction(change *dal.Record, orderID, customerID any, details *dal.Re
 type transferValidation struct {
 	Order    *dal.Record
 	Customer *dal.Record
+	// LoggedInUser is the user requesting the transfer: the customer when it
+	// is the customer's id.
+	LoggedInUser any
 }
 
 var requestOrderTransferValidationStep = composer.CreateStep("request-order-transfer-validation",
@@ -81,6 +84,9 @@ var requestOrderTransferValidationStep = composer.CreateStep("request-order-tran
 		if g(in.Order, "customer_id") == g(in.Customer, "id") {
 			return composer.StepResponse[any]{}, invalidData(fmt.Sprintf("Order: %v already belongs to customer: %v", g(in.Order, "id"), g(in.Customer, "id")))
 		}
+		if in.LoggedInUser == g(in.Customer, "id") && truthy(g(rec(g(in.Order, "customer")), "has_account")) {
+			return composer.StepResponse[any]{}, notAllowed(fmt.Sprintf("Order: %v belongs to a registered customer and can't be transferred by another customer", g(in.Order, "id")))
+		}
 		return composer.NewStepResponse[any](nil), nil
 	}, nil)
 
@@ -88,7 +94,7 @@ var requestOrderTransferValidationStep = composer.CreateStep("request-order-tran
 var RequestOrderTransferWorkflow = composer.CreateWorkflow("request-order-transfer-workflow",
 	func(e *composer.Execution, in *dal.Record) (*dal.Record, error) {
 		orderID := g(in, "order_id")
-		order, err := remoteOne(e, "", "orders", idVars(orderID), []string{"id", "email", "status", "customer_id"}, true)
+		order, err := remoteOne(e, "", "orders", idVars(orderID), []string{"id", "email", "status", "customer_id", "customer.has_account"}, true)
 		if err != nil {
 			return nil, err
 		}
@@ -96,7 +102,7 @@ var RequestOrderTransferWorkflow = composer.CreateWorkflow("request-order-transf
 		if err != nil {
 			return nil, err
 		}
-		if _, err := requestOrderTransferValidationStep.Run(e, transferValidation{order, customer}); err != nil {
+		if _, err := requestOrderTransferValidationStep.Run(e, transferValidation{order, customer, g(in, "logged_in_user")}); err != nil {
 			return nil, err
 		}
 		change, err := ordersteps.CreateOrderChangeStep.Run(e, transferChange(in, orderID))
@@ -313,7 +319,7 @@ var TransferOrderToGuestWorkflow = composer.CreateWorkflow("transfer-order-to-gu
 			return nil, err
 		}
 		customer := customerData.Customer
-		if _, err := transferOrderToGuestValidationStep.Run(e, transferValidation{order, customer}); err != nil {
+		if _, err := transferOrderToGuestValidationStep.Run(e, transferValidation{Order: order, Customer: customer}); err != nil {
 			return nil, err
 		}
 		change, err := ordersteps.CreateOrderChangeStep.Run(e, transferChange(in, orderID))

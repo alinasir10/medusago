@@ -27,14 +27,11 @@ func POST(req *medusahttp.MedusaRequest, res *medusahttp.MedusaResponse) error {
 		return err
 	}
 	if req.AuthString("actor_id") != "" {
-		mfa, _ := req.AuthContext.Get("mfa_enabled")
-		mfaEnabled, _ := mfa.(bool)
 		completed, _ := req.AuthContext.Get("mfa_challenge_completed_at")
 		token, err := authutils.GenerateJwtTokenForAuthIdentity(req.Ctx(), req.Scope, authutils.TokenInput{
 			AuthIdentity:            identity,
 			ActorType:               req.AuthString("actor_type"),
 			AuthProvider:            provider,
-			MfaEnabled:              &mfaEnabled,
 			MfaChallengeCompletedAt: completed,
 		})
 		if err != nil {

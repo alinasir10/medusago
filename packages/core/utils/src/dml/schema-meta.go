@@ -169,7 +169,7 @@ func (d *deriver) schemaEntity(m *ormMeta) *SchemaEntity {
 
 // createPsqlIndexStatement mirrors createPsqlIndexStatementHelper: the name
 // and the expression of an index.
-func createPsqlIndexStatement(name, qualifiedName string, columns []string, typ, where string, unique bool) (string, string) {
+func createPsqlIndexStatement(name, qualifiedName string, columns []string, typ, where string, unique bool, nulls, operatorClass string) (string, string) {
 	tokens := strings.Split(strings.ReplaceAll(qualifiedName, `"`, ""), ".")
 	tableName := qualifiedName
 	tableReference := `"` + qualifiedName + `"`
@@ -186,6 +186,12 @@ func createPsqlIndexStatement(name, qualifiedName string, columns []string, typ,
 	quoted := make([]string, len(columns))
 	for i, c := range columns {
 		quoted[i] = `"` + c + `"`
+		if operatorClass != "" {
+			quoted[i] += " " + operatorClass
+		}
+		if i == 0 && nulls != "" {
+			quoted[i] += " NULLS " + strings.ToUpper(nulls)
+		}
 	}
 	typeStr := ""
 	if typ != "" {
@@ -206,7 +212,7 @@ func createPsqlIndexStatement(name, qualifiedName string, columns []string, typ,
 // field (.index() / .unique()).
 func (m *ormMeta) applyIndexes(tableName string, p *Property) {
 	for _, idx := range p.Field.Indexes {
-		name, expr := createPsqlIndexStatement(idx.Name, tableName, []string{p.Name}, "", "deleted_at IS NULL", idx.Type == "unique")
+		name, expr := createPsqlIndexStatement(idx.Name, tableName, []string{p.Name}, "", "deleted_at IS NULL", idx.Type == "unique", "", "")
 		m.indexes = append(m.indexes, SchemaIndex{Name: name, Expression: expr})
 	}
 }
@@ -227,7 +233,7 @@ func (m *ormMeta) applyEntityIndexes(tableName string, indexes []Index) error {
 		if len(invalid) > 0 {
 			return fmt.Errorf("Cannot apply indexes on fields (%s) for model %s", strings.Join(invalid, ", "), m.className)
 		}
-		name, expr := createPsqlIndexStatement(idx.Name, tableName, idx.On, idx.Type, idx.Where, idx.Unique)
+		name, expr := createPsqlIndexStatement(idx.Name, tableName, idx.On, idx.Type, idx.Where, idx.Unique, idx.Nulls, idx.OperatorClass)
 		m.indexes = append(m.indexes, SchemaIndex{Name: name, Expression: expr})
 	}
 	return nil

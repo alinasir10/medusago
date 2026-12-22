@@ -13,7 +13,7 @@ import (
 // (asynchronous) loading completes; this is the order observed with the
 // default configuration. Other modules follow in configuration order.
 var upstreamRegistrationOrder = []string{
-	"cache", "event_bus", "locking", "search", "stock_location", "inventory", "product", "pricing",
+	"caching", "event_bus", "locking", "search", "stock_location", "inventory", "product", "pricing",
 	"promotion", "customer", "sales_channel", "cart", "api_key", "store", "settings", "order", "user",
 	"workflows", "auth", "file", "currency", "region", "notification", "fulfillment", "tax", "payment",
 	"translation", "index",

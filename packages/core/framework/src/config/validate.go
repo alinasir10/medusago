@@ -1,8 +1,10 @@
 package config
 
 import (
+	"errors"
 	"fmt"
 	"log/slog"
+	"os"
 )
 
 // Validate mirrors the http part of ConfigManager.buildHttpConfig: a missing
@@ -26,4 +28,23 @@ func Validate(cfg ConfigModule, logger *slog.Logger) error {
 		}
 	}
 	return nil
+}
+
+// pgConnectionEnvVars are the PostgreSQL environment variables a connection
+// can be configured with instead of a database URL.
+var pgConnectionEnvVars = []string{"PGHOST", "PGHOSTADDR", "PGPORT", "PGDATABASE", "PGUSER", "PGSERVICE"}
+
+// ValidateDatabaseURL mirrors the check of pgConnectionLoader: without a
+// database URL or a PostgreSQL environment variable the start fails instead
+// of connecting to the local default database.
+func ValidateDatabaseURL(cfg ConfigModule) error {
+	if cfg.ProjectConfig.DatabaseURL != "" {
+		return nil
+	}
+	for _, k := range pgConnectionEnvVars {
+		if os.Getenv(k) != "" {
+			return nil
+		}
+	}
+	return errors.New(`The database URL isn't set. Set the "DATABASE_URL" environment variable, the "projectConfig.databaseUrl" option in medusa-config, or the PostgreSQL connection environment variables (for example, "PGHOST" and "PGDATABASE").`)
 }

@@ -155,11 +155,19 @@ var validatePresenceOfOrder = composer.CreateStep("validate-presence-of",
 		return composer.NewStepResponse[any](nil), nil
 	}, nil)
 
+// ListShippingOptionsForOrderInput mirrors ListShippingOptionsForOrderWorkflowInput.
+type ListShippingOptionsForOrderInput struct {
+	OrderID           string `json:"order_id"`
+	IsReturn          bool   `json:"is_return,omitempty"`
+	StockLocationID   string `json:"stock_location_id,omitempty"`
+	ShippingProfileID string `json:"shipping_profile_id,omitempty"`
+}
+
 // ListShippingOptionsForOrderWorkflow mirrors listShippingOptionsForOrderWorkflow.
 var ListShippingOptionsForOrderWorkflow = composer.CreateWorkflow("list-shipping-options-for-order",
-	func(e *composer.Execution, orderID string) ([]any, error) {
+	func(e *composer.Execution, in ListShippingOptionsForOrderInput) ([]any, error) {
 		f := dal.NewRecord()
-		f.Set("id", orderID)
+		f.Set("id", in.OrderID)
 		res, err := commonsteps.UseQueryGraphStep.Config("get-order", composer.StepOptions{}).Run(e, commonsteps.UseQueryGraphStepInput{
 			GraphInput: query.GraphInput{Entity: "order", Fields: []string{"id", "sales_channel_id", "region_id", "shipping_address.city", "shipping_address.country_code",
 				"shipping_address.province", "shipping_address.postal_code", "items.*", "items.variant.manage_inventory", "items.variant.inventory_items.inventory_item_id",
@@ -192,6 +200,9 @@ var ListShippingOptionsForOrderWorkflow = composer.CreateWorkflow("list-shipping
 		seen := map[any]bool{}
 		if list := recs(sc.Data); len(list) > 0 {
 			for _, sl := range recs(g(list[0], "stock_locations")) {
+				if in.StockLocationID != "" && g(sl, "id") != in.StockLocationID {
+					continue
+				}
 				for _, fs := range recs(g(sl, "fulfillment_sets")) {
 					if !seen[g(fs, "id")] {
 						seen[g(fs, "id")] = true
@@ -211,6 +222,9 @@ var ListShippingOptionsForOrderWorkflow = composer.CreateWorkflow("list-shipping
 		addr.Set("postal_expression", g(sa, "postal_code"))
 		of := dal.NewRecord()
 		of.Set("fulfillment_set_id", setIDs)
+		if in.ShippingProfileID != "" {
+			of.Set("shipping_profile_id", in.ShippingProfileID)
+		}
 		of.Set("address", addr)
 		so, err := commonsteps.UseQueryGraphStep.Config("shipping-options-query", composer.StepOptions{}).Run(e, commonsteps.UseQueryGraphStepInput{
 			GraphInput: query.GraphInput{Entity: "shipping_option", Fields: []string{"id", "name", "price_type", "service_zone_id", "shipping_profile_id", "provider_id", "data",
@@ -223,6 +237,19 @@ var ListShippingOptionsForOrderWorkflow = composer.CreateWorkflow("list-shipping
 		}
 		out := []any{}
 		for _, opt := range recs(so.Data) {
+			// Not filtered through the fulfillment module's context: it requires
+			// every rule to match, which would drop options with an
+			// enabled_in_store rule.
+			isReturn := false
+			for _, rule := range recs(g(opt, "rules")) {
+				if g(rule, "attribute") == "is_return" && g(rule, "value") == "true" {
+					isReturn = true
+					break
+				}
+			}
+			if isReturn != in.IsReturn {
+				continue
+			}
 			locationID := g(rec(g(rec(g(rec(g(opt, "service_zone")), "fulfillment_set")), "location")), "id")
 			insufficient := false
 			for _, item := range recs(g(order, "items")) {
@@ -314,8 +341,3 @@ var AuthorizePaymentSessionForOrderWorkflow = composer.CreateWorkflow("authorize
 		}
 		return payment, nil
 	})
-
-// The Go bodies take one property of the upstream input object.
-func init() {
-	ListShippingOptionsForOrderWorkflow.InputFrom("order_id")
-}

@@ -21,20 +21,31 @@ func POST(req *medusahttp.MedusaRequest, res *medusahttp.MedusaResponse) error {
 	}
 	before, _ := factor.Get("status")
 	after, _ := verified.Get("status")
-	if before != "enabled" && after == "enabled" {
-		data := dal.NewRecord()
-		aid, _ := verified.Get("auth_identity_id")
-		vid, _ := verified.Get("id")
-		prov, _ := verified.Get("provider")
-		data.Set("auth_identity_id", aid)
-		data.Set("mfa_id", vid)
-		data.Set("provider", prov)
-		if err := mfa.Emit(req.Ctx(), req, "auth.mfa_enabled", data); err != nil {
-			return err
-		}
-	}
 	out := dal.NewRecord()
 	out.Set("mfa_factor", verified)
+	if before == "enabled" || after != "enabled" {
+		return res.Status(200).JSON(out)
+	}
+	data := dal.NewRecord()
+	aid, _ := verified.Get("auth_identity_id")
+	vid, _ := verified.Get("id")
+	prov, _ := verified.Get("provider")
+	data.Set("auth_identity_id", aid)
+	data.Set("mfa_id", vid)
+	data.Set("provider", prov)
+	if err := mfa.Emit(req.Ctx(), req, "auth.mfa_enabled", data); err != nil {
+		return err
+	}
+	// The first set of recovery codes comes with enabling the factor, since
+	// replacing them later needs a current code.
+	codes, err := svc.GenerateAuthMfaRecoveryCodes(req.Ctx(), mfa.AuthIdentityID(req), nil, "", "")
+	if err != nil {
+		return err
+	}
+	if err := mfa.EmitRecoveryCodesGenerated(req, len(codes)); err != nil {
+		return err
+	}
+	out.Set("recovery_codes", mfa.CodeList(codes))
 	return res.Status(200).JSON(out)
 }
 

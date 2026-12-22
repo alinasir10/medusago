@@ -274,7 +274,9 @@ func action(kv ...any) *dal.Record {
 // computeActionForBudgetExceeded mirrors computeActionForBudgetExceeded.
 // allotted holds the amounts already given out per budget id by earlier
 // adjustments of the same computeActions call; it is updated with amount
-// when a spend or spend_by_attribute adjustment fits.
+// when a spend or spend_by_attribute adjustment fits. For usage and
+// use_by_attribute budgets it holds the number of promotions already applied
+// in the call.
 func computeActionForBudgetExceeded(promotion *dal.Record, amount any, usage *dal.Record, allotted map[string]any) *dal.Record {
 	budget := crec(crec(promotion, "campaign"), "budget")
 	if budget == nil {
@@ -309,7 +311,7 @@ func computeActionForBudgetExceeded(promotion *dal.Record, amount any, usage *da
 	if isSpend {
 		total = totals.Add(used, allottedAmount, amount)
 	} else {
-		total = totals.Add(used, 1)
+		total = totals.Add(used, allottedAmount, 1)
 	}
 	if limit := cget(budget, "limit"); ctruthy(limit) && totals.Gt(total, limit) {
 		return action("action", "campaignBudgetExceeded", "code", cget(promotion, "code"))
@@ -429,11 +431,22 @@ func getValidItemsForPromotion(items []*dal.Record, promotion *dal.Record) []*da
 		if !isShipping && !item.Has("quantity") {
 			continue
 		}
+		if !isShipping && !meetsLineItemMinQuantity(item, cget(am, "line_item_min_quantity")) {
+			continue
+		}
 		if len(targetRules) == 0 || areRulesValidForContext(targetRules, item, "items") {
 			out = append(out, item)
 		}
 	}
 	return out
+}
+
+// meetsLineItemMinQuantity mirrors meetsLineItemMinQuantity: whether the line
+// item's own quantity reaches the application method's
+// line_item_min_quantity. Quantities of other line items are not taken into
+// account, so two lines of 2 don't satisfy a line_item_min_quantity of 3.
+func meetsLineItemMinQuantity(item *dal.Record, lineItemMinQuantity any) bool {
+	return lineItemMinQuantity == nil || totals.Gte(cget(item, "quantity"), lineItemMinQuantity)
 }
 
 func number(v any) float64 {
@@ -472,6 +485,9 @@ func applyPromotionToItems(promotion *dal.Record, items []*dal.Record, applied m
 	}
 	maxQuantity := cget(am, "max_quantity")
 	remaining := number(maxQuantity)
+	// the lines of a variant share the max_quantity of an "each" allocation
+	isEachWithMaxQuantity := allocation == "each" && maxQuantity != nil
+	remainingByVariant := map[string]float64{}
 	appliedOf := func(id string) any {
 		if v, ok := applied[id]; ok {
 			return v
@@ -509,7 +525,21 @@ func applyPromotionToItems(promotion *dal.Record, items []*dal.Record, applied m
 		}
 		id := cstr(item, "id")
 		appliedValue := appliedOf(id)
+		variantKey := cstr(item, "variant_id")
+		if variantKey == "" {
+			variantKey = id
+		}
+		remainingForVariant, seenVariant := remainingByVariant[variantKey]
+		if !seenVariant {
+			remainingForVariant = number(maxQuantity)
+		}
 		var effectiveMax any = maxQuantity
+		if isEachWithMaxQuantity {
+			if remainingForVariant <= 0 {
+				continue
+			}
+			effectiveMax = remainingForVariant
+		}
 		effectiveAllocation := allocation
 		if allocation == "once" {
 			effectiveMax = minFloat(remaining, number(cget(item, "quantity")))
@@ -530,6 +560,9 @@ func applyPromotionToItems(promotion *dal.Record, items []*dal.Record, applied m
 		applied[id] = totals.Add(appliedValue, appliedExcl)
 		if allocation == "once" {
 			remaining -= minFloat(number(effectiveMax), number(cget(item, "quantity")))
+		}
+		if isEachWithMaxQuantity {
+			remainingByVariant[variantKey] = max(remainingForVariant-number(cget(item, "quantity")), 0)
 		}
 		if target == "items" || target == "order" {
 			actions = append(actions, action("action", "addItemAdjustment", "item_id", cget(item, "id"), "amount", amount, "code", cget(promotion, "code"), "is_tax_inclusive", cget(promotion, "is_tax_inclusive")))
@@ -788,7 +821,7 @@ func (s *PromotionModuleService) ComputeActions(ctx context.Context, promotionCo
 				usage = rows[0]
 			}
 			if budgetType == "use_by_attribute" && usage != nil {
-				if a := computeActionForBudgetExceeded(promotion, 1, usage, nil); a != nil {
+				if a := computeActionForBudgetExceeded(promotion, 1, usage, allotted); a != nil {
 					actions = append(actions, a)
 					continue
 				}
@@ -857,6 +890,9 @@ func (s *PromotionModuleService) ComputeActions(ctx context.Context, promotionCo
 			}
 		}
 		if !budgetExceeded {
+			if id := cstr(budget, "id"); id != "" && len(promotionActions) > 0 && (budgetType == "usage" || budgetType == "use_by_attribute") {
+				allotted[id] = totals.Add(firstDefined(allotted[id], 0), 1)
+			}
 			actions = append(actions, promotionActions...)
 			continue
 		}

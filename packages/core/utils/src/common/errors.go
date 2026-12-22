@@ -46,11 +46,16 @@ var MedusaErrorCodes = struct {
 	// account holder doesn't exist in the provider anymore, eg. because the
 	// database was copied from a setup that uses another provider account.
 	ACCOUNT_HOLDER_NOT_FOUND string
+	// PAYMENT_SESSION_ALREADY_PAID is thrown by payment providers when a
+	// payment session can't be deleted because its payment already succeeded.
+	PAYMENT_SESSION_ALREADY_PAID string
 }{
 	INSUFFICIENT_INVENTORY:   "insufficient_inventory",
 	CART_INCOMPATIBLE_STATE:  "cart_incompatible_state",
 	UNKNOWN_MODULES:          "unknown_modules",
 	ACCOUNT_HOLDER_NOT_FOUND: "account_holder_not_found",
+
+	PAYMENT_SESSION_ALREADY_PAID: "payment_session_already_paid",
 }
 
 // MedusaError is the standardized error used across the project.

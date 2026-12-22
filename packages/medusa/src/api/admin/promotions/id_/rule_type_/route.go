@@ -176,14 +176,14 @@ func GET(req *medusahttp.MedusaRequest, res *medusahttp.MedusaResponse) error {
 		f.Set(cfg.ValueAttr, values)
 		qv := dal.NewRecord()
 		qv.Set("filters", f)
-		rows, err := httputils.RemoteQueryList(req.Ctx(), req.Scope, cfg.EntryPoint, qv, []string{cfg.LabelAttr, cfg.ValueAttr})
+		rows, err := httputils.RemoteQueryList(req.Ctx(), req.Scope, cfg.EntryPoint, qv, cfg.ValueFields())
 		if err != nil {
 			return err
 		}
 		labels := map[any]any{}
 		for _, row := range rows.Data {
 			rr, _ := row.(*dal.Record)
-			labels[get(rr, cfg.ValueAttr)] = get(rr, cfg.LabelAttr)
+			labels[get(rr, cfg.ValueAttr)] = cfg.ValueLabel(rr)
 		}
 		if vs := list(get(rule, "values")); vs != nil {
 			mapped := make([]any, len(vs))
