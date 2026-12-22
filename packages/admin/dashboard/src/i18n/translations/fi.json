@@ -72,6 +72,7 @@
   },
   "json": {
     "header": "JSON",
+    "expand": "Laajenna {{title}}",
     "numberOfKeys_one": "{{count}} avain",
     "numberOfKeys_other": "{{count}} avainta",
     "drawer": {
@@ -268,6 +269,7 @@
         "title": "Navigointi",
         "description": "Hallintapaneelin navigointivalikko."
       },
+      "toggleSidebar": "Vaihda sivupalkin tila",
       "common": {
         "extensions": "Laajennukset"
       },
@@ -930,7 +932,8 @@
       }
     },
     "manage": {
-      "exclusiveOption": "Tuotekohtainen valinta"
+      "exclusiveOption": "Tuotekohtainen valinta",
+      "globalOption": "Yleinen valinta: sen arvot jaetaan muiden tuotteiden kanssa, joten ne luodaan ja järjestetään valinnan omalta sivulta"
     },
     "edit": {
       "header": "Muokkaa tuotevalintaa",
@@ -1268,6 +1271,7 @@
       "shippingSubtotal": "Toimitus välisumma",
       "discountSubtotal": "Alennus välisumma",
       "taxTotal": "Vero yhteensä",
+      "originalTotal": "Alkuperäinen yhteensä",
       "totalAfterDiscount": "Yhteensä alennuksen jälkeen"
     },
     "transfer": {
@@ -2382,6 +2386,10 @@
       "max_quantity": {
         "title": "Enimmäismäärä",
         "description": "Tämän kampanjan koskema enimmäismäärä tuotteita."
+      },
+      "line_item_min_quantity": {
+        "title": "Vähimmäismäärä",
+        "description": "Vähimmäismäärä, jonka yksittäisen tilausrivin tulee sisältää, jotta kampanja kohdistuu siihen."
       },
       "type": {
         "standard": {
@@ -3633,6 +3641,7 @@
     "subtitle": "Näytä rekisteröidyt hakuindeksit ja rakenna ne uudelleen lähdedatasta.",
     "fieldsLabel": "Indeksoidut kentät",
     "providerLabel": "Palveluntarjoaja",
+    "lastSyncedAtLabel": "Viimeksi synkronoitu",
     "reindex": "Uudelleenindeksoi",
     "reindexConfirmationTitle": "Uudelleenindeksoi {{name}}?",
     "reindexConfirmation": "Tämä rakentaa indeksin \"{{name}}\" uudelleen sen lähdedatasta. Tämän indeksin hakutulokset voivat olla puutteellisia, kunnes uudelleenrakennus valmistuu.",
@@ -3744,6 +3753,8 @@
   },
   "errors": {
     "serverError": "Palvelinvirhe - Yritä myöhemmin uudelleen.",
+    "passwordLoginBlocked": "Kirjautuminen estettiin. Jos tämä salasana on joutunut tietovuodon kohteeksi, palauta se tai käytä jotakin muuta kirjautumistapaa.",
+    "passwordChangeBlocked": "Tämä pyyntö estettiin. Kokeile uniikkia salasanaa, jota et ole aiemmin käyttänyt.",
     "invalidCredentials": "Väärä sähköposti tai salasana"
   },
   "statuses": {
@@ -3996,7 +4007,8 @@
     },
     "noPermissions": {
       "title": "Ei lupia vielä",
-      "description": "Sinulle ei ole vielä määritetty lupia. Ota yhteyttä järjestelmänvalvojaan pyytääksesi pääsyä tarvitsemiisi alueisiin."
+      "description": "Sinulle ei ole vielä määritetty lupia. Ota yhteyttä järjestelmänvalvojaan pyytääksesi pääsyä tarvitsemiisi alueisiin.",
+      "noRoleDescription": "Sinulle ei ole vielä määritetty roolia. Pyydä ylläpitäjää määrittämään rooli sinulle."
     },
     "requiredPermissions": {
       "title": "Vaaditut luvat",

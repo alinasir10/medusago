@@ -72,6 +72,7 @@
   },
   "json": {
     "header": "JSON",
+    "expand": "{{title}}を展開",
     "numberOfKeys_one": "{{count}}個のキー",
     "numberOfKeys_other": "{{count}}個のキー",
     "drawer": {
@@ -283,6 +284,7 @@
         "title": "ナビゲーション",
         "description": "ダッシュボードのナビゲーションメニュー。"
       },
+      "toggleSidebar": "サイドバーを切り替え",
       "common": {
         "extensions": "拡張機能"
       },
@@ -945,7 +947,8 @@
       }
     },
     "manage": {
-      "exclusiveOption": "商品固有オプション"
+      "exclusiveOption": "商品固有オプション",
+      "globalOption": "グローバルオプション：その値は他の商品と共有されるため、値の作成と並び替えはオプションのページから行います"
     },
     "edit": {
       "header": "商品オプションを編集",
@@ -1283,6 +1286,7 @@
       "shippingSubtotal": "配送小計",
       "discountSubtotal": "割引小計",
       "taxTotal": "税金合計",
+      "originalTotal": "元の合計",
       "totalAfterDiscount": "割引後合計"
     },
     "transfer": {
@@ -2403,6 +2407,10 @@
       "max_quantity": {
         "title": "最大数量",
         "description": "このプロモーションが適用される商品の最大数量。"
+      },
+      "line_item_min_quantity": {
+        "title": "最小数量",
+        "description": "このプロモーションを適用するために、単一の明細項目が必要とする最小数量。"
       },
       "type": {
         "standard": {
@@ -3651,6 +3659,7 @@
     "subtitle": "登録済みの検索インデックスを表示し、ソースデータから再構築します。",
     "fieldsLabel": "インデックス付きフィールド",
     "providerLabel": "プロバイダー",
+    "lastSyncedAtLabel": "最終同期",
     "reindex": "再インデックス",
     "reindexConfirmationTitle": "{{name}}を再インデックスしますか？",
     "reindexConfirmation": "「{{name}}」インデックスをソースデータから再構築します。再構築が完了するまで、このインデックスの検索結果が不完全になる場合があります。",
@@ -3762,6 +3771,8 @@
   },
   "errors": {
     "serverError": "サーバーエラー - 後でもう一度お試しください。",
+    "passwordLoginBlocked": "サインインがブロックされました。このパスワードがデータ漏えいで流出していた場合は、パスワードをリセットするか、別のサインイン方法をお使いください。",
+    "passwordChangeBlocked": "このリクエストはブロックされました。まだ使用したことのない一意のパスワードをお試しください。",
     "invalidCredentials": "Eメールまたはパスワードが間違っています"
   },
   "statuses": {
@@ -4014,7 +4025,8 @@
     },
     "noPermissions": {
       "title": "権限がまだありません",
-      "description": "まだ権限が割り当てられていません。必要なエリアへのアクセスをリクエストするには、管理者にお問い合わせください。"
+      "description": "まだ権限が割り当てられていません。必要なエリアへのアクセスをリクエストするには、管理者にお問い合わせください。",
+      "noRoleDescription": "まだロールが割り当てられていません。管理者にロールを割り当てるよう依頼してください。"
     },
     "requiredPermissions": {
       "title": "必要な権限",

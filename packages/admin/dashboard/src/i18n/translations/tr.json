@@ -72,6 +72,7 @@
   },
   "json": {
     "header": "JSON",
+    "expand": "{{title}} öğesini genişlet",
     "numberOfKeys_one": "{{count}} anahtar",
     "numberOfKeys_other": "{{count}} anahtar",
     "drawer": {
@@ -283,6 +284,7 @@
         "title": "Navigasyon",
         "description": "Gösterge paneli için navigasyon menüsü."
       },
+      "toggleSidebar": "Kenar çubuğunu aç/kapat",
       "common": {
         "extensions": "Eklentiler"
       },
@@ -433,7 +435,7 @@
     }
   },
   "sales_channels": {
-    "availableIn": "<0>{{x}}</0> satış kanalından <1>{{y}}</1> tanesinde mevcut"
+    "availableIn": "<1>{{y}}</1> satış kanalından <0>{{x}}</0> tanesinde mevcut"
   },
   "products": {
     "domain": "Ürünler",
@@ -1215,6 +1217,7 @@
       "shippingSubtotal": "Kargo Ara Toplamı",
       "discountSubtotal": "İndirim Ara Toplamı",
       "taxTotal": "Vergi Toplamı",
+      "originalTotal": "Orijinal Toplam",
       "totalAfterDiscount": "İndirim Sonrası Toplam"
     },
     "transfer": {
@@ -2324,6 +2327,10 @@
         "title": "Maksimum Miktar",
         "description": "Bu promosyonun uygulanacağı maksimum ürün miktarı."
       },
+      "line_item_min_quantity": {
+        "title": "Minimum Miktar",
+        "description": "Bu promosyonun uygulanabilmesi için tek bir satır öğesinin sahip olması gereken minimum miktar."
+      },
       "type": {
         "standard": {
           "title": "Standart",
@@ -3347,6 +3354,8 @@
   },
   "errors": {
     "serverError": "Sunucu hatası - Daha sonra tekrar deneyin.",
+    "passwordLoginBlocked": "Oturum açma işlemi engellendi. Bu şifre bir veri ihlalinde açığa çıktıysa şifrenizi sıfırlayın veya başka bir oturum açma yöntemi kullanın.",
+    "passwordChangeBlocked": "Bu istek engellendi. Daha önce kullanmadığınız benzersiz bir şifre deneyin.",
     "invalidCredentials": "Yanlış e-posta veya şifre"
   },
   "statuses": {
@@ -3636,7 +3645,8 @@
       }
     },
     "manage": {
-      "exclusiveOption": "Ürüne özel seçenek"
+      "exclusiveOption": "Ürüne özel seçenek",
+      "globalOption": "Genel seçenek: değerleri diğer ürünlerle paylaşılır, bu yüzden değerler seçeneğin kendi sayfasından oluşturulur ve sıralanır"
     },
     "edit": {
       "header": "Ürün Seçeneğini Düzenle",
@@ -3970,6 +3980,7 @@
     "subtitle": "Kayıtlı arama dizinlerini görüntüleyin ve kaynak verilerden yeniden oluşturun.",
     "fieldsLabel": "Dizinlenen alanlar",
     "providerLabel": "Sağlayıcı",
+    "lastSyncedAtLabel": "Son senkronize edilme zamanı",
     "reindex": "Yeniden dizinle",
     "reindexConfirmationTitle": "{{name}} yeniden dizinlensin mi?",
     "reindexConfirmation": "Bu işlem \"{{name}}\" dizinini kaynak verilerinden yeniden oluşturur. Yeniden oluşturma tamamlanana kadar bu dizine ait arama sonuçları eksik olabilir.",
@@ -4016,7 +4027,8 @@
     },
     "noPermissions": {
       "title": "Henüz izin yok",
-      "description": "Henüz herhangi bir izniniz atanmamış. İhtiyacınız olan alanlara erişim talep etmek için yöneticinize başvurun."
+      "description": "Henüz herhangi bir izniniz atanmamış. İhtiyacınız olan alanlara erişim talep etmek için yöneticinize başvurun.",
+      "noRoleDescription": "Henüz bir rol atanmamış. Bir rol atanması için yöneticinizle iletişime geçin."
     },
     "requiredPermissions": {
       "title": "Gerekli izinler",

@@ -71,6 +71,7 @@
   },
   "json": {
     "header": "JSON",
+    "expand": "Perluas {{title}}",
     "numberOfKeys_one": "{{count}} kunci",
     "numberOfKeys_other": "{{count}} kunci",
     "drawer": {
@@ -282,6 +283,7 @@
         "title": "Navigasi",
         "description": "Menu navigasi untuk dasbor."
       },
+      "toggleSidebar": "Alihkan bilah sisi",
       "common": {
         "extensions": "Ekstensi"
       },
@@ -944,7 +946,8 @@
       }
     },
     "manage": {
-      "exclusiveOption": "Opsi eksklusif produk"
+      "exclusiveOption": "Opsi eksklusif produk",
+      "globalOption": "Opsi global: nilainya dibagikan dengan produk lain, sehingga nilai dibuat dan diurutkan dari halaman opsi tersebut"
     },
     "edit": {
       "header": "Edit Opsi Produk",
@@ -1282,6 +1285,7 @@
       "shippingSubtotal": "Subtotal Pengiriman",
       "discountSubtotal": "Subtotal Diskon",
       "taxTotal": "Total Pajak",
+      "originalTotal": "Total Asli",
       "totalAfterDiscount": "Total Setelah Diskon"
     },
     "transfer": {
@@ -2397,6 +2401,10 @@
       "max_quantity": {
         "title": "Kuantitas Maksimum",
         "description": "Kuantitas maksimum item yang berlaku untuk promosi ini."
+      },
+      "line_item_min_quantity": {
+        "title": "Kuantitas Minimum",
+        "description": "Kuantitas minimum yang harus dimiliki satu item baris agar promosi ini berlaku untuk item tersebut."
       },
       "type": {
         "standard": {
@@ -3640,6 +3648,7 @@
     "subtitle": "Lihat indeks pencarian yang terdaftar dan bangun ulang dari data sumber.",
     "fieldsLabel": "Kolom yang diindeks",
     "providerLabel": "Penyedia",
+    "lastSyncedAtLabel": "Terakhir disinkronkan",
     "reindex": "Indeks ulang",
     "reindexConfirmationTitle": "Indeks ulang {{name}}?",
     "reindexConfirmation": "Ini membangun ulang indeks \"{{name}}\" dari data sumbernya. Hasil pencarian untuk indeks ini mungkin tidak lengkap sampai pembangunan ulang selesai.",
@@ -3751,6 +3760,8 @@
   },
   "errors": {
     "serverError": "Kesalahan server - Coba lagi nanti.",
+    "passwordLoginBlocked": "Proses masuk diblokir. Jika kata sandi ini pernah terekspos dalam kebocoran data, setel ulang kata sandi atau gunakan metode masuk lain.",
+    "passwordChangeBlocked": "Permintaan ini diblokir. Coba gunakan kata sandi unik yang belum pernah Anda gunakan sebelumnya.",
     "invalidCredentials": "Email atau kata sandi salah"
   },
   "statuses": {
@@ -4003,7 +4014,8 @@
     },
     "noPermissions": {
       "title": "Belum ada izin",
-      "description": "Anda belum memiliki izin yang ditetapkan. Hubungi administrator Anda untuk meminta akses ke area yang Anda butuhkan."
+      "description": "Anda belum memiliki izin yang ditetapkan. Hubungi administrator Anda untuk meminta akses ke area yang Anda butuhkan.",
+      "noRoleDescription": "Anda belum memiliki peran yang ditetapkan. Minta administrator untuk menetapkan peran kepada Anda."
     },
     "requiredPermissions": {
       "title": "Izin yang diperlukan",
