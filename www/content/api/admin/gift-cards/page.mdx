@@ -148,7 +148,7 @@ curl 'http://localhost:9000/admin/gift-cards' \
         { name: "created_at", type: "`string`", optional: false, description: "The date the gift card was created at." },
         { name: "updated_at", type: "`string`", optional: false, description: "The date the gift card was updated at." }
       ] },
-    { name: "estimate_count", type: "`number`", optional: true, description: "The gift card's estimate count.", featureFlag: "index_engine" }
+    { name: "estimate_count", type: "`number`", optional: true, description: "The gift card's estimate count.", featureFlag: "index_engine", deprecated: { is_deprecated: true } }
   ]}
 />
 

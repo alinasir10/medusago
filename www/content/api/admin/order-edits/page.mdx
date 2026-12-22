@@ -299,7 +299,8 @@ curl -X POST 'http://localhost:9000/admin/order-edits/{id}/confirm' \
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] }
   ]}
 />
@@ -446,7 +447,8 @@ curl -X POST 'http://localhost:9000/admin/order-edits/{id}/items' \
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] }
   ]}
 />
@@ -588,7 +590,8 @@ curl -X POST 'http://localhost:9000/admin/order-edits/{id}/items/item/{item_id}'
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] }
   ]}
 />
@@ -726,7 +729,8 @@ curl -X POST 'http://localhost:9000/admin/order-edits/{id}/items/{action_id}' \
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] }
   ]}
 />
@@ -850,7 +854,8 @@ curl -X DELETE 'http://localhost:9000/admin/order-edits/{id}/items/{action_id}' 
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] }
   ]}
 />
@@ -978,7 +983,8 @@ curl -X POST 'http://localhost:9000/admin/order-edits/{id}/request' \
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] }
   ]}
 />
@@ -1096,7 +1102,8 @@ curl -X POST 'http://localhost:9000/admin/order-edits/{id}/shipping-method' \
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] }
   ]}
 />
@@ -1207,7 +1214,8 @@ curl -X POST 'http://localhost:9000/admin/order-edits/{id}/shipping-method/{acti
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] }
   ]}
 />
@@ -1308,7 +1316,8 @@ curl -X DELETE 'http://localhost:9000/admin/order-edits/{id}/shipping-method/{ac
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] }
   ]}
 />

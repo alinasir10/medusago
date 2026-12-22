@@ -515,7 +515,8 @@ curl -X POST 'http://localhost:9000/admin/returns/{id}' \
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "return", type: "`object`", optional: false, description: "The return's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The return's ID." },
@@ -771,7 +772,8 @@ curl -X POST 'http://localhost:9000/admin/returns/{id}/dismiss-items' \
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "return", type: "`object`", optional: false, description: "The return's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The return's ID." },
@@ -929,7 +931,8 @@ curl -X POST 'http://localhost:9000/admin/returns/{id}/dismiss-items/{action_id}
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "return", type: "`object`", optional: false, description: "The return's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The return's ID." },
@@ -1088,7 +1091,8 @@ curl -X DELETE 'http://localhost:9000/admin/returns/{id}/dismiss-items/{action_i
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "return", type: "`object`", optional: false, description: "The return's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The return's ID." },
@@ -1480,7 +1484,8 @@ curl -X POST 'http://localhost:9000/admin/returns/{id}/receive-items' \
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "return", type: "`object`", optional: false, description: "The return's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The return's ID." },
@@ -1638,7 +1643,8 @@ curl -X POST 'http://localhost:9000/admin/returns/{id}/receive-items/{action_id}
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "return", type: "`object`", optional: false, description: "The return's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The return's ID." },
@@ -1797,7 +1803,8 @@ curl -X DELETE 'http://localhost:9000/admin/returns/{id}/receive-items/{action_i
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "return", type: "`object`", optional: false, description: "The return's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The return's ID." },
@@ -1951,7 +1958,8 @@ curl -X POST 'http://localhost:9000/admin/returns/{id}/receive/confirm' \
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "return", type: "`object`", optional: false, description: "The return's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The return's ID." },
@@ -2110,7 +2118,8 @@ curl -X POST 'http://localhost:9000/admin/returns/{id}/request' \
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "return", type: "`object`", optional: false, description: "The return's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The return's ID." },
@@ -2340,7 +2349,8 @@ curl -X POST 'http://localhost:9000/admin/returns/{id}/request-items' \
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "return", type: "`object`", optional: false, description: "The return's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The return's ID." },
@@ -2500,7 +2510,8 @@ curl -X POST 'http://localhost:9000/admin/returns/{id}/request-items/{action_id}
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "return", type: "`object`", optional: false, description: "The return's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The return's ID." },
@@ -2659,7 +2670,8 @@ curl -X DELETE 'http://localhost:9000/admin/returns/{id}/request-items/{action_i
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "return", type: "`object`", optional: false, description: "The return's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The return's ID." },
@@ -2821,7 +2833,8 @@ curl -X POST 'http://localhost:9000/admin/returns/{id}/shipping-method' \
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "return", type: "`object`", optional: false, description: "The return's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The return's ID." },
@@ -2980,7 +2993,8 @@ curl -X POST 'http://localhost:9000/admin/returns/{id}/shipping-method/{action_i
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "return", type: "`object`", optional: false, description: "The return's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The return's ID." },
@@ -3139,7 +3153,8 @@ curl -X DELETE 'http://localhost:9000/admin/returns/{id}/shipping-method/{action
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "return", type: "`object`", optional: false, description: "The return's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The return's ID." },

@@ -137,6 +137,23 @@ The ApplicationMethod data model defines how a promotion is applied. It has the 
 
       </Table.Cell>
     </Table.Row>
+    <Table.Row>
+      <Table.Cell>
+
+      `line_item_min_quantity`
+
+      </Table.Cell>
+      <Table.Cell>
+
+      What's the minimum quantity a single line item must have for a `standard` promotion to apply to it? Learn more in the [Minimum Line Item Quantity section](#minimum-line-item-quantity).
+
+      </Table.Cell>
+      <Table.Cell>
+
+      An integer greater than or equal to `1`, or `null`.
+
+      </Table.Cell>
+    </Table.Row>
   </Table.Body>
 </Table>
 
@@ -404,3 +421,25 @@ The Promotion Module will try to apply the promotion to the item with the lowest
 ```
 
 The promotion is applied to all `3` quantities of the item with the lowest price. Since the `max_quantity` is `5`, the promotion is applied to `2` quantities of the other item, reaching the `max_quantity` limit.
+
+---
+
+## Minimum Line Item Quantity
+
+The `line_item_min_quantity` property restricts a `standard` promotion to line items that hold at least that quantity. Each line item is checked on its own: the quantities of different line items aren't added up.
+
+For example, consider the following application method of a promotion created with the [Create Promotion API route](!api!/admin/promotions):
+
+```json
+{
+  "type": "percentage",
+  "target_type": "items",
+  "allocation": "across",
+  "value": 10,
+  "line_item_min_quantity": 3
+}
+```
+
+If the customer's cart has a line item with a quantity of `4` and another with a quantity of `2`, the promotion only applies to the first line item.
+
+The property doesn't apply to promotions of type `buyget` or to application methods whose `target_type` is not `items`.

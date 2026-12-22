@@ -217,6 +217,10 @@ curl -X POST 'http://localhost:9000/admin/campaigns' \
 
 `400`, `401`, `404`, `409`, `422`, `500`: an [error response](/api/admin#errors) is returned.
 
+**Emitted events**
+
+- `campaign.created`: Emitted when campaigns are created.
+
 ---
 
 ## GET /admin/campaigns/\{id\}
@@ -424,6 +428,10 @@ curl -X POST 'http://localhost:9000/admin/campaigns/{id}' \
 
 `400`, `401`, `404`, `409`, `422`, `500`: an [error response](/api/admin#errors) is returned.
 
+**Emitted events**
+
+- `campaign.updated`: Emitted when campaigns are updated.
+
 ---
 
 ## DELETE /admin/campaigns/\{id\}
@@ -488,6 +496,10 @@ curl -X DELETE 'http://localhost:9000/admin/campaigns/{id}' \
 />
 
 `400`, `401`, `404`, `409`, `422`, `500`: an [error response](/api/admin#errors) is returned.
+
+**Emitted events**
+
+- `campaign.deleted`: Emitted when campaigns are deleted.
 
 ---
 
@@ -590,3 +602,7 @@ curl -X POST 'http://localhost:9000/admin/campaigns/{id}/promotions' \
 />
 
 `400`, `401`, `404`, `409`, `422`, `500`: an [error response](/api/admin#errors) is returned.
+
+**Emitted events**
+
+- `campaign.promotions_updated`: Emitted when promotions are added to or removed from a campaign.

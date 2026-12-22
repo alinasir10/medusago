@@ -120,7 +120,8 @@ curl 'http://localhost:9000/admin/promotions' \
             { name: "max_quantity", type: "`number`", optional: true, description: "The max quantity allowed in the cart for the associated promotion to be applied." },
             { name: "buy_rules_min_quantity", type: "`number`", optional: true, description: "The minimum quantity required for a `buyget` promotion to be applied. For example, if the promotion is a \"Buy 2 shirts get 1 free\", the value of this attribute is `2`." },
             { name: "apply_to_quantity", type: "`number`", optional: true, description: "The quantity that results from matching the `buyget` promotion's condition. For example, if the promotion is a \"Buy 2 shirts get 1 free\", the value of this attribute is `1`." },
-            { name: "target_selection_strategy", type: "`\"most_expensive_first\"` \\| `\"cheapest_first\"`", optional: true, description: "The application method's target selection strategy." }
+            { name: "target_selection_strategy", type: "`\"most_expensive_first\"` \\| `\"cheapest_first\"`", optional: true, description: "The application method's target selection strategy." },
+            { name: "line_item_min_quantity", type: "`number`", optional: true, description: "The minimum quantity required for a line item to be eligible for the promotion." }
           ] },
         { name: "rules", type: "`object[]`", optional: true, description: "The promotion's rules.", children: [
             { name: "id", type: "`string`", optional: false, description: "The promotion rule's ID." },
@@ -332,7 +333,8 @@ curl -X POST 'http://localhost:9000/admin/promotions' \
             { name: "max_quantity", type: "`number`", optional: true, description: "The max quantity allowed in the cart for the associated promotion to be applied." },
             { name: "buy_rules_min_quantity", type: "`number`", optional: true, description: "The minimum quantity required for a `buyget` promotion to be applied. For example, if the promotion is a \"Buy 2 shirts get 1 free\", the value of this attribute is `2`." },
             { name: "apply_to_quantity", type: "`number`", optional: true, description: "The quantity that results from matching the `buyget` promotion's condition. For example, if the promotion is a \"Buy 2 shirts get 1 free\", the value of this attribute is `1`." },
-            { name: "target_selection_strategy", type: "`\"most_expensive_first\"` \\| `\"cheapest_first\"`", optional: true, description: "The application method's target selection strategy." }
+            { name: "target_selection_strategy", type: "`\"most_expensive_first\"` \\| `\"cheapest_first\"`", optional: true, description: "The application method's target selection strategy." },
+            { name: "line_item_min_quantity", type: "`number`", optional: true, description: "The minimum quantity required for a line item to be eligible for the promotion." }
           ] },
         { name: "rules", type: "`object[]`", optional: true, description: "The promotion's rules.", children: [
             { name: "id", type: "`string`", optional: false, description: "The promotion rule's ID." },
@@ -382,6 +384,10 @@ curl -X POST 'http://localhost:9000/admin/promotions' \
 />
 
 `400`, `401`, `404`, `409`, `422`, `500`: an [error response](/api/admin#errors) is returned.
+
+**Emitted events**
+
+- `promotion.created`: Emitted when promotions are created.
 
 ---
 
@@ -648,7 +654,8 @@ curl 'http://localhost:9000/admin/promotions/{id}' \
             { name: "max_quantity", type: "`number`", optional: true, description: "The max quantity allowed in the cart for the associated promotion to be applied." },
             { name: "buy_rules_min_quantity", type: "`number`", optional: true, description: "The minimum quantity required for a `buyget` promotion to be applied. For example, if the promotion is a \"Buy 2 shirts get 1 free\", the value of this attribute is `2`." },
             { name: "apply_to_quantity", type: "`number`", optional: true, description: "The quantity that results from matching the `buyget` promotion's condition. For example, if the promotion is a \"Buy 2 shirts get 1 free\", the value of this attribute is `1`." },
-            { name: "target_selection_strategy", type: "`\"most_expensive_first\"` \\| `\"cheapest_first\"`", optional: true, description: "The application method's target selection strategy." }
+            { name: "target_selection_strategy", type: "`\"most_expensive_first\"` \\| `\"cheapest_first\"`", optional: true, description: "The application method's target selection strategy." },
+            { name: "line_item_min_quantity", type: "`number`", optional: true, description: "The minimum quantity required for a line item to be eligible for the promotion." }
           ] },
         { name: "rules", type: "`object[]`", optional: true, description: "The promotion's rules.", children: [
             { name: "id", type: "`string`", optional: false, description: "The promotion rule's ID." },
@@ -820,7 +827,8 @@ curl -X POST 'http://localhost:9000/admin/promotions/{id}' \
             { name: "max_quantity", type: "`number`", optional: true, description: "The max quantity allowed in the cart for the associated promotion to be applied." },
             { name: "buy_rules_min_quantity", type: "`number`", optional: true, description: "The minimum quantity required for a `buyget` promotion to be applied. For example, if the promotion is a \"Buy 2 shirts get 1 free\", the value of this attribute is `2`." },
             { name: "apply_to_quantity", type: "`number`", optional: true, description: "The quantity that results from matching the `buyget` promotion's condition. For example, if the promotion is a \"Buy 2 shirts get 1 free\", the value of this attribute is `1`." },
-            { name: "target_selection_strategy", type: "`\"most_expensive_first\"` \\| `\"cheapest_first\"`", optional: true, description: "The application method's target selection strategy." }
+            { name: "target_selection_strategy", type: "`\"most_expensive_first\"` \\| `\"cheapest_first\"`", optional: true, description: "The application method's target selection strategy." },
+            { name: "line_item_min_quantity", type: "`number`", optional: true, description: "The minimum quantity required for a line item to be eligible for the promotion." }
           ] },
         { name: "rules", type: "`object[]`", optional: true, description: "The promotion's rules.", children: [
             { name: "id", type: "`string`", optional: false, description: "The promotion rule's ID." },
@@ -870,6 +878,10 @@ curl -X POST 'http://localhost:9000/admin/promotions/{id}' \
 />
 
 `400`, `401`, `404`, `409`, `422`, `500`: an [error response](/api/admin#errors) is returned.
+
+**Emitted events**
+
+- `promotion.updated`: Emitted when promotions are updated, including their status.
 
 ---
 
@@ -935,6 +947,10 @@ curl -X DELETE 'http://localhost:9000/admin/promotions/{id}' \
 />
 
 `400`, `401`, `404`, `409`, `422`, `500`: an [error response](/api/admin#errors) is returned.
+
+**Emitted events**
+
+- `promotion.deleted`: Emitted when promotions are deleted.
 
 ---
 
@@ -1034,6 +1050,10 @@ curl -X POST 'http://localhost:9000/admin/promotions/{id}/buy-rules/batch' \
 
 `400`, `401`, `404`, `409`, `422`, `500`: an [error response](/api/admin#errors) is returned.
 
+**Emitted events**
+
+- `promotion.rules_updated`: Emitted when a promotion's rules, target rules, or buy rules are created, updated, or deleted in a batch.
+
 ---
 
 ## POST /admin/promotions/\{id\}/rules/batch
@@ -1132,6 +1152,10 @@ curl -X POST 'http://localhost:9000/admin/promotions/{id}/rules/batch' \
 
 `400`, `401`, `404`, `409`, `422`, `500`: an [error response](/api/admin#errors) is returned.
 
+**Emitted events**
+
+- `promotion.rules_updated`: Emitted when a promotion's rules, target rules, or buy rules are created, updated, or deleted in a batch.
+
 ---
 
 ## POST /admin/promotions/\{id\}/target-rules/batch
@@ -1229,6 +1253,10 @@ curl -X POST 'http://localhost:9000/admin/promotions/{id}/target-rules/batch' \
 />
 
 `400`, `401`, `404`, `409`, `422`, `500`: an [error response](/api/admin#errors) is returned.
+
+**Emitted events**
+
+- `promotion.rules_updated`: Emitted when a promotion's rules, target rules, or buy rules are created, updated, or deleted in a batch.
 
 ---
 

@@ -58,13 +58,17 @@ In this example, a request to `GET /store/custom?fields=*metadata` doesn't retri
 
 An entry in `Allowed` only matches a requested field equal to it. MedusaGo normalizes the `*` and `.*` prefixes and suffixes before it compares the paths, so `variants` in `Allowed` also allows `*variants`. It rejects `variants.options` and `variants.prices`, unless you add those exact paths to the slice as well.
 
-MedusaGo strips a rejected field silently. The request still succeeds, but the response doesn't include the field.
+MedusaGo strips a rejected field. The request still succeeds, but the response doesn't include the field. To find out which fields were stripped, set the `LOG_LEVEL` environment variable to `debug`. MedusaGo then logs a message such as the following:
+
+```bash
+Fields removed from the query on GET /store/custom because they aren't allowed: owner
+```
 
 <Note>
 
 If a request has the `fields` parameter, the `id` field is always added to it. So, add `id` to `Allowed` as well, otherwise it's removed.
 
-The `order` query parameter is the exception. If you sort by a field that isn't in `Allowed`, the request fails with a `400` error.
+The `order` query parameter is the exception. If you sort by a field that isn't in `Allowed`, or that the route's disallowed fields block, the request fails with a `400` error.
 
 </Note>
 

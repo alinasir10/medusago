@@ -88,7 +88,11 @@ curl 'http://localhost:9000/admin/workflows-executions' \
         { name: "execution", type: "`object`", optional: false, description: "The workflow execution's steps details.", children: [
             { name: "steps", type: "`object`", optional: false, description: "The execution's steps. Each object key is a step ID, and the value is the object whose properties are shown below.", children: [
                 { name: "[key: string]", type: "`object`", optional: false }
-              ] }
+              ] },
+            { name: "runId", type: "`string`", optional: true, description: "The ID of the workflow execution's run." },
+            { name: "startedAt", type: "`number`", optional: true, description: "The date the workflow execution started, in milliseconds." },
+            { name: "timedOutAt", type: "`number`", optional: true, description: "The date the workflow execution timed out, in milliseconds. Only set when the workflow execution timed out." },
+            { name: "cancelledAt", type: "`number`", optional: true, description: "The date cancelling the workflow execution was requested, in milliseconds." }
           ] },
         { name: "context", type: "`object`", optional: false, description: "The workflow execution's context.", children: [
             { name: "data", type: "`object`", optional: true, description: "The context's data.", children: [
@@ -105,7 +109,8 @@ curl 'http://localhost:9000/admin/workflows-executions' \
         { name: "state", type: "`\"not_started\"` \\| `\"invoking\"` \\| `\"waiting_to_compensate\"` \\| `\"compensating\"` \\| `\"done\"` \\| `\"reverted\"` \\| `\"failed\"`", optional: false, description: "The workflow execution's state." },
         { name: "created_at", type: "`string`", optional: false, description: "The date the workflow execution was created." },
         { name: "updated_at", type: "`string`", optional: false, description: "The date the workflow execution was updated." },
-        { name: "deleted_at", type: "`string`", optional: true, description: "The date the workflow execution was deleted." }
+        { name: "deleted_at", type: "`string`", optional: true, description: "The date the workflow execution was deleted." },
+        { name: "run_id", type: "`string`", optional: true, description: "The workflow execution's run ID." }
       ] }
   ]}
 />
@@ -184,7 +189,11 @@ curl 'http://localhost:9000/admin/workflows-executions/{id}' \
         { name: "execution", type: "`object`", optional: false, description: "The workflow execution's steps details.", children: [
             { name: "steps", type: "`object`", optional: false, description: "The execution's steps. Each object key is a step ID, and the value is the object whose properties are shown below.", children: [
                 { name: "[key: string]", type: "`object`", optional: false }
-              ] }
+              ] },
+            { name: "runId", type: "`string`", optional: true, description: "The ID of the workflow execution's run." },
+            { name: "startedAt", type: "`number`", optional: true, description: "The date the workflow execution started, in milliseconds." },
+            { name: "timedOutAt", type: "`number`", optional: true, description: "The date the workflow execution timed out, in milliseconds. Only set when the workflow execution timed out." },
+            { name: "cancelledAt", type: "`number`", optional: true, description: "The date cancelling the workflow execution was requested, in milliseconds." }
           ] },
         { name: "context", type: "`object`", optional: false, description: "The workflow execution's context.", children: [
             { name: "data", type: "`object`", optional: true, description: "The context's data.", children: [
@@ -201,7 +210,8 @@ curl 'http://localhost:9000/admin/workflows-executions/{id}' \
         { name: "state", type: "`\"not_started\"` \\| `\"invoking\"` \\| `\"waiting_to_compensate\"` \\| `\"compensating\"` \\| `\"done\"` \\| `\"reverted\"` \\| `\"failed\"`", optional: false, description: "The workflow execution's state." },
         { name: "created_at", type: "`string`", optional: false, description: "The date the workflow execution was created." },
         { name: "updated_at", type: "`string`", optional: false, description: "The date the workflow execution was updated." },
-        { name: "deleted_at", type: "`string`", optional: true, description: "The date the workflow execution was deleted." }
+        { name: "deleted_at", type: "`string`", optional: true, description: "The date the workflow execution was deleted." },
+        { name: "run_id", type: "`string`", optional: true, description: "The workflow execution's run ID." }
       ] }
   ]}
 />
@@ -477,7 +487,11 @@ curl 'http://localhost:9000/admin/workflows-executions/{workflow_id}/{transactio
         { name: "execution", type: "`object`", optional: false, description: "The workflow execution's steps details.", children: [
             { name: "steps", type: "`object`", optional: false, description: "The execution's steps. Each object key is a step ID, and the value is the object whose properties are shown below.", children: [
                 { name: "[key: string]", type: "`object`", optional: false }
-              ] }
+              ] },
+            { name: "runId", type: "`string`", optional: true, description: "The ID of the workflow execution's run." },
+            { name: "startedAt", type: "`number`", optional: true, description: "The date the workflow execution started, in milliseconds." },
+            { name: "timedOutAt", type: "`number`", optional: true, description: "The date the workflow execution timed out, in milliseconds. Only set when the workflow execution timed out." },
+            { name: "cancelledAt", type: "`number`", optional: true, description: "The date cancelling the workflow execution was requested, in milliseconds." }
           ] },
         { name: "context", type: "`object`", optional: false, description: "The workflow execution's context.", children: [
             { name: "data", type: "`object`", optional: true, description: "The context's data.", children: [
@@ -494,7 +508,8 @@ curl 'http://localhost:9000/admin/workflows-executions/{workflow_id}/{transactio
         { name: "state", type: "`\"not_started\"` \\| `\"invoking\"` \\| `\"waiting_to_compensate\"` \\| `\"compensating\"` \\| `\"done\"` \\| `\"reverted\"` \\| `\"failed\"`", optional: false, description: "The workflow execution's state." },
         { name: "created_at", type: "`string`", optional: false, description: "The date the workflow execution was created." },
         { name: "updated_at", type: "`string`", optional: false, description: "The date the workflow execution was updated." },
-        { name: "deleted_at", type: "`string`", optional: true, description: "The date the workflow execution was deleted." }
+        { name: "deleted_at", type: "`string`", optional: true, description: "The date the workflow execution was deleted." },
+        { name: "run_id", type: "`string`", optional: true, description: "The workflow execution's run ID." }
       ] }
   ]}
 />

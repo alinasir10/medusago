@@ -139,7 +139,7 @@ curl 'http://localhost:9000/admin/draft-orders' \
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the draft order's shipping." },
         { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the draft order." }
       ] },
-    { name: "estimate_count", type: "`number`", optional: true, description: "The estimated count retrieved from the PostgreSQL query planner, which may be inaccurate.", featureFlag: "index_engine" }
+    { name: "estimate_count", type: "`number`", optional: true, description: "The estimated count retrieved from the PostgreSQL query planner, which may be inaccurate.", featureFlag: "index_engine", deprecated: { is_deprecated: true } }
   ]}
 />
 
@@ -1443,7 +1443,8 @@ curl -X POST 'http://localhost:9000/admin/draft-orders/{id}/edit/promotions' \
         { name: "credit_line_total", type: "`number`", optional: false, description: "The draft order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the draft order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the draft order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the draft order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the draft order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The draft order preview's actions." }
       ] }
   ]}
 />
@@ -1568,7 +1569,8 @@ curl -X DELETE 'http://localhost:9000/admin/draft-orders/{id}/edit/promotions' \
         { name: "credit_line_total", type: "`number`", optional: false, description: "The draft order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the draft order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the draft order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the draft order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the draft order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The draft order preview's actions." }
       ] }
   ]}
 />

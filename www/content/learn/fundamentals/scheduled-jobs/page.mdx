@@ -123,6 +123,7 @@ To schedule a job at a fixed interval, or to limit how many times it runs, use t
 
 - `Cron`: A cron expression. It's what `Schedule` sets.
 - `Interval`: The time between runs, in milliseconds. Set either `Cron` or `Interval`.
+- `Concurrency`: (optional) Whether a run can start while the previous one is still running: `forbid`, which is the default and skips the new run, or `allow`.
 - `NumberOfExecutions`: (optional) A pointer to the number of times the job runs. After that, the job isn't scheduled again.
 
 For example:

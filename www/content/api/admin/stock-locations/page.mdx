@@ -123,7 +123,7 @@ curl 'http://localhost:9000/admin/stock-locations' \
         { name: "fulfillment_sets", type: "`object[]`", optional: true, description: "The fulfillment sets associated with the location." },
         { name: "metadata", type: "`object`", optional: false, description: "Key-value pairs of custom data." }
       ] },
-    { name: "estimate_count", type: "`number`", optional: true, description: "The estimated count retrieved from the PostgreSQL query planner, which may be inaccurate.", featureFlag: "index_engine" }
+    { name: "estimate_count", type: "`number`", optional: true, description: "The estimated count retrieved from the PostgreSQL query planner, which may be inaccurate.", featureFlag: "index_engine", deprecated: { is_deprecated: true } }
   ]}
 />
 

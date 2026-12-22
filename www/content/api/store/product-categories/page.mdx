@@ -224,7 +224,7 @@ curl 'http://localhost:9000/store/product-categories' \
             { name: "deleted_at", type: "`string`", optional: false, description: "The date the product was deleted." }
           ] }
       ] },
-    { name: "estimate_count", type: "`number`", optional: true, description: "The estimated count retrieved from the PostgreSQL query planner, which may be inaccurate.", featureFlag: "index_engine" }
+    { name: "estimate_count", type: "`number`", optional: true, description: "The estimated count retrieved from the PostgreSQL query planner, which may be inaccurate.", featureFlag: "index_engine", deprecated: { is_deprecated: true } }
   ]}
 />
 

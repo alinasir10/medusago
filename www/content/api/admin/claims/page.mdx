@@ -106,7 +106,7 @@ curl 'http://localhost:9000/admin/claims' \
         { name: "canceled_at", type: "`string`", optional: false, description: "The date the claim was canceled." },
         { name: "deleted_at", type: "`string`", optional: true, description: "The date the claim was deleted." }
       ] },
-    { name: "estimate_count", type: "`number`", optional: true, description: "The estimated count retrieved from the PostgreSQL query planner, which may be inaccurate.", featureFlag: "index_engine" }
+    { name: "estimate_count", type: "`number`", optional: true, description: "The estimated count retrieved from the PostgreSQL query planner, which may be inaccurate.", featureFlag: "index_engine", deprecated: { is_deprecated: true } }
   ]}
 />
 
@@ -610,7 +610,8 @@ curl -X POST 'http://localhost:9000/admin/claims/{id}/claim-items' \
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "claim", type: "`object`", optional: false, description: "The claim's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The claim's ID." },
@@ -782,7 +783,8 @@ curl -X POST 'http://localhost:9000/admin/claims/{id}/claim-items/{action_id}' \
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "claim", type: "`object`", optional: false, description: "The claim's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The claim's ID." },
@@ -936,7 +938,8 @@ curl -X DELETE 'http://localhost:9000/admin/claims/{id}/claim-items/{action_id}'
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "claim", type: "`object`", optional: false, description: "The claim's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The claim's ID." },
@@ -1101,7 +1104,8 @@ curl -X POST 'http://localhost:9000/admin/claims/{id}/inbound/items' \
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "return", type: "`object`", optional: false, description: "The return's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The return's ID." },
@@ -1257,7 +1261,8 @@ curl -X POST 'http://localhost:9000/admin/claims/{id}/inbound/items/{action_id}'
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "return", type: "`object`", optional: false, description: "The return's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The return's ID." },
@@ -1406,7 +1411,8 @@ curl -X DELETE 'http://localhost:9000/admin/claims/{id}/inbound/items/{action_id
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "return", type: "`object`", optional: false, description: "The return's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The return's ID." },
@@ -1564,7 +1570,8 @@ curl -X POST 'http://localhost:9000/admin/claims/{id}/inbound/shipping-method' \
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "return", type: "`object`", optional: false, description: "The return's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The return's ID." },
@@ -1732,7 +1739,8 @@ curl -X POST 'http://localhost:9000/admin/claims/{id}/inbound/shipping-method/{a
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "claim", type: "`object`", optional: false, description: "The claim's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The claim's ID." },
@@ -1885,7 +1893,8 @@ curl -X DELETE 'http://localhost:9000/admin/claims/{id}/inbound/shipping-method/
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "return", type: "`object`", optional: false, description: "The return's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The return's ID." },
@@ -2056,7 +2065,8 @@ curl -X POST 'http://localhost:9000/admin/claims/{id}/outbound/items' \
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "claim", type: "`object`", optional: false, description: "The claim's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The claim's ID." },
@@ -2228,7 +2238,8 @@ curl -X POST 'http://localhost:9000/admin/claims/{id}/outbound/items/{action_id}
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "claim", type: "`object`", optional: false, description: "The claim's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The claim's ID." },
@@ -2381,7 +2392,8 @@ curl -X DELETE 'http://localhost:9000/admin/claims/{id}/outbound/items/{action_i
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "claim", type: "`object`", optional: false, description: "The claim's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The claim's ID." },
@@ -2556,7 +2568,8 @@ curl -X POST 'http://localhost:9000/admin/claims/{id}/outbound/shipping-method' 
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "claim", type: "`object`", optional: false, description: "The claim's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The claim's ID." },
@@ -2728,7 +2741,8 @@ curl -X POST 'http://localhost:9000/admin/claims/{id}/outbound/shipping-method/{
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "claim", type: "`object`", optional: false, description: "The claim's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The claim's ID." },
@@ -2881,7 +2895,8 @@ curl -X DELETE 'http://localhost:9000/admin/claims/{id}/outbound/shipping-method
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "claim", type: "`object`", optional: false, description: "The claim's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The claim's ID." },
@@ -3055,7 +3070,8 @@ curl -X POST 'http://localhost:9000/admin/claims/{id}/request' \
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] },
     { name: "claim", type: "`object`", optional: false, description: "The claim's details.", children: [
         { name: "id", type: "`string`", optional: false, description: "The claim's ID." },

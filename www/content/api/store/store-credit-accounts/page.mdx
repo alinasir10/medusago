@@ -119,7 +119,7 @@ curl 'http://localhost:9000/store/store-credit-accounts' \
         { name: "updated_at", type: "`string`", optional: false, description: "The date the store credit account was updated." },
         { name: "code", type: "`string`", optional: true, description: "The store credit account's code." }
       ] },
-    { name: "estimate_count", type: "`number`", optional: true, description: "The store credit account's estimate count.", featureFlag: "index_engine" }
+    { name: "estimate_count", type: "`number`", optional: true, description: "The store credit account's estimate count.", featureFlag: "index_engine", deprecated: { is_deprecated: true } }
   ]}
 />
 

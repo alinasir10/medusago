@@ -2214,7 +2214,8 @@ curl 'http://localhost:9000/admin/orders/{id}/preview' \
         { name: "credit_line_total", type: "`number`", optional: false, description: "The order preview's credit line total." },
         { name: "item_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's items." },
         { name: "shipping_discount_total", type: "`number`", optional: false, description: "The total discount amount applied on the order's shipping." },
-        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." }
+        { name: "custom_display_id", type: "`string`", optional: true, description: "The custom display ID of the order." },
+        { name: "actions", type: "`object[]`", optional: true, description: "The order preview's actions." }
       ] }
   ]}
 />
@@ -2236,6 +2237,16 @@ Retrieve a list of shipping options that can be used for outbound shipping in an
 <TypeList
   types={[
     { name: "id", type: "`string`", optional: false, description: "The order's ID." }
+  ]}
+/>
+
+**Query parameters**
+
+<TypeList
+  types={[
+    { name: "is_return", type: "`boolean`", optional: true, description: "Whether to retrieve shipping options for a return." },
+    { name: "stock_location_id", type: "`string`", optional: true, description: "The ID of the stock location to retrieve shipping options for." },
+    { name: "shipping_profile_id", type: "`string`", optional: true, description: "The ID of the shipping profile to retrieve shipping options for." }
   ]}
 />
 

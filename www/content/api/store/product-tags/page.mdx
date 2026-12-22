@@ -79,7 +79,7 @@ curl 'http://localhost:9000/store/product-tags' \
         { name: "metadata", type: "`object`", optional: true, description: "The tag's metadata, can hold custom key-value pairs. Learn more in the [Manage Metadata](/api/store#manage-metadata) section." },
         { name: "external_id", type: "`string`", optional: true, description: "The tag's external ID used to link it with external systems." }
       ] },
-    { name: "estimate_count", type: "`number`", optional: true, description: "The estimated count retrieved from the PostgreSQL query planner, which may be inaccurate.", featureFlag: "index_engine" }
+    { name: "estimate_count", type: "`number`", optional: true, description: "The estimated count retrieved from the PostgreSQL query planner, which may be inaccurate.", featureFlag: "index_engine", deprecated: { is_deprecated: true } }
   ]}
 />
 

@@ -1626,8 +1626,10 @@ Add a list of options to a product.
         { name: "add", type: "`string[]` \\| `object[]`", optional: true, description: "The values to add to the product option.", children: [
             { name: "value", type: "`string`", optional: false, description: "The value to add to the product option." }
           ] },
-        { name: "remove", type: "`string[]`", optional: true, description: "The values to remove from the product option." }
-      ] }
+        { name: "remove", type: "`string[]`", optional: true, description: "The values to remove from the product option." },
+        { name: "ranks", type: "`object`", optional: true, description: "The rank of each of the option's values. The keys are the option values, and the values are their respective ranks. Only allowed for exclusive options: the values of global options are ranked by updating the option itself." }
+      ] },
+    { name: "ranks", type: "`object`", optional: true, description: "The rank of each of the product's options, applied after the options are added and removed. The keys are the options' titles, and the values are their respective ranks. Options left out keep their current position as their rank." }
   ]}
 />
 

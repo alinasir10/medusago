@@ -19,12 +19,6 @@ Medusa installs locales by default. These API routes allow admin users to retrie
 
 Retrieve a list of locales. The locales can be filtered by fields such as `code`. The locales can also be sorted or paginated.
 
-<Note title="Feature flag">
-
-This API route is only available when the `translation` feature flag is enabled. Set the `MEDUSA_FF_TRANSLATION` environment variable to `true` to enable it.
-
-</Note>
-
 **Authentication:** secret API key (HTTP Basic authorization), cookie session, JWT bearer token.
 
 **Query parameters**
@@ -85,7 +79,7 @@ curl 'http://localhost:9000/admin/locales' \
     { name: "limit", type: "`number`", optional: false, description: "The maximum number of locales returned." },
     { name: "offset", type: "`number`", optional: false, description: "The number of locales skipped before retrieving the returned locales." },
     { name: "count", type: "`number`", optional: false, description: "The total number of locales matching the query." },
-    { name: "estimate_count", type: "`number`", optional: true, description: "The estimated count retrieved from the PostgreSQL query planner, which may be inaccurate.", featureFlag: "index_engine" },
+    { name: "estimate_count", type: "`number`", optional: true, description: "The estimated count retrieved from the PostgreSQL query planner, which may be inaccurate.", featureFlag: "index_engine", deprecated: { is_deprecated: true } },
     { name: "locales", type: "`object[]`", optional: false, description: "The list of locales.", children: [
         { name: "code", type: "`string`", optional: false, description: "The locale's code in BCP 47 format.", example: "fr-FR" },
         { name: "name", type: "`string`", optional: false, description: "The locale's display name." },
@@ -105,12 +99,6 @@ curl 'http://localhost:9000/admin/locales' \
 **Get a Locale**
 
 Retrieve a locale by its code. You can expand the locale's relations or select the fields that should be returned.
-
-<Note title="Feature flag">
-
-This API route is only available when the `translation` feature flag is enabled. Set the `MEDUSA_FF_TRANSLATION` environment variable to `true` to enable it.
-
-</Note>
 
 **Authentication:** secret API key (HTTP Basic authorization), cookie session, JWT bearer token.
 

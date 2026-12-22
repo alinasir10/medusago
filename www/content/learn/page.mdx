@@ -24,12 +24,12 @@ A MedusaGo application compiles to a single binary that serves the API and the M
 
 ### Compatible with Medusa
 
-MedusaGo is a drop-in replacement for Medusa's backend. Its baseline is Medusa `v2.23.2`, and every route of the Admin, Store, Auth, and webhook APIs behaves like its Medusa counterpart. This means that:
+MedusaGo is a drop-in replacement for Medusa's backend. Its baseline is Medusa `v2.25.1`, and every route of the Admin, Store, Auth, and webhook APIs behaves like its Medusa counterpart. This means that:
 
 - The original Medusa Admin dashboard works unchanged. MedusaGo embeds it in the binary and serves it at `/app`.
 - [`@medusajs/js-sdk`](!resources!/js-sdk), the [Next.js Starter Storefront](!resources!/nextjs-starter), and any other storefront built for Medusa work unchanged.
 - The [Admin](!api!/admin) and [Store](!api!/store) API references apply to MedusaGo as they are.
-- MedusaGo reads and writes the database of a Medusa `v2.23.2` application as is, and Medusa can take over a database that MedusaGo has used. Stop one server before you start the other on the same database, as workflow executions that are in progress are not carried over.
+- MedusaGo reads and writes the database of a Medusa `v2.25.1` application as is, and Medusa can take over a database that MedusaGo has used. Stop one server before you start the other on the same database, as workflow executions that are in progress are not carried over.
 
 <Note>
 

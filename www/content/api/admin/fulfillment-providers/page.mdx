@@ -84,7 +84,7 @@ curl 'http://localhost:9000/admin/fulfillment-providers' \
         { name: "id", type: "`string`", optional: false, description: "The provider's ID." },
         { name: "is_enabled", type: "`boolean`", optional: false, description: "The provider's is enabled." }
       ] },
-    { name: "estimate_count", type: "`number`", optional: true, description: "The estimated count retrieved from the PostgreSQL query planner, which may be inaccurate.", featureFlag: "index_engine" }
+    { name: "estimate_count", type: "`number`", optional: true, description: "The estimated count retrieved from the PostgreSQL query planner, which may be inaccurate.", featureFlag: "index_engine", deprecated: { is_deprecated: true } }
   ]}
 />
 
@@ -154,7 +154,7 @@ curl 'http://localhost:9000/admin/fulfillment-providers/{id}/options' \
         { name: "id", type: "`string`", optional: false, description: "The fulfillment option's ID." },
         { name: "is_return", type: "`boolean`", optional: false, description: "Whether the fulfillment option is used for returns." }
       ] },
-    { name: "estimate_count", type: "`number`", optional: true, description: "The estimated count retrieved from the PostgreSQL query planner, which may be inaccurate.", featureFlag: "index_engine" }
+    { name: "estimate_count", type: "`number`", optional: true, description: "The estimated count retrieved from the PostgreSQL query planner, which may be inaccurate.", featureFlag: "index_engine", deprecated: { is_deprecated: true } }
   ]}
 />
 

@@ -199,7 +199,7 @@ curl 'http://localhost:9000/admin/collections' \
           ] },
         { name: "external_id", type: "`string`", optional: true, description: "The collection's external ID, which can be used to link the collection to an external system or database." }
       ] },
-    { name: "estimate_count", type: "`number`", optional: true, description: "The estimated count retrieved from the PostgreSQL query planner, which may be inaccurate.", featureFlag: "index_engine" }
+    { name: "estimate_count", type: "`number`", optional: true, description: "The estimated count retrieved from the PostgreSQL query planner, which may be inaccurate.", featureFlag: "index_engine", deprecated: { is_deprecated: true } }
   ]}
 />
 

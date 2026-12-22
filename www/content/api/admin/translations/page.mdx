@@ -19,12 +19,6 @@ These API routes allow admin users to manage translations for different locales 
 
 Retrieve a list of translations. The translations can be filtered by fields such as `reference_id` (For example, the ID of a product). The translations can also be sorted or paginated.
 
-<Note title="Feature flag">
-
-This API route is only available when the `translation` feature flag is enabled. Set the `MEDUSA_FF_TRANSLATION` environment variable to `true` to enable it.
-
-</Note>
-
 **Authentication:** secret API key (HTTP Basic authorization), cookie session, JWT bearer token.
 
 **Query parameters**
@@ -110,12 +104,6 @@ curl 'http://localhost:9000/admin/translations' \
 **Manage Translations**
 
 Manage translations in bulk by creating, updating, or deleting multiple translations in a single request. You can manage translations for various resources such as products, product variants, categories, and more.
-
-<Note title="Feature flag">
-
-This API route is only available when the `translation` feature flag is enabled. Set the `MEDUSA_FF_TRANSLATION` environment variable to `true` to enable it.
-
-</Note>
 
 **Authentication:** secret API key (HTTP Basic authorization), cookie session, JWT bearer token.
 
@@ -253,12 +241,6 @@ curl -X POST 'http://localhost:9000/admin/translations/batch' \
 
 Retrieve a list of translatable entities. The entities can be filtered by fields such as `id`. The entities can also be sorted or paginated.
 
-<Note title="Feature flag">
-
-This API route is only available when the `translation` feature flag is enabled. Set the `MEDUSA_FF_TRANSLATION` environment variable to `true` to enable it.
-
-</Note>
-
 **Authentication:** secret API key (HTTP Basic authorization), cookie session, JWT bearer token.
 
 **Query parameters**
@@ -345,12 +327,6 @@ curl 'http://localhost:9000/admin/translations/entities' \
 
 Retrieve the list of translatable fields for all entities, such as products and collections. You can also filter the results by entity type or active entities.
 
-<Note title="Feature flag">
-
-This API route is only available when the `translation` feature flag is enabled. Set the `MEDUSA_FF_TRANSLATION` environment variable to `true` to enable it.
-
-</Note>
-
 **Authentication:** secret API key (HTTP Basic authorization), cookie session, JWT bearer token.
 
 **Query parameters**
@@ -416,12 +392,6 @@ curl 'http://localhost:9000/admin/translations/settings' \
 **Manage Translation Settings**
 
 Create, update, or delete multiple translation settings.
-
-<Note title="Feature flag">
-
-This API route is only available when the `translation` feature flag is enabled. Set the `MEDUSA_FF_TRANSLATION` environment variable to `true` to enable it.
-
-</Note>
 
 **Authentication:** secret API key (HTTP Basic authorization), cookie session, JWT bearer token.
 
@@ -534,12 +504,6 @@ curl -X POST 'http://localhost:9000/admin/translations/settings/batch' \
 **Retrieve Translation Statistics**
 
 Get statistics on translations for specified locales and entity types. This includes overall translation progress for each entity type, and statistics for each locale within those entity types.
-
-<Note title="Feature flag">
-
-This API route is only available when the `translation` feature flag is enabled. Set the `MEDUSA_FF_TRANSLATION` environment variable to `true` to enable it.
-
-</Note>
 
 **Authentication:** secret API key (HTTP Basic authorization), cookie session, JWT bearer token.
 

@@ -73,7 +73,8 @@ curl 'http://localhost:9000/admin/search-indexes' \
             { name: "filterable", type: "`boolean`", optional: false, description: "Whether the field can be used in a search query's filters." },
             { name: "sortable", type: "`boolean`", optional: false, description: "Whether search results can be sorted by this field." },
             { name: "facetable", type: "`boolean`", optional: false, description: "Whether the field can be used to build facets of search results." }
-          ] }
+          ] },
+        { name: "last_synced_at", type: "`string`", optional: false, description: "The timestamp of the last successful synchronization of the search index." }
       ] },
     { name: "enabled", type: "`boolean`", optional: false, description: "Whether the Search Module is installed in the application. When `false`, `search_indexes` is an empty array." }
   ]}

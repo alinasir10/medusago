@@ -26,6 +26,17 @@ curl http://localhost:9000/store/products \
 
 The MedusaGo application infers the associated sales channels and ensures that only data relevant to the sales channel are used.
 
+### Products Expanded Through Other Entities
+
+This scoping also applies to Store API routes that return products as a relation of another entity. These routes are:
+
+- [List Collections](!api!/store/collections) and [Get a Collection](!api!/store/collections).
+- [List Product Categories](!api!/store/product-categories) and [Get a Product Category](!api!/store/product-categories).
+- [List Product Tags](!api!/store/product-tags) and [Get a Product Tag](!api!/store/product-tags).
+- [List Product Types](!api!/store/product-types) and [Get a Product Type](!api!/store/product-types).
+
+When you expand the `products` relation in these routes, for example, with `?fields=*products`, the response only includes published products that are available in at least one of the publishable API key's sales channels. If the publishable API key has no sales channels, the expanded `products` array is empty.
+
 ---
 
 ## How to Create a Publishable API Key?

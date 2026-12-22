@@ -518,7 +518,7 @@ curl 'http://localhost:9000/store/customers/me/addresses' \
         { name: "created_at", type: "`string`", optional: false, description: "The date the address was created." },
         { name: "updated_at", type: "`string`", optional: false, description: "The date the address was updated." }
       ] },
-    { name: "estimate_count", type: "`number`", optional: true, description: "The estimated count retrieved from the PostgreSQL query planner, which may be inaccurate.", featureFlag: "index_engine" }
+    { name: "estimate_count", type: "`number`", optional: true, description: "The estimated count retrieved from the PostgreSQL query planner, which may be inaccurate.", featureFlag: "index_engine", deprecated: { is_deprecated: true } }
   ]}
 />
 

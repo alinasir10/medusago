@@ -19,6 +19,12 @@ The Index Module is currently experimental and is hidden behind a feature flag. 
 
 Retrieve index metadata, including entity type, status, last synced key, and last updated timestamp.
 
+<Note type="warning" title="Deprecated">
+
+This API route is deprecated. The Index Module is deprecated and will be removed in a future release. Use `query.graph()` instead, which filters across linked modules: https://docs.medusajs.com/learn/fundamentals/query#filter-by-linked-data-models-property
+
+</Note>
+
 <Note title="Feature flag">
 
 This API route is only available when the `index_engine` feature flag is enabled. Set the `MEDUSA_FF_INDEX_ENGINE` environment variable to `true` to enable it.
@@ -66,6 +72,12 @@ curl 'http://localhost:9000/admin/index/details' \
 **Trigger Index Sync**
 
 Trigger reindexing or re-ingestion of the Index Module.
+
+<Note type="warning" title="Deprecated">
+
+This API route is deprecated. The Index Module is deprecated and will be removed in a future release. Use `query.graph()` instead, which filters across linked modules: https://docs.medusajs.com/learn/fundamentals/query#filter-by-linked-data-models-property
+
+</Note>
 
 <Note title="Feature flag">
 
