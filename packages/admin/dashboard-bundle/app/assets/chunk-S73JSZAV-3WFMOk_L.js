@@ -1,0 +1,1 @@
+var e=e=>(t,n)=>(n?.queryKey.at(-1))?.query?.fields===e?t:void 0;export{e as t};

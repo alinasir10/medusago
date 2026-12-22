@@ -1,0 +1,1 @@
+import{$c as e}from"./index-G2xonQCx.js";e(`sales_channel_status`,(e,t,n)=>({color:e?`grey`:`green`,label:n(e?`general.disabled`:`general.enabled`)}));

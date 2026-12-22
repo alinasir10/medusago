@@ -1,0 +1,1 @@
+export{l as Component}from"./index-G2xonQCx.js";

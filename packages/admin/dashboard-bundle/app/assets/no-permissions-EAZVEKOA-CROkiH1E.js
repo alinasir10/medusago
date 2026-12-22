@@ -1,1 +1,0 @@
-export{l as Component}from"./index-BEY-x30F.js";

@@ -1,1 +1,0 @@
-import{$r as e}from"./index-BEY-x30F.js";var t=e(`product`,`*categories,*shipping_profile,-variants`);export{t};
