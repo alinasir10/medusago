@@ -186,6 +186,10 @@ const enterprisePaths = fs
 
 // A package whose own LICENSE is the Enterprise Edition licence is Enterprise
 // material even when ENTERPRISE-LICENSE.md does not list it (e.g. the audit module).
+// The workflow engine v2 (feature flag "workflow_engine_v2", off by default) is
+// not ported.
+const notPorted = new Set(["packages/modules/workflows"])
+
 const hasEnterpriseLicense = (pkgDir) => {
   const file = path.join(UPSTREAM, pkgDir, "LICENSE")
   return fs.existsSync(file) && /^Medusa Enterprise Edition License/.test(fs.readFileSync(file, "utf8"))
@@ -228,7 +232,7 @@ const entries = packageDirs.sort().map((pkgDir) => ({
 
 for (const { pkgDir, distDir, srcDir, outDir } of entries) {
   const mod = path.basename(pkgDir)
-  if (!fs.existsSync(srcDir) || enterprisePaths.includes(pkgDir) || hasEnterpriseLicense(pkgDir)) {
+  if (!fs.existsSync(srcDir) || enterprisePaths.includes(pkgDir) || notPorted.has(pkgDir) || hasEnterpriseLicense(pkgDir)) {
     continue
   }
   if (!fs.existsSync(distDir)) {
