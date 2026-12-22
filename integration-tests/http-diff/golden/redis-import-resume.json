@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUzNTMsImV4cCI6MTc5NTM2MTc1M30.zN_kp-1HG3-t1R_4qJ2e9izShbsTUJK9anhbxGzn5Vs"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcxMDcsImV4cCI6MTc5ODAwMzUwN30.KhOBCr30Z3ZhMm0iR4Tk3q3k_gC6glhOhX5Rdl2YnxA"
     }
   },
   "up": {
@@ -26,8 +26,8 @@
     "body": {
       "files": [
         {
-          "id": "1795275353691-resume.csv",
-          "url": "http://localhost:9000/static/1795275353691-resume.csv"
+          "id": "1797917107868-resume.csv",
+          "url": "http://localhost:9000/static/1797917107868-resume.csv"
         }
       ]
     }
@@ -43,7 +43,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "transaction_id": "auto-01M7ZBZVJXEQGK26BKQ0QFMFCK",
+      "transaction_id": "auto-01MAE3BSMZSK6V0EF00HTBHA8S",
       "summary": {
         "toCreate": 1,
         "toUpdate": 0
@@ -64,9 +64,9 @@
       "workflow_executions": [
         {
           "workflow_id": "import-products-as-chunks",
-          "transaction_id": "auto-01M7ZBZVJXEQGK26BKQ0QFMFCK",
+          "transaction_id": "auto-01MAE3BSMZSK6V0EF00HTBHA8S",
           "state": "invoking",
-          "id": "wf_exec_01M7ZBZVK1WWDPK8VJ3NBSZMXX"
+          "id": "wf_exec_01MAE3BSN4Y6EQKHF4YWM3FPDS"
         }
       ],
       "count": 1,
@@ -99,7 +99,7 @@
     "body": {
       "notifications": [
         {
-          "id": "noti_01M7ZBZYZBSD48Q3QVJCGJRZW4",
+          "id": "noti_01MAE3BWVH2MKC0D68MKBB50QF",
           "to": "user_01M70Y01SPRY6AWYTJKZK9YEES",
           "channel": "feed",
           "template": "admin-ui",
@@ -128,12 +128,12 @@
     "body": {
       "products": [
         {
-          "id": "prod_01M7ZBZYVNTWYAVEPG9WW77W59",
+          "id": "prod_01MAE3BWRC10GTFWATF3VFBA1M",
           "title": "Resume Mug",
           "status": "published",
           "variants": [
             {
-              "id": "variant_01M7ZBZYX2ZHM13XN7PC4YX1P6",
+              "id": "variant_01MAE3BWSRHFA4QSH71NXT4SD3",
               "title": "Standard",
               "sku": "RESUME-MUG-1",
               "barcode": null,
@@ -152,16 +152,16 @@
               "metadata": null,
               "variant_rank": 0,
               "thumbnail": null,
-              "product_id": "prod_01M7ZBZYVNTWYAVEPG9WW77W59",
-              "created_at": "2026-11-21T15:35:57.090Z",
-              "updated_at": "2026-11-21T15:35:57.090Z",
+              "product_id": "prod_01MAE3BWRC10GTFWATF3VFBA1M",
+              "created_at": "2026-12-22T05:25:11.096Z",
+              "updated_at": "2026-12-22T05:25:11.096Z",
               "deleted_at": null,
               "prices": [
                 {
-                  "id": "price_01M7ZBZYY26NYEZZXAGRFMWQ55",
+                  "id": "price_01MAE3BWTFYGF8CE1ECA5BN5NG",
                   "amount": 9,
                   "currency_code": "eur",
-                  "variant_id": "variant_01M7ZBZYX2ZHM13XN7PC4YX1P6",
+                  "variant_id": "variant_01MAE3BWSRHFA4QSH71NXT4SD3",
                   "rules": {}
                 }
               ]

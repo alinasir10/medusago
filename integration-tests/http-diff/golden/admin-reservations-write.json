@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUzMDcsImV4cCI6MTc5NTM2MTcwN30.qtpf0DBAIPZYKC381RDNhwYOK-8Nog8WdxVJj-KmoEw"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY5MDQsImV4cCI6MTc5ODAwMzMwNH0.8G2RDRHBC_jxI1g2FxOpQocNYmY7rhJMeWorC0btJlg"
     }
   },
   "items": {
@@ -110,7 +110,7 @@
     },
     "body": {
       "reservation": {
-        "id": "resitem_01M7ZBYENS6HM677Z2QMHVBTB4",
+        "id": "resitem_01MAE35K6BBH17E3XJGW1YWRT1",
         "location_id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
         "inventory_item_id": "iitem_01M70Y000R77AV02RWX3KTV1ZY",
         "quantity": 2,
@@ -119,8 +119,8 @@
         "metadata": {
           "source": "manual"
         },
-        "created_at": "2026-11-21T15:35:07.707Z",
-        "updated_at": "2026-11-21T15:35:07.707Z",
+        "created_at": "2026-12-22T05:21:44.654Z",
+        "updated_at": "2026-12-22T05:21:44.654Z",
         "inventory_item": {
           "id": "iitem_01M70Y000R77AV02RWX3KTV1ZY",
           "sku": "SHIRT-S-BLACK",
@@ -227,7 +227,7 @@
     },
     "body": {
       "reservation": {
-        "id": "resitem_01M7ZBYENS6HM677Z2QMHVBTB4",
+        "id": "resitem_01MAE35K6BBH17E3XJGW1YWRT1",
         "location_id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
         "inventory_item_id": "iitem_01M70Y000R77AV02RWX3KTV1ZY",
         "quantity": 2,
@@ -236,8 +236,8 @@
         "metadata": {
           "source": "manual"
         },
-        "created_at": "2026-11-21T15:35:07.707Z",
-        "updated_at": "2026-11-21T15:35:07.707Z",
+        "created_at": "2026-12-22T05:21:44.654Z",
+        "updated_at": "2026-12-22T05:21:44.654Z",
         "inventory_item": {
           "id": "iitem_01M70Y000R77AV02RWX3KTV1ZY",
           "sku": "SHIRT-S-BLACK",
@@ -278,7 +278,7 @@
         {
           "quantity": 2,
           "description": "Held for VIP",
-          "id": "resitem_01M7ZBYENS6HM677Z2QMHVBTB4",
+          "id": "resitem_01MAE35K6BBH17E3XJGW1YWRT1",
           "inventory_item_id": "iitem_01M70Y000R77AV02RWX3KTV1ZY",
           "inventory_item": {
             "sku": "SHIRT-S-BLACK",
@@ -303,7 +303,7 @@
     },
     "body": {
       "reservation": {
-        "id": "resitem_01M7ZBYENS6HM677Z2QMHVBTB4",
+        "id": "resitem_01MAE35K6BBH17E3XJGW1YWRT1",
         "quantity": 5,
         "description": "Held for VIP"
       }
@@ -360,7 +360,7 @@
     },
     "body": {
       "reservation": {
-        "id": "resitem_01M7ZBYENS6HM677Z2QMHVBTB4",
+        "id": "resitem_01MAE35K6BBH17E3XJGW1YWRT1",
         "quantity": 1
       }
     }
@@ -377,7 +377,7 @@
     },
     "body": {
       "reservation": {
-        "id": "resitem_01M7ZBYENS6HM677Z2QMHVBTB4",
+        "id": "resitem_01MAE35K6BBH17E3XJGW1YWRT1",
         "metadata": {
           "note": "x",
           "source": "manual"
@@ -481,7 +481,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "resitem_01M7ZBYENS6HM677Z2QMHVBTB4",
+      "id": "resitem_01MAE35K6BBH17E3XJGW1YWRT1",
       "object": "reservation",
       "deleted": true
     }
@@ -498,7 +498,7 @@
     },
     "body": {
       "type": "not_found",
-      "message": "Reservation with id: resitem_01M7ZBYENS6HM677Z2QMHVBTB4 was not found"
+      "message": "Reservation with id: resitem_01MAE35K6BBH17E3XJGW1YWRT1 was not found"
     }
   },
   "levels_after_delete": {

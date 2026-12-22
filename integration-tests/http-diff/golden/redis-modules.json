@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUzOTQsImV4cCI6MTc5NTM2MTc5NH0.Xog-D7lb-DtvQjmhogo3Gi-VeUgAYeqpA0t2HfOW6FI"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcxMTksImV4cCI6MTc5ODAwMzUxOX0.9VGDuSH3ufAd-iIgkFGPgaOETUQJqozJGcT91i_4d_A"
     }
   },
   "create_product": {
@@ -25,7 +25,7 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZC13V1130XWEQB9GP9FNCM",
+        "id": "prod_01MAE3C509D8V6CEV5NZP8GN49",
         "title": "Redis Events",
         "handle": "redis-events"
       }
@@ -47,19 +47,19 @@
           "value": "event-product.created-call-1",
           "metadata": {
             "data_keys": "id",
-            "product_id": "prod_01M7ZC13V1130XWEQB9GP9FNCM",
+            "product_id": "prod_01MAE3C509D8V6CEV5NZP8GN49",
             "metadata_keys": "created_at,eventGroupId,published_at"
           },
-          "id": "ptag_01M7ZC13XXC8JCT0G90TN1N4JF"
+          "id": "ptag_01MAE3C52RKBBP2SDPTM9T6DB8"
         },
         {
           "value": "event-product.created-call-2",
           "metadata": {
             "data_keys": "id",
-            "product_id": "prod_01M7ZC13V1130XWEQB9GP9FNCM",
+            "product_id": "prod_01MAE3C509D8V6CEV5NZP8GN49",
             "metadata_keys": "created_at,eventGroupId,published_at"
           },
-          "id": "ptag_01M7ZC13YFYFCNANVF0GPE03ZZ"
+          "id": "ptag_01MAE3C52Y0GXBKEXHBH63H7QE"
         }
       ],
       "count": 2,
@@ -115,7 +115,7 @@
       "product_types": [
         {
           "value": "redis-run-type",
-          "id": "ptyp_01M7ZC144GDR8KGXN1VB1894XQ"
+          "id": "ptyp_01MAE3C59BZHZF0R9AGT09P4QW"
         }
       ],
       "count": 1,
@@ -136,8 +136,8 @@
     "body": {
       "files": [
         {
-          "id": "1795275395293-redis.csv",
-          "url": "http://localhost:9000/static/1795275395293-redis.csv"
+          "id": "1797917119813-redis.csv",
+          "url": "http://localhost:9000/static/1797917119813-redis.csv"
         }
       ]
     }
@@ -153,7 +153,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "transaction_id": "auto-01M7ZC1471V2J00732GKTPEWWR",
+      "transaction_id": "auto-01MAE3C5A79TWJ1SWG23GKHMKS",
       "summary": {
         "toCreate": 1,
         "toUpdate": 0
@@ -174,9 +174,9 @@
       "workflow_executions": [
         {
           "workflow_id": "import-products-as-chunks",
-          "transaction_id": "auto-01M7ZC1471V2J00732GKTPEWWR",
+          "transaction_id": "auto-01MAE3C5A79TWJ1SWG23GKHMKS",
           "state": "invoking",
-          "id": "wf_exec_01M7ZC1474YA4CZAG94X2XAE5S"
+          "id": "wf_exec_01MAE3C5AC7B8P9X15PKR0ZR4Z"
         }
       ],
       "count": 1,
@@ -225,7 +225,7 @@
     "body": {
       "notifications": [
         {
-          "id": "noti_01M7ZC14WM95TPJ17TAT2SG5WD",
+          "id": "noti_01MAE3C5EQSMN252HMMVBGHCWV",
           "to": "user_01M70Y01SPRY6AWYTJKZK9YEES",
           "channel": "feed",
           "template": "admin-ui",
@@ -254,12 +254,12 @@
     "body": {
       "products": [
         {
-          "id": "prod_01M7ZC14PKXW6W57DZYAVTS4MZ",
+          "id": "prod_01MAE3C5CE0WGV5RNFFESY4RA7",
           "title": "Redis Mug",
           "status": "published",
           "variants": [
             {
-              "id": "variant_01M7ZC14QAKRAP6W6NCPH8D0NW",
+              "id": "variant_01MAE3C5D6YVQXBFYPC7P8S09V",
               "title": "Standard",
               "sku": "REDIS-MUG-1",
               "barcode": null,
@@ -278,16 +278,16 @@
               "metadata": null,
               "variant_rank": 0,
               "thumbnail": null,
-              "product_id": "prod_01M7ZC14PKXW6W57DZYAVTS4MZ",
-              "created_at": "2026-11-21T15:36:35.818Z",
-              "updated_at": "2026-11-21T15:36:35.818Z",
+              "product_id": "prod_01MAE3C5CE0WGV5RNFFESY4RA7",
+              "created_at": "2026-12-22T05:25:19.910Z",
+              "updated_at": "2026-12-22T05:25:19.910Z",
               "deleted_at": null,
               "prices": [
                 {
-                  "id": "price_01M7ZC14VFBRF9TXGT6NCR2SKV",
+                  "id": "price_01MAE3C5DSZF7A4HTN699A50A6",
                   "amount": 9,
                   "currency_code": "eur",
-                  "variant_id": "variant_01M7ZC14QAKRAP6W6NCPH8D0NW",
+                  "variant_id": "variant_01MAE3C5D6YVQXBFYPC7P8S09V",
                   "rules": {}
                 }
               ]
@@ -314,15 +314,15 @@
       "product_tags": [
         {
           "value": "event-product.created-call-1",
-          "id": "ptag_01M7ZC13XXC8JCT0G90TN1N4JF"
+          "id": "ptag_01MAE3C52RKBBP2SDPTM9T6DB8"
         },
         {
           "value": "event-product.created-call-2",
-          "id": "ptag_01M7ZC13YFYFCNANVF0GPE03ZZ"
+          "id": "ptag_01MAE3C52Y0GXBKEXHBH63H7QE"
         },
         {
           "value": "event-product.created-call-3",
-          "id": "ptag_01M7ZC14W5SJ787JKRXSMDEXRT"
+          "id": "ptag_01MAE3C5EAPFRMFNQ7TVRV1CCT"
         }
       ],
       "count": 3,

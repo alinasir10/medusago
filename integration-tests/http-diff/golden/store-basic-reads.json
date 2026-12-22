@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzYwNTksImV4cCI6MTc5NTM2MjQ1OX0.JKm20wvYYZb4FeHr-IeXqFsf-58QplaBsSNX9PUKOeo"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcwOTQsImV4cCI6MTc5ODAwMzQ5NH0.U_Q-UcZyQK2iM0ye4MkKa0jZjOeW8f5V6T1T4-tdb20"
     }
   },
   "no_key": {
@@ -55,17 +55,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZCNCKMPDD8VZMPHAQR0XPH",
-        "token": "pk_e6b96d48170230ad117f9626869935c0aa3a98e505bc2d1b65ee1de90a26745b",
-        "redacted": "pk_e6b***45b",
+        "id": "apk_01MAE3BCAVKF9KWTVKDX04KNPX",
+        "token": "pk_179d200ad1bbe5739b029d5db81def65e21b8d49d14652d53c5e6c0eb392b855",
+        "redacted": "pk_179***855",
         "title": "Store",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-11-21T15:47:39.252Z",
-        "updated_at": "2026-11-21T15:47:39.252Z",
+        "created_at": "2026-12-22T05:24:54.236Z",
+        "updated_at": "2026-12-22T05:24:54.236Z",
         "deleted_at": null
       }
     }
@@ -108,7 +108,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZCNCKMPDD8VZMPHAQR0XPH"
+        "id": "apk_01MAE3BCAVKF9KWTVKDX04KNPX"
       }
     }
   },
@@ -677,7 +677,7 @@
     }
   },
   "category_missing": {
-    "status": 200,
+    "status": 404,
     "headers": {
       "Content-Type": "application/json; charset=utf-8",
       "Access-Control-Allow-Credentials": "true",
@@ -686,7 +686,10 @@
       "X-Frame-Options": "SAMEORIGIN",
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
-    "body": {}
+    "body": {
+      "type": "not_found",
+      "message": "Product category with id: pcat_missing was not found"
+    }
   },
   "tags": {
     "status": 200,
@@ -1199,7 +1202,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZCNCKMPDD8VZMPHAQR0XPH"
+        "id": "apk_01MAE3BCAVKF9KWTVKDX04KNPX"
       }
     }
   },

@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUzNDAsImV4cCI6MTc5NTM2MTc0MH0.8304xJWjsct7rwrEbDIn5LHND29ntC5v4RAiYymm4bU"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY5MjcsImV4cCI6MTc5ODAwMzMyN30.crT2O0g_-1_27p4TS_w5MJAN08XnqV6Out1dP8tYOfw"
     }
   },
   "list": {
@@ -42,12 +42,12 @@
     },
     "body": {
       "shipping_option_type": {
-        "id": "sotype_01M7ZBZE9F8VNGFJJ01R6F2DH0",
+        "id": "sotype_01MAE369RNSHQNENS2DJZ7TQJS",
         "label": "Express",
         "code": "express",
         "description": "Next day",
-        "created_at": "2026-11-21T15:35:40.079Z",
-        "updated_at": "2026-11-21T15:35:40.079Z"
+        "created_at": "2026-12-22T05:22:07.765Z",
+        "updated_at": "2026-12-22T05:22:07.765Z"
       }
     }
   },
@@ -78,12 +78,12 @@
     },
     "body": {
       "shipping_option_type": {
-        "id": "sotype_01M7ZBZE9F8VNGFJJ01R6F2DH0",
+        "id": "sotype_01MAE369RNSHQNENS2DJZ7TQJS",
         "label": "Express",
         "code": "express",
         "description": "Next day",
-        "created_at": "2026-11-21T15:35:40.079Z",
-        "updated_at": "2026-11-21T15:35:40.079Z"
+        "created_at": "2026-12-22T05:22:07.765Z",
+        "updated_at": "2026-12-22T05:22:07.765Z"
       }
     }
   },
@@ -111,12 +111,12 @@
     },
     "body": {
       "shipping_option_type": {
-        "id": "sotype_01M7ZBZE9F8VNGFJJ01R6F2DH0",
+        "id": "sotype_01MAE369RNSHQNENS2DJZ7TQJS",
         "label": "Express 24h",
         "code": "express",
         "description": "Next day",
-        "created_at": "2026-11-21T15:35:40.079Z",
-        "updated_at": "2026-11-21T15:35:40.105Z"
+        "created_at": "2026-12-22T05:22:07.765Z",
+        "updated_at": "2026-12-22T05:22:07.787Z"
       }
     }
   },
@@ -150,7 +150,7 @@
         {
           "label": "Express 24h",
           "code": "express",
-          "id": "sotype_01M7ZBZE9F8VNGFJJ01R6F2DH0"
+          "id": "sotype_01MAE369RNSHQNENS2DJZ7TQJS"
         }
       ],
       "count": 1,
@@ -169,7 +169,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "sotype_01M7ZBZE9F8VNGFJJ01R6F2DH0",
+      "id": "sotype_01MAE369RNSHQNENS2DJZ7TQJS",
       "object": "shipping_option_type",
       "deleted": true
     }

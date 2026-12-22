@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzQ4OTQsImV4cCI6MTc5NTM2MTI5NH0.sOZN-bs7lhwFHrwMj6wcPiZojLUxjuKrz3ERqW7ulNY"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcwNjAsImV4cCI6MTc5ODAwMzQ2MH0.ldTOCTS9nd1vGaul-O5mfEcVv5Eft9H7kPYq4tHEzuM"
     }
   },
   "clear": {
@@ -35,8 +35,8 @@
     "body": {
       "files": [
         {
-          "id": "http-diff/hÃ©llo wÃ¶rld+(1)-01M7ZBHV5EMMN9G6M5TYB6P836.txt",
-          "url": "http://localhost:12451/medusa-test/http-diff/h%C3%83%C2%A9llo%20w%C3%83%C2%B6rld%2B(1)-01M7ZBHV5EMMN9G6M5TYB6P836.txt"
+          "id": "http-diff/hÃ©llo wÃ¶rld+(1)-01MAE3ABCM8B5MCHRAJCY8JZJF.txt",
+          "url": "http://localhost:12451/medusa-test/http-diff/h%C3%83%C2%A9llo%20w%C3%83%C2%B6rld%2B(1)-01MAE3ABCM8B5MCHRAJCY8JZJF.txt"
         }
       ]
     }
@@ -54,8 +54,8 @@
     "body": {
       "files": [
         {
-          "id": "http-diff/data-01M7ZBHVF049J3RSGZ3K9E8DJW.json",
-          "url": "http://localhost:12451/medusa-test/http-diff/data-01M7ZBHVF049J3RSGZ3K9E8DJW.json"
+          "id": "http-diff/data-01MAE3ABE7NNBEJNJER06KRY2D.json",
+          "url": "http://localhost:12451/medusa-test/http-diff/data-01MAE3ABE7NNBEJNJER06KRY2D.json"
         }
       ]
     }
@@ -69,7 +69,7 @@
       "requests": [
         {
           "method": "PUT",
-          "path": "/medusa-test/http-diff/h%C3%83%C2%A9llo%20w%C3%83%C2%B6rld%2B%281%29-01M7ZBHV5EMMN9G6M5TYB6P836.txt",
+          "path": "/medusa-test/http-diff/h%C3%83%C2%A9llo%20w%C3%83%C2%B6rld%2B%281%29-01MAE3ABCM8B5MCHRAJCY8JZJF.txt",
           "query": "x-id=PutObject",
           "headers": {
             "content-type": "text/plain",
@@ -84,7 +84,7 @@
         },
         {
           "method": "PUT",
-          "path": "/medusa-test/http-diff/data-01M7ZBHVF049J3RSGZ3K9E8DJW.json",
+          "path": "/medusa-test/http-diff/data-01MAE3ABE7NNBEJNJER06KRY2D.json",
           "query": "x-id=PutObject",
           "headers": {
             "content-type": "application/json",
@@ -123,8 +123,8 @@
     },
     "body": {
       "file": {
-        "id": "http-diff/data-01M7ZBHVF049J3RSGZ3K9E8DJW.json",
-        "url": "http://localhost:12451/medusa-test/http-diff/data-01M7ZBHVF049J3RSGZ3K9E8DJW.json?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=medusatest%2F20261121%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261121T152814Z&X-Amz-Expires=3600&X-Amz-Signature=751dee2bfd0710fbd1a69ed631d769bf856333caeb5a124df78ad65a18c90853&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject"
+        "id": "http-diff/data-01MAE3ABE7NNBEJNJER06KRY2D.json",
+        "url": "http://localhost:12451/medusa-test/http-diff/data-01MAE3ABE7NNBEJNJER06KRY2D.json?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=medusatest%2F20261222%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261222T052420Z&X-Amz-Expires=3600&X-Amz-Signature=a6b94c7d7974d50cccaca2835b6e640b7a40b11c56167e41985ef9fd71e46ebd&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject"
       }
     }
   },
@@ -141,7 +141,7 @@
     "body": {
       "file": {
         "id": "missing.txt",
-        "url": "http://localhost:12451/medusa-test/missing.txt?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=medusatest%2F20261121%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261121T152814Z&X-Amz-Expires=3600&X-Amz-Signature=b459397ae8fdf90a8ecf1f8591472ff6c10b48a4fe90f2627f7331d7e5f926bf&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject"
+        "url": "http://localhost:12451/medusa-test/missing.txt?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=medusatest%2F20261222%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261222T052420Z&X-Amz-Expires=3600&X-Amz-Signature=8eda64e193bb4c71620793abdf0251fd970e7b7e0e92de063ebf95e7f1e32a55&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject"
       }
     }
   },
@@ -167,8 +167,8 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "url": "http://localhost:12451/medusa-test/http-diff/01M7ZBHVFTS2HN89V4VA7EHPRF.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=medusatest%2F20261121%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261121T152814Z&X-Amz-Expires=3600&X-Amz-Signature=25fea9c223fd840f8370a971ddbaefbc1ecc98dbc4caaa5d6f46d7353e0b6272&X-Amz-SignedHeaders=host&x-amz-acl=public-read&x-amz-checksum-crc32=AAAAAA%3D%3D&x-amz-sdk-checksum-algorithm=CRC32&x-id=PutObject",
-      "filename": "http-diff/01M7ZBHVFTS2HN89V4VA7EHPRF.png",
+      "url": "http://localhost:12451/medusa-test/http-diff/01MAE3ABEXXQBAYRC99QCNAQ5Z.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=medusatest%2F20261222%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261222T052420Z&X-Amz-Expires=3600&X-Amz-Signature=15a18e62337fbbb50a5729174a3597c76ca5fe9afcff9f02be30d08183d98c69&X-Amz-SignedHeaders=host&x-amz-acl=public-read&x-amz-checksum-crc32=AAAAAA%3D%3D&x-amz-sdk-checksum-algorithm=CRC32&x-id=PutObject",
+      "filename": "http-diff/01MAE3ABEXXQBAYRC99QCNAQ5Z.png",
       "mime_type": "image/png",
       "size": 10,
       "extension": "png",
@@ -186,8 +186,8 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "url": "http://localhost:12451/medusa-test/http-diff/01M7ZBHVFXCXVQETGAJBV004VG.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=medusatest%2F20261121%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261121T152814Z&X-Amz-Expires=3600&X-Amz-Signature=23d3649e1871bda826c86157824330f4a171467e11a7c158763bfeac98e1ceb8&X-Amz-SignedHeaders=host&x-amz-acl=private&x-amz-checksum-crc32=AAAAAA%3D%3D&x-amz-sdk-checksum-algorithm=CRC32&x-id=PutObject",
-      "filename": "http-diff/01M7ZBHVFXCXVQETGAJBV004VG.pdf",
+      "url": "http://localhost:12451/medusa-test/http-diff/01MAE3ABEZBXZP4GH4FBEV01MF.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=medusatest%2F20261222%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261222T052420Z&X-Amz-Expires=3600&X-Amz-Signature=72050890f28ef008d122759c14ffeaac2f36bd9eac7460412338d328527878f8&X-Amz-SignedHeaders=host&x-amz-acl=private&x-amz-checksum-crc32=AAAAAA%3D%3D&x-amz-sdk-checksum-algorithm=CRC32&x-id=PutObject",
+      "filename": "http-diff/01MAE3ABEZBXZP4GH4FBEV01MF.pdf",
       "mime_type": "application/pdf;charset=binary",
       "size": 10,
       "extension": "pdf",
@@ -211,14 +211,14 @@
       "requests": [
         {
           "method": "GET",
-          "path": "/medusa-test/http-diff/data-01M7ZBHVF049J3RSGZ3K9E8DJW.json",
-          "query": "X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=medusatest%2F20261121%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261121T152814Z&X-Amz-Expires=3600&X-Amz-Signature=751dee2bfd0710fbd1a69ed631d769bf856333caeb5a124df78ad65a18c90853&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+          "path": "/medusa-test/http-diff/data-01MAE3ABE7NNBEJNJER06KRY2D.json",
+          "query": "X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=medusatest%2F20261222%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261222T052420Z&X-Amz-Expires=3600&X-Amz-Signature=a6b94c7d7974d50cccaca2835b6e640b7a40b11c56167e41985ef9fd71e46ebd&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
           "headers": {}
         },
         {
           "method": "PUT",
-          "path": "/medusa-test/http-diff/01M7ZBHVFTS2HN89V4VA7EHPRF.png",
-          "query": "X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=medusatest%2F20261121%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261121T152814Z&X-Amz-Expires=3600&X-Amz-Signature=25fea9c223fd840f8370a971ddbaefbc1ecc98dbc4caaa5d6f46d7353e0b6272&X-Amz-SignedHeaders=host&x-amz-acl=public-read&x-amz-checksum-crc32=AAAAAA%3D%3D&x-amz-sdk-checksum-algorithm=CRC32&x-id=PutObject",
+          "path": "/medusa-test/http-diff/01MAE3ABEXXQBAYRC99QCNAQ5Z.png",
+          "query": "X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=medusatest%2F20261222%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261222T052420Z&X-Amz-Expires=3600&X-Amz-Signature=15a18e62337fbbb50a5729174a3597c76ca5fe9afcff9f02be30d08183d98c69&X-Amz-SignedHeaders=host&x-amz-acl=public-read&x-amz-checksum-crc32=AAAAAA%3D%3D&x-amz-sdk-checksum-algorithm=CRC32&x-id=PutObject",
           "headers": {}
         }
       ]
@@ -235,7 +235,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "http-diff/data-01M7ZBHVF049J3RSGZ3K9E8DJW.json",
+      "id": "http-diff/data-01MAE3ABE7NNBEJNJER06KRY2D.json",
       "object": "file",
       "deleted": true
     }
@@ -273,7 +273,7 @@
             "x-amz-sdk-checksum-algorithm": "CRC32",
             "x-amz-content-sha256": "<sha256 of the body>"
           },
-          "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><Delete xmlns=\"http://s3.amazonaws.com/doc/2006-03-01/\"><Object><Key>http-diff/data-01M7ZBHVF049J3RSGZ3K9E8DJW.json</Key></Object><Quiet>true</Quiet></Delete>"
+          "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><Delete xmlns=\"http://s3.amazonaws.com/doc/2006-03-01/\"><Object><Key>http-diff/data-01MAE3ABE7NNBEJNJER06KRY2D.json</Key></Object><Quiet>true</Quiet></Delete>"
         },
         {
           "method": "POST",
@@ -301,7 +301,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "transaction_id": "auto-01M7ZBHVGS71VXHDRC2XH08K9W"
+      "transaction_id": "auto-01MAE3ABFVBVXS8CKTG6SE0AQ1"
     }
   },
   "export_notification": {
@@ -317,14 +317,14 @@
     "body": {
       "notifications": [
         {
-          "id": "noti_01M7ZBHVR2G1JNGWYJG836NMST",
+          "id": "noti_01MAE3ABNR1AKDZCY50VM8DJTF",
           "to": "user_01M70Y01SPRY6AWYTJKZK9YEES",
           "channel": "feed",
           "template": "admin-ui",
           "data": {
             "file": {
-              "url": "http://localhost:12451/medusa-test/http-diff/1795274894906-product-exports-01M7ZBHVHVB9YQT6ER0WSAPQJ0.csv?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=medusatest%2F20261121%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261121T152815Z&X-Amz-Expires=3600&X-Amz-Signature=e37ea56efed2754986e5c651db17832d5266f19cf5d5e7138a276f9634fa83de&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
-              "filename": "1795274894906-product-exports.csv",
+              "url": "http://localhost:12451/medusa-test/http-diff/1797917060632-product-exports-01MAE3ABGR7XVP5HFH23BY3CSB.csv?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=medusatest%2F20261222%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261222T052420Z&X-Amz-Expires=3600&X-Amz-Signature=1be12417b0cbe05c16178c2f4f49b6c046296e415298f028809a000d30d304f0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+              "filename": "1797917060632-product-exports.csv",
               "mimeType": "text/csv"
             },
             "title": "Product export",
@@ -347,13 +347,13 @@
       "requests": [
         {
           "method": "PUT",
-          "path": "/medusa-test/http-diff/1795274894906-product-exports-01M7ZBHVHVB9YQT6ER0WSAPQJ0.csv",
+          "path": "/medusa-test/http-diff/1797917060632-product-exports-01MAE3ABGR7XVP5HFH23BY3CSB.csv",
           "query": "x-id=PutObject",
           "headers": {
             "content-type": "text/csv",
             "cache-control": "public, max-age=31536000",
             "x-amz-acl": "private",
-            "x-amz-meta-original-filename": "1795274894906-product-exports.csv",
+            "x-amz-meta-original-filename": "1797917060632-product-exports.csv",
             "x-amz-checksum-crc32": "<crc32 of the body>",
             "x-amz-sdk-checksum-algorithm": "CRC32",
             "x-amz-content-sha256": "<sha256 of the body>"
@@ -376,8 +376,8 @@
     "body": {
       "files": [
         {
-          "id": "http-diff/import-01M7ZBHVRTYNSY1AA4EP7XQ5GY.csv",
-          "url": "http://localhost:12451/medusa-test/http-diff/import-01M7ZBHVRTYNSY1AA4EP7XQ5GY.csv"
+          "id": "http-diff/import-01MAE3ABQMKWGQ4CM75GR2TCJV.csv",
+          "url": "http://localhost:12451/medusa-test/http-diff/import-01MAE3ABQMKWGQ4CM75GR2TCJV.csv"
         }
       ]
     }
@@ -393,7 +393,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "transaction_id": "auto-01M7ZBHVS27RNB2QSAJYDHD0FS",
+      "transaction_id": "auto-01MAE3ABQXMNTES37KT3NSSCQK",
       "summary": {
         "toCreate": 1,
         "toUpdate": 0
@@ -441,14 +441,14 @@
     "body": {
       "notifications": [
         {
-          "id": "noti_01M7ZBHVR2G1JNGWYJG836NMST",
+          "id": "noti_01MAE3ABNR1AKDZCY50VM8DJTF",
           "to": "user_01M70Y01SPRY6AWYTJKZK9YEES",
           "channel": "feed",
           "template": "admin-ui",
           "data": {
             "file": {
-              "url": "http://localhost:12451/medusa-test/http-diff/1795274894906-product-exports-01M7ZBHVHVB9YQT6ER0WSAPQJ0.csv?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=medusatest%2F20261121%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261121T152815Z&X-Amz-Expires=3600&X-Amz-Signature=e37ea56efed2754986e5c651db17832d5266f19cf5d5e7138a276f9634fa83de&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
-              "filename": "1795274894906-product-exports.csv",
+              "url": "http://localhost:12451/medusa-test/http-diff/1797917060632-product-exports-01MAE3ABGR7XVP5HFH23BY3CSB.csv?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=medusatest%2F20261222%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261222T052420Z&X-Amz-Expires=3600&X-Amz-Signature=1be12417b0cbe05c16178c2f4f49b6c046296e415298f028809a000d30d304f0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+              "filename": "1797917060632-product-exports.csv",
               "mimeType": "text/csv"
             },
             "title": "Product export",
@@ -456,7 +456,7 @@
           }
         },
         {
-          "id": "noti_01M7ZBHWJWZ7K4MWJSRR7ZJ7GR",
+          "id": "noti_01MAE3ABZ7MJHQA53ND3T05JNR",
           "to": "user_01M70Y01SPRY6AWYTJKZK9YEES",
           "channel": "feed",
           "template": "admin-ui",
@@ -484,13 +484,13 @@
     "body": {
       "products": [
         {
-          "id": "prod_01M7ZBHW0MD1AB2CCTT0YGDA9B",
+          "id": "prod_01MAE3ABW795WJWEMQ9W132GG4",
           "title": "S3 Cap",
           "status": "published",
           "variants": [
             {
               "sku": "S3-CAP-1",
-              "id": "variant_01M7ZBHW618NQ37RCGHBQA141K"
+              "id": "variant_01MAE3ABXQKZ78P2GG4N8P694C"
             }
           ]
         }
@@ -509,7 +509,7 @@
       "requests": [
         {
           "method": "PUT",
-          "path": "/medusa-test/http-diff/import-01M7ZBHVRTYNSY1AA4EP7XQ5GY.csv",
+          "path": "/medusa-test/http-diff/import-01MAE3ABQMKWGQ4CM75GR2TCJV.csv",
           "query": "x-id=PutObject",
           "headers": {
             "content-type": "text/csv",
@@ -524,7 +524,7 @@
         },
         {
           "method": "GET",
-          "path": "/medusa-test/http-diff/import-01M7ZBHVRTYNSY1AA4EP7XQ5GY.csv",
+          "path": "/medusa-test/http-diff/import-01MAE3ABQMKWGQ4CM75GR2TCJV.csv",
           "query": "x-id=GetObject",
           "headers": {
             "x-amz-checksum-mode": "ENABLED",
@@ -533,13 +533,13 @@
         },
         {
           "method": "PUT",
-          "path": "/medusa-test/http-diff/http-diff/import-01M7ZBHVRTYNSY1AA4EP7XQ5GY.csv-1-01M7ZBHVSNJWEHB9Z90V1MWHPX.json",
+          "path": "/medusa-test/http-diff/http-diff/import-01MAE3ABQMKWGQ4CM75GR2TCJV.csv-1-01MAE3ABRG53HACVQR45TZQ443.json",
           "query": "x-id=PutObject",
           "headers": {
             "content-type": "application/json",
             "cache-control": "public, max-age=31536000",
             "x-amz-acl": "private",
-            "x-amz-meta-original-filename": "http-diff%2Fimport-01M7ZBHVRTYNSY1AA4EP7XQ5GY.csv-1.json",
+            "x-amz-meta-original-filename": "http-diff%2Fimport-01MAE3ABQMKWGQ4CM75GR2TCJV.csv-1.json",
             "x-amz-checksum-crc32": "<crc32 of the body>",
             "x-amz-sdk-checksum-algorithm": "CRC32",
             "x-amz-content-sha256": "<sha256 of the body>"
@@ -593,7 +593,7 @@
         },
         {
           "method": "GET",
-          "path": "/medusa-test/http-diff/http-diff/import-01M7ZBHVRTYNSY1AA4EP7XQ5GY.csv-1-01M7ZBHVSNJWEHB9Z90V1MWHPX.json",
+          "path": "/medusa-test/http-diff/http-diff/import-01MAE3ABQMKWGQ4CM75GR2TCJV.csv-1-01MAE3ABRG53HACVQR45TZQ443.json",
           "query": "x-id=GetObject",
           "headers": {
             "x-amz-checksum-mode": "ENABLED",
@@ -610,7 +610,7 @@
             "x-amz-sdk-checksum-algorithm": "CRC32",
             "x-amz-content-sha256": "<sha256 of the body>"
           },
-          "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><Delete xmlns=\"http://s3.amazonaws.com/doc/2006-03-01/\"><Object><Key>http-diff/http-diff/import-01M7ZBHVRTYNSY1AA4EP7XQ5GY.csv-1-01M7ZBHVSNJWEHB9Z90V1MWHPX.json</Key></Object><Quiet>true</Quiet></Delete>"
+          "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><Delete xmlns=\"http://s3.amazonaws.com/doc/2006-03-01/\"><Object><Key>http-diff/http-diff/import-01MAE3ABQMKWGQ4CM75GR2TCJV.csv-1-01MAE3ABRG53HACVQR45TZQ443.json</Key></Object><Quiet>true</Quiet></Delete>"
         }
       ]
     }

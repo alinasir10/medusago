@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUyMDQsImV4cCI6MTc5NTM2MTYwNH0.5CzGLXm5RFqvdk9dMEDuzBzHF3psJNw_eKlWinMiyB4"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY4NzksImV4cCI6MTc5ODAwMzI3OX0.LmNCD0KgaGYvbRKi0IbQbOtJ3hjjeV0Ijnfq80W4868"
     }
   },
   "channels": {
@@ -48,7 +48,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "transaction_id": "auto-01M7ZBV9JH44VQW00P436MFFH4"
+      "transaction_id": "auto-01MAE34TVRAAN7GSXQ4A08RRP3"
     }
   },
   "n1": {
@@ -64,14 +64,14 @@
     "body": {
       "notifications": [
         {
-          "id": "noti_01M7ZBV9TDSEXM7E9BG7DA7D5Y",
+          "id": "noti_01MAE34TZXAYVSTEEDVQ690HE2",
           "to": "user_01M70Y01SPRY6AWYTJKZK9YEES",
           "channel": "feed",
           "template": "admin-ui",
           "data": {
             "file": {
-              "url": "http://localhost:9000/static/private-1795275204256-1795275204256-product-exports.csv",
-              "filename": "1795275204256-product-exports.csv",
+              "url": "http://localhost:9000/static/private-1797916879767-1797916879767-product-exports.csv",
+              "filename": "1797916879767-product-exports.csv",
               "mimeType": "text/csv"
             },
             "title": "Product export",
@@ -92,7 +92,7 @@
       "Content-Type": "text/csv; charset=utf-8",
       "X-Content-Type-Options": "nosniff",
       "X-Frame-Options": "SAMEORIGIN",
-      "Content-Security-Policy": "frame-ancestors 'self'"
+      "Content-Security-Policy": "frame-ancestors 'self', default-src 'none'; style-src 'unsafe-inline'; sandbox"
     },
     "body": "Product Id,Product Handle,Product Title,Product Subtitle,Product Status,Product External Id,Product Description,Product Is Giftcard,Product Discountable,Product Thumbnail,Product Collection Id,Product Type Id,Product Weight,Product Length,Product Height,Product Width,Product Hs Code,Product Origin Country,Product Mid Code,Product Material,Product Created At,Product Updated At,Product Deleted At,Variant Id,Variant Title,Variant Sku,Variant Barcode,Variant Ean,Variant Upc,Variant Allow Backorder,Variant Manage Inventory,Variant Hs Code,Variant Origin Country,Variant Mid Code,Variant Material,Variant Weight,Variant Length,Variant Height,Variant Width,Variant Metadata,Variant Variant Rank,Variant Thumbnail,Variant Product Id,Variant Created At,Variant Updated At,Variant Deleted At,Variant Price USD,Variant Option 1 Id,Variant Option 1 Name,Variant Option 1 Value,Product Image 1,Product Image 2,Product Tag 1,Product Tag 2,Product Sales Channel 1,Product Sales Channel 2,Variant Price EUR,Variant Price Europe [EUR],Variant Option 2 Id,Variant Option 2 Name,Variant Option 2 Value,Variant Image 1,Variant Image 2\nprod_01M70XZZZ49MK9W0NV0YSF74CE,hoodie,Draft Hoodie,,draft,,,false,false,,,,,,,,,,,,Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),,variant_01M70Y000G904MD1KJ0SDSRS44,Default,,,,,false,true,,,,,,,,,,0,,prod_01M70XZZZ49MK9W0NV0YSF74CE,Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),,50,opt_01M70XZZZ4ZNV4JQPKY3CQ1DSC,Default option,Default option value,,,,,,,,,,,,,\nprod_01M70XZZZ4FBS8GYD7B7RQYZPR,t-shirt,Medusa T-Shirt,,published,,A comfortable cotton t-shirt,false,true,https://example.com/shirt-front.png,pcol_01M70XZZYG2EDQEDPZXZAWBP3Q,ptyp_01M70XZZYC1YA9MY5K0S9BK6T7,400,,,,,,,,Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),,variant_01M70Y000GD1GFQ2A5BCFM4S8Q,S / Black,SHIRT-S-BLACK,,,,false,true,,,,,,,,,,0,,prod_01M70XZZZ4FBS8GYD7B7RQYZPR,Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),,15,opt_01M70XZZZ41VTMWENQ2694WEQY,Size,S,https://example.com/shirt-front.png,https://example.com/shirt-back.png,cotton,sale,sc_01M70XZZVJETKWXXT8RHV5DWRZ,sc_01M70XZZXA6H8R3VPGTTWJMHK3,10,9.5,opt_01M70XZZZ4S5Y9QDKWGS85RWED,Color,Black,https://example.com/shirt-front.png,https://example.com/shirt-back.png\nprod_01M70XZZZ4FBS8GYD7B7RQYZPR,t-shirt,Medusa T-Shirt,,published,,A comfortable cotton t-shirt,false,true,https://example.com/shirt-front.png,pcol_01M70XZZYG2EDQEDPZXZAWBP3Q,ptyp_01M70XZZYC1YA9MY5K0S9BK6T7,400,,,,,,,,Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),,variant_01M70Y000GR2HDG6AHJXMDD8MS,M / White,SHIRT-M-WHITE,,,,false,true,,,,,,,,,,0,,prod_01M70XZZZ4FBS8GYD7B7RQYZPR,Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),,17,opt_01M70XZZZ41VTMWENQ2694WEQY,Size,M,https://example.com/shirt-front.png,https://example.com/shirt-back.png,cotton,sale,sc_01M70XZZVJETKWXXT8RHV5DWRZ,sc_01M70XZZXA6H8R3VPGTTWJMHK3,12,,opt_01M70XZZZ4S5Y9QDKWGS85RWED,Color,White,https://example.com/shirt-front.png,https://example.com/shirt-back.png\nprod_01M70XZZZ4QCEP179PD336GCSV,sweatpants,Medusa Sweatpants,,published,,,false,true,,pcol_01M70XZZYG2EDQEDPZXZAWBP3Q,,,,,,,,,,Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),,variant_01M70Y000GM1QZKX7G9P8G7G1S,L,PANTS-L,,,,true,true,,,,,,,,,,0,,prod_01M70XZZZ4QCEP179PD336GCSV,Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),,,opt_01M70XZZZ4P213SS2CKR7R5HC3,Size,L,,,,,sc_01M70XZZVJETKWXXT8RHV5DWRZ,,32.99,,,,,,\nprod_01M70XZZZ4QCEP179PD336GCSV,sweatpants,Medusa Sweatpants,,published,,,false,true,,pcol_01M70XZZYG2EDQEDPZXZAWBP3Q,,,,,,,,,,Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),,variant_01M70Y000GVS02WWBRV8TTXVZ4,M,PANTS-M,,,,false,false,,,,,,,,,,0,,prod_01M70XZZZ4QCEP179PD336GCSV,Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),,,opt_01M70XZZZ4P213SS2CKR7R5HC3,Size,M,,,,,sc_01M70XZZVJETKWXXT8RHV5DWRZ,,30,,,,,,"
   },
@@ -107,7 +107,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "transaction_id": "auto-01M7ZBV9W6F4EQ8J939461EGBA"
+      "transaction_id": "auto-01MAE34V3D208QAEV1X5CFW23X"
     }
   },
   "n2": {
@@ -123,11 +123,11 @@
     "body": {
       "notifications": [
         {
-          "id": "noti_01M7ZBV9TDSEXM7E9BG7DA7D5Y",
+          "id": "noti_01MAE34TZXAYVSTEEDVQ690HE2",
           "data": {
             "file": {
-              "url": "http://localhost:9000/static/private-1795275204256-1795275204256-product-exports.csv",
-              "filename": "1795275204256-product-exports.csv",
+              "url": "http://localhost:9000/static/private-1797916879767-1797916879767-product-exports.csv",
+              "filename": "1797916879767-product-exports.csv",
               "mimeType": "text/csv"
             },
             "title": "Product export",
@@ -135,11 +135,11 @@
           }
         },
         {
-          "id": "noti_01M7ZBVA00HMZN3BBXATZBC8DT",
+          "id": "noti_01MAE34V64TNZR4JZB9GT1W82Y",
           "data": {
             "file": {
-              "url": "http://localhost:9000/static/private-1795275204526-1795275204526-product-exports.csv",
-              "filename": "1795275204526-product-exports.csv",
+              "url": "http://localhost:9000/static/private-1797916879999-1797916879999-product-exports.csv",
+              "filename": "1797916879999-product-exports.csv",
               "mimeType": "text/csv"
             },
             "title": "Product export",
@@ -158,7 +158,7 @@
       "Content-Type": "text/csv; charset=utf-8",
       "X-Content-Type-Options": "nosniff",
       "X-Frame-Options": "SAMEORIGIN",
-      "Content-Security-Policy": "frame-ancestors 'self'"
+      "Content-Security-Policy": "frame-ancestors 'self', default-src 'none'; style-src 'unsafe-inline'; sandbox"
     },
     "body": "Product Id,Product Handle,Product Title,Product Type Id,Product Collection Id,Variant Id,Variant Title,Variant Sku,Variant Barcode,Variant Ean,Variant Upc,Variant Allow Backorder,Variant Manage Inventory,Variant Hs Code,Variant Origin Country,Variant Mid Code,Variant Material,Variant Weight,Variant Length,Variant Height,Variant Width,Variant Metadata,Variant Variant Rank,Variant Thumbnail,Variant Product Id,Variant Created At,Variant Updated At,Variant Deleted At,Variant Price USD,Variant Option 1 Id,Variant Option 1 Name,Variant Option 1 Value,Product Image 1,Product Image 2,Product Tag 1,Product Tag 2,Product Sales Channel 1,Product Sales Channel 2,Product Category 1,Variant Price EUR,Variant Option 2 Id,Variant Option 2 Name,Variant Option 2 Value\nprod_01M70XZZZ49MK9W0NV0YSF74CE,hoodie,Draft Hoodie,,,variant_01M70Y000G904MD1KJ0SDSRS44,Default,,,,,false,true,,,,,,,,,,0,,prod_01M70XZZZ49MK9W0NV0YSF74CE,Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),,50,opt_01M70XZZZ4ZNV4JQPKY3CQ1DSC,Default option,Default option value,,,,,,,,,,,\nprod_01M70XZZZ4FBS8GYD7B7RQYZPR,t-shirt,Medusa T-Shirt,ptyp_01M70XZZYC1YA9MY5K0S9BK6T7,pcol_01M70XZZYG2EDQEDPZXZAWBP3Q,variant_01M70Y000GD1GFQ2A5BCFM4S8Q,S / Black,SHIRT-S-BLACK,,,,false,true,,,,,,,,,,0,,prod_01M70XZZZ4FBS8GYD7B7RQYZPR,Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),,15,opt_01M70XZZZ41VTMWENQ2694WEQY,Size,S,https://example.com/shirt-front.png,https://example.com/shirt-back.png,cotton,sale,sc_01M70XZZVJETKWXXT8RHV5DWRZ,sc_01M70XZZXA6H8R3VPGTTWJMHK3,pcat_01M70XZZYX7VGGSB304DM7Y2RG,9.5,opt_01M70XZZZ4S5Y9QDKWGS85RWED,Color,Black\nprod_01M70XZZZ4FBS8GYD7B7RQYZPR,t-shirt,Medusa T-Shirt,ptyp_01M70XZZYC1YA9MY5K0S9BK6T7,pcol_01M70XZZYG2EDQEDPZXZAWBP3Q,variant_01M70Y000GR2HDG6AHJXMDD8MS,M / White,SHIRT-M-WHITE,,,,false,true,,,,,,,,,,0,,prod_01M70XZZZ4FBS8GYD7B7RQYZPR,Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),,17,opt_01M70XZZZ41VTMWENQ2694WEQY,Size,M,https://example.com/shirt-front.png,https://example.com/shirt-back.png,cotton,sale,sc_01M70XZZVJETKWXXT8RHV5DWRZ,sc_01M70XZZXA6H8R3VPGTTWJMHK3,pcat_01M70XZZYX7VGGSB304DM7Y2RG,12,opt_01M70XZZZ4S5Y9QDKWGS85RWED,Color,White\nprod_01M70XZZZ4QCEP179PD336GCSV,sweatpants,Medusa Sweatpants,,pcol_01M70XZZYG2EDQEDPZXZAWBP3Q,variant_01M70Y000GM1QZKX7G9P8G7G1S,L,PANTS-L,,,,true,true,,,,,,,,,,0,,prod_01M70XZZZ4QCEP179PD336GCSV,Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),,,opt_01M70XZZZ4P213SS2CKR7R5HC3,Size,L,,,,,sc_01M70XZZVJETKWXXT8RHV5DWRZ,,pcat_01M70XZZYR1AEAYH942Q4KFQG5,32.99,,,\nprod_01M70XZZZ4QCEP179PD336GCSV,sweatpants,Medusa Sweatpants,,pcol_01M70XZZYG2EDQEDPZXZAWBP3Q,variant_01M70Y000GVS02WWBRV8TTXVZ4,M,PANTS-M,,,,false,false,,,,,,,,,,0,,prod_01M70XZZZ4QCEP179PD336GCSV,Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),,,opt_01M70XZZZ4P213SS2CKR7R5HC3,Size,M,,,,,sc_01M70XZZVJETKWXXT8RHV5DWRZ,,pcat_01M70XZZYR1AEAYH942Q4KFQG5,30,,,"
   },
@@ -173,7 +173,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "transaction_id": "auto-01M7ZBVA6RGF0JN5H3KDPR7CPB"
+      "transaction_id": "auto-01MAE34VAGMYY9ERXKGVP3CMN3"
     }
   },
   "n3": {
@@ -189,11 +189,11 @@
     "body": {
       "notifications": [
         {
-          "id": "noti_01M7ZBV9TDSEXM7E9BG7DA7D5Y",
+          "id": "noti_01MAE34TZXAYVSTEEDVQ690HE2",
           "data": {
             "file": {
-              "url": "http://localhost:9000/static/private-1795275204256-1795275204256-product-exports.csv",
-              "filename": "1795275204256-product-exports.csv",
+              "url": "http://localhost:9000/static/private-1797916879767-1797916879767-product-exports.csv",
+              "filename": "1797916879767-product-exports.csv",
               "mimeType": "text/csv"
             },
             "title": "Product export",
@@ -201,11 +201,11 @@
           }
         },
         {
-          "id": "noti_01M7ZBVA00HMZN3BBXATZBC8DT",
+          "id": "noti_01MAE34V64TNZR4JZB9GT1W82Y",
           "data": {
             "file": {
-              "url": "http://localhost:9000/static/private-1795275204526-1795275204526-product-exports.csv",
-              "filename": "1795275204526-product-exports.csv",
+              "url": "http://localhost:9000/static/private-1797916879999-1797916879999-product-exports.csv",
+              "filename": "1797916879999-product-exports.csv",
               "mimeType": "text/csv"
             },
             "title": "Product export",
@@ -213,11 +213,11 @@
           }
         },
         {
-          "id": "noti_01M7ZBVAA7JTC154FJMWMHY041",
+          "id": "noti_01MAE34VBK1KWQM9S666FQWS2S",
           "data": {
             "file": {
-              "url": "http://localhost:9000/static/private-1795275204915-1795275204915-product-exports.csv",
-              "filename": "1795275204915-product-exports.csv",
+              "url": "http://localhost:9000/static/private-1797916880226-1797916880226-product-exports.csv",
+              "filename": "1797916880226-product-exports.csv",
               "mimeType": "text/csv"
             },
             "title": "Product export",
@@ -236,7 +236,7 @@
       "Content-Type": "text/csv; charset=utf-8",
       "X-Content-Type-Options": "nosniff",
       "X-Frame-Options": "SAMEORIGIN",
-      "Content-Security-Policy": "frame-ancestors 'self'"
+      "Content-Security-Policy": "frame-ancestors 'self', default-src 'none'; style-src 'unsafe-inline'; sandbox"
     },
     "body": "Product Id,Product Handle,Product Title,Variant Sku,Variant Id\nprod_01M70XZZZ4FBS8GYD7B7RQYZPR,t-shirt,Medusa T-Shirt,SHIRT-S-BLACK,variant_01M70Y000GD1GFQ2A5BCFM4S8Q\nprod_01M70XZZZ4FBS8GYD7B7RQYZPR,t-shirt,Medusa T-Shirt,SHIRT-M-WHITE,variant_01M70Y000GR2HDG6AHJXMDD8MS\nprod_01M70XZZZ4QCEP179PD336GCSV,sweatpants,Medusa Sweatpants,PANTS-L,variant_01M70Y000GM1QZKX7G9P8G7G1S\nprod_01M70XZZZ4QCEP179PD336GCSV,sweatpants,Medusa Sweatpants,PANTS-M,variant_01M70Y000GVS02WWBRV8TTXVZ4"
   }

@@ -1,0 +1,242 @@
+[
+ {
+  "name": "login",
+  "method": "POST",
+  "path": "/auth/user/emailpass",
+  "body": {
+   "email": "admin@medusa-test.com",
+   "password": "supersecret"
+  }
+ },
+ {
+  "name": "pk",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/api-keys",
+  "body": {
+   "title": "Store",
+   "type": "publishable"
+  }
+ },
+ {
+  "name": "channels",
+  "method": "GET",
+  "bearer": "login",
+  "path": "/admin/sales-channels?order=name&fields=id,name"
+ },
+ {
+  "name": "link",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/api-keys/{{pk.api_key.id}}/sales-channels?fields=id",
+  "body": {
+   "add": [
+    "{{channels.sales_channels.0.id}}"
+   ]
+  }
+ },
+ {
+  "name": "regions",
+  "method": "GET",
+  "path": "/store/regions?order=name&fields=id,name",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "products",
+  "method": "GET",
+  "path": "/store/products?fields=id,title,variants.id,variants.sku&order=title",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "create_outside",
+  "method": "POST",
+  "path": "/store/carts?fields=id,region_id,shipping_address.country_code,billing_address.country_code,items.quantity",
+  "body": {
+   "region_id": "{{regions.regions.0.id}}",
+   "shipping_address": {
+    "country_code": "us"
+   },
+   "items": [
+    {
+     "variant_id": "{{products.products.1.variants.0.id}}",
+     "quantity": 1
+    }
+   ]
+  },
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "create_upper",
+  "method": "POST",
+  "path": "/store/carts?fields=id,region_id,shipping_address.country_code,billing_address.country_code,items.quantity",
+  "body": {
+   "region_id": "{{regions.regions.0.id}}",
+   "shipping_address": {
+    "country_code": "DE"
+   },
+   "items": [
+    {
+     "variant_id": "{{products.products.1.variants.0.id}}",
+     "quantity": 1
+    }
+   ]
+  },
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "cart",
+  "method": "POST",
+  "path": "/store/carts?fields=id,region_id,shipping_address.country_code,billing_address.country_code,items.quantity",
+  "body": {
+   "region_id": "{{regions.regions.0.id}}",
+   "items": [
+    {
+     "variant_id": "{{products.products.1.variants.0.id}}",
+     "quantity": 1
+    }
+   ]
+  },
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "update_outside",
+  "method": "POST",
+  "path": "/store/carts/{{cart.cart.id}}?fields=id,region_id,shipping_address.country_code,billing_address.country_code,items.quantity",
+  "body": {
+   "shipping_address": {
+    "country_code": "us",
+    "city": "Austin"
+   }
+  },
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "update_unknown",
+  "method": "POST",
+  "path": "/store/carts/{{cart.cart.id}}?fields=id,region_id,shipping_address.country_code,billing_address.country_code,items.quantity",
+  "body": {
+   "shipping_address": {
+    "country_code": "zz"
+   }
+  },
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "update_upper",
+  "method": "POST",
+  "path": "/store/carts/{{cart.cart.id}}?fields=id,region_id,shipping_address.country_code,billing_address.country_code,items.quantity",
+  "body": {
+   "shipping_address": {
+    "country_code": "FR",
+    "city": "Paris"
+   }
+  },
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "billing_outside",
+  "method": "POST",
+  "path": "/store/carts/{{cart.cart.id}}?fields=id,region_id,shipping_address.country_code,billing_address.country_code,items.quantity",
+  "body": {
+   "billing_address": {
+    "country_code": "us"
+   }
+  },
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "region_change",
+  "method": "POST",
+  "path": "/store/carts/{{cart.cart.id}}?fields=id,region_id,shipping_address.country_code,billing_address.country_code,items.quantity",
+  "body": {
+   "region_id": "{{regions.regions.1.id}}"
+  },
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "region_and_address",
+  "method": "POST",
+  "path": "/store/carts/{{cart.cart.id}}?fields=id,region_id,shipping_address.country_code,billing_address.country_code,items.quantity",
+  "body": {
+   "region_id": "{{regions.regions.0.id}}",
+   "shipping_address": {
+    "country_code": "it"
+   }
+  },
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "region_and_address_outside",
+  "method": "POST",
+  "path": "/store/carts/{{cart.cart.id}}?fields=id,region_id,shipping_address.country_code,billing_address.country_code,items.quantity",
+  "body": {
+   "region_id": "{{regions.regions.1.id}}",
+   "shipping_address": {
+    "country_code": "it"
+   }
+  },
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "region_empty",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/regions?fields=id,name",
+  "body": {
+   "name": "Anywhere",
+   "currency_code": "eur"
+  }
+ },
+ {
+  "name": "no_countries",
+  "method": "POST",
+  "path": "/store/carts?fields=id,region_id,shipping_address.country_code,billing_address.country_code,items.quantity",
+  "body": {
+   "region_id": "{{region_empty.region.id}}",
+   "shipping_address": {
+    "country_code": "dk"
+   },
+   "items": [
+    {
+     "variant_id": "{{products.products.1.variants.0.id}}",
+     "quantity": 1
+    }
+   ]
+  },
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "cart_after",
+  "method": "GET",
+  "path": "/store/carts/{{cart.cart.id}}?fields=id,region_id,shipping_address.country_code,billing_address.country_code,items.quantity",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ }
+]

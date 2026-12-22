@@ -11,8 +11,8 @@
           "value": "0.5",
           "precision": 20
         },
-        "created_at": "2026-11-12T04:48:15.037Z",
-        "updated_at": "2026-11-12T04:48:15.037Z",
+        "created_at": "2026-12-22T05:17:32.897Z",
+        "updated_at": "2026-12-22T05:17:32.897Z",
         "deleted_at": null,
         "rounding": 0.5
       }
@@ -29,8 +29,8 @@
         "value": "0",
         "precision": 20
       },
-      "created_at": "2026-11-12T04:48:15.047Z",
-      "updated_at": "2026-11-12T04:48:15.047Z",
+      "created_at": "2026-12-22T05:17:32.900Z",
+      "updated_at": "2026-12-22T05:17:32.900Z",
       "deleted_at": null,
       "rounding": 0
     }
@@ -52,8 +52,8 @@
         "value": "0.25",
         "precision": 20
       },
-      "created_at": "2026-11-12T04:48:15.037Z",
-      "updated_at": "2026-11-12T04:48:15.062Z",
+      "created_at": "2026-12-22T05:17:32.897Z",
+      "updated_at": "2026-12-22T05:17:32.908Z",
       "deleted_at": null,
       "rounding": 0.25
     }
@@ -70,8 +70,8 @@
           "value": "0",
           "precision": 20
         },
-        "created_at": "2026-11-12T04:48:15.047Z",
-        "updated_at": "2026-11-12T04:48:15.066Z",
+        "created_at": "2026-12-22T05:17:32.900Z",
+        "updated_at": "2026-12-22T05:17:32.912Z",
         "deleted_at": null,
         "rounding": 0
       }
@@ -95,8 +95,8 @@
           "value": "0.25",
           "precision": 20
         },
-        "created_at": "2026-11-12T04:48:15.037Z",
-        "updated_at": "2026-11-12T04:48:15.062Z",
+        "created_at": "2026-12-22T05:17:32.897Z",
+        "updated_at": "2026-12-22T05:17:32.908Z",
         "deleted_at": null,
         "rounding": 0.25
       },
@@ -110,8 +110,8 @@
           "value": "0",
           "precision": 20
         },
-        "created_at": "2026-11-12T04:48:15.047Z",
-        "updated_at": "2026-11-12T04:48:15.066Z",
+        "created_at": "2026-12-22T05:17:32.900Z",
+        "updated_at": "2026-12-22T05:17:32.912Z",
         "deleted_at": null,
         "rounding": 0
       }
@@ -132,7 +132,7 @@
       },
       {
         "code": "xtt",
-        "deleted_at": "2026-11-12T04:48:15.072Z"
+        "deleted_at": "2026-12-22T05:17:32.918Z"
       }
     ]
   },
@@ -204,13 +204,13 @@
   "img_create": {
     "result": [
       {
-        "id": "img_01M771BGQPZZM32SRJV6EESC55",
+        "id": "img_01MAE2XXCHW6EB4M53Q6TM6NGQ",
         "url": "https://example.com/new.png",
         "metadata": null,
         "rank": 5,
         "product_id": "prod_01M70J8YMWC9V1RW739W6F02A6",
-        "created_at": "2026-11-12T04:48:15.094Z",
-        "updated_at": "2026-11-12T04:48:15.094Z",
+        "created_at": "2026-12-22T05:17:32.945Z",
+        "updated_at": "2026-12-22T05:17:32.945Z",
         "deleted_at": null,
         "variants": []
       }
@@ -218,7 +218,7 @@
   },
   "img.update": {
     "result": {
-      "id": "img_01M771BGQPZZM32SRJV6EESC55",
+      "id": "img_01MAE2XXCHW6EB4M53Q6TM6NGQ",
       "url": "https://example.com/new.png",
       "metadata": {
         "alt": "New"
@@ -228,14 +228,14 @@
       "product": {
         "id": "prod_01M70J8YMWC9V1RW739W6F02A6"
       },
-      "created_at": "2026-11-12T04:48:15.094Z",
-      "updated_at": "2026-11-12T04:48:15.100Z",
+      "created_at": "2026-12-22T05:17:32.945Z",
+      "updated_at": "2026-12-22T05:17:32.951Z",
       "deleted_at": null
     }
   },
   "img.update.metadata-merge": {
     "result": {
-      "id": "img_01M771BGQPZZM32SRJV6EESC55",
+      "id": "img_01MAE2XXCHW6EB4M53Q6TM6NGQ",
       "url": "https://example.com/new.png",
       "metadata": {
         "alt": "New",
@@ -246,21 +246,21 @@
       "product": {
         "id": "prod_01M70J8YMWC9V1RW739W6F02A6"
       },
-      "created_at": "2026-11-12T04:48:15.094Z",
-      "updated_at": "2026-11-12T04:48:15.104Z",
+      "created_at": "2026-12-22T05:17:32.945Z",
+      "updated_at": "2026-12-22T05:17:32.956Z",
       "deleted_at": null
     }
   },
   "optval.create": {
     "result": [
       {
-        "id": "optval_01M771BGR3NZZQFFT1YWWQWJGV",
+        "id": "optval_01MAE2XXCY27P939J2HM7B140D",
         "value": "XL",
         "rank": null,
         "metadata": null,
         "option_id": "opt_01M70J8YMWETYJEXD534QNNGJS",
-        "created_at": "2026-11-12T04:48:15.107Z",
-        "updated_at": "2026-11-12T04:48:15.107Z",
+        "created_at": "2026-12-22T05:17:32.958Z",
+        "updated_at": "2026-12-22T05:17:32.958Z",
         "deleted_at": null,
         "variants": [],
         "product_options": []
@@ -285,7 +285,7 @@
       "product_image_id": [
         "img_01M70J8YMXGMY7PX01MY8CTDQ2",
         "img_01M70J8YMXEFH4DRP8NDQYA7TY",
-        "img_01M771BGQPZZM32SRJV6EESC55"
+        "img_01MAE2XXCHW6EB4M53Q6TM6NGQ"
       ]
     }
   },
@@ -299,36 +299,36 @@
       {
         "id": "variant_01M70J8YMWHNY7EWVXCNMRN1ZC",
         "sku": "SHIRT-L-WHITE",
-        "deleted_at": "2026-11-12T04:48:15.111Z"
+        "deleted_at": "2026-12-22T05:17:32.963Z"
       },
       {
         "id": "variant_01M70J8YMWJJXWWPZ852KHQ787",
         "sku": "SHIRT-M-BLACK",
-        "deleted_at": "2026-11-12T04:48:15.111Z"
+        "deleted_at": "2026-12-22T05:17:32.963Z"
       },
       {
         "id": "variant_01M70J8YMW7V1X4A0V5HDKPRW3",
         "sku": "SHIRT-S-BLACK",
-        "deleted_at": "2026-11-12T04:48:15.111Z"
+        "deleted_at": "2026-12-22T05:17:32.963Z"
       }
     ]
   },
   "images.after-soft-delete": {
     "result": [
       {
-        "id": "img_01M771BGQPZZM32SRJV6EESC55",
+        "id": "img_01MAE2XXCHW6EB4M53Q6TM6NGQ",
         "url": "https://example.com/new.png",
-        "deleted_at": "2026-11-12T04:48:15.111Z"
+        "deleted_at": "2026-12-22T05:17:32.963Z"
       },
       {
         "id": "img_01M70J8YMXGMY7PX01MY8CTDQ2",
         "url": "https://example.com/shirt-1.png",
-        "deleted_at": "2026-11-12T04:48:15.111Z"
+        "deleted_at": "2026-12-22T05:17:32.963Z"
       },
       {
         "id": "img_01M70J8YMXEFH4DRP8NDQYA7TY",
         "url": "https://example.com/shirt-2.png",
-        "deleted_at": "2026-11-12T04:48:15.111Z"
+        "deleted_at": "2026-12-22T05:17:32.963Z"
       }
     ]
   },
@@ -350,7 +350,7 @@
       "product_image_id": [
         "img_01M70J8YMXGMY7PX01MY8CTDQ2",
         "img_01M70J8YMXEFH4DRP8NDQYA7TY",
-        "img_01M771BGQPZZM32SRJV6EESC55"
+        "img_01MAE2XXCHW6EB4M53Q6TM6NGQ"
       ]
     }
   },
@@ -392,7 +392,7 @@
             "product_id": "prod_01M70J8YMWC9V1RW739W6F02A6"
           },
           {
-            "id": "img_01M771BGQPZZM32SRJV6EESC55",
+            "id": "img_01MAE2XXCHW6EB4M53Q6TM6NGQ",
             "url": "https://example.com/new.png",
             "product_id": "prod_01M70J8YMWC9V1RW739W6F02A6"
           }

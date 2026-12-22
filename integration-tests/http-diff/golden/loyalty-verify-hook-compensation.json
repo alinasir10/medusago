@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzYwMzgsImV4cCI6MTc5NTM2MjQzOH0.MSld4-DcoOeoO_oLg6VnrIadhiTOq9F6dyZ3vn9CECs"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTc1ODIsImV4cCI6MTc5ODAwMzk4Mn0.KIMVhcwy29z57hliZewKp5e8KVyeAX5_ZD5MCCknPLE"
     }
   },
   "pk": {
@@ -25,17 +25,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZCMR3JVTTYAQN3HESG92NY",
-        "token": "pk_64c17d571d4a77313f706772f7e40092c8d651ca4ad1c78c4fc36a5701688a7f",
-        "redacted": "pk_64c***a7f",
+        "id": "apk_01MAE3T929MNGN5YYR3HYVA9RQ",
+        "token": "pk_b1dbb47e24feea7cbd10278afe8089735b5c5a419889ee2915f2f6fdf19ff1e4",
+        "redacted": "pk_b1d***1e4",
         "title": "Store",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-11-21T15:47:18.258Z",
-        "updated_at": "2026-11-21T15:47:18.258Z",
+        "created_at": "2026-12-22T05:33:02.409Z",
+        "updated_at": "2026-12-22T05:33:02.409Z",
         "deleted_at": null
       }
     }
@@ -78,7 +78,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZCMR3JVTTYAQN3HESG92NY"
+        "id": "apk_01MAE3T929MNGN5YYR3HYVA9RQ"
       }
     }
   },
@@ -139,7 +139,7 @@
         "id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
         "fulfillment_sets": [
           {
-            "id": "fuset_01M7ZCMR58AFXTR862RWQNYBJP"
+            "id": "fuset_01MAE3T93H7M9Q1PWZQ8N1A5Q4"
           }
         ]
       }
@@ -157,10 +157,10 @@
     },
     "body": {
       "fulfillment_set": {
-        "id": "fuset_01M7ZCMR58AFXTR862RWQNYBJP",
+        "id": "fuset_01MAE3T93H7M9Q1PWZQ8N1A5Q4",
         "service_zones": [
           {
-            "id": "serzo_01M7ZCMR5TRVKMCJQZZKGC6G1F"
+            "id": "serzo_01MAE3T93YDQ21HZ688N9QQPMT"
           }
         ]
       }
@@ -220,7 +220,7 @@
     },
     "body": {
       "shipping_option": {
-        "id": "so_01M7ZCMR71YMPQBSY68EJSK8BK"
+        "id": "so_01MAE3T953A9NPGW2ETGXSZ41E"
       }
     }
   },
@@ -277,7 +277,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNN1pDTVI5UEQwNjg1RjVEN1pDTlozRzciLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7fSwidXNlcl9tZXRhZGF0YSI6e30sImlhdCI6MTc5NTI3NjAzOCwiZXhwIjoxNzk1MzYyNDM4fQ.BdNV98nakKaiExjX9KUgn2UcRPyWFW0fXMboyy1RKGY"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQUUzVDk3VjVISzVKQ0tZUDBBWDNKRTciLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7fSwidXNlcl9tZXRhZGF0YSI6e30sImlhdCI6MTc5NzkxNzU4MiwiZXhwIjoxNzk4MDAzOTgyfQ.hrwpUqWCvUSymho1ZVYvZohaWkr5kh9FhFYW3tfmXOo"
     }
   },
   "cust1": {
@@ -292,7 +292,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZCMRA58CXSKSDNVV8PWB4W"
+        "id": "cus_01MAE3T98BJR979MQ5QZHCEXC4"
       }
     }
   },
@@ -307,7 +307,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMU03WkNNUkE1OENYU0tTRE5WVjhQV0I0VyIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNN1pDTVI5UEQwNjg1RjVEN1pDTlozRzciLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxTTdaQ01SQTU4Q1hTS1NETlZWOFBXQjRXIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzYwMzgsImV4cCI6MTc5NTM2MjQzOH0.OhWzwxtWRVLslWsW20BzHPis-bJPWoAft_htNRnfRUI"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMU1BRTNUOThCSlI5NzlNUTVRWkhDRVhDNCIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQUUzVDk3VjVISzVKQ0tZUDBBWDNKRTciLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxTUFFM1Q5OEJKUjk3OU1RNVFaSENFWEM0In0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTc1ODIsImV4cCI6MTc5ODAwMzk4Mn0.aVp4XUnGLljIvoTPFco56IH8GjLfW-GwZqRwecJgG0w"
     }
   },
   "gc": {
@@ -322,7 +322,7 @@
     },
     "body": {
       "gift_card": {
-        "id": "gcard_01M7ZCMRC3XSZKRBV9QH70XVTY",
+        "id": "gcard_01MAE3T9A5MTS1E14HBR1VJYJD",
         "code": "CHECKOUT10",
         "value": 10,
         "status": "redeemed",
@@ -342,7 +342,7 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP"
+        "id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF"
       }
     }
   },
@@ -358,7 +358,7 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+        "id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
         "balance": 50
       }
     }
@@ -375,7 +375,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCMRF7MMXVSQSF16RA8CXN",
+        "id": "cart_01MAE3T9DCDCHBKNNZV7DHGG34",
         "total": 19
       }
     }
@@ -392,7 +392,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCMRF7MMXVSQSF16RA8CXN",
+        "id": "cart_01MAE3T9DCDCHBKNNZV7DHGG34",
         "total": 23.5
       }
     }
@@ -409,23 +409,23 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCMRF7MMXVSQSF16RA8CXN",
+        "id": "cart_01MAE3T9DCDCHBKNNZV7DHGG34",
         "total": 13.5,
         "original_total": 23.5,
         "credit_line_total": 10,
         "credit_lines": [
           {
-            "id": "cacl_01M7ZCMS0BDXQN8TJDEWW7FDDE",
-            "cart_id": "cart_01M7ZCMRF7MMXVSQSF16RA8CXN",
+            "id": "cacl_01MAE3T9W7XRBRZ3BBZW6A6Z32",
+            "cart_id": "cart_01MAE3T9DCDCHBKNNZV7DHGG34",
             "reference": "gift-card",
-            "reference_id": "gcard_01M7ZCMRC3XSZKRBV9QH70XVTY",
+            "reference_id": "gcard_01MAE3T9A5MTS1E14HBR1VJYJD",
             "raw_amount": {
               "value": "10",
               "precision": 20
             },
             "metadata": {},
-            "created_at": "2026-11-21T15:47:19.179Z",
-            "updated_at": "2026-11-21T15:47:19.179Z",
+            "created_at": "2026-12-22T05:33:03.239Z",
+            "updated_at": "2026-12-22T05:33:03.239Z",
             "deleted_at": null,
             "amount": 10,
             "subtotal": 10,
@@ -455,23 +455,23 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCMRF7MMXVSQSF16RA8CXN",
+        "id": "cart_01MAE3T9DCDCHBKNNZV7DHGG34",
         "total": 0,
         "original_total": 23.5,
         "credit_line_total": 23.5,
         "credit_lines": [
           {
-            "id": "cacl_01M7ZCMS2K1PDRXRTMBN2GFFSZ",
-            "cart_id": "cart_01M7ZCMRF7MMXVSQSF16RA8CXN",
+            "id": "cacl_01MAE3T9XJ0R6JXD3B29S37K5G",
+            "cart_id": "cart_01MAE3T9DCDCHBKNNZV7DHGG34",
             "reference": "store-credit",
-            "reference_id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+            "reference_id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
             "raw_amount": {
               "value": "13.5",
               "precision": 20
             },
             "metadata": {},
-            "created_at": "2026-11-21T15:47:19.251Z",
-            "updated_at": "2026-11-21T15:47:19.251Z",
+            "created_at": "2026-12-22T05:33:03.282Z",
+            "updated_at": "2026-12-22T05:33:03.282Z",
             "deleted_at": null,
             "amount": 13.5,
             "subtotal": 13.5,
@@ -486,17 +486,17 @@
             }
           },
           {
-            "id": "cacl_01M7ZCMS8NKJPEGDAQM1YEXABN",
-            "cart_id": "cart_01M7ZCMRF7MMXVSQSF16RA8CXN",
+            "id": "cacl_01MAE3TA398HDCZ93F926PTZAK",
+            "cart_id": "cart_01MAE3T9DCDCHBKNNZV7DHGG34",
             "reference": "gift-card",
-            "reference_id": "gcard_01M7ZCMRC3XSZKRBV9QH70XVTY",
+            "reference_id": "gcard_01MAE3T9A5MTS1E14HBR1VJYJD",
             "raw_amount": {
               "value": "10",
               "precision": 20
             },
             "metadata": {},
-            "created_at": "2026-11-21T15:47:19.445Z",
-            "updated_at": "2026-11-21T15:47:19.445Z",
+            "created_at": "2026-12-22T05:33:03.465Z",
+            "updated_at": "2026-12-22T05:33:03.465Z",
             "deleted_at": null,
             "amount": 10,
             "subtotal": 10,
@@ -526,13 +526,13 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCMRF7MMXVSQSF16RA8CXN",
+        "id": "cart_01MAE3T9DCDCHBKNNZV7DHGG34",
         "currency_code": "eur",
         "email": "checkout@customer.test",
         "locale": null,
         "region_id": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9",
-        "created_at": "2026-11-21T15:47:18.632Z",
-        "updated_at": "2026-11-21T15:47:18.632Z",
+        "created_at": "2026-12-22T05:33:02.765Z",
+        "updated_at": "2026-12-22T05:33:02.765Z",
         "completed_at": null,
         "total": 0,
         "subtotal": 23.5,
@@ -561,12 +561,12 @@
         "credit_line_total": 23.5,
         "metadata": null,
         "sales_channel_id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
-        "shipping_address_id": "caaddr_01M7ZCMRF8D50WKD0N5A13EFFE",
-        "billing_address_id": "caaddr_01M7ZCMRF8ETS1E5DGV1EHFEJ0",
-        "customer_id": "cus_01M7ZCMRA58CXSKSDNVV8PWB4W",
+        "shipping_address_id": "caaddr_01MAE3T9DDB8ZZJE1TC5XH2VH3",
+        "billing_address_id": "caaddr_01MAE3T9DD4CPC392FF0H3SM2G",
+        "customer_id": "cus_01MAE3T98BJR979MQ5QZHCEXC4",
         "items": [
           {
-            "id": "cali_01M7ZCMRF8T15HTDNRFR0YP0BQ",
+            "id": "cali_01MAE3T9DDH4NZ8X719RRBZMXG",
             "thumbnail": "https://example.com/shirt-front.png",
             "variant_id": "variant_01M70Y000GD1GFQ2A5BCFM4S8Q",
             "product_id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
@@ -583,8 +583,8 @@
             "variant_title": "S / Black",
             "requires_shipping": true,
             "metadata": {},
-            "created_at": "2026-11-21T15:47:18.632Z",
-            "updated_at": "2026-11-21T15:47:18.632Z",
+            "created_at": "2026-12-22T05:33:02.765Z",
+            "updated_at": "2026-12-22T05:33:02.765Z",
             "title": "Medusa T-Shirt",
             "quantity": 2,
             "unit_price": 9.5,
@@ -616,14 +616,14 @@
           {
             "amount": 4.5,
             "is_tax_inclusive": false,
-            "shipping_option_id": "so_01M7ZCMR71YMPQBSY68EJSK8BK",
-            "id": "casm_01M7ZCMRMMHCEY1464JNZP0CTE",
+            "shipping_option_id": "so_01MAE3T953A9NPGW2ETGXSZ41E",
+            "id": "casm_01MAE3T9KFNJDTCK93009B2TXP",
             "tax_lines": [],
             "adjustments": []
           }
         ],
         "shipping_address": {
-          "id": "caaddr_01M7ZCMRF8D50WKD0N5A13EFFE",
+          "id": "caaddr_01MAE3T9DDB8ZZJE1TC5XH2VH3",
           "first_name": "Test",
           "last_name": "Buyer",
           "company": null,
@@ -636,7 +636,7 @@
           "phone": null
         },
         "billing_address": {
-          "id": "caaddr_01M7ZCMRF8ETS1E5DGV1EHFEJ0",
+          "id": "caaddr_01MAE3T9DD4CPC392FF0H3SM2G",
           "first_name": null,
           "last_name": null,
           "company": null,
@@ -650,17 +650,17 @@
         },
         "credit_lines": [
           {
-            "id": "cacl_01M7ZCMS2K1PDRXRTMBN2GFFSZ",
-            "cart_id": "cart_01M7ZCMRF7MMXVSQSF16RA8CXN",
+            "id": "cacl_01MAE3T9XJ0R6JXD3B29S37K5G",
+            "cart_id": "cart_01MAE3T9DCDCHBKNNZV7DHGG34",
             "reference": "store-credit",
-            "reference_id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+            "reference_id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
             "raw_amount": {
               "value": "13.5",
               "precision": 20
             },
             "metadata": {},
-            "created_at": "2026-11-21T15:47:19.251Z",
-            "updated_at": "2026-11-21T15:47:19.251Z",
+            "created_at": "2026-12-22T05:33:03.282Z",
+            "updated_at": "2026-12-22T05:33:03.282Z",
             "deleted_at": null,
             "amount": 13.5,
             "subtotal": 13.5,
@@ -675,17 +675,17 @@
             }
           },
           {
-            "id": "cacl_01M7ZCMS8NKJPEGDAQM1YEXABN",
-            "cart_id": "cart_01M7ZCMRF7MMXVSQSF16RA8CXN",
+            "id": "cacl_01MAE3TA398HDCZ93F926PTZAK",
+            "cart_id": "cart_01MAE3T9DCDCHBKNNZV7DHGG34",
             "reference": "gift-card",
-            "reference_id": "gcard_01M7ZCMRC3XSZKRBV9QH70XVTY",
+            "reference_id": "gcard_01MAE3T9A5MTS1E14HBR1VJYJD",
             "raw_amount": {
               "value": "10",
               "precision": 20
             },
             "metadata": {},
-            "created_at": "2026-11-21T15:47:19.445Z",
-            "updated_at": "2026-11-21T15:47:19.445Z",
+            "created_at": "2026-12-22T05:33:03.465Z",
+            "updated_at": "2026-12-22T05:33:03.465Z",
             "deleted_at": null,
             "amount": 10,
             "subtotal": 10,
@@ -701,7 +701,7 @@
           }
         ],
         "customer": {
-          "id": "cus_01M7ZCMRA58CXSKSDNVV8PWB4W",
+          "id": "cus_01MAE3T98BJR979MQ5QZHCEXC4",
           "email": "checkout@customer.test",
           "groups": []
         },
@@ -765,7 +765,7 @@
     },
     "body": {
       "payment_collection": {
-        "id": "pay_col_01M7ZCMSA4G1E404SC1H6S59M8",
+        "id": "pay_col_01MAE3TA5AZBV282V1ZC777XK3",
         "amount": 0
       }
     }
@@ -782,7 +782,7 @@
     },
     "body": {
       "payment_collection": {
-        "id": "pay_col_01M7ZCMSA4G1E404SC1H6S59M8",
+        "id": "pay_col_01MAE3TA5AZBV282V1ZC777XK3",
         "amount": 0
       }
     }
@@ -800,7 +800,7 @@
     "body": {
       "type": "order",
       "order": {
-        "id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+        "id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
         "status": "pending",
         "summary": {
           "paid_total": 0,
@@ -873,22 +873,22 @@
         "credit_line_total": 23.5,
         "credit_line_subtotal": 23.5,
         "credit_line_tax_total": 0,
-        "created_at": "2026-11-21T15:47:19.633Z",
-        "updated_at": "2026-11-21T15:47:19.633Z",
+        "created_at": "2026-12-22T05:33:03.653Z",
+        "updated_at": "2026-12-22T05:33:03.653Z",
         "credit_lines": [
           {
-            "id": "ordcl_01M7ZCMSEH7Z2A9131S7QB1G20",
+            "id": "ordcl_01MAE3TA95TSV7PR2YSQCX38VG",
             "version": 1,
             "reference": "store-credit",
-            "reference_id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+            "reference_id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
             "raw_amount": {
               "value": "13.5",
               "precision": 20
             },
             "metadata": {},
-            "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
-            "created_at": "2026-11-21T15:47:19.634Z",
-            "updated_at": "2026-11-21T15:47:19.634Z",
+            "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
+            "created_at": "2026-12-22T05:33:03.653Z",
+            "updated_at": "2026-12-22T05:33:03.653Z",
             "deleted_at": null,
             "amount": 13.5,
             "subtotal": 13.5,
@@ -903,18 +903,18 @@
             }
           },
           {
-            "id": "ordcl_01M7ZCMSEH3SRBHP4DXVF30A30",
+            "id": "ordcl_01MAE3TA95VZE87HG6TNH2F9YX",
             "version": 1,
             "reference": "gift-card",
-            "reference_id": "gcard_01M7ZCMRC3XSZKRBV9QH70XVTY",
+            "reference_id": "gcard_01MAE3T9A5MTS1E14HBR1VJYJD",
             "raw_amount": {
               "value": "10",
               "precision": 20
             },
             "metadata": {},
-            "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
-            "created_at": "2026-11-21T15:47:19.634Z",
-            "updated_at": "2026-11-21T15:47:19.634Z",
+            "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
+            "created_at": "2026-12-22T05:33:03.653Z",
+            "updated_at": "2026-12-22T05:33:03.653Z",
             "deleted_at": null,
             "amount": 10,
             "subtotal": 10,
@@ -931,7 +931,7 @@
         ],
         "items": [
           {
-            "id": "ordli_01M7ZCMSEGJZADG3229S3GSEP3",
+            "id": "ordli_01MAE3TA948AS9MYK3MW9CBA11",
             "title": "Medusa T-Shirt",
             "subtitle": "S / Black",
             "thumbnail": "https://example.com/shirt-front.png",
@@ -959,8 +959,8 @@
               "value": "9.5",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:47:19.634Z",
-            "updated_at": "2026-11-21T15:47:19.634Z",
+            "created_at": "2026-12-22T05:33:03.653Z",
+            "updated_at": "2026-12-22T05:33:03.653Z",
             "deleted_at": null,
             "tax_lines": [],
             "adjustments": [],
@@ -973,10 +973,10 @@
             },
             "line_item_metadata": {},
             "detail": {
-              "id": "orditem_01M7ZCMSEHGKWJESBS91NVHW3Y",
+              "id": "orditem_01MAE3TA94070A6H2XACHCZH0Z",
               "version": 1,
               "metadata": {},
-              "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+              "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
               "raw_unit_price": null,
               "raw_compare_at_unit_price": null,
               "raw_quantity": {
@@ -1011,10 +1011,10 @@
                 "value": "0",
                 "precision": 20
               },
-              "created_at": "2026-11-21T15:47:19.634Z",
-              "updated_at": "2026-11-21T15:47:19.634Z",
+              "created_at": "2026-12-22T05:33:03.653Z",
+              "updated_at": "2026-12-22T05:33:03.653Z",
               "deleted_at": null,
-              "item_id": "ordli_01M7ZCMSEGJZADG3229S3GSEP3",
+              "item_id": "ordli_01MAE3TA948AS9MYK3MW9CBA11",
               "unit_price": null,
               "compare_at_unit_price": null,
               "quantity": 2,
@@ -1173,7 +1173,7 @@
           }
         ],
         "shipping_address": {
-          "id": "ordaddr_01M7ZCMSEE1DTK9FN7GN5XRWGH",
+          "id": "ordaddr_01MAE3TA919GHZZ33X7AK62V3C",
           "customer_id": null,
           "company": null,
           "first_name": "Test",
@@ -1186,12 +1186,12 @@
           "postal_code": "10115",
           "phone": null,
           "metadata": null,
-          "created_at": "2026-11-21T15:47:18.632Z",
-          "updated_at": "2026-11-21T15:47:18.632Z",
+          "created_at": "2026-12-22T05:33:02.765Z",
+          "updated_at": "2026-12-22T05:33:02.765Z",
           "deleted_at": null
         },
         "billing_address": {
-          "id": "ordaddr_01M7ZCMSEEMR56FCT0DSNBPSFV",
+          "id": "ordaddr_01MAE3TA91PBV13QGBNZ5XPTRJ",
           "customer_id": null,
           "company": null,
           "first_name": null,
@@ -1204,42 +1204,42 @@
           "postal_code": null,
           "phone": null,
           "metadata": null,
-          "created_at": "2026-11-21T15:47:18.632Z",
-          "updated_at": "2026-11-21T15:47:18.632Z",
+          "created_at": "2026-12-22T05:33:02.765Z",
+          "updated_at": "2026-12-22T05:33:02.765Z",
           "deleted_at": null
         },
         "shipping_methods": [
           {
-            "id": "ordsm_01M7ZCMSEG7EHTFKD2B5BWKE17",
+            "id": "ordsm_01MAE3TA937VN1XBF5F0FSCF08",
             "name": "Standard",
             "description": null,
             "is_tax_inclusive": false,
             "is_custom_amount": false,
-            "shipping_option_id": "so_01M7ZCMR71YMPQBSY68EJSK8BK",
+            "shipping_option_id": "so_01MAE3T953A9NPGW2ETGXSZ41E",
             "data": {},
             "metadata": null,
             "raw_amount": {
               "value": "4.5",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:47:19.634Z",
-            "updated_at": "2026-11-21T15:47:19.634Z",
+            "created_at": "2026-12-22T05:33:03.653Z",
+            "updated_at": "2026-12-22T05:33:03.653Z",
             "deleted_at": null,
             "tax_lines": [],
             "adjustments": [],
             "amount": 4.5,
-            "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+            "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
             "detail": {
-              "id": "ordspmv_01M7ZCMSEGT6FX4JDBAB32QG86",
+              "id": "ordspmv_01MAE3TA936MMQS2RW16B1MDJ6",
               "version": 1,
-              "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+              "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
               "return_id": null,
               "exchange_id": null,
               "claim_id": null,
-              "created_at": "2026-11-21T15:47:19.634Z",
-              "updated_at": "2026-11-21T15:47:19.634Z",
+              "created_at": "2026-12-22T05:33:03.654Z",
+              "updated_at": "2026-12-22T05:33:03.654Z",
               "deleted_at": null,
-              "shipping_method_id": "ordsm_01M7ZCMSEG7EHTFKD2B5BWKE17"
+              "shipping_method_id": "ordsm_01MAE3TA937VN1XBF5F0FSCF08"
             },
             "subtotal": 4.5,
             "total": 4.5,
@@ -1290,7 +1290,7 @@
         ],
         "payment_collections": [
           {
-            "id": "pay_col_01M7ZCMSA4G1E404SC1H6S59M8",
+            "id": "pay_col_01MAE3TA5AZBV282V1ZC777XK3",
             "currency_code": "eur",
             "completed_at": null,
             "status": "not_paid",
@@ -1302,8 +1302,8 @@
             "raw_authorized_amount": null,
             "raw_captured_amount": null,
             "raw_refunded_amount": null,
-            "created_at": "2026-11-21T15:47:19.492Z",
-            "updated_at": "2026-11-21T15:47:19.492Z",
+            "created_at": "2026-12-22T05:33:03.530Z",
+            "updated_at": "2026-12-22T05:33:03.530Z",
             "deleted_at": null,
             "amount": 0,
             "authorized_amount": null,
@@ -1326,25 +1326,25 @@
     },
     "body": {
       "order": {
-        "id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+        "id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
         "total": 0,
         "credit_line_total": 23.5,
         "status": "pending",
         "version": 1,
         "credit_lines": [
           {
-            "id": "ordcl_01M7ZCMSEH7Z2A9131S7QB1G20",
+            "id": "ordcl_01MAE3TA95TSV7PR2YSQCX38VG",
             "version": 1,
             "reference": "store-credit",
-            "reference_id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+            "reference_id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
             "raw_amount": {
               "value": "13.5",
               "precision": 20
             },
             "metadata": {},
-            "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
-            "created_at": "2026-11-21T15:47:19.634Z",
-            "updated_at": "2026-11-21T15:47:19.634Z",
+            "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
+            "created_at": "2026-12-22T05:33:03.653Z",
+            "updated_at": "2026-12-22T05:33:03.653Z",
             "deleted_at": null,
             "amount": 13.5,
             "subtotal": 13.5,
@@ -1359,18 +1359,18 @@
             }
           },
           {
-            "id": "ordcl_01M7ZCMSEH3SRBHP4DXVF30A30",
+            "id": "ordcl_01MAE3TA95VZE87HG6TNH2F9YX",
             "version": 1,
             "reference": "gift-card",
-            "reference_id": "gcard_01M7ZCMRC3XSZKRBV9QH70XVTY",
+            "reference_id": "gcard_01MAE3T9A5MTS1E14HBR1VJYJD",
             "raw_amount": {
               "value": "10",
               "precision": 20
             },
             "metadata": {},
-            "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
-            "created_at": "2026-11-21T15:47:19.634Z",
-            "updated_at": "2026-11-21T15:47:19.634Z",
+            "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
+            "created_at": "2026-12-22T05:33:03.653Z",
+            "updated_at": "2026-12-22T05:33:03.653Z",
             "deleted_at": null,
             "amount": 10,
             "subtotal": 10,
@@ -1387,21 +1387,8 @@
         ],
         "payment_collections": [
           {
-            "id": "pay_col_01M7ZCMSA4G1E404SC1H6S59M8",
-            "currency_code": "eur",
-            "completed_at": null,
+            "id": "pay_col_01MAE3TA5AZBV282V1ZC777XK3",
             "status": "not_paid",
-            "metadata": null,
-            "raw_amount": {
-              "value": "0",
-              "precision": 20
-            },
-            "raw_authorized_amount": null,
-            "raw_captured_amount": null,
-            "raw_refunded_amount": null,
-            "created_at": "2026-11-21T15:47:19.492Z",
-            "updated_at": "2026-11-21T15:47:19.492Z",
-            "deleted_at": null,
             "amount": 0,
             "authorized_amount": null,
             "captured_amount": null,
@@ -1426,18 +1413,18 @@
     },
     "body": {
       "gift_card": {
-        "id": "gcard_01M7ZCMRC3XSZKRBV9QH70XVTY",
+        "id": "gcard_01MAE3T9A5MTS1E14HBR1VJYJD",
         "code": "CHECKOUT10",
         "status": "redeemed",
         "value": 10,
         "store_credit_account": {
-          "id": "sc_acc_01M7ZCMRC7PNC4CJN6YCTNEC78",
-          "code": "SC-3MD7-QA6T-4WDX-56YR",
+          "id": "sc_acc_01MAE3T9A9FW1Y68YS7CDXA0EP",
+          "code": "SC-D3ZM-LRDQ-UPDS-APU4",
           "currency_code": "eur",
           "customer_id": null,
           "metadata": null,
-          "created_at": "2026-11-21T15:47:18.535Z",
-          "updated_at": "2026-11-21T15:47:18.535Z",
+          "created_at": "2026-12-22T05:33:02.665Z",
+          "updated_at": "2026-12-22T05:33:02.665Z",
           "deleted_at": null,
           "balance": 0,
           "credits": 10,
@@ -1458,42 +1445,42 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+        "id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
         "balance": 36.5,
         "credits": 50,
         "debits": 13.5,
         "transactions": [
           {
-            "id": "sc_trx_01M7ZCMRDFPZ3FM5PTERXWFSSE",
+            "id": "sc_trx_01MAE3T9BD535GRNWDP54Q2MWW",
             "type": "credit",
             "reference": "user",
             "reference_id": "user_01M70Y01SPRY6AWYTJKZK9YEES",
             "note": "Loyalty bonus",
-            "account_id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+            "account_id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
             "metadata": null,
             "raw_amount": {
               "value": "50",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:47:18.575Z",
-            "updated_at": "2026-11-21T15:47:18.575Z",
+            "created_at": "2026-12-22T05:33:02.701Z",
+            "updated_at": "2026-12-22T05:33:02.701Z",
             "deleted_at": null,
             "amount": 50
           },
           {
-            "id": "sc_trx_01M7ZCMSH43K1B1XB4Z40YW9XE",
+            "id": "sc_trx_01MAE3TAC1NB1RCNNM50XANGKA",
             "type": "debit",
             "reference": "cart",
-            "reference_id": "cart_01M7ZCMRF7MMXVSQSF16RA8CXN",
+            "reference_id": "cart_01MAE3T9DCDCHBKNNZV7DHGG34",
             "note": "Store credit usage",
-            "account_id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+            "account_id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
             "metadata": null,
             "raw_amount": {
               "value": "13.5",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:47:19.717Z",
-            "updated_at": "2026-11-21T15:47:19.717Z",
+            "created_at": "2026-12-22T05:33:03.745Z",
+            "updated_at": "2026-12-22T05:33:03.745Z",
             "deleted_at": null,
             "amount": 13.5
           }
@@ -1513,7 +1500,7 @@
     },
     "body": {
       "order": {
-        "id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+        "id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
         "total": 0,
         "credit_line_total": 23.5,
         "summary": {
@@ -1562,18 +1549,18 @@
         "version": 1,
         "credit_lines": [
           {
-            "id": "ordcl_01M7ZCMSEH7Z2A9131S7QB1G20",
+            "id": "ordcl_01MAE3TA95TSV7PR2YSQCX38VG",
             "version": 1,
             "reference": "store-credit",
-            "reference_id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+            "reference_id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
             "raw_amount": {
               "value": "13.5",
               "precision": 20
             },
             "metadata": {},
-            "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
-            "created_at": "2026-11-21T15:47:19.634Z",
-            "updated_at": "2026-11-21T15:47:19.634Z",
+            "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
+            "created_at": "2026-12-22T05:33:03.653Z",
+            "updated_at": "2026-12-22T05:33:03.653Z",
             "deleted_at": null,
             "amount": 13.5,
             "subtotal": 13.5,
@@ -1588,18 +1575,18 @@
             }
           },
           {
-            "id": "ordcl_01M7ZCMSEH3SRBHP4DXVF30A30",
+            "id": "ordcl_01MAE3TA95VZE87HG6TNH2F9YX",
             "version": 1,
             "reference": "gift-card",
-            "reference_id": "gcard_01M7ZCMRC3XSZKRBV9QH70XVTY",
+            "reference_id": "gcard_01MAE3T9A5MTS1E14HBR1VJYJD",
             "raw_amount": {
               "value": "10",
               "precision": 20
             },
             "metadata": {},
-            "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
-            "created_at": "2026-11-21T15:47:19.634Z",
-            "updated_at": "2026-11-21T15:47:19.634Z",
+            "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
+            "created_at": "2026-12-22T05:33:03.653Z",
+            "updated_at": "2026-12-22T05:33:03.653Z",
             "deleted_at": null,
             "amount": 10,
             "subtotal": 10,
@@ -1616,7 +1603,7 @@
         ],
         "gift_cards": [
           {
-            "id": "gcard_01M7ZCMRC3XSZKRBV9QH70XVTY",
+            "id": "gcard_01MAE3T9A5MTS1E14HBR1VJYJD",
             "status": "redeemed",
             "code": "CHECKOUT10",
             "currency_code": "eur",
@@ -1630,29 +1617,16 @@
               "value": "10",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:47:18.531Z",
-            "updated_at": "2026-11-21T15:47:18.554Z",
+            "created_at": "2026-12-22T05:33:02.661Z",
+            "updated_at": "2026-12-22T05:33:02.683Z",
             "deleted_at": null,
             "value": 10
           }
         ],
         "payment_collections": [
           {
-            "id": "pay_col_01M7ZCMSA4G1E404SC1H6S59M8",
-            "currency_code": "eur",
-            "completed_at": null,
+            "id": "pay_col_01MAE3TA5AZBV282V1ZC777XK3",
             "status": "not_paid",
-            "metadata": null,
-            "raw_amount": {
-              "value": "0",
-              "precision": 20
-            },
-            "raw_authorized_amount": null,
-            "raw_captured_amount": null,
-            "raw_refunded_amount": null,
-            "created_at": "2026-11-21T15:47:19.492Z",
-            "updated_at": "2026-11-21T15:47:19.492Z",
-            "deleted_at": null,
             "amount": 0,
             "authorized_amount": null,
             "captured_amount": null,
@@ -1677,7 +1651,7 @@
     },
     "body": {
       "order_change": {
-        "id": "ordch_01M7ZCMSNJQ9EBP15G4WPYT5TE",
+        "id": "ordch_01MAE3TAHD4EGY6ZYM5JKGWZK9",
         "return_id": null,
         "claim_id": null,
         "exchange_id": null,
@@ -1699,9 +1673,9 @@
         "canceled_at": null,
         "carry_over_promotions": null,
         "no_notification": null,
-        "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
-        "created_at": "2026-11-21T15:47:19.858Z",
-        "updated_at": "2026-11-21T15:47:19.858Z",
+        "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
+        "created_at": "2026-12-22T05:33:03.917Z",
+        "updated_at": "2026-12-22T05:33:03.917Z",
         "deleted_at": null,
         "actions": []
       }
@@ -1719,7 +1693,7 @@
     },
     "body": {
       "order_preview": {
-        "id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+        "id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
         "version": 1,
         "email": "checkout@customer.test",
         "summary": {
@@ -1766,7 +1740,7 @@
         },
         "items": [
           {
-            "id": "ordli_01M7ZCMSEGJZADG3229S3GSEP3",
+            "id": "ordli_01MAE3TA948AS9MYK3MW9CBA11",
             "title": "Medusa T-Shirt",
             "subtitle": "S / Black",
             "thumbnail": "https://example.com/shirt-front.png",
@@ -1794,8 +1768,8 @@
               "value": "9.5",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:47:19.634Z",
-            "updated_at": "2026-11-21T15:47:19.634Z",
+            "created_at": "2026-12-22T05:33:03.653Z",
+            "updated_at": "2026-12-22T05:33:03.653Z",
             "deleted_at": null,
             "tax_lines": [],
             "adjustments": [],
@@ -1808,10 +1782,10 @@
             },
             "line_item_metadata": {},
             "detail": {
-              "id": "orditem_01M7ZCMSEHGKWJESBS91NVHW3Y",
+              "id": "orditem_01MAE3TA94070A6H2XACHCZH0Z",
               "version": 1,
               "metadata": {},
-              "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+              "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
               "raw_unit_price": null,
               "raw_compare_at_unit_price": null,
               "raw_quantity": {
@@ -1846,10 +1820,10 @@
                 "value": "0",
                 "precision": 20
               },
-              "created_at": "2026-11-21T15:47:19.634Z",
-              "updated_at": "2026-11-21T15:47:19.634Z",
+              "created_at": "2026-12-22T05:33:03.653Z",
+              "updated_at": "2026-12-22T05:33:03.653Z",
               "deleted_at": null,
-              "item_id": "ordli_01M7ZCMSEGJZADG3229S3GSEP3",
+              "item_id": "ordli_01MAE3TA948AS9MYK3MW9CBA11",
               "unit_price": null,
               "compare_at_unit_price": null,
               "quantity": 1,
@@ -1948,8 +1922,8 @@
             },
             "actions": [
               {
-                "id": "ordchact_01M7ZCMSPH257SVA2JYPKQ1M8W",
-                "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+                "id": "ordchact_01MAE3TAJH1MPS7VPDDN4B2BSC",
+                "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
                 "return_id": null,
                 "claim_id": null,
                 "exchange_id": null,
@@ -1960,18 +1934,18 @@
                 "action": "ITEM_UPDATE",
                 "details": {
                   "quantity": 1,
-                  "reference_id": "ordli_01M7ZCMSEGJZADG3229S3GSEP3",
+                  "reference_id": "ordli_01MAE3TA948AS9MYK3MW9CBA11",
                   "quantity_diff": -1
                 },
                 "internal_note": null,
                 "applied": false,
-                "order_change_id": "ordch_01M7ZCMSNJQ9EBP15G4WPYT5TE",
+                "order_change_id": "ordch_01MAE3TAHD4EGY6ZYM5JKGWZK9",
                 "raw_amount": {
                   "value": "-9.5",
                   "precision": 20
                 },
-                "created_at": "2026-11-21T15:47:19.889Z",
-                "updated_at": "2026-11-21T15:47:19.889Z",
+                "created_at": "2026-12-22T05:33:03.953Z",
+                "updated_at": "2026-12-22T05:33:03.953Z",
                 "deleted_at": null,
                 "amount": -9.5
               }
@@ -1980,36 +1954,36 @@
         ],
         "shipping_methods": [
           {
-            "id": "ordsm_01M7ZCMSEG7EHTFKD2B5BWKE17",
+            "id": "ordsm_01MAE3TA937VN1XBF5F0FSCF08",
             "name": "Standard",
             "description": null,
             "is_tax_inclusive": false,
             "is_custom_amount": false,
-            "shipping_option_id": "so_01M7ZCMR71YMPQBSY68EJSK8BK",
+            "shipping_option_id": "so_01MAE3T953A9NPGW2ETGXSZ41E",
             "data": {},
             "metadata": null,
             "raw_amount": {
               "value": "4.5",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:47:19.634Z",
-            "updated_at": "2026-11-21T15:47:19.634Z",
+            "created_at": "2026-12-22T05:33:03.653Z",
+            "updated_at": "2026-12-22T05:33:03.653Z",
             "deleted_at": null,
             "tax_lines": [],
             "adjustments": [],
             "amount": 4.5,
-            "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+            "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
             "detail": {
-              "id": "ordspmv_01M7ZCMSEGT6FX4JDBAB32QG86",
+              "id": "ordspmv_01MAE3TA936MMQS2RW16B1MDJ6",
               "version": 1,
-              "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+              "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
               "return_id": null,
               "exchange_id": null,
               "claim_id": null,
-              "created_at": "2026-11-21T15:47:19.634Z",
-              "updated_at": "2026-11-21T15:47:19.634Z",
+              "created_at": "2026-12-22T05:33:03.654Z",
+              "updated_at": "2026-12-22T05:33:03.654Z",
               "deleted_at": null,
-              "shipping_method_id": "ordsm_01M7ZCMSEG7EHTFKD2B5BWKE17"
+              "shipping_method_id": "ordsm_01MAE3TA937VN1XBF5F0FSCF08"
             },
             "subtotal": 4.5,
             "total": 4.5,
@@ -2061,18 +2035,18 @@
         "transactions": [],
         "credit_lines": [
           {
-            "id": "ordcl_01M7ZCMSEH7Z2A9131S7QB1G20",
+            "id": "ordcl_01MAE3TA95TSV7PR2YSQCX38VG",
             "version": 1,
             "reference": "store-credit",
-            "reference_id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+            "reference_id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
             "raw_amount": {
               "value": "13.5",
               "precision": 20
             },
             "metadata": {},
-            "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
-            "created_at": "2026-11-21T15:47:19.634Z",
-            "updated_at": "2026-11-21T15:47:19.634Z",
+            "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
+            "created_at": "2026-12-22T05:33:03.653Z",
+            "updated_at": "2026-12-22T05:33:03.653Z",
             "deleted_at": null,
             "amount": 13.5,
             "subtotal": 13.5,
@@ -2087,18 +2061,18 @@
             }
           },
           {
-            "id": "ordcl_01M7ZCMSEH3SRBHP4DXVF30A30",
+            "id": "ordcl_01MAE3TA95VZE87HG6TNH2F9YX",
             "version": 1,
             "reference": "gift-card",
-            "reference_id": "gcard_01M7ZCMRC3XSZKRBV9QH70XVTY",
+            "reference_id": "gcard_01MAE3T9A5MTS1E14HBR1VJYJD",
             "raw_amount": {
               "value": "10",
               "precision": 20
             },
             "metadata": {},
-            "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
-            "created_at": "2026-11-21T15:47:19.634Z",
-            "updated_at": "2026-11-21T15:47:19.634Z",
+            "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
+            "created_at": "2026-12-22T05:33:03.653Z",
+            "updated_at": "2026-12-22T05:33:03.653Z",
             "deleted_at": null,
             "amount": 10,
             "subtotal": 10,
@@ -2114,7 +2088,7 @@
           }
         ],
         "order_change": {
-          "id": "ordch_01M7ZCMSNJQ9EBP15G4WPYT5TE",
+          "id": "ordch_01MAE3TAHD4EGY6ZYM5JKGWZK9",
           "return_id": null,
           "claim_id": null,
           "exchange_id": null,
@@ -2127,14 +2101,14 @@
           "requested_at": null,
           "carry_over_promotions": null,
           "no_notification": null,
-          "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+          "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
           "order": {
-            "id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+            "id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
             "version": 1,
             "email": "checkout@customer.test",
             "summary": [
               {
-                "id": "ordsum_01M7ZCMSEF2AP4RB8TQ63J2QW8",
+                "id": "ordsum_01MAE3TA93ZKYVFS9KD0KATDFC",
                 "totals": {
                   "paid_total": 0,
                   "raw_paid_total": {
@@ -2181,12 +2155,12 @@
             ],
             "items": [
               {
-                "id": "orditem_01M7ZCMSEHGKWJESBS91NVHW3Y",
+                "id": "orditem_01MAE3TA94070A6H2XACHCZH0Z",
                 "version": 1,
                 "metadata": {},
-                "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+                "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
                 "item": {
-                  "id": "ordli_01M7ZCMSEGJZADG3229S3GSEP3",
+                  "id": "ordli_01MAE3TA948AS9MYK3MW9CBA11",
                   "title": "Medusa T-Shirt",
                   "subtitle": "S / Black",
                   "thumbnail": "https://example.com/shirt-front.png",
@@ -2214,8 +2188,8 @@
                     "value": "9.5",
                     "precision": 20
                   },
-                  "created_at": "2026-11-21T15:47:19.634Z",
-                  "updated_at": "2026-11-21T15:47:19.634Z",
+                  "created_at": "2026-12-22T05:33:03.653Z",
+                  "updated_at": "2026-12-22T05:33:03.653Z",
                   "deleted_at": null,
                   "tax_lines": [],
                   "adjustments": [],
@@ -2256,10 +2230,10 @@
                   "value": "0",
                   "precision": 20
                 },
-                "created_at": "2026-11-21T15:47:19.634Z",
-                "updated_at": "2026-11-21T15:47:19.634Z",
+                "created_at": "2026-12-22T05:33:03.653Z",
+                "updated_at": "2026-12-22T05:33:03.653Z",
                 "deleted_at": null,
-                "item_id": "ordli_01M7ZCMSEGJZADG3229S3GSEP3",
+                "item_id": "ordli_01MAE3TA948AS9MYK3MW9CBA11",
                 "unit_price": null,
                 "compare_at_unit_price": null,
                 "quantity": 2,
@@ -2274,9 +2248,9 @@
             ],
             "shipping_methods": [
               {
-                "id": "ordspmv_01M7ZCMSEGT6FX4JDBAB32QG86",
+                "id": "ordspmv_01MAE3TA936MMQS2RW16B1MDJ6",
                 "version": 1,
-                "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+                "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
                 "return_id": null,
                 "return": null,
                 "exchange_id": null,
@@ -2284,62 +2258,62 @@
                 "claim_id": null,
                 "claim": null,
                 "shipping_method": {
-                  "id": "ordsm_01M7ZCMSEG7EHTFKD2B5BWKE17",
+                  "id": "ordsm_01MAE3TA937VN1XBF5F0FSCF08",
                   "name": "Standard",
                   "description": null,
                   "is_tax_inclusive": false,
                   "is_custom_amount": false,
-                  "shipping_option_id": "so_01M7ZCMR71YMPQBSY68EJSK8BK",
+                  "shipping_option_id": "so_01MAE3T953A9NPGW2ETGXSZ41E",
                   "data": {},
                   "metadata": null,
                   "raw_amount": {
                     "value": "4.5",
                     "precision": 20
                   },
-                  "created_at": "2026-11-21T15:47:19.634Z",
-                  "updated_at": "2026-11-21T15:47:19.634Z",
+                  "created_at": "2026-12-22T05:33:03.653Z",
+                  "updated_at": "2026-12-22T05:33:03.653Z",
                   "deleted_at": null,
                   "tax_lines": [],
                   "adjustments": [],
                   "amount": 4.5
                 },
-                "created_at": "2026-11-21T15:47:19.634Z",
-                "updated_at": "2026-11-21T15:47:19.634Z",
+                "created_at": "2026-12-22T05:33:03.654Z",
+                "updated_at": "2026-12-22T05:33:03.654Z",
                 "deleted_at": null,
-                "shipping_method_id": "ordsm_01M7ZCMSEG7EHTFKD2B5BWKE17"
+                "shipping_method_id": "ordsm_01MAE3TA937VN1XBF5F0FSCF08"
               }
             ],
             "transactions": [],
             "credit_lines": [
               {
-                "id": "ordcl_01M7ZCMSEH7Z2A9131S7QB1G20",
+                "id": "ordcl_01MAE3TA95TSV7PR2YSQCX38VG",
                 "version": 1,
                 "reference": "store-credit",
-                "reference_id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+                "reference_id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
                 "raw_amount": {
                   "value": "13.5",
                   "precision": 20
                 },
                 "metadata": {},
-                "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
-                "created_at": "2026-11-21T15:47:19.634Z",
-                "updated_at": "2026-11-21T15:47:19.634Z",
+                "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
+                "created_at": "2026-12-22T05:33:03.653Z",
+                "updated_at": "2026-12-22T05:33:03.653Z",
                 "deleted_at": null,
                 "amount": 13.5
               },
               {
-                "id": "ordcl_01M7ZCMSEH3SRBHP4DXVF30A30",
+                "id": "ordcl_01MAE3TA95VZE87HG6TNH2F9YX",
                 "version": 1,
                 "reference": "gift-card",
-                "reference_id": "gcard_01M7ZCMRC3XSZKRBV9QH70XVTY",
+                "reference_id": "gcard_01MAE3T9A5MTS1E14HBR1VJYJD",
                 "raw_amount": {
                   "value": "10",
                   "precision": 20
                 },
                 "metadata": {},
-                "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
-                "created_at": "2026-11-21T15:47:19.634Z",
-                "updated_at": "2026-11-21T15:47:19.634Z",
+                "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
+                "created_at": "2026-12-22T05:33:03.653Z",
+                "updated_at": "2026-12-22T05:33:03.653Z",
                 "deleted_at": null,
                 "amount": 10
               }
@@ -2521,7 +2495,7 @@
     },
     "body": {
       "order_preview": {
-        "id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+        "id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
         "version": 1,
         "email": "checkout@customer.test",
         "summary": {
@@ -2568,7 +2542,7 @@
         },
         "items": [
           {
-            "id": "ordli_01M7ZCMSEGJZADG3229S3GSEP3",
+            "id": "ordli_01MAE3TA948AS9MYK3MW9CBA11",
             "title": "Medusa T-Shirt",
             "subtitle": "S / Black",
             "thumbnail": "https://example.com/shirt-front.png",
@@ -2596,8 +2570,8 @@
               "value": "9.5",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:47:19.634Z",
-            "updated_at": "2026-11-21T15:47:19.634Z",
+            "created_at": "2026-12-22T05:33:03.653Z",
+            "updated_at": "2026-12-22T05:33:03.653Z",
             "deleted_at": null,
             "tax_lines": [],
             "adjustments": [],
@@ -2610,10 +2584,10 @@
             },
             "line_item_metadata": {},
             "detail": {
-              "id": "orditem_01M7ZCMSEHGKWJESBS91NVHW3Y",
+              "id": "orditem_01MAE3TA94070A6H2XACHCZH0Z",
               "version": 1,
               "metadata": {},
-              "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+              "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
               "raw_unit_price": null,
               "raw_compare_at_unit_price": null,
               "raw_quantity": {
@@ -2648,10 +2622,10 @@
                 "value": "0",
                 "precision": 20
               },
-              "created_at": "2026-11-21T15:47:19.634Z",
-              "updated_at": "2026-11-21T15:47:19.634Z",
+              "created_at": "2026-12-22T05:33:03.653Z",
+              "updated_at": "2026-12-22T05:33:03.653Z",
               "deleted_at": null,
-              "item_id": "ordli_01M7ZCMSEGJZADG3229S3GSEP3",
+              "item_id": "ordli_01MAE3TA948AS9MYK3MW9CBA11",
               "unit_price": null,
               "compare_at_unit_price": null,
               "quantity": 1,
@@ -2750,8 +2724,8 @@
             },
             "actions": [
               {
-                "id": "ordchact_01M7ZCMSPH257SVA2JYPKQ1M8W",
-                "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+                "id": "ordchact_01MAE3TAJH1MPS7VPDDN4B2BSC",
+                "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
                 "return_id": null,
                 "claim_id": null,
                 "exchange_id": null,
@@ -2762,18 +2736,18 @@
                 "action": "ITEM_UPDATE",
                 "details": {
                   "quantity": 1,
-                  "reference_id": "ordli_01M7ZCMSEGJZADG3229S3GSEP3",
+                  "reference_id": "ordli_01MAE3TA948AS9MYK3MW9CBA11",
                   "quantity_diff": -1
                 },
                 "internal_note": null,
                 "applied": false,
-                "order_change_id": "ordch_01M7ZCMSNJQ9EBP15G4WPYT5TE",
+                "order_change_id": "ordch_01MAE3TAHD4EGY6ZYM5JKGWZK9",
                 "raw_amount": {
                   "value": "-9.5",
                   "precision": 20
                 },
-                "created_at": "2026-11-21T15:47:19.889Z",
-                "updated_at": "2026-11-21T15:47:19.889Z",
+                "created_at": "2026-12-22T05:33:03.953Z",
+                "updated_at": "2026-12-22T05:33:03.953Z",
                 "deleted_at": null,
                 "amount": -9.5
               }
@@ -2782,36 +2756,36 @@
         ],
         "shipping_methods": [
           {
-            "id": "ordsm_01M7ZCMSEG7EHTFKD2B5BWKE17",
+            "id": "ordsm_01MAE3TA937VN1XBF5F0FSCF08",
             "name": "Standard",
             "description": null,
             "is_tax_inclusive": false,
             "is_custom_amount": false,
-            "shipping_option_id": "so_01M7ZCMR71YMPQBSY68EJSK8BK",
+            "shipping_option_id": "so_01MAE3T953A9NPGW2ETGXSZ41E",
             "data": {},
             "metadata": null,
             "raw_amount": {
               "value": "4.5",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:47:19.634Z",
-            "updated_at": "2026-11-21T15:47:19.634Z",
+            "created_at": "2026-12-22T05:33:03.653Z",
+            "updated_at": "2026-12-22T05:33:03.653Z",
             "deleted_at": null,
             "tax_lines": [],
             "adjustments": [],
             "amount": 4.5,
-            "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+            "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
             "detail": {
-              "id": "ordspmv_01M7ZCMSEGT6FX4JDBAB32QG86",
+              "id": "ordspmv_01MAE3TA936MMQS2RW16B1MDJ6",
               "version": 1,
-              "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+              "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
               "return_id": null,
               "exchange_id": null,
               "claim_id": null,
-              "created_at": "2026-11-21T15:47:19.634Z",
-              "updated_at": "2026-11-21T15:47:19.634Z",
+              "created_at": "2026-12-22T05:33:03.654Z",
+              "updated_at": "2026-12-22T05:33:03.654Z",
               "deleted_at": null,
-              "shipping_method_id": "ordsm_01M7ZCMSEG7EHTFKD2B5BWKE17"
+              "shipping_method_id": "ordsm_01MAE3TA937VN1XBF5F0FSCF08"
             },
             "subtotal": 4.5,
             "total": 4.5,
@@ -2863,18 +2837,18 @@
         "transactions": [],
         "credit_lines": [
           {
-            "id": "ordcl_01M7ZCMSEH7Z2A9131S7QB1G20",
+            "id": "ordcl_01MAE3TA95TSV7PR2YSQCX38VG",
             "version": 1,
             "reference": "store-credit",
-            "reference_id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+            "reference_id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
             "raw_amount": {
               "value": "13.5",
               "precision": 20
             },
             "metadata": {},
-            "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
-            "created_at": "2026-11-21T15:47:19.634Z",
-            "updated_at": "2026-11-21T15:47:19.634Z",
+            "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
+            "created_at": "2026-12-22T05:33:03.653Z",
+            "updated_at": "2026-12-22T05:33:03.653Z",
             "deleted_at": null,
             "amount": 13.5,
             "subtotal": 13.5,
@@ -2889,18 +2863,18 @@
             }
           },
           {
-            "id": "ordcl_01M7ZCMSEH3SRBHP4DXVF30A30",
+            "id": "ordcl_01MAE3TA95VZE87HG6TNH2F9YX",
             "version": 1,
             "reference": "gift-card",
-            "reference_id": "gcard_01M7ZCMRC3XSZKRBV9QH70XVTY",
+            "reference_id": "gcard_01MAE3T9A5MTS1E14HBR1VJYJD",
             "raw_amount": {
               "value": "10",
               "precision": 20
             },
             "metadata": {},
-            "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
-            "created_at": "2026-11-21T15:47:19.634Z",
-            "updated_at": "2026-11-21T15:47:19.634Z",
+            "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
+            "created_at": "2026-12-22T05:33:03.653Z",
+            "updated_at": "2026-12-22T05:33:03.653Z",
             "deleted_at": null,
             "amount": 10,
             "subtotal": 10,
@@ -2916,7 +2890,7 @@
           }
         ],
         "order_change": {
-          "id": "ordch_01M7ZCMSNJQ9EBP15G4WPYT5TE",
+          "id": "ordch_01MAE3TAHD4EGY6ZYM5JKGWZK9",
           "return_id": null,
           "claim_id": null,
           "exchange_id": null,
@@ -2926,17 +2900,17 @@
           "status": "requested",
           "internal_note": null,
           "requested_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-          "requested_at": "2026-11-21T15:47:19.939Z",
+          "requested_at": "2026-12-22T05:33:04.017Z",
           "carry_over_promotions": null,
           "no_notification": null,
-          "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+          "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
           "order": {
-            "id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+            "id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
             "version": 1,
             "email": "checkout@customer.test",
             "summary": [
               {
-                "id": "ordsum_01M7ZCMSEF2AP4RB8TQ63J2QW8",
+                "id": "ordsum_01MAE3TA93ZKYVFS9KD0KATDFC",
                 "totals": {
                   "paid_total": 0,
                   "raw_paid_total": {
@@ -2983,12 +2957,12 @@
             ],
             "items": [
               {
-                "id": "orditem_01M7ZCMSEHGKWJESBS91NVHW3Y",
+                "id": "orditem_01MAE3TA94070A6H2XACHCZH0Z",
                 "version": 1,
                 "metadata": {},
-                "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+                "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
                 "item": {
-                  "id": "ordli_01M7ZCMSEGJZADG3229S3GSEP3",
+                  "id": "ordli_01MAE3TA948AS9MYK3MW9CBA11",
                   "title": "Medusa T-Shirt",
                   "subtitle": "S / Black",
                   "thumbnail": "https://example.com/shirt-front.png",
@@ -3016,8 +2990,8 @@
                     "value": "9.5",
                     "precision": 20
                   },
-                  "created_at": "2026-11-21T15:47:19.634Z",
-                  "updated_at": "2026-11-21T15:47:19.634Z",
+                  "created_at": "2026-12-22T05:33:03.653Z",
+                  "updated_at": "2026-12-22T05:33:03.653Z",
                   "deleted_at": null,
                   "tax_lines": [],
                   "adjustments": [],
@@ -3058,10 +3032,10 @@
                   "value": "0",
                   "precision": 20
                 },
-                "created_at": "2026-11-21T15:47:19.634Z",
-                "updated_at": "2026-11-21T15:47:19.634Z",
+                "created_at": "2026-12-22T05:33:03.653Z",
+                "updated_at": "2026-12-22T05:33:03.653Z",
                 "deleted_at": null,
-                "item_id": "ordli_01M7ZCMSEGJZADG3229S3GSEP3",
+                "item_id": "ordli_01MAE3TA948AS9MYK3MW9CBA11",
                 "unit_price": null,
                 "compare_at_unit_price": null,
                 "quantity": 2,
@@ -3076,9 +3050,9 @@
             ],
             "shipping_methods": [
               {
-                "id": "ordspmv_01M7ZCMSEGT6FX4JDBAB32QG86",
+                "id": "ordspmv_01MAE3TA936MMQS2RW16B1MDJ6",
                 "version": 1,
-                "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+                "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
                 "return_id": null,
                 "return": null,
                 "exchange_id": null,
@@ -3086,62 +3060,62 @@
                 "claim_id": null,
                 "claim": null,
                 "shipping_method": {
-                  "id": "ordsm_01M7ZCMSEG7EHTFKD2B5BWKE17",
+                  "id": "ordsm_01MAE3TA937VN1XBF5F0FSCF08",
                   "name": "Standard",
                   "description": null,
                   "is_tax_inclusive": false,
                   "is_custom_amount": false,
-                  "shipping_option_id": "so_01M7ZCMR71YMPQBSY68EJSK8BK",
+                  "shipping_option_id": "so_01MAE3T953A9NPGW2ETGXSZ41E",
                   "data": {},
                   "metadata": null,
                   "raw_amount": {
                     "value": "4.5",
                     "precision": 20
                   },
-                  "created_at": "2026-11-21T15:47:19.634Z",
-                  "updated_at": "2026-11-21T15:47:19.634Z",
+                  "created_at": "2026-12-22T05:33:03.653Z",
+                  "updated_at": "2026-12-22T05:33:03.653Z",
                   "deleted_at": null,
                   "tax_lines": [],
                   "adjustments": [],
                   "amount": 4.5
                 },
-                "created_at": "2026-11-21T15:47:19.634Z",
-                "updated_at": "2026-11-21T15:47:19.634Z",
+                "created_at": "2026-12-22T05:33:03.654Z",
+                "updated_at": "2026-12-22T05:33:03.654Z",
                 "deleted_at": null,
-                "shipping_method_id": "ordsm_01M7ZCMSEG7EHTFKD2B5BWKE17"
+                "shipping_method_id": "ordsm_01MAE3TA937VN1XBF5F0FSCF08"
               }
             ],
             "transactions": [],
             "credit_lines": [
               {
-                "id": "ordcl_01M7ZCMSEH7Z2A9131S7QB1G20",
+                "id": "ordcl_01MAE3TA95TSV7PR2YSQCX38VG",
                 "version": 1,
                 "reference": "store-credit",
-                "reference_id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+                "reference_id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
                 "raw_amount": {
                   "value": "13.5",
                   "precision": 20
                 },
                 "metadata": {},
-                "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
-                "created_at": "2026-11-21T15:47:19.634Z",
-                "updated_at": "2026-11-21T15:47:19.634Z",
+                "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
+                "created_at": "2026-12-22T05:33:03.653Z",
+                "updated_at": "2026-12-22T05:33:03.653Z",
                 "deleted_at": null,
                 "amount": 13.5
               },
               {
-                "id": "ordcl_01M7ZCMSEH3SRBHP4DXVF30A30",
+                "id": "ordcl_01MAE3TA95VZE87HG6TNH2F9YX",
                 "version": 1,
                 "reference": "gift-card",
-                "reference_id": "gcard_01M7ZCMRC3XSZKRBV9QH70XVTY",
+                "reference_id": "gcard_01MAE3T9A5MTS1E14HBR1VJYJD",
                 "raw_amount": {
                   "value": "10",
                   "precision": 20
                 },
                 "metadata": {},
-                "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
-                "created_at": "2026-11-21T15:47:19.634Z",
-                "updated_at": "2026-11-21T15:47:19.634Z",
+                "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
+                "created_at": "2026-12-22T05:33:03.653Z",
+                "updated_at": "2026-12-22T05:33:03.653Z",
                 "deleted_at": null,
                 "amount": 10
               }
@@ -3323,7 +3297,7 @@
     },
     "body": {
       "order_preview": {
-        "id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+        "id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
         "version": 1,
         "email": "checkout@customer.test",
         "summary": {
@@ -3370,7 +3344,7 @@
         },
         "items": [
           {
-            "id": "ordli_01M7ZCMSEGJZADG3229S3GSEP3",
+            "id": "ordli_01MAE3TA948AS9MYK3MW9CBA11",
             "title": "Medusa T-Shirt",
             "subtitle": "S / Black",
             "thumbnail": "https://example.com/shirt-front.png",
@@ -3398,8 +3372,8 @@
               "value": "9.5",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:47:19.634Z",
-            "updated_at": "2026-11-21T15:47:19.634Z",
+            "created_at": "2026-12-22T05:33:03.653Z",
+            "updated_at": "2026-12-22T05:33:03.653Z",
             "deleted_at": null,
             "tax_lines": [],
             "adjustments": [],
@@ -3412,10 +3386,10 @@
             },
             "line_item_metadata": {},
             "detail": {
-              "id": "orditem_01M7ZCMSEHGKWJESBS91NVHW3Y",
+              "id": "orditem_01MAE3TA94070A6H2XACHCZH0Z",
               "version": 1,
               "metadata": {},
-              "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+              "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
               "raw_unit_price": null,
               "raw_compare_at_unit_price": null,
               "raw_quantity": {
@@ -3450,10 +3424,10 @@
                 "value": "0",
                 "precision": 20
               },
-              "created_at": "2026-11-21T15:47:19.634Z",
-              "updated_at": "2026-11-21T15:47:19.634Z",
+              "created_at": "2026-12-22T05:33:03.653Z",
+              "updated_at": "2026-12-22T05:33:03.653Z",
               "deleted_at": null,
-              "item_id": "ordli_01M7ZCMSEGJZADG3229S3GSEP3",
+              "item_id": "ordli_01MAE3TA948AS9MYK3MW9CBA11",
               "unit_price": null,
               "compare_at_unit_price": null,
               "quantity": 1,
@@ -3552,8 +3526,8 @@
             },
             "actions": [
               {
-                "id": "ordchact_01M7ZCMSPH257SVA2JYPKQ1M8W",
-                "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+                "id": "ordchact_01MAE3TAJH1MPS7VPDDN4B2BSC",
+                "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
                 "return_id": null,
                 "claim_id": null,
                 "exchange_id": null,
@@ -3564,18 +3538,18 @@
                 "action": "ITEM_UPDATE",
                 "details": {
                   "quantity": 1,
-                  "reference_id": "ordli_01M7ZCMSEGJZADG3229S3GSEP3",
+                  "reference_id": "ordli_01MAE3TA948AS9MYK3MW9CBA11",
                   "quantity_diff": -1
                 },
                 "internal_note": null,
                 "applied": false,
-                "order_change_id": "ordch_01M7ZCMSNJQ9EBP15G4WPYT5TE",
+                "order_change_id": "ordch_01MAE3TAHD4EGY6ZYM5JKGWZK9",
                 "raw_amount": {
                   "value": "-9.5",
                   "precision": 20
                 },
-                "created_at": "2026-11-21T15:47:19.889Z",
-                "updated_at": "2026-11-21T15:47:19.889Z",
+                "created_at": "2026-12-22T05:33:03.953Z",
+                "updated_at": "2026-12-22T05:33:03.953Z",
                 "deleted_at": null,
                 "amount": -9.5
               }
@@ -3584,36 +3558,36 @@
         ],
         "shipping_methods": [
           {
-            "id": "ordsm_01M7ZCMSEG7EHTFKD2B5BWKE17",
+            "id": "ordsm_01MAE3TA937VN1XBF5F0FSCF08",
             "name": "Standard",
             "description": null,
             "is_tax_inclusive": false,
             "is_custom_amount": false,
-            "shipping_option_id": "so_01M7ZCMR71YMPQBSY68EJSK8BK",
+            "shipping_option_id": "so_01MAE3T953A9NPGW2ETGXSZ41E",
             "data": {},
             "metadata": null,
             "raw_amount": {
               "value": "4.5",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:47:19.634Z",
-            "updated_at": "2026-11-21T15:47:19.634Z",
+            "created_at": "2026-12-22T05:33:03.653Z",
+            "updated_at": "2026-12-22T05:33:03.653Z",
             "deleted_at": null,
             "tax_lines": [],
             "adjustments": [],
             "amount": 4.5,
-            "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+            "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
             "detail": {
-              "id": "ordspmv_01M7ZCMSEGT6FX4JDBAB32QG86",
+              "id": "ordspmv_01MAE3TA936MMQS2RW16B1MDJ6",
               "version": 1,
-              "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+              "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
               "return_id": null,
               "exchange_id": null,
               "claim_id": null,
-              "created_at": "2026-11-21T15:47:19.634Z",
-              "updated_at": "2026-11-21T15:47:19.634Z",
+              "created_at": "2026-12-22T05:33:03.654Z",
+              "updated_at": "2026-12-22T05:33:03.654Z",
               "deleted_at": null,
-              "shipping_method_id": "ordsm_01M7ZCMSEG7EHTFKD2B5BWKE17"
+              "shipping_method_id": "ordsm_01MAE3TA937VN1XBF5F0FSCF08"
             },
             "subtotal": 4.5,
             "total": 4.5,
@@ -3665,18 +3639,18 @@
         "transactions": [],
         "credit_lines": [
           {
-            "id": "ordcl_01M7ZCMSEH7Z2A9131S7QB1G20",
+            "id": "ordcl_01MAE3TA95TSV7PR2YSQCX38VG",
             "version": 1,
             "reference": "store-credit",
-            "reference_id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+            "reference_id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
             "raw_amount": {
               "value": "13.5",
               "precision": 20
             },
             "metadata": {},
-            "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
-            "created_at": "2026-11-21T15:47:19.634Z",
-            "updated_at": "2026-11-21T15:47:19.634Z",
+            "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
+            "created_at": "2026-12-22T05:33:03.653Z",
+            "updated_at": "2026-12-22T05:33:03.653Z",
             "deleted_at": null,
             "amount": 13.5,
             "subtotal": 13.5,
@@ -3691,18 +3665,18 @@
             }
           },
           {
-            "id": "ordcl_01M7ZCMSEH3SRBHP4DXVF30A30",
+            "id": "ordcl_01MAE3TA95VZE87HG6TNH2F9YX",
             "version": 1,
             "reference": "gift-card",
-            "reference_id": "gcard_01M7ZCMRC3XSZKRBV9QH70XVTY",
+            "reference_id": "gcard_01MAE3T9A5MTS1E14HBR1VJYJD",
             "raw_amount": {
               "value": "10",
               "precision": 20
             },
             "metadata": {},
-            "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
-            "created_at": "2026-11-21T15:47:19.634Z",
-            "updated_at": "2026-11-21T15:47:19.634Z",
+            "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
+            "created_at": "2026-12-22T05:33:03.653Z",
+            "updated_at": "2026-12-22T05:33:03.653Z",
             "deleted_at": null,
             "amount": 10,
             "subtotal": 10,
@@ -3718,7 +3692,7 @@
           }
         ],
         "order_change": {
-          "id": "ordch_01M7ZCMSNJQ9EBP15G4WPYT5TE",
+          "id": "ordch_01MAE3TAHD4EGY6ZYM5JKGWZK9",
           "return_id": null,
           "claim_id": null,
           "exchange_id": null,
@@ -3728,17 +3702,17 @@
           "status": "requested",
           "internal_note": null,
           "requested_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-          "requested_at": "2026-11-21T15:47:19.939Z",
+          "requested_at": "2026-12-22T05:33:04.017Z",
           "carry_over_promotions": null,
           "no_notification": null,
-          "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+          "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
           "order": {
-            "id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+            "id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
             "version": 1,
             "email": "checkout@customer.test",
             "summary": [
               {
-                "id": "ordsum_01M7ZCMSEF2AP4RB8TQ63J2QW8",
+                "id": "ordsum_01MAE3TA93ZKYVFS9KD0KATDFC",
                 "totals": {
                   "paid_total": 0,
                   "raw_paid_total": {
@@ -3785,12 +3759,12 @@
             ],
             "items": [
               {
-                "id": "orditem_01M7ZCMSEHGKWJESBS91NVHW3Y",
+                "id": "orditem_01MAE3TA94070A6H2XACHCZH0Z",
                 "version": 1,
                 "metadata": {},
-                "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+                "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
                 "item": {
-                  "id": "ordli_01M7ZCMSEGJZADG3229S3GSEP3",
+                  "id": "ordli_01MAE3TA948AS9MYK3MW9CBA11",
                   "title": "Medusa T-Shirt",
                   "subtitle": "S / Black",
                   "thumbnail": "https://example.com/shirt-front.png",
@@ -3818,8 +3792,8 @@
                     "value": "9.5",
                     "precision": 20
                   },
-                  "created_at": "2026-11-21T15:47:19.634Z",
-                  "updated_at": "2026-11-21T15:47:19.634Z",
+                  "created_at": "2026-12-22T05:33:03.653Z",
+                  "updated_at": "2026-12-22T05:33:03.653Z",
                   "deleted_at": null,
                   "tax_lines": [],
                   "adjustments": [],
@@ -3860,10 +3834,10 @@
                   "value": "0",
                   "precision": 20
                 },
-                "created_at": "2026-11-21T15:47:19.634Z",
-                "updated_at": "2026-11-21T15:47:19.634Z",
+                "created_at": "2026-12-22T05:33:03.653Z",
+                "updated_at": "2026-12-22T05:33:03.653Z",
                 "deleted_at": null,
-                "item_id": "ordli_01M7ZCMSEGJZADG3229S3GSEP3",
+                "item_id": "ordli_01MAE3TA948AS9MYK3MW9CBA11",
                 "unit_price": null,
                 "compare_at_unit_price": null,
                 "quantity": 2,
@@ -3878,9 +3852,9 @@
             ],
             "shipping_methods": [
               {
-                "id": "ordspmv_01M7ZCMSEGT6FX4JDBAB32QG86",
+                "id": "ordspmv_01MAE3TA936MMQS2RW16B1MDJ6",
                 "version": 1,
-                "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+                "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
                 "return_id": null,
                 "return": null,
                 "exchange_id": null,
@@ -3888,62 +3862,62 @@
                 "claim_id": null,
                 "claim": null,
                 "shipping_method": {
-                  "id": "ordsm_01M7ZCMSEG7EHTFKD2B5BWKE17",
+                  "id": "ordsm_01MAE3TA937VN1XBF5F0FSCF08",
                   "name": "Standard",
                   "description": null,
                   "is_tax_inclusive": false,
                   "is_custom_amount": false,
-                  "shipping_option_id": "so_01M7ZCMR71YMPQBSY68EJSK8BK",
+                  "shipping_option_id": "so_01MAE3T953A9NPGW2ETGXSZ41E",
                   "data": {},
                   "metadata": null,
                   "raw_amount": {
                     "value": "4.5",
                     "precision": 20
                   },
-                  "created_at": "2026-11-21T15:47:19.634Z",
-                  "updated_at": "2026-11-21T15:47:19.634Z",
+                  "created_at": "2026-12-22T05:33:03.653Z",
+                  "updated_at": "2026-12-22T05:33:03.653Z",
                   "deleted_at": null,
                   "tax_lines": [],
                   "adjustments": [],
                   "amount": 4.5
                 },
-                "created_at": "2026-11-21T15:47:19.634Z",
-                "updated_at": "2026-11-21T15:47:19.634Z",
+                "created_at": "2026-12-22T05:33:03.654Z",
+                "updated_at": "2026-12-22T05:33:03.654Z",
                 "deleted_at": null,
-                "shipping_method_id": "ordsm_01M7ZCMSEG7EHTFKD2B5BWKE17"
+                "shipping_method_id": "ordsm_01MAE3TA937VN1XBF5F0FSCF08"
               }
             ],
             "transactions": [],
             "credit_lines": [
               {
-                "id": "ordcl_01M7ZCMSEH7Z2A9131S7QB1G20",
+                "id": "ordcl_01MAE3TA95TSV7PR2YSQCX38VG",
                 "version": 1,
                 "reference": "store-credit",
-                "reference_id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+                "reference_id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
                 "raw_amount": {
                   "value": "13.5",
                   "precision": 20
                 },
                 "metadata": {},
-                "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
-                "created_at": "2026-11-21T15:47:19.634Z",
-                "updated_at": "2026-11-21T15:47:19.634Z",
+                "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
+                "created_at": "2026-12-22T05:33:03.653Z",
+                "updated_at": "2026-12-22T05:33:03.653Z",
                 "deleted_at": null,
                 "amount": 13.5
               },
               {
-                "id": "ordcl_01M7ZCMSEH3SRBHP4DXVF30A30",
+                "id": "ordcl_01MAE3TA95VZE87HG6TNH2F9YX",
                 "version": 1,
                 "reference": "gift-card",
-                "reference_id": "gcard_01M7ZCMRC3XSZKRBV9QH70XVTY",
+                "reference_id": "gcard_01MAE3T9A5MTS1E14HBR1VJYJD",
                 "raw_amount": {
                   "value": "10",
                   "precision": 20
                 },
                 "metadata": {},
-                "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
-                "created_at": "2026-11-21T15:47:19.634Z",
-                "updated_at": "2026-11-21T15:47:19.634Z",
+                "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
+                "created_at": "2026-12-22T05:33:03.653Z",
+                "updated_at": "2026-12-22T05:33:03.653Z",
                 "deleted_at": null,
                 "amount": 10
               }
@@ -4141,59 +4115,59 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+        "id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
         "balance": 46,
         "credits": 59.5,
         "debits": 13.5,
         "transactions": [
           {
-            "id": "sc_trx_01M7ZCMRDFPZ3FM5PTERXWFSSE",
+            "id": "sc_trx_01MAE3T9BD535GRNWDP54Q2MWW",
             "type": "credit",
             "reference": "user",
             "reference_id": "user_01M70Y01SPRY6AWYTJKZK9YEES",
             "note": "Loyalty bonus",
-            "account_id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+            "account_id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
             "metadata": null,
             "raw_amount": {
               "value": "50",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:47:18.575Z",
-            "updated_at": "2026-11-21T15:47:18.575Z",
+            "created_at": "2026-12-22T05:33:02.701Z",
+            "updated_at": "2026-12-22T05:33:02.701Z",
             "deleted_at": null,
             "amount": 50
           },
           {
-            "id": "sc_trx_01M7ZCMSH43K1B1XB4Z40YW9XE",
+            "id": "sc_trx_01MAE3TAC1NB1RCNNM50XANGKA",
             "type": "debit",
             "reference": "cart",
-            "reference_id": "cart_01M7ZCMRF7MMXVSQSF16RA8CXN",
+            "reference_id": "cart_01MAE3T9DCDCHBKNNZV7DHGG34",
             "note": "Store credit usage",
-            "account_id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+            "account_id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
             "metadata": null,
             "raw_amount": {
               "value": "13.5",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:47:19.717Z",
-            "updated_at": "2026-11-21T15:47:19.717Z",
+            "created_at": "2026-12-22T05:33:03.745Z",
+            "updated_at": "2026-12-22T05:33:03.745Z",
             "deleted_at": null,
             "amount": 13.5
           },
           {
-            "id": "sc_trx_01M7ZCMSY6Q44HXGRE5CY85NXT",
+            "id": "sc_trx_01MAE3TATTV9KREB1K9KAJ7D99",
             "type": "credit",
             "reference": "order",
-            "reference_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+            "reference_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
             "note": "Store credit refund",
-            "account_id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+            "account_id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
             "metadata": null,
             "raw_amount": {
               "value": "9.5",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:47:20.134Z",
-            "updated_at": "2026-11-21T15:47:20.134Z",
+            "created_at": "2026-12-22T05:33:04.218Z",
+            "updated_at": "2026-12-22T05:33:04.218Z",
             "deleted_at": null,
             "amount": 9.5
           }
@@ -4213,7 +4187,7 @@
     },
     "body": {
       "order": {
-        "id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+        "id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
         "version": 2,
         "total": -9.5,
         "credit_line_total": 23.5,
@@ -4262,18 +4236,18 @@
         "status": "pending",
         "credit_lines": [
           {
-            "id": "ordcl_01M7ZCMST1BC3WSNBF6S72K2KV",
+            "id": "ordcl_01MAE3TAPPRXWQAN8WXW72F114",
             "version": 2,
             "reference": "store-credit",
-            "reference_id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+            "reference_id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
             "raw_amount": {
               "value": "13.5",
               "precision": 20
             },
             "metadata": {},
-            "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
-            "created_at": "2026-11-21T15:47:20.001Z",
-            "updated_at": "2026-11-21T15:47:20.001Z",
+            "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
+            "created_at": "2026-12-22T05:33:04.087Z",
+            "updated_at": "2026-12-22T05:33:04.087Z",
             "deleted_at": null,
             "amount": 13.5,
             "subtotal": 13.5,
@@ -4288,18 +4262,18 @@
             }
           },
           {
-            "id": "ordcl_01M7ZCMST1TK75N5BH4N54AGE2",
+            "id": "ordcl_01MAE3TAPPTQVGCPGTM9NQJK6M",
             "version": 2,
             "reference": "gift-card",
-            "reference_id": "gcard_01M7ZCMRC3XSZKRBV9QH70XVTY",
+            "reference_id": "gcard_01MAE3T9A5MTS1E14HBR1VJYJD",
             "raw_amount": {
               "value": "10",
               "precision": 20
             },
             "metadata": {},
-            "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
-            "created_at": "2026-11-21T15:47:20.001Z",
-            "updated_at": "2026-11-21T15:47:20.001Z",
+            "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
+            "created_at": "2026-12-22T05:33:04.087Z",
+            "updated_at": "2026-12-22T05:33:04.087Z",
             "deleted_at": null,
             "amount": 10,
             "subtotal": 10,
@@ -4316,21 +4290,8 @@
         ],
         "payment_collections": [
           {
-            "id": "pay_col_01M7ZCMSA4G1E404SC1H6S59M8",
-            "currency_code": "eur",
-            "completed_at": null,
+            "id": "pay_col_01MAE3TA5AZBV282V1ZC777XK3",
             "status": "not_paid",
-            "metadata": null,
-            "raw_amount": {
-              "value": "0",
-              "precision": 20
-            },
-            "raw_authorized_amount": null,
-            "raw_captured_amount": null,
-            "raw_refunded_amount": null,
-            "created_at": "2026-11-21T15:47:19.492Z",
-            "updated_at": "2026-11-21T15:47:19.492Z",
-            "deleted_at": null,
             "amount": 0,
             "authorized_amount": null,
             "captured_amount": null,
@@ -4356,7 +4317,7 @@
     "body": {
       "order_changes": [
         {
-          "id": "ordch_01M7ZCMSNJQ9EBP15G4WPYT5TE",
+          "id": "ordch_01MAE3TAHD4EGY6ZYM5JKGWZK9",
           "status": "confirmed",
           "change_type": "edit",
           "version": 2,
@@ -4383,7 +4344,7 @@
     },
     "body": {
       "order": {
-        "id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+        "id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
         "total": 0,
         "summary": {
           "paid_total": 0,
@@ -4429,18 +4390,18 @@
         },
         "credit_lines": [
           {
-            "id": "ordcl_01M7ZCMT1D2X1Z9JHS0MV0W4MJ",
+            "id": "ordcl_01MAE3TAXMFKG1726RZNCTJVXF",
             "version": 3,
             "reference": "store-credit",
-            "reference_id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+            "reference_id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
             "raw_amount": {
               "value": "13.5",
               "precision": 20
             },
             "metadata": {},
-            "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
-            "created_at": "2026-11-21T15:47:20.237Z",
-            "updated_at": "2026-11-21T15:47:20.237Z",
+            "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
+            "created_at": "2026-12-22T05:33:04.309Z",
+            "updated_at": "2026-12-22T05:33:04.309Z",
             "deleted_at": null,
             "amount": 13.5,
             "subtotal": 13.5,
@@ -4455,18 +4416,18 @@
             }
           },
           {
-            "id": "ordcl_01M7ZCMT1D2QBDM35T10HA30EX",
+            "id": "ordcl_01MAE3TAXNZWNN93QAQMB7MV5E",
             "version": 3,
             "reference": "gift-card",
-            "reference_id": "gcard_01M7ZCMRC3XSZKRBV9QH70XVTY",
+            "reference_id": "gcard_01MAE3T9A5MTS1E14HBR1VJYJD",
             "raw_amount": {
               "value": "10",
               "precision": 20
             },
             "metadata": {},
-            "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
-            "created_at": "2026-11-21T15:47:20.237Z",
-            "updated_at": "2026-11-21T15:47:20.237Z",
+            "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
+            "created_at": "2026-12-22T05:33:04.309Z",
+            "updated_at": "2026-12-22T05:33:04.309Z",
             "deleted_at": null,
             "amount": 10,
             "subtotal": 10,
@@ -4481,10 +4442,10 @@
             }
           },
           {
-            "id": "ordcl_01M7ZCMT1DTRKNQATQBM74RBS7",
+            "id": "ordcl_01MAE3TAXN6V9RTDF9Y1061KP1",
             "version": 3,
             "reference": "order",
-            "reference_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+            "reference_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
             "raw_amount": {
               "value": "-9.5",
               "precision": 20
@@ -4492,9 +4453,9 @@
             "metadata": {
               "created_in_version": 3
             },
-            "order_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
-            "created_at": "2026-11-21T15:47:20.237Z",
-            "updated_at": "2026-11-21T15:47:20.237Z",
+            "order_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
+            "created_at": "2026-12-22T05:33:04.309Z",
+            "updated_at": "2026-12-22T05:33:04.309Z",
             "deleted_at": null,
             "amount": -9.5,
             "subtotal": -9.5,
@@ -4524,76 +4485,76 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+        "id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
         "balance": 55.5,
         "credits": 69,
         "debits": 13.5,
         "transactions": [
           {
-            "id": "sc_trx_01M7ZCMRDFPZ3FM5PTERXWFSSE",
+            "id": "sc_trx_01MAE3T9BD535GRNWDP54Q2MWW",
             "type": "credit",
             "reference": "user",
             "reference_id": "user_01M70Y01SPRY6AWYTJKZK9YEES",
             "note": "Loyalty bonus",
-            "account_id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+            "account_id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
             "metadata": null,
             "raw_amount": {
               "value": "50",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:47:18.575Z",
-            "updated_at": "2026-11-21T15:47:18.575Z",
+            "created_at": "2026-12-22T05:33:02.701Z",
+            "updated_at": "2026-12-22T05:33:02.701Z",
             "deleted_at": null,
             "amount": 50
           },
           {
-            "id": "sc_trx_01M7ZCMSH43K1B1XB4Z40YW9XE",
+            "id": "sc_trx_01MAE3TAC1NB1RCNNM50XANGKA",
             "type": "debit",
             "reference": "cart",
-            "reference_id": "cart_01M7ZCMRF7MMXVSQSF16RA8CXN",
+            "reference_id": "cart_01MAE3T9DCDCHBKNNZV7DHGG34",
             "note": "Store credit usage",
-            "account_id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+            "account_id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
             "metadata": null,
             "raw_amount": {
               "value": "13.5",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:47:19.717Z",
-            "updated_at": "2026-11-21T15:47:19.717Z",
+            "created_at": "2026-12-22T05:33:03.745Z",
+            "updated_at": "2026-12-22T05:33:03.745Z",
             "deleted_at": null,
             "amount": 13.5
           },
           {
-            "id": "sc_trx_01M7ZCMSY6Q44HXGRE5CY85NXT",
+            "id": "sc_trx_01MAE3TATTV9KREB1K9KAJ7D99",
             "type": "credit",
             "reference": "order",
-            "reference_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+            "reference_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
             "note": "Store credit refund",
-            "account_id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+            "account_id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
             "metadata": null,
             "raw_amount": {
               "value": "9.5",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:47:20.134Z",
-            "updated_at": "2026-11-21T15:47:20.134Z",
+            "created_at": "2026-12-22T05:33:04.218Z",
+            "updated_at": "2026-12-22T05:33:04.218Z",
             "deleted_at": null,
             "amount": 9.5
           },
           {
-            "id": "sc_trx_01M7ZCMT21VAYK88BZRSVD1CGQ",
+            "id": "sc_trx_01MAE3TAY9DK21ZA0EMMB24TT8",
             "type": "credit",
             "reference": "order",
-            "reference_id": "order_01M7ZCMSEGW5YB1F518J3MMNR9",
+            "reference_id": "order_01MAE3TA93QJ208ATHJ4PQM3QH",
             "note": "Store credit refund",
-            "account_id": "sc_acc_01M7ZCMRD2DMDGPWMXTNXRECTP",
+            "account_id": "sc_acc_01MAE3T9B1CXXW0ZPS3BZ15EMF",
             "metadata": null,
             "raw_amount": {
               "value": "9.5",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:47:20.257Z",
-            "updated_at": "2026-11-21T15:47:20.257Z",
+            "created_at": "2026-12-22T05:33:04.329Z",
+            "updated_at": "2026-12-22T05:33:04.329Z",
             "deleted_at": null,
             "amount": 9.5
           }
@@ -4613,7 +4574,7 @@
     },
     "body": {
       "gift_card": {
-        "id": "gcard_01M7ZCMT2KPZ838BRNQGTP7GGV",
+        "id": "gcard_01MAE3TAYZECN2GHZBSZDB2J6F",
         "code": "REFRESH30",
         "value": 30,
         "status": "redeemed",
@@ -4633,15 +4594,15 @@
     },
     "body": {
       "gift_card": {
-        "id": "gcard_01M7ZCMT2KPZ838BRNQGTP7GGV",
+        "id": "gcard_01MAE3TAYZECN2GHZBSZDB2J6F",
         "store_credit_account": {
-          "id": "sc_acc_01M7ZCMT2TG071DC4T5JTMJ8VP",
-          "code": "SC-8PHU-XWCQ-EZGG-PQSR",
+          "id": "sc_acc_01MAE3TAZ27CAPFMWFTX6P7C48",
+          "code": "SC-5S2C-JWQE-88KF-NTBN",
           "currency_code": "eur",
           "customer_id": null,
           "metadata": null,
-          "created_at": "2026-11-21T15:47:20.282Z",
-          "updated_at": "2026-11-21T15:47:20.282Z",
+          "created_at": "2026-12-22T05:33:04.354Z",
+          "updated_at": "2026-12-22T05:33:04.354Z",
           "deleted_at": null,
           "balance": 30,
           "credits": 30,
@@ -4662,7 +4623,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCMTC168PNABBWXW83BB8N",
+        "id": "cart_01MAE3TB10XJQ5PMV4VNEM5S0Y",
         "total": 32.99
       }
     }
@@ -4679,22 +4640,22 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCMTC168PNABBWXW83BB8N",
+        "id": "cart_01MAE3TB10XJQ5PMV4VNEM5S0Y",
         "total": 2.99,
         "credit_line_total": 30,
         "credit_lines": [
           {
-            "id": "cacl_01M7ZCMTNW3FGH8AZQKJYNWP7F",
-            "cart_id": "cart_01M7ZCMTC168PNABBWXW83BB8N",
+            "id": "cacl_01MAE3TB6G5TDJ0EZHAVEAS1A6",
+            "cart_id": "cart_01MAE3TB10XJQ5PMV4VNEM5S0Y",
             "reference": "gift-card",
-            "reference_id": "gcard_01M7ZCMT2KPZ838BRNQGTP7GGV",
+            "reference_id": "gcard_01MAE3TAYZECN2GHZBSZDB2J6F",
             "raw_amount": {
               "value": "30",
               "precision": 20
             },
             "metadata": {},
-            "created_at": "2026-11-21T15:47:20.893Z",
-            "updated_at": "2026-11-21T15:47:20.893Z",
+            "created_at": "2026-12-22T05:33:04.592Z",
+            "updated_at": "2026-12-22T05:33:04.592Z",
             "deleted_at": null,
             "amount": 30,
             "subtotal": 30,
@@ -4724,7 +4685,7 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCMT2TG071DC4T5JTMJ8VP",
+        "id": "sc_acc_01MAE3TAZ27CAPFMWFTX6P7C48",
         "balance": 5
       }
     }
@@ -4757,7 +4718,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCMTC168PNABBWXW83BB8N",
+        "id": "cart_01MAE3TB10XJQ5PMV4VNEM5S0Y",
         "total": 27.99,
         "credit_line_total": 5,
         "items": [
@@ -4768,17 +4729,17 @@
         ],
         "credit_lines": [
           {
-            "id": "cacl_01M7ZCMTZDVRXVEG92291CHH2T",
-            "cart_id": "cart_01M7ZCMTC168PNABBWXW83BB8N",
+            "id": "cacl_01MAE3TB9PBWBPDF2XW7FSZ3YG",
+            "cart_id": "cart_01MAE3TB10XJQ5PMV4VNEM5S0Y",
             "reference": "gift-card",
-            "reference_id": "gcard_01M7ZCMT2KPZ838BRNQGTP7GGV",
+            "reference_id": "gcard_01MAE3TAYZECN2GHZBSZDB2J6F",
             "raw_amount": {
               "value": "5",
               "precision": 20
             },
             "metadata": {},
-            "created_at": "2026-11-21T15:47:21.197Z",
-            "updated_at": "2026-11-21T15:47:21.197Z",
+            "created_at": "2026-12-22T05:33:04.694Z",
+            "updated_at": "2026-12-22T05:33:04.694Z",
             "deleted_at": null,
             "amount": 5,
             "subtotal": 5,
@@ -4824,22 +4785,22 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCMTC168PNABBWXW83BB8N",
+        "id": "cart_01MAE3TB10XJQ5PMV4VNEM5S0Y",
         "total": 27.99,
         "credit_line_total": 5,
         "credit_lines": [
           {
-            "id": "cacl_01M7ZCMV3XJ25YESSM9RP4TXC0",
-            "cart_id": "cart_01M7ZCMTC168PNABBWXW83BB8N",
+            "id": "cacl_01MAE3TBCNQH6VYP4EREBV80W9",
+            "cart_id": "cart_01MAE3TB10XJQ5PMV4VNEM5S0Y",
             "reference": "gift-card",
-            "reference_id": "gcard_01M7ZCMT2KPZ838BRNQGTP7GGV",
+            "reference_id": "gcard_01MAE3TAYZECN2GHZBSZDB2J6F",
             "raw_amount": {
               "value": "5",
               "precision": 20
             },
             "metadata": {},
-            "created_at": "2026-11-21T15:47:21.341Z",
-            "updated_at": "2026-11-21T15:47:21.341Z",
+            "created_at": "2026-12-22T05:33:04.789Z",
+            "updated_at": "2026-12-22T05:33:04.789Z",
             "deleted_at": null,
             "amount": 5,
             "subtotal": 5,

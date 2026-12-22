@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc0ODY0NzEsImV4cCI6MTc5NzU3Mjg3MX0.-EhfYLPZdnsa479nTphLcuu6tRrrpgTvmG_HRR-7pH4"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTc1NzIsImV4cCI6MTc5ODAwMzk3Mn0.iX5JYAdVdRSTOEyCdVHAgsa6Dup8VSZqQvFTKDGEHWg"
     }
   },
   "pk": {
@@ -25,17 +25,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01MA18NTKRV71N9NDY8G9E0CB2",
-        "token": "pk_703ce0ba9734da2c6005ecc4597ac89ed01a2b11f57525961228f899cd33993e",
-        "redacted": "pk_703***93e",
+        "id": "apk_01MAE3SZTKQ2RMVSDTHV6DF57T",
+        "token": "pk_ef022bb50270336b6b444cacf6e38cbbdd2f562374cfc343bfbd4f0568eb8cdf",
+        "redacted": "pk_ef0***cdf",
         "title": "Store",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-12-17T05:47:51.800Z",
-        "updated_at": "2026-12-17T05:47:51.800Z",
+        "created_at": "2026-12-22T05:32:52.947Z",
+        "updated_at": "2026-12-22T05:32:52.947Z",
         "deleted_at": null
       }
     }
@@ -78,7 +78,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01MA18NTKRV71N9NDY8G9E0CB2"
+        "id": "apk_01MAE3SZTKQ2RMVSDTHV6DF57T"
       }
     }
   },
@@ -94,10 +94,10 @@
     },
     "body": {
       "product": {
-        "id": "prod_01MA18NTMT9FWSSWZSAQ1XC627",
+        "id": "prod_01MAE3SZVSS4XBQ6W6YMBCKGFD",
         "variants": [
           {
-            "id": "variant_01MA18NTP9WWQFHN2D60WEY2CF"
+            "id": "variant_01MAE3SZXCRBZF6EZPAETAMEFV"
           }
         ]
       }
@@ -115,10 +115,10 @@
     },
     "body": {
       "product": {
-        "id": "prod_01MA18NTQC1B2K47NBSPTEE2Y2",
+        "id": "prod_01MAE3SZYNWM3Z98629DYVPR2B",
         "variants": [
           {
-            "id": "variant_01MA18NTR9A6XTMVHZVR2MNYXB"
+            "id": "variant_01MAE3SZZM8NKTMM09VN3D52K5"
           }
         ]
       }
@@ -136,10 +136,10 @@
     },
     "body": {
       "product": {
-        "id": "prod_01MA18NTS3GW6WTWYD7WRH1QSD",
+        "id": "prod_01MAE3T00PT8PGWEHJN5Z59GB7",
         "variants": [
           {
-            "id": "variant_01MA18NTT1FBWCXVNYTY256AN9"
+            "id": "variant_01MAE3T01FHT2CP82KZ1Z26C14"
           }
         ]
       }
@@ -185,7 +185,7 @@
     },
     "body": {
       "gift_card": {
-        "id": "gcard_01MA18NTV6MBM143YH39EJ65B4",
+        "id": "gcard_01MAE3T02FX9WENRHNTAJ24G16",
         "code": "TEST1"
       }
     }
@@ -202,7 +202,7 @@
     },
     "body": {
       "gift_card": {
-        "id": "gcard_01MA18NTW1Q2ZRRT0V716VTBWZ",
+        "id": "gcard_01MAE3T03GWXK0977ZQ05X2FV0",
         "code": "TEST-2"
       }
     }
@@ -219,7 +219,7 @@
     },
     "body": {
       "gift_card": {
-        "id": "gcard_01MA18NTWPX8029BWEW9VEZD2Q",
+        "id": "gcard_01MAE3T0497W46S3BN39E8WXB7",
         "code": "TEST-3"
       }
     }
@@ -236,7 +236,7 @@
     },
     "body": {
       "gift_card": {
-        "id": "gcard_01MA18NTXJASRNBEYD3ZX0ACC1",
+        "id": "gcard_01MAE3T04WAXGZCVB1YASFYHRC",
         "code": "LARGE"
       }
     }
@@ -253,7 +253,7 @@
     },
     "body": {
       "gift_card": {
-        "id": "gcard_01MA18NTYEEMRDMK6F3GKG0CQY",
+        "id": "gcard_01MAE3T05FWRG4C5TG6F5ZS62J",
         "code": "EURO"
       }
     }
@@ -270,7 +270,7 @@
     },
     "body": {
       "gift_card": {
-        "id": "gcard_01MA18NTZ4R2BX747E57TGJJD0",
+        "id": "gcard_01MAE3T061GQ1AAQMWKXDSSPMX",
         "code": "EXPIRED"
       }
     }
@@ -287,7 +287,7 @@
     },
     "body": {
       "gift_card": {
-        "id": "gcard_01MA18NTZS6CD26W665M2PNYPQ",
+        "id": "gcard_01MAE3T06JGA9VHBRSBG0PHGZE",
         "code": "UPPER"
       }
     }
@@ -304,7 +304,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01MA18NV1R16SYG27VY7FA4TX5"
+        "id": "cart_01MAE3T0867XYEH4ZPSFX96FJH"
       }
     }
   },
@@ -320,13 +320,13 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01MA18NV1R16SYG27VY7FA4TX5",
+        "id": "cart_01MAE3T0867XYEH4ZPSFX96FJH",
         "currency_code": "usd",
         "email": null,
         "locale": null,
         "region_id": "reg_01M70XZZXEVGVSAJJZV0JE97QY",
-        "created_at": "2026-12-17T05:47:52.249Z",
-        "updated_at": "2026-12-17T05:47:52.249Z",
+        "created_at": "2026-12-22T05:32:53.383Z",
+        "updated_at": "2026-12-22T05:32:53.383Z",
         "completed_at": null,
         "total": 400,
         "subtotal": 800,
@@ -355,14 +355,14 @@
         "credit_line_total": 400,
         "metadata": null,
         "sales_channel_id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
-        "shipping_address_id": "caaddr_01MA18NV1SX24BNYKHY04CBA6M",
+        "shipping_address_id": "caaddr_01MAE3T087ZM2EQYW72FTY2PF5",
         "customer_id": null,
         "items": [
           {
-            "id": "cali_01MA18NV1S5BE75G53SGFCSDKN",
+            "id": "cali_01MAE3T087JH9W766R6KZNSS8V",
             "thumbnail": null,
-            "variant_id": "variant_01MA18NTP9WWQFHN2D60WEY2CF",
-            "product_id": "prod_01MA18NTMT9FWSSWZSAQ1XC627",
+            "variant_id": "variant_01MAE3SZXCRBZF6EZPAETAMEFV",
+            "product_id": "prod_01MAE3SZVSS4XBQ6W6YMBCKGFD",
             "is_giftcard": false,
             "product_type_id": null,
             "product_title": "Expensive",
@@ -376,8 +376,8 @@
             "variant_title": "Expensive variant",
             "requires_shipping": false,
             "metadata": {},
-            "created_at": "2026-12-17T05:47:52.249Z",
-            "updated_at": "2026-12-17T05:47:52.249Z",
+            "created_at": "2026-12-22T05:32:53.384Z",
+            "updated_at": "2026-12-22T05:32:53.384Z",
             "title": "Expensive",
             "quantity": 1,
             "unit_price": 800,
@@ -386,7 +386,7 @@
             "tax_lines": [],
             "adjustments": [],
             "product": {
-              "id": "prod_01MA18NTMT9FWSSWZSAQ1XC627",
+              "id": "prod_01MAE3SZVSS4XBQ6W6YMBCKGFD",
               "collection_id": null,
               "type_id": null,
               "categories": [],
@@ -396,7 +396,7 @@
         ],
         "shipping_methods": [],
         "shipping_address": {
-          "id": "caaddr_01MA18NV1SX24BNYKHY04CBA6M",
+          "id": "caaddr_01MAE3T087ZM2EQYW72FTY2PF5",
           "first_name": null,
           "last_name": null,
           "company": null,
@@ -411,17 +411,17 @@
         "billing_address": null,
         "credit_lines": [
           {
-            "id": "cacl_01MA18NV9MMPB5XT9MSXGH8MR1",
-            "cart_id": "cart_01MA18NV1R16SYG27VY7FA4TX5",
+            "id": "cacl_01MAE3T0ER1ZNX3BDKH9JE7RMW",
+            "cart_id": "cart_01MAE3T0867XYEH4ZPSFX96FJH",
             "reference": "gift-card",
-            "reference_id": "gcard_01MA18NTV6MBM143YH39EJ65B4",
+            "reference_id": "gcard_01MAE3T02FX9WENRHNTAJ24G16",
             "raw_amount": {
               "value": "400",
               "precision": 20
             },
             "metadata": {},
-            "created_at": "2026-12-17T05:47:52.501Z",
-            "updated_at": "2026-12-17T05:47:52.501Z",
+            "created_at": "2026-12-22T05:32:53.592Z",
+            "updated_at": "2026-12-22T05:32:53.592Z",
             "deleted_at": null,
             "amount": 400,
             "subtotal": 400,
@@ -459,15 +459,15 @@
         "promotions": [],
         "gift_cards": [
           {
-            "id": "gcard_01MA18NTV6MBM143YH39EJ65B4",
+            "id": "gcard_01MAE3T02FX9WENRHNTAJ24G16",
             "status": "redeemed",
             "code": "TEST1",
             "value": 400,
             "currency_code": "usd",
             "expires_at": null,
             "note": null,
-            "updated_at": "2026-12-17T05:47:52.058Z",
-            "created_at": "2026-12-17T05:47:52.038Z"
+            "updated_at": "2026-12-22T05:32:53.225Z",
+            "created_at": "2026-12-22T05:32:53.199Z"
           }
         ]
       }
@@ -485,13 +485,13 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01MA18NV1R16SYG27VY7FA4TX5",
+        "id": "cart_01MAE3T0867XYEH4ZPSFX96FJH",
         "currency_code": "usd",
         "email": null,
         "locale": null,
         "region_id": "reg_01M70XZZXEVGVSAJJZV0JE97QY",
-        "created_at": "2026-12-17T05:47:52.249Z",
-        "updated_at": "2026-12-17T05:47:52.249Z",
+        "created_at": "2026-12-22T05:32:53.383Z",
+        "updated_at": "2026-12-22T05:32:53.383Z",
         "completed_at": null,
         "total": 0,
         "subtotal": 800,
@@ -520,14 +520,14 @@
         "credit_line_total": 800,
         "metadata": null,
         "sales_channel_id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
-        "shipping_address_id": "caaddr_01MA18NV1SX24BNYKHY04CBA6M",
+        "shipping_address_id": "caaddr_01MAE3T087ZM2EQYW72FTY2PF5",
         "customer_id": null,
         "items": [
           {
-            "id": "cali_01MA18NV1S5BE75G53SGFCSDKN",
+            "id": "cali_01MAE3T087JH9W766R6KZNSS8V",
             "thumbnail": null,
-            "variant_id": "variant_01MA18NTP9WWQFHN2D60WEY2CF",
-            "product_id": "prod_01MA18NTMT9FWSSWZSAQ1XC627",
+            "variant_id": "variant_01MAE3SZXCRBZF6EZPAETAMEFV",
+            "product_id": "prod_01MAE3SZVSS4XBQ6W6YMBCKGFD",
             "is_giftcard": false,
             "product_type_id": null,
             "product_title": "Expensive",
@@ -541,8 +541,8 @@
             "variant_title": "Expensive variant",
             "requires_shipping": false,
             "metadata": {},
-            "created_at": "2026-12-17T05:47:52.249Z",
-            "updated_at": "2026-12-17T05:47:52.249Z",
+            "created_at": "2026-12-22T05:32:53.384Z",
+            "updated_at": "2026-12-22T05:32:53.384Z",
             "title": "Expensive",
             "quantity": 1,
             "unit_price": 800,
@@ -551,7 +551,7 @@
             "tax_lines": [],
             "adjustments": [],
             "product": {
-              "id": "prod_01MA18NTMT9FWSSWZSAQ1XC627",
+              "id": "prod_01MAE3SZVSS4XBQ6W6YMBCKGFD",
               "collection_id": null,
               "type_id": null,
               "categories": [],
@@ -561,7 +561,7 @@
         ],
         "shipping_methods": [],
         "shipping_address": {
-          "id": "caaddr_01MA18NV1SX24BNYKHY04CBA6M",
+          "id": "caaddr_01MAE3T087ZM2EQYW72FTY2PF5",
           "first_name": null,
           "last_name": null,
           "company": null,
@@ -576,17 +576,17 @@
         "billing_address": null,
         "credit_lines": [
           {
-            "id": "cacl_01MA18NVFCCGPY7E4706GCT9FT",
-            "cart_id": "cart_01MA18NV1R16SYG27VY7FA4TX5",
+            "id": "cacl_01MAE3T0JYCBXSXKTPN07SGPDV",
+            "cart_id": "cart_01MAE3T0867XYEH4ZPSFX96FJH",
             "reference": "gift-card",
-            "reference_id": "gcard_01MA18NTV6MBM143YH39EJ65B4",
+            "reference_id": "gcard_01MAE3T02FX9WENRHNTAJ24G16",
             "raw_amount": {
               "value": "400",
               "precision": 20
             },
             "metadata": {},
-            "created_at": "2026-12-17T05:47:52.684Z",
-            "updated_at": "2026-12-17T05:47:52.684Z",
+            "created_at": "2026-12-22T05:32:53.726Z",
+            "updated_at": "2026-12-22T05:32:53.726Z",
             "deleted_at": null,
             "amount": 400,
             "subtotal": 400,
@@ -601,17 +601,17 @@
             }
           },
           {
-            "id": "cacl_01MA18NVFCNHQ7RW2SX31G3X89",
-            "cart_id": "cart_01MA18NV1R16SYG27VY7FA4TX5",
+            "id": "cacl_01MAE3T0JY60DNGSCT6M9B92G6",
+            "cart_id": "cart_01MAE3T0867XYEH4ZPSFX96FJH",
             "reference": "gift-card",
-            "reference_id": "gcard_01MA18NTW1Q2ZRRT0V716VTBWZ",
+            "reference_id": "gcard_01MAE3T03GWXK0977ZQ05X2FV0",
             "raw_amount": {
               "value": "400",
               "precision": 20
             },
             "metadata": {},
-            "created_at": "2026-12-17T05:47:52.684Z",
-            "updated_at": "2026-12-17T05:47:52.684Z",
+            "created_at": "2026-12-22T05:32:53.726Z",
+            "updated_at": "2026-12-22T05:32:53.726Z",
             "deleted_at": null,
             "amount": 400,
             "subtotal": 400,
@@ -649,26 +649,26 @@
         "promotions": [],
         "gift_cards": [
           {
-            "id": "gcard_01MA18NTV6MBM143YH39EJ65B4",
+            "id": "gcard_01MAE3T02FX9WENRHNTAJ24G16",
             "status": "redeemed",
             "code": "TEST1",
             "value": 400,
             "currency_code": "usd",
             "expires_at": null,
             "note": null,
-            "updated_at": "2026-12-17T05:47:52.058Z",
-            "created_at": "2026-12-17T05:47:52.038Z"
+            "updated_at": "2026-12-22T05:32:53.225Z",
+            "created_at": "2026-12-22T05:32:53.199Z"
           },
           {
-            "id": "gcard_01MA18NTW1Q2ZRRT0V716VTBWZ",
+            "id": "gcard_01MAE3T03GWXK0977ZQ05X2FV0",
             "status": "redeemed",
             "code": "TEST-2",
             "value": 400,
             "currency_code": "usd",
             "expires_at": null,
             "note": null,
-            "updated_at": "2026-12-17T05:47:52.080Z",
-            "created_at": "2026-12-17T05:47:52.065Z"
+            "updated_at": "2026-12-22T05:32:53.251Z",
+            "created_at": "2026-12-22T05:32:53.232Z"
           }
         ]
       }
@@ -686,13 +686,13 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01MA18NV1R16SYG27VY7FA4TX5",
+        "id": "cart_01MAE3T0867XYEH4ZPSFX96FJH",
         "currency_code": "usd",
         "email": null,
         "locale": null,
         "region_id": "reg_01M70XZZXEVGVSAJJZV0JE97QY",
-        "created_at": "2026-12-17T05:47:52.249Z",
-        "updated_at": "2026-12-17T05:47:52.249Z",
+        "created_at": "2026-12-22T05:32:53.383Z",
+        "updated_at": "2026-12-22T05:32:53.383Z",
         "completed_at": null,
         "total": 0,
         "subtotal": 800,
@@ -721,14 +721,14 @@
         "credit_line_total": 800,
         "metadata": null,
         "sales_channel_id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
-        "shipping_address_id": "caaddr_01MA18NV1SX24BNYKHY04CBA6M",
+        "shipping_address_id": "caaddr_01MAE3T087ZM2EQYW72FTY2PF5",
         "customer_id": null,
         "items": [
           {
-            "id": "cali_01MA18NV1S5BE75G53SGFCSDKN",
+            "id": "cali_01MAE3T087JH9W766R6KZNSS8V",
             "thumbnail": null,
-            "variant_id": "variant_01MA18NTP9WWQFHN2D60WEY2CF",
-            "product_id": "prod_01MA18NTMT9FWSSWZSAQ1XC627",
+            "variant_id": "variant_01MAE3SZXCRBZF6EZPAETAMEFV",
+            "product_id": "prod_01MAE3SZVSS4XBQ6W6YMBCKGFD",
             "is_giftcard": false,
             "product_type_id": null,
             "product_title": "Expensive",
@@ -742,8 +742,8 @@
             "variant_title": "Expensive variant",
             "requires_shipping": false,
             "metadata": {},
-            "created_at": "2026-12-17T05:47:52.249Z",
-            "updated_at": "2026-12-17T05:47:52.249Z",
+            "created_at": "2026-12-22T05:32:53.384Z",
+            "updated_at": "2026-12-22T05:32:53.384Z",
             "title": "Expensive",
             "quantity": 1,
             "unit_price": 800,
@@ -752,7 +752,7 @@
             "tax_lines": [],
             "adjustments": [],
             "product": {
-              "id": "prod_01MA18NTMT9FWSSWZSAQ1XC627",
+              "id": "prod_01MAE3SZVSS4XBQ6W6YMBCKGFD",
               "collection_id": null,
               "type_id": null,
               "categories": [],
@@ -762,7 +762,7 @@
         ],
         "shipping_methods": [],
         "shipping_address": {
-          "id": "caaddr_01MA18NV1SX24BNYKHY04CBA6M",
+          "id": "caaddr_01MAE3T087ZM2EQYW72FTY2PF5",
           "first_name": null,
           "last_name": null,
           "company": null,
@@ -777,17 +777,17 @@
         "billing_address": null,
         "credit_lines": [
           {
-            "id": "cacl_01MA18NVKN9PB1HCK3N4TSQ530",
-            "cart_id": "cart_01MA18NV1R16SYG27VY7FA4TX5",
+            "id": "cacl_01MAE3T0P47YS03VX771TGW5ZY",
+            "cart_id": "cart_01MAE3T0867XYEH4ZPSFX96FJH",
             "reference": "gift-card",
-            "reference_id": "gcard_01MA18NTV6MBM143YH39EJ65B4",
+            "reference_id": "gcard_01MAE3T02FX9WENRHNTAJ24G16",
             "raw_amount": {
               "value": "400",
               "precision": 20
             },
             "metadata": {},
-            "created_at": "2026-12-17T05:47:52.821Z",
-            "updated_at": "2026-12-17T05:47:52.821Z",
+            "created_at": "2026-12-22T05:32:53.828Z",
+            "updated_at": "2026-12-22T05:32:53.828Z",
             "deleted_at": null,
             "amount": 400,
             "subtotal": 400,
@@ -802,17 +802,17 @@
             }
           },
           {
-            "id": "cacl_01MA18NVKNX4J4YYGW864JQABM",
-            "cart_id": "cart_01MA18NV1R16SYG27VY7FA4TX5",
+            "id": "cacl_01MAE3T0P4CVDGPD7VHSWZ11W4",
+            "cart_id": "cart_01MAE3T0867XYEH4ZPSFX96FJH",
             "reference": "gift-card",
-            "reference_id": "gcard_01MA18NTW1Q2ZRRT0V716VTBWZ",
+            "reference_id": "gcard_01MAE3T03GWXK0977ZQ05X2FV0",
             "raw_amount": {
               "value": "400",
               "precision": 20
             },
             "metadata": {},
-            "created_at": "2026-12-17T05:47:52.821Z",
-            "updated_at": "2026-12-17T05:47:52.821Z",
+            "created_at": "2026-12-22T05:32:53.828Z",
+            "updated_at": "2026-12-22T05:32:53.828Z",
             "deleted_at": null,
             "amount": 400,
             "subtotal": 400,
@@ -850,26 +850,26 @@
         "promotions": [],
         "gift_cards": [
           {
-            "id": "gcard_01MA18NTV6MBM143YH39EJ65B4",
+            "id": "gcard_01MAE3T02FX9WENRHNTAJ24G16",
             "status": "redeemed",
             "code": "TEST1",
             "value": 400,
             "currency_code": "usd",
             "expires_at": null,
             "note": null,
-            "updated_at": "2026-12-17T05:47:52.058Z",
-            "created_at": "2026-12-17T05:47:52.038Z"
+            "updated_at": "2026-12-22T05:32:53.225Z",
+            "created_at": "2026-12-22T05:32:53.199Z"
           },
           {
-            "id": "gcard_01MA18NTW1Q2ZRRT0V716VTBWZ",
+            "id": "gcard_01MAE3T03GWXK0977ZQ05X2FV0",
             "status": "redeemed",
             "code": "TEST-2",
             "value": 400,
             "currency_code": "usd",
             "expires_at": null,
             "note": null,
-            "updated_at": "2026-12-17T05:47:52.080Z",
-            "created_at": "2026-12-17T05:47:52.065Z"
+            "updated_at": "2026-12-22T05:32:53.251Z",
+            "created_at": "2026-12-22T05:32:53.232Z"
           }
         ]
       }
@@ -1007,13 +1007,13 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01MA18NV1R16SYG27VY7FA4TX5",
+        "id": "cart_01MAE3T0867XYEH4ZPSFX96FJH",
         "currency_code": "usd",
         "email": null,
         "locale": null,
         "region_id": "reg_01M70XZZXEVGVSAJJZV0JE97QY",
-        "created_at": "2026-12-17T05:47:52.249Z",
-        "updated_at": "2026-12-17T05:47:52.249Z",
+        "created_at": "2026-12-22T05:32:53.383Z",
+        "updated_at": "2026-12-22T05:32:53.383Z",
         "completed_at": null,
         "total": 0,
         "subtotal": 800,
@@ -1042,14 +1042,14 @@
         "credit_line_total": 800,
         "metadata": null,
         "sales_channel_id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
-        "shipping_address_id": "caaddr_01MA18NV1SX24BNYKHY04CBA6M",
+        "shipping_address_id": "caaddr_01MAE3T087ZM2EQYW72FTY2PF5",
         "customer_id": null,
         "items": [
           {
-            "id": "cali_01MA18NV1S5BE75G53SGFCSDKN",
+            "id": "cali_01MAE3T087JH9W766R6KZNSS8V",
             "thumbnail": null,
-            "variant_id": "variant_01MA18NTP9WWQFHN2D60WEY2CF",
-            "product_id": "prod_01MA18NTMT9FWSSWZSAQ1XC627",
+            "variant_id": "variant_01MAE3SZXCRBZF6EZPAETAMEFV",
+            "product_id": "prod_01MAE3SZVSS4XBQ6W6YMBCKGFD",
             "is_giftcard": false,
             "product_type_id": null,
             "product_title": "Expensive",
@@ -1063,8 +1063,8 @@
             "variant_title": "Expensive variant",
             "requires_shipping": false,
             "metadata": {},
-            "created_at": "2026-12-17T05:47:52.249Z",
-            "updated_at": "2026-12-17T05:47:52.249Z",
+            "created_at": "2026-12-22T05:32:53.384Z",
+            "updated_at": "2026-12-22T05:32:53.384Z",
             "title": "Expensive",
             "quantity": 1,
             "unit_price": 800,
@@ -1073,7 +1073,7 @@
             "tax_lines": [],
             "adjustments": [],
             "product": {
-              "id": "prod_01MA18NTMT9FWSSWZSAQ1XC627",
+              "id": "prod_01MAE3SZVSS4XBQ6W6YMBCKGFD",
               "collection_id": null,
               "type_id": null,
               "categories": [],
@@ -1083,7 +1083,7 @@
         ],
         "shipping_methods": [],
         "shipping_address": {
-          "id": "caaddr_01MA18NV1SX24BNYKHY04CBA6M",
+          "id": "caaddr_01MAE3T087ZM2EQYW72FTY2PF5",
           "first_name": null,
           "last_name": null,
           "company": null,
@@ -1098,17 +1098,17 @@
         "billing_address": null,
         "credit_lines": [
           {
-            "id": "cacl_01MA18NVKN9PB1HCK3N4TSQ530",
-            "cart_id": "cart_01MA18NV1R16SYG27VY7FA4TX5",
+            "id": "cacl_01MAE3T0P47YS03VX771TGW5ZY",
+            "cart_id": "cart_01MAE3T0867XYEH4ZPSFX96FJH",
             "reference": "gift-card",
-            "reference_id": "gcard_01MA18NTV6MBM143YH39EJ65B4",
+            "reference_id": "gcard_01MAE3T02FX9WENRHNTAJ24G16",
             "raw_amount": {
               "value": "400",
               "precision": 20
             },
             "metadata": {},
-            "created_at": "2026-12-17T05:47:52.821Z",
-            "updated_at": "2026-12-17T05:47:52.821Z",
+            "created_at": "2026-12-22T05:32:53.828Z",
+            "updated_at": "2026-12-22T05:32:53.828Z",
             "deleted_at": null,
             "amount": 400,
             "subtotal": 400,
@@ -1123,17 +1123,17 @@
             }
           },
           {
-            "id": "cacl_01MA18NVKNX4J4YYGW864JQABM",
-            "cart_id": "cart_01MA18NV1R16SYG27VY7FA4TX5",
+            "id": "cacl_01MAE3T0P4CVDGPD7VHSWZ11W4",
+            "cart_id": "cart_01MAE3T0867XYEH4ZPSFX96FJH",
             "reference": "gift-card",
-            "reference_id": "gcard_01MA18NTW1Q2ZRRT0V716VTBWZ",
+            "reference_id": "gcard_01MAE3T03GWXK0977ZQ05X2FV0",
             "raw_amount": {
               "value": "400",
               "precision": 20
             },
             "metadata": {},
-            "created_at": "2026-12-17T05:47:52.821Z",
-            "updated_at": "2026-12-17T05:47:52.821Z",
+            "created_at": "2026-12-22T05:32:53.828Z",
+            "updated_at": "2026-12-22T05:32:53.828Z",
             "deleted_at": null,
             "amount": 400,
             "subtotal": 400,
@@ -1184,24 +1184,24 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01MA18NV1R16SYG27VY7FA4TX5",
+        "id": "cart_01MAE3T0867XYEH4ZPSFX96FJH",
         "gift_cards": [
           {
             "code": "TEST1",
-            "id": "gcard_01MA18NTV6MBM143YH39EJ65B4",
+            "id": "gcard_01MAE3T02FX9WENRHNTAJ24G16",
             "store_credit_account": {
               "balance": 400,
-              "code": "SC-MUKV-T2PP-G5JX-A93U",
-              "id": "sc_acc_01MA18NTVAT02P8VMYH0BRHXHM"
+              "code": "SC-CRP9-KTS9-XQWE-CW5E",
+              "id": "sc_acc_01MAE3T02KQ9DRGVSGB7DG7QE9"
             }
           },
           {
             "code": "TEST-2",
-            "id": "gcard_01MA18NTW1Q2ZRRT0V716VTBWZ",
+            "id": "gcard_01MAE3T03GWXK0977ZQ05X2FV0",
             "store_credit_account": {
               "balance": 400,
-              "code": "SC-ML93-WYFB-2PH7-2WYJ",
-              "id": "sc_acc_01MA18NTW317QETRK3Z7CG1FD1"
+              "code": "SC-2TVM-B5JV-8QV8-2DKX",
+              "id": "sc_acc_01MAE3T03KWCWEJ7TP4YESV704"
             }
           }
         ]
@@ -1220,7 +1220,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01MA18NV1R16SYG27VY7FA4TX5"
+        "id": "cart_01MAE3T0867XYEH4ZPSFX96FJH"
       }
     }
   },
@@ -1236,13 +1236,13 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01MA18NV1R16SYG27VY7FA4TX5",
+        "id": "cart_01MAE3T0867XYEH4ZPSFX96FJH",
         "currency_code": "usd",
         "email": null,
         "locale": null,
         "region_id": "reg_01M70XZZXEVGVSAJJZV0JE97QY",
-        "created_at": "2026-12-17T05:47:52.249Z",
-        "updated_at": "2026-12-17T05:47:52.249Z",
+        "created_at": "2026-12-22T05:32:53.383Z",
+        "updated_at": "2026-12-22T05:32:53.383Z",
         "completed_at": null,
         "total": 400,
         "subtotal": 800,
@@ -1271,14 +1271,14 @@
         "credit_line_total": 400,
         "metadata": null,
         "sales_channel_id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
-        "shipping_address_id": "caaddr_01MA18NV1SX24BNYKHY04CBA6M",
+        "shipping_address_id": "caaddr_01MAE3T087ZM2EQYW72FTY2PF5",
         "customer_id": null,
         "items": [
           {
-            "id": "cali_01MA18NV1S5BE75G53SGFCSDKN",
+            "id": "cali_01MAE3T087JH9W766R6KZNSS8V",
             "thumbnail": null,
-            "variant_id": "variant_01MA18NTP9WWQFHN2D60WEY2CF",
-            "product_id": "prod_01MA18NTMT9FWSSWZSAQ1XC627",
+            "variant_id": "variant_01MAE3SZXCRBZF6EZPAETAMEFV",
+            "product_id": "prod_01MAE3SZVSS4XBQ6W6YMBCKGFD",
             "is_giftcard": false,
             "product_type_id": null,
             "product_title": "Expensive",
@@ -1292,8 +1292,8 @@
             "variant_title": "Expensive variant",
             "requires_shipping": false,
             "metadata": {},
-            "created_at": "2026-12-17T05:47:52.249Z",
-            "updated_at": "2026-12-17T05:47:52.249Z",
+            "created_at": "2026-12-22T05:32:53.384Z",
+            "updated_at": "2026-12-22T05:32:53.384Z",
             "title": "Expensive",
             "quantity": 1,
             "unit_price": 800,
@@ -1302,7 +1302,7 @@
             "tax_lines": [],
             "adjustments": [],
             "product": {
-              "id": "prod_01MA18NTMT9FWSSWZSAQ1XC627",
+              "id": "prod_01MAE3SZVSS4XBQ6W6YMBCKGFD",
               "collection_id": null,
               "type_id": null,
               "categories": [],
@@ -1312,7 +1312,7 @@
         ],
         "shipping_methods": [],
         "shipping_address": {
-          "id": "caaddr_01MA18NV1SX24BNYKHY04CBA6M",
+          "id": "caaddr_01MAE3T087ZM2EQYW72FTY2PF5",
           "first_name": null,
           "last_name": null,
           "company": null,
@@ -1327,17 +1327,17 @@
         "billing_address": null,
         "credit_lines": [
           {
-            "id": "cacl_01MA18NVTYXBRG6MEPKJYYRACW",
-            "cart_id": "cart_01MA18NV1R16SYG27VY7FA4TX5",
+            "id": "cacl_01MAE3T0WZHCHCRB1S442K7YCN",
+            "cart_id": "cart_01MAE3T0867XYEH4ZPSFX96FJH",
             "reference": "gift-card",
-            "reference_id": "gcard_01MA18NTW1Q2ZRRT0V716VTBWZ",
+            "reference_id": "gcard_01MAE3T03GWXK0977ZQ05X2FV0",
             "raw_amount": {
               "value": "400",
               "precision": 20
             },
             "metadata": {},
-            "created_at": "2026-12-17T05:47:53.054Z",
-            "updated_at": "2026-12-17T05:47:53.054Z",
+            "created_at": "2026-12-22T05:32:54.047Z",
+            "updated_at": "2026-12-22T05:32:54.047Z",
             "deleted_at": null,
             "amount": 400,
             "subtotal": 400,
@@ -1375,15 +1375,15 @@
         "promotions": [],
         "gift_cards": [
           {
-            "id": "gcard_01MA18NTW1Q2ZRRT0V716VTBWZ",
+            "id": "gcard_01MAE3T03GWXK0977ZQ05X2FV0",
             "status": "redeemed",
             "code": "TEST-2",
             "value": 400,
             "currency_code": "usd",
             "expires_at": null,
             "note": null,
-            "updated_at": "2026-12-17T05:47:52.080Z",
-            "created_at": "2026-12-17T05:47:52.065Z"
+            "updated_at": "2026-12-22T05:32:53.251Z",
+            "created_at": "2026-12-22T05:32:53.232Z"
           }
         ]
       }
@@ -1431,13 +1431,13 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01MA18NV1R16SYG27VY7FA4TX5",
+        "id": "cart_01MAE3T0867XYEH4ZPSFX96FJH",
         "currency_code": "usd",
         "email": null,
         "locale": null,
         "region_id": "reg_01M70XZZXEVGVSAJJZV0JE97QY",
-        "created_at": "2026-12-17T05:47:52.249Z",
-        "updated_at": "2026-12-17T05:47:52.249Z",
+        "created_at": "2026-12-22T05:32:53.383Z",
+        "updated_at": "2026-12-22T05:32:53.383Z",
         "completed_at": null,
         "total": 800,
         "subtotal": 800,
@@ -1466,14 +1466,14 @@
         "credit_line_total": 0,
         "metadata": null,
         "sales_channel_id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
-        "shipping_address_id": "caaddr_01MA18NV1SX24BNYKHY04CBA6M",
+        "shipping_address_id": "caaddr_01MAE3T087ZM2EQYW72FTY2PF5",
         "customer_id": null,
         "items": [
           {
-            "id": "cali_01MA18NV1S5BE75G53SGFCSDKN",
+            "id": "cali_01MAE3T087JH9W766R6KZNSS8V",
             "thumbnail": null,
-            "variant_id": "variant_01MA18NTP9WWQFHN2D60WEY2CF",
-            "product_id": "prod_01MA18NTMT9FWSSWZSAQ1XC627",
+            "variant_id": "variant_01MAE3SZXCRBZF6EZPAETAMEFV",
+            "product_id": "prod_01MAE3SZVSS4XBQ6W6YMBCKGFD",
             "is_giftcard": false,
             "product_type_id": null,
             "product_title": "Expensive",
@@ -1487,8 +1487,8 @@
             "variant_title": "Expensive variant",
             "requires_shipping": false,
             "metadata": {},
-            "created_at": "2026-12-17T05:47:52.249Z",
-            "updated_at": "2026-12-17T05:47:52.249Z",
+            "created_at": "2026-12-22T05:32:53.384Z",
+            "updated_at": "2026-12-22T05:32:53.384Z",
             "title": "Expensive",
             "quantity": 1,
             "unit_price": 800,
@@ -1497,7 +1497,7 @@
             "tax_lines": [],
             "adjustments": [],
             "product": {
-              "id": "prod_01MA18NTMT9FWSSWZSAQ1XC627",
+              "id": "prod_01MAE3SZVSS4XBQ6W6YMBCKGFD",
               "collection_id": null,
               "type_id": null,
               "categories": [],
@@ -1507,7 +1507,7 @@
         ],
         "shipping_methods": [],
         "shipping_address": {
-          "id": "caaddr_01MA18NV1SX24BNYKHY04CBA6M",
+          "id": "caaddr_01MAE3T087ZM2EQYW72FTY2PF5",
           "first_name": null,
           "last_name": null,
           "company": null,
@@ -1573,7 +1573,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01MA18NV1R16SYG27VY7FA4TX5",
+        "id": "cart_01MAE3T0867XYEH4ZPSFX96FJH",
         "total": 400,
         "credit_line_total": 400
       }
@@ -1591,7 +1591,7 @@
     },
     "body": {
       "payment_collection": {
-        "id": "pay_col_01MA18NW3ESBGFND4SVVD7W2SY",
+        "id": "pay_col_01MAE3T12AK9Y7ZHF5ZEVVB8CB",
         "amount": 400
       }
     }
@@ -1608,13 +1608,13 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01MA18NV1R16SYG27VY7FA4TX5",
+        "id": "cart_01MAE3T0867XYEH4ZPSFX96FJH",
         "currency_code": "usd",
         "email": null,
         "locale": null,
         "region_id": "reg_01M70XZZXEVGVSAJJZV0JE97QY",
-        "created_at": "2026-12-17T05:47:52.249Z",
-        "updated_at": "2026-12-17T05:47:52.249Z",
+        "created_at": "2026-12-22T05:32:53.383Z",
+        "updated_at": "2026-12-22T05:32:53.383Z",
         "completed_at": null,
         "total": 0,
         "subtotal": 800,
@@ -1643,14 +1643,14 @@
         "credit_line_total": 800,
         "metadata": null,
         "sales_channel_id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
-        "shipping_address_id": "caaddr_01MA18NV1SX24BNYKHY04CBA6M",
+        "shipping_address_id": "caaddr_01MAE3T087ZM2EQYW72FTY2PF5",
         "customer_id": null,
         "items": [
           {
-            "id": "cali_01MA18NV1S5BE75G53SGFCSDKN",
+            "id": "cali_01MAE3T087JH9W766R6KZNSS8V",
             "thumbnail": null,
-            "variant_id": "variant_01MA18NTP9WWQFHN2D60WEY2CF",
-            "product_id": "prod_01MA18NTMT9FWSSWZSAQ1XC627",
+            "variant_id": "variant_01MAE3SZXCRBZF6EZPAETAMEFV",
+            "product_id": "prod_01MAE3SZVSS4XBQ6W6YMBCKGFD",
             "is_giftcard": false,
             "product_type_id": null,
             "product_title": "Expensive",
@@ -1664,8 +1664,8 @@
             "variant_title": "Expensive variant",
             "requires_shipping": false,
             "metadata": {},
-            "created_at": "2026-12-17T05:47:52.249Z",
-            "updated_at": "2026-12-17T05:47:52.249Z",
+            "created_at": "2026-12-22T05:32:53.384Z",
+            "updated_at": "2026-12-22T05:32:53.384Z",
             "title": "Expensive",
             "quantity": 1,
             "unit_price": 800,
@@ -1674,7 +1674,7 @@
             "tax_lines": [],
             "adjustments": [],
             "product": {
-              "id": "prod_01MA18NTMT9FWSSWZSAQ1XC627",
+              "id": "prod_01MAE3SZVSS4XBQ6W6YMBCKGFD",
               "collection_id": null,
               "type_id": null,
               "categories": [],
@@ -1684,7 +1684,7 @@
         ],
         "shipping_methods": [],
         "shipping_address": {
-          "id": "caaddr_01MA18NV1SX24BNYKHY04CBA6M",
+          "id": "caaddr_01MAE3T087ZM2EQYW72FTY2PF5",
           "first_name": null,
           "last_name": null,
           "company": null,
@@ -1699,17 +1699,17 @@
         "billing_address": null,
         "credit_lines": [
           {
-            "id": "cacl_01MA18NW79T2D4MBT3N74JQXJF",
-            "cart_id": "cart_01MA18NV1R16SYG27VY7FA4TX5",
+            "id": "cacl_01MAE3T14HZJVT373TDQ4J6VYZ",
+            "cart_id": "cart_01MAE3T0867XYEH4ZPSFX96FJH",
             "reference": "gift-card",
-            "reference_id": "gcard_01MA18NTV6MBM143YH39EJ65B4",
+            "reference_id": "gcard_01MAE3T02FX9WENRHNTAJ24G16",
             "raw_amount": {
               "value": "400",
               "precision": 20
             },
             "metadata": {},
-            "created_at": "2026-12-17T05:47:53.449Z",
-            "updated_at": "2026-12-17T05:47:53.449Z",
+            "created_at": "2026-12-22T05:32:54.289Z",
+            "updated_at": "2026-12-22T05:32:54.289Z",
             "deleted_at": null,
             "amount": 400,
             "subtotal": 400,
@@ -1724,17 +1724,17 @@
             }
           },
           {
-            "id": "cacl_01MA18NW79DSMH8P3C65H4MEJD",
-            "cart_id": "cart_01MA18NV1R16SYG27VY7FA4TX5",
+            "id": "cacl_01MAE3T14HQ79J2GJR2DVHAVYD",
+            "cart_id": "cart_01MAE3T0867XYEH4ZPSFX96FJH",
             "reference": "gift-card",
-            "reference_id": "gcard_01MA18NTXJASRNBEYD3ZX0ACC1",
+            "reference_id": "gcard_01MAE3T04WAXGZCVB1YASFYHRC",
             "raw_amount": {
               "value": "400",
               "precision": 20
             },
             "metadata": {},
-            "created_at": "2026-12-17T05:47:53.449Z",
-            "updated_at": "2026-12-17T05:47:53.449Z",
+            "created_at": "2026-12-22T05:32:54.289Z",
+            "updated_at": "2026-12-22T05:32:54.289Z",
             "deleted_at": null,
             "amount": 400,
             "subtotal": 400,
@@ -1772,30 +1772,30 @@
         "promotions": [],
         "gift_cards": [
           {
-            "id": "gcard_01MA18NTV6MBM143YH39EJ65B4",
+            "id": "gcard_01MAE3T02FX9WENRHNTAJ24G16",
             "status": "redeemed",
             "code": "TEST1",
             "value": 400,
             "currency_code": "usd",
             "expires_at": null,
             "note": null,
-            "updated_at": "2026-12-17T05:47:52.058Z",
-            "created_at": "2026-12-17T05:47:52.038Z"
+            "updated_at": "2026-12-22T05:32:53.225Z",
+            "created_at": "2026-12-22T05:32:53.199Z"
           },
           {
-            "id": "gcard_01MA18NTXJASRNBEYD3ZX0ACC1",
+            "id": "gcard_01MAE3T04WAXGZCVB1YASFYHRC",
             "status": "redeemed",
             "code": "LARGE",
             "value": 1000,
             "currency_code": "usd",
             "expires_at": null,
             "note": null,
-            "updated_at": "2026-12-17T05:47:52.137Z",
-            "created_at": "2026-12-17T05:47:52.114Z"
+            "updated_at": "2026-12-22T05:32:53.290Z",
+            "created_at": "2026-12-22T05:32:53.276Z"
           }
         ],
         "payment_collection": {
-          "id": "pay_col_01MA18NW3ESBGFND4SVVD7W2SY",
+          "id": "pay_col_01MAE3T12AK9Y7ZHF5ZEVVB8CB",
           "currency_code": "usd",
           "completed_at": null,
           "status": "not_paid",
@@ -1807,8 +1807,8 @@
           "raw_authorized_amount": null,
           "raw_captured_amount": null,
           "raw_refunded_amount": null,
-          "created_at": "2026-12-17T05:47:53.326Z",
-          "updated_at": "2026-12-17T05:47:53.476Z",
+          "created_at": "2026-12-22T05:32:54.218Z",
+          "updated_at": "2026-12-22T05:32:54.306Z",
           "deleted_at": null,
           "payment_sessions": [],
           "amount": 0,
@@ -1831,13 +1831,13 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01MA18NV1R16SYG27VY7FA4TX5",
+        "id": "cart_01MAE3T0867XYEH4ZPSFX96FJH",
         "currency_code": "usd",
         "email": null,
         "locale": null,
         "region_id": "reg_01M70XZZXEVGVSAJJZV0JE97QY",
-        "created_at": "2026-12-17T05:47:52.249Z",
-        "updated_at": "2026-12-17T05:47:52.249Z",
+        "created_at": "2026-12-22T05:32:53.383Z",
+        "updated_at": "2026-12-22T05:32:53.383Z",
         "completed_at": null,
         "total": 0,
         "subtotal": 1200,
@@ -1866,14 +1866,14 @@
         "credit_line_total": 1200,
         "metadata": null,
         "sales_channel_id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
-        "shipping_address_id": "caaddr_01MA18NV1SX24BNYKHY04CBA6M",
+        "shipping_address_id": "caaddr_01MAE3T087ZM2EQYW72FTY2PF5",
         "customer_id": null,
         "items": [
           {
-            "id": "cali_01MA18NV1S5BE75G53SGFCSDKN",
+            "id": "cali_01MAE3T087JH9W766R6KZNSS8V",
             "thumbnail": null,
-            "variant_id": "variant_01MA18NTP9WWQFHN2D60WEY2CF",
-            "product_id": "prod_01MA18NTMT9FWSSWZSAQ1XC627",
+            "variant_id": "variant_01MAE3SZXCRBZF6EZPAETAMEFV",
+            "product_id": "prod_01MAE3SZVSS4XBQ6W6YMBCKGFD",
             "is_giftcard": false,
             "product_type_id": null,
             "product_title": "Expensive",
@@ -1887,8 +1887,8 @@
             "variant_title": "Expensive variant",
             "requires_shipping": false,
             "metadata": {},
-            "created_at": "2026-12-17T05:47:52.249Z",
-            "updated_at": "2026-12-17T05:47:52.249Z",
+            "created_at": "2026-12-22T05:32:53.384Z",
+            "updated_at": "2026-12-22T05:32:53.384Z",
             "title": "Expensive",
             "quantity": 1,
             "unit_price": 800,
@@ -1897,7 +1897,7 @@
             "tax_lines": [],
             "adjustments": [],
             "product": {
-              "id": "prod_01MA18NTMT9FWSSWZSAQ1XC627",
+              "id": "prod_01MAE3SZVSS4XBQ6W6YMBCKGFD",
               "collection_id": null,
               "type_id": null,
               "categories": [],
@@ -1905,10 +1905,10 @@
             }
           },
           {
-            "id": "cali_01MA18NW9XQ1A799SREAEFB1SJ",
+            "id": "cali_01MAE3T16C94K4J4YDPVJV98B8",
             "thumbnail": null,
-            "variant_id": "variant_01MA18NTR9A6XTMVHZVR2MNYXB",
-            "product_id": "prod_01MA18NTQC1B2K47NBSPTEE2Y2",
+            "variant_id": "variant_01MAE3SZZM8NKTMM09VN3D52K5",
+            "product_id": "prod_01MAE3SZYNWM3Z98629DYVPR2B",
             "is_giftcard": false,
             "product_type_id": null,
             "product_title": "Cheap",
@@ -1922,8 +1922,8 @@
             "variant_title": "Cheap variant",
             "requires_shipping": false,
             "metadata": {},
-            "created_at": "2026-12-17T05:47:53.533Z",
-            "updated_at": "2026-12-17T05:47:53.533Z",
+            "created_at": "2026-12-22T05:32:54.348Z",
+            "updated_at": "2026-12-22T05:32:54.348Z",
             "title": "Cheap",
             "quantity": 1,
             "unit_price": 400,
@@ -1932,7 +1932,7 @@
             "tax_lines": [],
             "adjustments": [],
             "product": {
-              "id": "prod_01MA18NTQC1B2K47NBSPTEE2Y2",
+              "id": "prod_01MAE3SZYNWM3Z98629DYVPR2B",
               "collection_id": null,
               "type_id": null,
               "categories": [],
@@ -1942,7 +1942,7 @@
         ],
         "shipping_methods": [],
         "shipping_address": {
-          "id": "caaddr_01MA18NV1SX24BNYKHY04CBA6M",
+          "id": "caaddr_01MAE3T087ZM2EQYW72FTY2PF5",
           "first_name": null,
           "last_name": null,
           "company": null,
@@ -1957,17 +1957,17 @@
         "billing_address": null,
         "credit_lines": [
           {
-            "id": "cacl_01MA18NWD430JQFG7745K6SRMW",
-            "cart_id": "cart_01MA18NV1R16SYG27VY7FA4TX5",
+            "id": "cacl_01MAE3T18HGDZED3E29FJ1VK8G",
+            "cart_id": "cart_01MAE3T0867XYEH4ZPSFX96FJH",
             "reference": "gift-card",
-            "reference_id": "gcard_01MA18NTV6MBM143YH39EJ65B4",
+            "reference_id": "gcard_01MAE3T02FX9WENRHNTAJ24G16",
             "raw_amount": {
               "value": "400",
               "precision": 20
             },
             "metadata": {},
-            "created_at": "2026-12-17T05:47:53.637Z",
-            "updated_at": "2026-12-17T05:47:53.637Z",
+            "created_at": "2026-12-22T05:32:54.417Z",
+            "updated_at": "2026-12-22T05:32:54.417Z",
             "deleted_at": null,
             "amount": 400,
             "subtotal": 400,
@@ -1982,17 +1982,17 @@
             }
           },
           {
-            "id": "cacl_01MA18NWD5H87G4SCP6FXAM8KV",
-            "cart_id": "cart_01MA18NV1R16SYG27VY7FA4TX5",
+            "id": "cacl_01MAE3T18H3CCMNMXD1Q8Y1H2J",
+            "cart_id": "cart_01MAE3T0867XYEH4ZPSFX96FJH",
             "reference": "gift-card",
-            "reference_id": "gcard_01MA18NTXJASRNBEYD3ZX0ACC1",
+            "reference_id": "gcard_01MAE3T04WAXGZCVB1YASFYHRC",
             "raw_amount": {
               "value": "800",
               "precision": 20
             },
             "metadata": {},
-            "created_at": "2026-12-17T05:47:53.637Z",
-            "updated_at": "2026-12-17T05:47:53.637Z",
+            "created_at": "2026-12-22T05:32:54.418Z",
+            "updated_at": "2026-12-22T05:32:54.418Z",
             "deleted_at": null,
             "amount": 800,
             "subtotal": 800,
@@ -2030,16 +2030,16 @@
         "promotions": [],
         "gift_cards": [
           {
-            "id": "gcard_01MA18NTV6MBM143YH39EJ65B4",
+            "id": "gcard_01MAE3T02FX9WENRHNTAJ24G16",
             "code": "TEST1"
           },
           {
-            "id": "gcard_01MA18NTXJASRNBEYD3ZX0ACC1",
+            "id": "gcard_01MAE3T04WAXGZCVB1YASFYHRC",
             "code": "LARGE"
           }
         ],
         "payment_collection": {
-          "id": "pay_col_01MA18NW3ESBGFND4SVVD7W2SY",
+          "id": "pay_col_01MAE3T12AK9Y7ZHF5ZEVVB8CB",
           "currency_code": "usd",
           "completed_at": null,
           "status": "not_paid",
@@ -2051,8 +2051,8 @@
           "raw_authorized_amount": null,
           "raw_captured_amount": null,
           "raw_refunded_amount": null,
-          "created_at": "2026-12-17T05:47:53.326Z",
-          "updated_at": "2026-12-17T05:47:53.476Z",
+          "created_at": "2026-12-22T05:32:54.218Z",
+          "updated_at": "2026-12-22T05:32:54.306Z",
           "deleted_at": null,
           "payment_sessions": [],
           "amount": 0,
@@ -2075,14 +2075,14 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01MA18NV1R16SYG27VY7FA4TX5",
+        "id": "cart_01MAE3T0867XYEH4ZPSFX96FJH",
         "items": [
           {
-            "id": "cali_01MA18NV1S5BE75G53SGFCSDKN",
+            "id": "cali_01MAE3T087JH9W766R6KZNSS8V",
             "quantity": 1
           },
           {
-            "id": "cali_01MA18NW9XQ1A799SREAEFB1SJ",
+            "id": "cali_01MAE3T16C94K4J4YDPVJV98B8",
             "quantity": 1
           }
         ]
@@ -2101,17 +2101,17 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01MA18NV1R16SYG27VY7FA4TX5",
+        "id": "cart_01MAE3T0867XYEH4ZPSFX96FJH",
         "total": 1400,
         "credit_line_total": 1400,
         "gift_cards": [
           {
             "code": "TEST1",
-            "id": "gcard_01MA18NTV6MBM143YH39EJ65B4"
+            "id": "gcard_01MAE3T02FX9WENRHNTAJ24G16"
           },
           {
             "code": "LARGE",
-            "id": "gcard_01MA18NTXJASRNBEYD3ZX0ACC1"
+            "id": "gcard_01MAE3T04WAXGZCVB1YASFYHRC"
           }
         ]
       }
@@ -2128,21 +2128,21 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "cali_01MA18NV1S5BE75G53SGFCSDKN",
+      "id": "cali_01MAE3T087JH9W766R6KZNSS8V",
       "object": "line-item",
       "deleted": true,
       "parent": {
-        "id": "cart_01MA18NV1R16SYG27VY7FA4TX5",
+        "id": "cart_01MAE3T0867XYEH4ZPSFX96FJH",
         "total": 0,
         "credit_line_total": 400,
         "gift_cards": [
           {
             "code": "TEST1",
-            "id": "gcard_01MA18NTV6MBM143YH39EJ65B4"
+            "id": "gcard_01MAE3T02FX9WENRHNTAJ24G16"
           },
           {
             "code": "LARGE",
-            "id": "gcard_01MA18NTXJASRNBEYD3ZX0ACC1"
+            "id": "gcard_01MAE3T04WAXGZCVB1YASFYHRC"
           }
         ]
       }
@@ -2160,15 +2160,15 @@
     },
     "body": {
       "gift_card": {
-        "id": "gcard_01MA18NTV6MBM143YH39EJ65B4",
+        "id": "gcard_01MAE3T02FX9WENRHNTAJ24G16",
         "status": "redeemed",
         "code": "TEST1",
         "value": 400,
         "currency_code": "usd",
         "expires_at": null,
         "note": null,
-        "updated_at": "2026-12-17T05:47:52.058Z",
-        "created_at": "2026-12-17T05:47:52.038Z"
+        "updated_at": "2026-12-22T05:32:53.225Z",
+        "created_at": "2026-12-22T05:32:53.199Z"
       }
     }
   },
@@ -2199,23 +2199,23 @@
     },
     "body": {
       "gift_card": {
-        "id": "gcard_01MA18NTXJASRNBEYD3ZX0ACC1",
+        "id": "gcard_01MAE3T04WAXGZCVB1YASFYHRC",
         "status": "redeemed",
         "code": "LARGE",
         "value": 1000,
         "currency_code": "usd",
         "expires_at": null,
         "note": null,
-        "updated_at": "2026-12-17T05:47:52.137Z",
-        "created_at": "2026-12-17T05:47:52.114Z",
+        "updated_at": "2026-12-22T05:32:53.290Z",
+        "created_at": "2026-12-22T05:32:53.276Z",
         "store_credit_account": {
-          "id": "sc_acc_01MA18NTXNC0SRMTWQK935V64D",
-          "code": "SC-A2FZ-SMB4-KSY4-6Q4E",
+          "id": "sc_acc_01MAE3T04Y7ZWZHJ2BZN58AMTM",
+          "code": "SC-VZTC-Y2UM-WZTS-64BZ",
           "currency_code": "usd",
           "customer_id": null,
           "metadata": null,
-          "created_at": "2026-12-17T05:47:52.117Z",
-          "updated_at": "2026-12-17T05:47:52.117Z",
+          "created_at": "2026-12-22T05:32:53.278Z",
+          "updated_at": "2026-12-22T05:32:53.278Z",
           "deleted_at": null,
           "balance": 1000,
           "credits": 1000,
@@ -2238,11 +2238,11 @@
       "gift_card": {
         "code": "TEST1",
         "metadata": null,
-        "id": "gcard_01MA18NTV6MBM143YH39EJ65B4",
+        "id": "gcard_01MAE3T02FX9WENRHNTAJ24G16",
         "line_item_id": "lin_123",
         "store_credit_account": {
           "balance": 400,
-          "id": "sc_acc_01MA18NTVAT02P8VMYH0BRHXHM"
+          "id": "sc_acc_01MAE3T02KQ9DRGVSGB7DG7QE9"
         }
       }
     }
@@ -2259,7 +2259,7 @@
     },
     "body": {
       "gift_card": {
-        "id": "gcard_01MA18NTV6MBM143YH39EJ65B4"
+        "id": "gcard_01MAE3T02FX9WENRHNTAJ24G16"
       }
     }
   },
@@ -2291,11 +2291,11 @@
     "body": {
       "gift_card": {
         "code": "LARGE",
-        "id": "gcard_01MA18NTXJASRNBEYD3ZX0ACC1",
+        "id": "gcard_01MAE3T04WAXGZCVB1YASFYHRC",
         "store_credit_account": {
           "balance": 1000,
           "debits": 0,
-          "id": "sc_acc_01MA18NTXNC0SRMTWQK935V64D"
+          "id": "sc_acc_01MAE3T04Y7ZWZHJ2BZN58AMTM"
         }
       }
     }

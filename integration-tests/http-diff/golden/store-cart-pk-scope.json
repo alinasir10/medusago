@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc0ODY1NTgsImV4cCI6MTc5NzU3Mjk1OH0.ADJIqi8EKF29KB-xS8k-ZJ-tekWjyWc6qz-vsK013U8"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcxMjEsImV4cCI6MTc5ODAwMzUyMX0.fkObA4tM1meZ_IJTO2AuZg8SVdUy0aNMVdk8bRAMQ7Y"
     }
   },
   "pk": {
@@ -25,17 +25,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01MA18REVDATPZ8G859PNNEQ99",
-        "token": "pk_8e3fc0dac3dc737fba6e5a720607841f68a78c47fc649e2e50e6edf47b6c045d",
-        "redacted": "pk_8e3***45d",
+        "id": "apk_01MAE3C6JNAVE1253YW9PWQCKP",
+        "token": "pk_608f9535b5bfc887499bc632271186a3ed8286e10fee7ef6dbf8d812e5a3a6c8",
+        "redacted": "pk_608***6c8",
         "title": "Store",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-12-17T05:49:18.061Z",
-        "updated_at": "2026-12-17T05:49:18.061Z",
+        "created_at": "2026-12-22T05:25:21.109Z",
+        "updated_at": "2026-12-22T05:25:21.109Z",
         "deleted_at": null
       }
     }
@@ -78,7 +78,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01MA18REVDATPZ8G859PNNEQ99"
+        "id": "apk_01MAE3C6JNAVE1253YW9PWQCKP"
       }
     }
   },
@@ -94,7 +94,7 @@
     },
     "body": {
       "sales_channel": {
-        "id": "sc_01MA18REW6PHCATVE3Z4SF2HFQ",
+        "id": "sc_01MAE3C6N88C3RN0PQYDP95BE6",
         "name": "Outside the key"
       }
     }
@@ -137,7 +137,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01MA18REX5KD0JTP3ZQW5XKXYF",
+        "id": "cart_01MAE3C6P5SNEN1PPEB44Z4QSG",
         "sales_channel_id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ"
       }
     }
@@ -154,7 +154,7 @@
     },
     "body": {
       "errors": [
-        "Sales channel ID in payload sc_01MA18REW6PHCATVE3Z4SF2HFQ is not associated with the Publishable API Key in the header."
+        "Sales channel ID in payload sc_01MAE3C6N88C3RN0PQYDP95BE6 is not associated with the Publishable API Key in the header."
       ],
       "message": "Provided request body contains errors. Please check the data and retry the request"
     }
@@ -171,7 +171,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01MA18REX5KD0JTP3ZQW5XKXYF",
+        "id": "cart_01MAE3C6P5SNEN1PPEB44Z4QSG",
         "sales_channel_id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
         "email": "scope@example.test"
       }
@@ -189,7 +189,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01MA18REX5KD0JTP3ZQW5XKXYF",
+        "id": "cart_01MAE3C6P5SNEN1PPEB44Z4QSG",
         "sales_channel_id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
         "email": "other@example.test"
       }
@@ -207,7 +207,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01MA18REX5KD0JTP3ZQW5XKXYF",
+        "id": "cart_01MAE3C6P5SNEN1PPEB44Z4QSG",
         "sales_channel_id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
         "email": "other@example.test"
       }

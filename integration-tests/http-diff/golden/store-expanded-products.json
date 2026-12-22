@@ -1,0 +1,550 @@
+{
+  "login": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTczODQsImV4cCI6MTc5ODAwMzc4NH0.lL6eNGM-N2rgLeH1Zj50OXpnFt52-WiIedRFp-mf_XA"
+    }
+  },
+  "pk": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "api_key": {
+        "id": "apk_01MAE3M7JRPNCDAZ490ACEVBXZ",
+        "token": "pk_143ed9437b8eb3494a11aa0f0882b2a4d2bfaa20f9697022052b83b575d1a573",
+        "redacted": "pk_143***573",
+        "title": "Store",
+        "type": "publishable",
+        "last_used_at": null,
+        "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
+        "revoked_by": null,
+        "revoked_at": null,
+        "created_at": "2026-12-22T05:29:44.280Z",
+        "updated_at": "2026-12-22T05:29:44.280Z",
+        "deleted_at": null
+      }
+    }
+  },
+  "channels": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "sales_channels": [
+        {
+          "id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
+          "name": "Default Sales Channel"
+        },
+        {
+          "id": "sc_01M70XZZXA6H8R3VPGTTWJMHK3",
+          "name": "Webshop"
+        }
+      ],
+      "count": 2,
+      "offset": 0,
+      "limit": 20
+    }
+  },
+  "link": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "api_key": {
+        "id": "apk_01MAE3M7JRPNCDAZ490ACEVBXZ"
+      }
+    }
+  },
+  "regions": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "regions": [
+        {
+          "id": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9",
+          "name": "Europe"
+        },
+        {
+          "id": "reg_01M70XZZXEVGVSAJJZV0JE97QY",
+          "name": "United States"
+        }
+      ],
+      "count": 2,
+      "offset": 0,
+      "limit": 50
+    }
+  },
+  "collection": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "collections": [
+        {
+          "id": "pcol_01M70XZZYG2EDQEDPZXZAWBP3Q"
+        }
+      ],
+      "count": 1,
+      "offset": 0,
+      "limit": 10
+    }
+  },
+  "category": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "product_categories": [
+        {
+          "id": "pcat_01M70XZZYX7VGGSB304DM7Y2RG"
+        }
+      ],
+      "count": 1,
+      "offset": 0,
+      "limit": 50
+    }
+  },
+  "tag": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "product_tags": [
+        {
+          "id": "ptag_01M70XZZYM8JZDXACHKVXS262X"
+        }
+      ],
+      "count": 1,
+      "offset": 0,
+      "limit": 20
+    }
+  },
+  "type": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "product_types": [
+        {
+          "id": "ptyp_01M70XZZYC1YA9MY5K0S9BK6T7"
+        }
+      ],
+      "count": 1,
+      "offset": 0,
+      "limit": 10
+    }
+  },
+  "p_draft": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "product": {
+        "id": "prod_01MAE3M7NVRQVBYF9FASVTVCH8"
+      }
+    }
+  },
+  "p_other": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "product": {
+        "id": "prod_01MAE3M7V3P6GNRAK6W7MQA4BG"
+      }
+    }
+  },
+  "p_none": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "product": {
+        "id": "prod_01MAE3M83GPJ82CBZ5YDJ1B8PZ"
+      }
+    }
+  },
+  "collections": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "collections": [
+        {
+          "id": "pcol_01M70XZZYG2EDQEDPZXZAWBP3Q",
+          "products": [
+            {
+              "id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
+              "title": "Medusa T-Shirt",
+              "status": "published"
+            },
+            {
+              "id": "prod_01M70XZZZ4QCEP179PD336GCSV",
+              "title": "Medusa Sweatpants",
+              "status": "published"
+            }
+          ]
+        }
+      ],
+      "count": 1,
+      "offset": 0,
+      "limit": 10
+    }
+  },
+  "collections_one": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "collection": {
+        "id": "pcol_01M70XZZYG2EDQEDPZXZAWBP3Q",
+        "products": [
+          {
+            "id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
+            "title": "Medusa T-Shirt",
+            "status": "published"
+          },
+          {
+            "id": "prod_01M70XZZZ4QCEP179PD336GCSV",
+            "title": "Medusa Sweatpants",
+            "status": "published"
+          }
+        ]
+      }
+    }
+  },
+  "product_categories": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "product_categories": [
+        {
+          "id": "pcat_01M70XZZYX7VGGSB304DM7Y2RG",
+          "products": [
+            {
+              "title": "Medusa T-Shirt",
+              "id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR"
+            }
+          ]
+        }
+      ],
+      "count": 1,
+      "offset": 0,
+      "limit": 50
+    }
+  },
+  "product_categories_one": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "product_category": {
+        "id": "pcat_01M70XZZYX7VGGSB304DM7Y2RG",
+        "products": [
+          {
+            "title": "Medusa T-Shirt",
+            "id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR"
+          }
+        ]
+      }
+    }
+  },
+  "product_tags": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "product_tags": [
+        {
+          "id": "ptag_01M70XZZYM8JZDXACHKVXS262X",
+          "products": [
+            {
+              "id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
+              "title": "Medusa T-Shirt",
+              "status": "published"
+            }
+          ]
+        }
+      ],
+      "count": 1,
+      "offset": 0,
+      "limit": 50
+    }
+  },
+  "product_tags_one": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "product_tag": {
+        "id": "ptag_01M70XZZYM8JZDXACHKVXS262X",
+        "products": [
+          {
+            "id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
+            "title": "Medusa T-Shirt",
+            "status": "published"
+          }
+        ]
+      }
+    }
+  },
+  "product_types": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "product_types": [
+        {
+          "id": "ptyp_01M70XZZYC1YA9MY5K0S9BK6T7",
+          "products": [
+            {
+              "id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
+              "title": "Medusa T-Shirt",
+              "status": "published"
+            }
+          ]
+        }
+      ],
+      "count": 1,
+      "offset": 0,
+      "limit": 50
+    }
+  },
+  "product_types_one": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "product_type": {
+        "id": "ptyp_01M70XZZYC1YA9MY5K0S9BK6T7",
+        "products": [
+          {
+            "id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
+            "title": "Medusa T-Shirt",
+            "status": "published"
+          }
+        ]
+      }
+    }
+  },
+  "pk2": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "api_key": {
+        "id": "apk_01MAE3M8BD3J98Q3G1ANYXA7TJ",
+        "token": "pk_5c3da4218856b396cc03ad4029ca147732cf28d9028e28845896947a6630b18d",
+        "redacted": "pk_5c3***18d",
+        "title": "Empty",
+        "type": "publishable",
+        "last_used_at": null,
+        "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
+        "revoked_by": null,
+        "revoked_at": null,
+        "created_at": "2026-12-22T05:29:45.069Z",
+        "updated_at": "2026-12-22T05:29:45.069Z",
+        "deleted_at": null
+      }
+    }
+  },
+  "no_channels": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "collections": [
+        {
+          "id": "pcol_01M70XZZYG2EDQEDPZXZAWBP3Q",
+          "products": []
+        }
+      ],
+      "count": 1,
+      "offset": 0,
+      "limit": 10
+    }
+  },
+  "options": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "product_options": [
+        {
+          "id": "opt_01M70XZZZ4S5Y9QDKWGS85RWED",
+          "title": "Color"
+        },
+        {
+          "id": "opt_01M70XZZZ4ZNV4JQPKY3CQ1DSC",
+          "title": "Default option"
+        },
+        {
+          "id": "opt_01M70XZZZ4P213SS2CKR7R5HC3",
+          "title": "Size"
+        },
+        {
+          "id": "opt_01M70XZZZ41VTMWENQ2694WEQY",
+          "title": "Size"
+        },
+        {
+          "id": "opt_01MAE3M7NV5P73BD30X3VQ416D",
+          "title": "Size"
+        },
+        {
+          "id": "opt_01MAE3M7V3X94YP1RYRAW6054F",
+          "title": "Size"
+        },
+        {
+          "id": "opt_01MAE3M83GZN0Q5A8JWWVE0T40",
+          "title": "Size"
+        }
+      ],
+      "count": 7,
+      "offset": 0,
+      "limit": 50
+    }
+  }
+}

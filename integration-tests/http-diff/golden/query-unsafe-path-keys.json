@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzYwNTksImV4cCI6MTc5NTM2MjQ1OX0.JKm20wvYYZb4FeHr-IeXqFsf-58QplaBsSNX9PUKOeo"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcwODcsImV4cCI6MTc5ODAwMzQ4N30.af4gZJQy4U6pcQ8pSVDlGrgsnvJ6HJFjOGdFCEefklU"
     }
   },
   "pk": {
@@ -25,17 +25,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZCNCKHKT4367ZAD761M4NK",
-        "token": "pk_0b6dd02dc5b2ee99e2d4fa8bebd37be80997155aa143d2db7ca0d08b5dccf64d",
-        "redacted": "pk_0b6***64d",
+        "id": "apk_01MAE3B5NSJHVFG2BFD6R58ZSR",
+        "token": "pk_1dae60450c583d1e41bc53f76bf30520c5d0788a8321576034579e1d8c25afd9",
+        "redacted": "pk_1da***fd9",
         "title": "Store",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-11-21T15:47:39.249Z",
-        "updated_at": "2026-11-21T15:47:39.249Z",
+        "created_at": "2026-12-22T05:24:47.417Z",
+        "updated_at": "2026-12-22T05:24:47.417Z",
         "deleted_at": null
       }
     }
@@ -78,7 +78,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZCNCKHKT4367ZAD761M4NK"
+        "id": "apk_01MAE3B5NSJHVFG2BFD6R58ZSR"
       }
     }
   },

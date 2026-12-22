@@ -1,0 +1,247 @@
+[
+ {
+  "name": "login",
+  "method": "POST",
+  "path": "/auth/user/emailpass",
+  "body": {
+   "email": "admin@medusa-test.com",
+   "password": "supersecret"
+  }
+ },
+ {
+  "name": "pk",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/api-keys",
+  "body": {
+   "title": "Store",
+   "type": "publishable"
+  }
+ },
+ {
+  "name": "channels",
+  "method": "GET",
+  "bearer": "login",
+  "path": "/admin/sales-channels?order=name&fields=id,name"
+ },
+ {
+  "name": "link",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/api-keys/{{pk.api_key.id}}/sales-channels?fields=id",
+  "body": {
+   "add": [
+    "{{channels.sales_channels.0.id}}"
+   ]
+  }
+ },
+ {
+  "name": "regions",
+  "method": "GET",
+  "path": "/store/regions?order=name&fields=id,name",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "p",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/products?fields=id,options.id,options.title,options.values.value,options.values.rank,variants.title,variants.options.value,variants.options.option_id",
+  "body": {
+   "title": "Ranked",
+   "status": "published",
+   "sales_channels": [
+    {
+     "id": "{{channels.sales_channels.0.id}}"
+    }
+   ],
+   "options": [
+    {
+     "title": "size",
+     "values": [
+      "large",
+      "small"
+     ]
+    },
+    {
+     "title": "color",
+     "values": [
+      "green"
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "title": "V",
+     "options": {
+      "size": "large",
+      "color": "green"
+     },
+     "prices": []
+    }
+   ]
+  }
+ },
+ {
+  "name": "global",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/product-options?fields=id,title,is_exclusive,values.value,values.rank",
+  "body": {
+   "title": "Material",
+   "values": [
+    "Wool",
+    "Cotton"
+   ],
+   "is_exclusive": false
+  }
+ },
+ {
+  "name": "append",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/products/{{p.product.id}}/options/batch?fields=id,options.id,options.title,options.values.value,options.values.rank,variants.title,variants.options.value,variants.options.option_id",
+  "body": {
+   "add": [
+    "{{global.product_option.id}}",
+    {
+     "title": "new",
+     "values": [
+      "A",
+      "B"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "name": "reorder",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/products/{{p.product.id}}/options/batch?fields=id,options.id,options.title,options.values.value,options.values.rank,variants.title,variants.options.value,variants.options.option_id",
+  "body": {
+   "ranks": {
+    "Material": 0,
+    "color": 1,
+    "new": 2,
+    "size": 3
+   }
+  }
+ },
+ {
+  "name": "rank_unlinked",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/products/{{p.product.id}}/options/batch",
+  "body": {
+   "ranks": {
+    "Missing": 0
+   }
+  }
+ },
+ {
+  "name": "rank_values",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/products/{{p.product.id}}/options/batch?fields=id,options.id,options.title,options.values.value,options.values.rank,variants.title,variants.options.value,variants.options.option_id",
+  "body": {
+   "update": [
+    {
+     "product_option_id": "{{p.product.options.0.id}}",
+     "add": [
+      {
+       "value": "medium"
+      }
+     ],
+     "ranks": {
+      "small": 0,
+      "medium": 1,
+      "large": 2
+     }
+    }
+   ]
+  }
+ },
+ {
+  "name": "rank_unknown_value",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/products/{{p.product.id}}/options/batch",
+  "body": {
+   "update": [
+    {
+     "product_option_id": "{{p.product.options.0.id}}",
+     "ranks": {
+      "huge": 0
+     }
+    }
+   ]
+  }
+ },
+ {
+  "name": "rank_global_values",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/products/{{p.product.id}}/options/batch",
+  "body": {
+   "update": [
+    {
+     "product_option_id": "{{global.product_option.id}}",
+     "ranks": {
+      "Cotton": 0,
+      "Wool": 1
+     }
+    }
+   ]
+  }
+ },
+ {
+  "name": "by_ids",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/products/{{p.product.id}}?fields=id,options.id,options.title,options.values.value,options.values.rank,variants.title,variants.options.value,variants.options.option_id",
+  "body": {
+   "option_ids": [
+    "{{p.product.options.1.id}}",
+    "{{p.product.options.0.id}}",
+    "{{global.product_option.id}}"
+   ]
+  }
+ },
+ {
+  "name": "get",
+  "method": "GET",
+  "bearer": "login",
+  "path": "/admin/products/{{p.product.id}}?fields=id,options.id,options.title,options.values.value,options.values.rank,variants.title,variants.options.value,variants.options.option_id"
+ },
+ {
+  "name": "store",
+  "method": "GET",
+  "path": "/store/products?id={{p.product.id}}&fields=options.title,options.values.value,options.values.rank",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "global_ranks",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/product-options/{{global.product_option.id}}?fields=id,values.value,values.rank",
+  "body": {
+   "ranks": {
+    "Cotton": 0,
+    "Wool": 1
+   }
+  },
+  "unordered": [
+   "product_option.values"
+  ]
+ },
+ {
+  "name": "get_after",
+  "method": "GET",
+  "bearer": "login",
+  "path": "/admin/products/{{p.product.id}}?fields=id,options.id,options.title,options.values.value,options.values.rank,variants.title,variants.options.value,variants.options.option_id"
+ }
+]

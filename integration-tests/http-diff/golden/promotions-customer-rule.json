@@ -1,0 +1,665 @@
+{
+  "login": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTczODMsImV4cCI6MTc5ODAwMzc4M30.Hqp3AjtBRPaLJpiyuaKbZbvTqqeDaNHErTxlhMoXLwU"
+    }
+  },
+  "pk": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "api_key": {
+        "id": "apk_01MAE3M6ENG8B5X9KSK9YMFNM9",
+        "token": "pk_96a33614547569c50d9da67f7f78e320daf0597e4569ece404a90a1191aef360",
+        "redacted": "pk_96a***360",
+        "title": "Store",
+        "type": "publishable",
+        "last_used_at": null,
+        "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
+        "revoked_by": null,
+        "revoked_at": null,
+        "created_at": "2026-12-22T05:29:43.125Z",
+        "updated_at": "2026-12-22T05:29:43.125Z",
+        "deleted_at": null
+      }
+    }
+  },
+  "channels": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "sales_channels": [
+        {
+          "id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
+          "name": "Default Sales Channel"
+        },
+        {
+          "id": "sc_01M70XZZXA6H8R3VPGTTWJMHK3",
+          "name": "Webshop"
+        }
+      ],
+      "count": 2,
+      "offset": 0,
+      "limit": 20
+    }
+  },
+  "link": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "api_key": {
+        "id": "apk_01MAE3M6ENG8B5X9KSK9YMFNM9"
+      }
+    }
+  },
+  "regions": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "regions": [
+        {
+          "id": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9",
+          "name": "Europe"
+        },
+        {
+          "id": "reg_01M70XZZXEVGVSAJJZV0JE97QY",
+          "name": "United States"
+        }
+      ],
+      "count": 2,
+      "offset": 0,
+      "limit": 50
+    }
+  },
+  "products": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "products": [
+        {
+          "id": "prod_01M70XZZZ4QCEP179PD336GCSV",
+          "title": "Medusa Sweatpants",
+          "variants": [
+            {
+              "id": "variant_01M70Y000GM1QZKX7G9P8G7G1S",
+              "sku": "PANTS-L"
+            },
+            {
+              "id": "variant_01M70Y000GVS02WWBRV8TTXVZ4",
+              "sku": "PANTS-M"
+            }
+          ]
+        },
+        {
+          "id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
+          "title": "Medusa T-Shirt",
+          "variants": [
+            {
+              "id": "variant_01M70Y000GD1GFQ2A5BCFM4S8Q",
+              "sku": "SHIRT-S-BLACK"
+            },
+            {
+              "id": "variant_01M70Y000GR2HDG6AHJXMDD8MS",
+              "sku": "SHIRT-M-WHITE"
+            }
+          ]
+        }
+      ],
+      "count": 2,
+      "offset": 0,
+      "limit": 50
+    }
+  },
+  "reg1": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQUUzTTZKOUZYQzgzOVo3RVlRNTZXQUsiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7fSwidXNlcl9tZXRhZGF0YSI6e30sImlhdCI6MTc5NzkxNzM4MywiZXhwIjoxNzk4MDAzNzgzfQ.j-zl3oXzEUYG0ofvcHFgGc4fi5bNuo_uIxIozg5QHlE"
+    }
+  },
+  "cust1": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "customer": {
+        "id": "cus_01MAE3M6K1YENDQSQ0FTKHJ60B"
+      }
+    }
+  },
+  "tok1": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMU1BRTNNNksxWUVORFFTUTBGVEtISjYwQiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQUUzTTZKOUZYQzgzOVo3RVlRNTZXQUsiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxTUFFM002SzFZRU5EUVNRMEZUS0hKNjBCIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTczODMsImV4cCI6MTc5ODAwMzc4M30.sAUTnj21fmZCcm3MOHY51HVbbH9e8t2-wxDUVuCpFTg"
+    }
+  },
+  "reg2": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQUUzTTZQQlI4UzI4RjhDMUdSME01WVEiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7fSwidXNlcl9tZXRhZGF0YSI6e30sImlhdCI6MTc5NzkxNzM4MywiZXhwIjoxNzk4MDAzNzgzfQ.1Ge0zOHQHbenNNvV8twyp1yBX9XlkXKh0tH_gGwWpJg"
+    }
+  },
+  "cust2": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "customer": {
+        "id": "cus_01MAE3M739QMCW5YC0R4PVGM1Q"
+      }
+    }
+  },
+  "tok2": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMU1BRTNNNzM5UU1DVzVZQzBSNFBWR00xUSIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQUUzTTZQQlI4UzI4RjhDMUdSME01WVEiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxTUFFM003MzlRTUNXNVlDMFI0UFZHTTFRIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTczODMsImV4cCI6MTc5ODAwMzc4M30.f2Gj-53XJmGxFCw9chbNomW_5Qp4L4ix0QRXsO6XUaE"
+    }
+  },
+  "no_account": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "customer": {
+        "id": "cus_01MAE3M757RE2XCXD5CBMHKQEC"
+      }
+    }
+  },
+  "attributes": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "attributes": [
+        {
+          "id": "customer_group",
+          "value": "customer.groups.id",
+          "label": "Customer Group",
+          "required": false,
+          "field_type": "multiselect",
+          "operators": [
+            {
+              "id": "in",
+              "value": "in",
+              "label": "In"
+            },
+            {
+              "id": "eq",
+              "value": "eq",
+              "label": "Equals"
+            },
+            {
+              "id": "ne",
+              "value": "ne",
+              "label": "Not In"
+            }
+          ]
+        },
+        {
+          "id": "customer",
+          "value": "customer.id",
+          "label": "Customer",
+          "required": false,
+          "field_type": "multiselect",
+          "operators": [
+            {
+              "id": "in",
+              "value": "in",
+              "label": "In"
+            },
+            {
+              "id": "eq",
+              "value": "eq",
+              "label": "Equals"
+            },
+            {
+              "id": "ne",
+              "value": "ne",
+              "label": "Not In"
+            }
+          ]
+        },
+        {
+          "id": "region",
+          "value": "region.id",
+          "label": "Region",
+          "required": false,
+          "field_type": "multiselect",
+          "operators": [
+            {
+              "id": "in",
+              "value": "in",
+              "label": "In"
+            },
+            {
+              "id": "eq",
+              "value": "eq",
+              "label": "Equals"
+            },
+            {
+              "id": "ne",
+              "value": "ne",
+              "label": "Not In"
+            }
+          ]
+        },
+        {
+          "id": "country",
+          "value": "shipping_address.country_code",
+          "label": "Country",
+          "required": false,
+          "field_type": "multiselect",
+          "operators": [
+            {
+              "id": "in",
+              "value": "in",
+              "label": "In"
+            },
+            {
+              "id": "eq",
+              "value": "eq",
+              "label": "Equals"
+            },
+            {
+              "id": "ne",
+              "value": "ne",
+              "label": "Not In"
+            }
+          ]
+        },
+        {
+          "id": "sales_channel",
+          "value": "sales_channel_id",
+          "label": "Sales Channel",
+          "required": false,
+          "field_type": "multiselect",
+          "operators": [
+            {
+              "id": "in",
+              "value": "in",
+              "label": "In"
+            },
+            {
+              "id": "eq",
+              "value": "eq",
+              "label": "Equals"
+            },
+            {
+              "id": "ne",
+              "value": "ne",
+              "label": "Not In"
+            }
+          ]
+        },
+        {
+          "id": "currency_code",
+          "value": "currency_code",
+          "label": "Currency Code",
+          "field_type": "select",
+          "required": false,
+          "disguised": true,
+          "hydrate": true,
+          "operators": [
+            {
+              "id": "eq",
+              "value": "eq",
+              "label": "Equals"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "values": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "values": [
+        {
+          "label": "jane@example.test (Jane Doe)",
+          "value": "cus_01MAE3M6K1YENDQSQ0FTKHJ60B"
+        },
+        {
+          "label": "other@example.test (Jane Doe)",
+          "value": "cus_01MAE3M739QMCW5YC0R4PVGM1Q"
+        },
+        {
+          "label": "jane@example.test (Jane, no account)",
+          "value": "cus_01MAE3M757RE2XCXD5CBMHKQEC"
+        }
+      ],
+      "count": 3,
+      "offset": 0,
+      "limit": 100
+    }
+  },
+  "values_by_id": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "values": [
+        {
+          "label": "jane@example.test (Jane Doe)",
+          "value": "cus_01MAE3M6K1YENDQSQ0FTKHJ60B"
+        }
+      ],
+      "count": 1,
+      "offset": 0,
+      "limit": 100
+    }
+  },
+  "create": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "promotion": {
+        "id": "promo_01MAE3M75NHYYP9RZ6MT1FKTQT",
+        "code": "CUSTOMER_ONLY"
+      }
+    }
+  },
+  "rules": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "rules": [
+        {
+          "label": "Currency Code",
+          "field_type": "select",
+          "required": true,
+          "disguised": true,
+          "hydrate": true,
+          "operators": [
+            {
+              "id": "eq",
+              "value": "eq",
+              "label": "Equals"
+            }
+          ],
+          "attribute": "currency_code",
+          "attribute_label": "Currency Code",
+          "operator": "eq",
+          "operator_label": "Equals",
+          "values": [
+            {
+              "value": "eur",
+              "label": "Euro"
+            }
+          ]
+        },
+        {
+          "id": "prorul_01MAE3M75PFNPZPHNSEDEFJ49P",
+          "value": "customer.id",
+          "label": "Customer",
+          "required": false,
+          "field_type": "multiselect",
+          "operators": [
+            {
+              "id": "in",
+              "value": "in",
+              "label": "In"
+            },
+            {
+              "id": "eq",
+              "value": "eq",
+              "label": "Equals"
+            },
+            {
+              "id": "ne",
+              "value": "ne",
+              "label": "Not In"
+            }
+          ],
+          "attribute": "customer.id",
+          "operator": "in",
+          "values": [
+            {
+              "value": "cus_01MAE3M6K1YENDQSQ0FTKHJ60B",
+              "label": "jane@example.test (Jane Doe)"
+            },
+            {
+              "value": "cus_01MAE3M757RE2XCXD5CBMHKQEC",
+              "label": "jane@example.test (Jane, no account)"
+            }
+          ],
+          "attribute_label": "Customer",
+          "operator_label": "In"
+        }
+      ]
+    }
+  },
+  "cart_tok1": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "cart": {
+        "id": "cart_01MAE3M7850W5MXRXXH6M33VVV"
+      }
+    }
+  },
+  "cart_tok2": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "cart": {
+        "id": "cart_01MAE3M7B6RZKCJCW6YKHD1A4Q"
+      }
+    }
+  },
+  "cart_guest": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "cart": {
+        "id": "cart_01MAE3M7ENE598PE2SXZCGVAA7"
+      }
+    }
+  },
+  "apply_tok1": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "cart": {
+        "id": "cart_01MAE3M7850W5MXRXXH6M33VVV",
+        "discount_total": 1,
+        "promotions": [
+          {
+            "code": "CUSTOMER_ONLY",
+            "id": "promo_01MAE3M75NHYYP9RZ6MT1FKTQT"
+          }
+        ]
+      }
+    }
+  },
+  "apply_tok2": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "cart": {
+        "id": "cart_01MAE3M7B6RZKCJCW6YKHD1A4Q",
+        "discount_total": 0,
+        "promotions": []
+      }
+    }
+  },
+  "apply_guest": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "cart": {
+        "id": "cart_01MAE3M7ENE598PE2SXZCGVAA7",
+        "discount_total": 0,
+        "promotions": []
+      }
+    }
+  }
+}

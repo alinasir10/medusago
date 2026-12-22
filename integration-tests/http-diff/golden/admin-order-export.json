@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUwMjQsImV4cCI6MTc5NTM2MTQyNH0.BL-7NUVNNjT4MUZl5pGSeHIK8W-gJd_1HeFZZ7y2oVQ"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTc1NjksImV4cCI6MTc5ODAwMzk2OX0.Kv4wus4hiBvERS-57Qo28JI435drcAaZApeX9jqwj8o"
     }
   },
   "pk": {
@@ -25,17 +25,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZBNSXC1P9TB7HWCGF1BYW7",
-        "token": "pk_3a3d402c19805c909a84db9d432433ec7a97f775140099122aac6ebdb8d02986",
-        "redacted": "pk_3a3***986",
+        "id": "apk_01MAE3SWMSDMR69DXVHJT7X0Z3",
+        "token": "pk_fd4931fc004c2cf1ae38b035a63e64eec1fb0c31d27f7d4a7ffb0d5ed569158a",
+        "redacted": "pk_fd4***58a",
         "title": "Store",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-11-21T15:30:24.300Z",
-        "updated_at": "2026-11-21T15:30:24.300Z",
+        "created_at": "2026-12-22T05:32:49.689Z",
+        "updated_at": "2026-12-22T05:32:49.689Z",
         "deleted_at": null
       }
     }
@@ -78,7 +78,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZBNSXC1P9TB7HWCGF1BYW7"
+        "id": "apk_01MAE3SWMSDMR69DXVHJT7X0Z3"
       }
     }
   },
@@ -139,7 +139,7 @@
         "id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
         "fulfillment_sets": [
           {
-            "id": "fuset_01M7ZBNSYTDH6W925XMGVZ1AFN"
+            "id": "fuset_01MAE3SWP3F6R3F70GP483D117"
           }
         ]
       }
@@ -157,10 +157,10 @@
     },
     "body": {
       "fulfillment_set": {
-        "id": "fuset_01M7ZBNSYTDH6W925XMGVZ1AFN",
+        "id": "fuset_01MAE3SWP3F6R3F70GP483D117",
         "service_zones": [
           {
-            "id": "serzo_01M7ZBNSZPX2717T4PR48S0MQC"
+            "id": "serzo_01MAE3SWPP02Y9TZ58Y81Y4MM5"
           }
         ]
       }
@@ -220,7 +220,7 @@
     },
     "body": {
       "shipping_option": {
-        "id": "so_01M7ZBNT0YP84CTC3QBQBF4VFF"
+        "id": "so_01MAE3SWQQ1ZRF486885E0F2KW"
       }
     }
   },
@@ -299,7 +299,7 @@
     },
     "body": {
       "tax_rate": {
-        "id": "txr_01M7ZBNT2N0NWZCEWFW9YGN6G2"
+        "id": "txr_01MAE3SWRVYZG9BSCTR3CFEF64"
       }
     }
   },
@@ -314,7 +314,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNN1pCTlQ0QjJOMUo1NEZBRUpIUTVOUlYiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7fSwidXNlcl9tZXRhZGF0YSI6e30sImlhdCI6MTc5NTI3NTAyNCwiZXhwIjoxNzk1MzYxNDI0fQ.W40z_2zlpyF1wUN6QYmZ-WKqsM8n0QvcgVt9IFR9XIs"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQUUzU1dURkpRRVhDVDVNODdKMzBDSDYiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7fSwidXNlcl9tZXRhZGF0YSI6e30sImlhdCI6MTc5NzkxNzU2OSwiZXhwIjoxNzk4MDAzOTY5fQ.GZr5wJeTyM5lMbWrwRS0k1yc-WShMUFBQsgQkMapvIQ"
     }
   },
   "customer": {
@@ -329,7 +329,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZBNT4WZJ6PPPHXJZ6758BJ"
+        "id": "cus_01MAE3SWTYW0WNQPA0QH787MVX"
       }
     }
   },
@@ -344,7 +344,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMU03WkJOVDRXWko2UFBQSFhKWjY3NThCSiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNN1pCTlQ0QjJOMUo1NEZBRUpIUTVOUlYiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxTTdaQk5UNFdaSjZQUFBIWEpaNjc1OEJKIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUwMjQsImV4cCI6MTc5NTM2MTQyNH0.pV-98LCFXg-EVAYiplkaq0Z3YAbTfrGMnZvVXT9RhCM"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMU1BRTNTV1RZVzBXTlFQQTBRSDc4N01WWCIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQUUzU1dURkpRRVhDVDVNODdKMzBDSDYiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxTUFFM1NXVFlXMFdOUVBBMFFINzg3TVZYIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTc1NjksImV4cCI6MTc5ODAwMzk2OX0.71BhT398btwOYJtgA4LRU7tLsXGDdwMZJdUIHaAicus"
     }
   },
   "cart": {
@@ -359,10 +359,10 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZBNT8FK2AG3KZKW1VFY0JX",
+        "id": "cart_01MAE3SWY04RK5HB4ESEN4R5QR",
         "items": [
           {
-            "id": "cali_01M7ZBNT8GS74ZEP4VBM52QR5T"
+            "id": "cali_01MAE3SWY14HEJ26MKM3MNEVWY"
           }
         ]
       }
@@ -380,7 +380,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZBNT8FK2AG3KZKW1VFY0JX"
+        "id": "cart_01MAE3SWY04RK5HB4ESEN4R5QR"
       }
     }
   },
@@ -396,7 +396,7 @@
     },
     "body": {
       "payment_collection": {
-        "id": "pay_col_01M7ZBNTKEF5H02M72AY3G2BZV"
+        "id": "pay_col_01MAE3SX36S920949KWRR0HAYW"
       }
     }
   },
@@ -412,7 +412,7 @@
     },
     "body": {
       "payment_collection": {
-        "id": "pay_col_01M7ZBNTKEF5H02M72AY3G2BZV"
+        "id": "pay_col_01MAE3SX36S920949KWRR0HAYW"
       }
     }
   },
@@ -429,10 +429,10 @@
     "body": {
       "type": "order",
       "order": {
-        "id": "order_01M7ZBNTQD39T66G529DGYF5RA",
+        "id": "order_01MAE3SX5HH6G07Y12KJB7QXBZ",
         "items": [
           {
-            "id": "ordli_01M7ZBNTQE11HH0H3B72G4TPNQ"
+            "id": "ordli_01MAE3SX5JMZ5Q7CBAKRW541ZT"
           }
         ]
       }
@@ -450,12 +450,12 @@
     },
     "body": {
       "order": {
-        "id": "order_01M7ZBNTQD39T66G529DGYF5RA",
+        "id": "order_01MAE3SX5HH6G07Y12KJB7QXBZ",
         "status": "pending",
         "version": 2,
         "items": [
           {
-            "id": "ordli_01M7ZBNTQE11HH0H3B72G4TPNQ",
+            "id": "ordli_01MAE3SX5JMZ5Q7CBAKRW541ZT",
             "quantity": 2,
             "detail": {
               "fulfilled_quantity": 1,
@@ -466,8 +466,8 @@
         ],
         "fulfillments": [
           {
-            "id": "ful_01M7ZBNTW29NTCVRAQGW4HNPJV",
-            "packed_at": "2026-11-21T15:30:25.273Z",
+            "id": "ful_01MAE3SX8WNGRPBNMCWXTWPG3A",
+            "packed_at": "2026-12-22T05:32:50.328Z",
             "shipped_at": null,
             "delivered_at": null,
             "canceled_at": null,
@@ -497,7 +497,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "transaction_id": "auto-01M7ZBNTYCWBE6TT7PR8FZBYZP"
+      "transaction_id": "auto-01MAE3SXAFB9W0J8RYR4R6N5F6"
     }
   },
   "notifications": {
@@ -513,14 +513,14 @@
     "body": {
       "notifications": [
         {
-          "id": "noti_01M7ZBNV0ANA0BVWPK4JYCAT41",
+          "id": "noti_01MAE3SXBR19G6SXHR1XPGB093",
           "to": "user_01M70Y01SPRY6AWYTJKZK9YEES",
           "channel": "feed",
           "template": "admin-ui",
           "data": {
             "file": {
-              "url": "http://localhost:9000/static/private-1795275025375-1795275025375-order-exports.csv",
-              "filename": "1795275025375-order-exports.csv",
+              "url": "http://localhost:9000/static/private-1797917570392-1797917570391-order-exports.csv",
+              "filename": "1797917570391-order-exports.csv",
               "mimeType": "text/csv"
             },
             "title": "Order export",
@@ -548,9 +548,9 @@
       "Content-Type": "text/csv; charset=utf-8",
       "X-Content-Type-Options": "nosniff",
       "X-Frame-Options": "SAMEORIGIN",
-      "Content-Security-Policy": "frame-ancestors 'self'"
+      "Content-Security-Policy": "frame-ancestors 'self', default-src 'none'; style-src 'unsafe-inline'; sandbox"
     },
-    "body": "Order_ID,Display_ID,Order status,Date,Customer First name,Customer Last name,Customer Email,Customer ID,Shipping Address 1,Shipping Address 2,Shipping Country Code,Shipping City,Shipping Postal Code,Shipping Region ID,Fulfillment Status,Payment Status,Subtotal,Shipping Total,Discount Total,Tax Total,Total,Currency Code\norder_01M7ZBNTQD39T66G529DGYF5RA,1,pending,2026-11-21T15:30:25.135Z,Test,Buyer,buyer@example.test,cus_01M7ZBNT4WZJ6PPPHXJZ6758BJ,Example Street 1,,de,Berlin,10115,reg_01M70XZZXEGXRXTCSXMSQJ4FC9,partially_fulfilled,authorized,23.5,5.355,0,4.465,27.965,eur"
+    "body": "Order_ID,Display_ID,Order status,Date,Customer First name,Customer Last name,Customer Email,Customer ID,Shipping Address 1,Shipping Address 2,Shipping Country Code,Shipping City,Shipping Postal Code,Shipping Region ID,Fulfillment Status,Payment Status,Subtotal,Shipping Total,Discount Total,Tax Total,Total,Currency Code\norder_01MAE3SX5HH6G07Y12KJB7QXBZ,1,pending,2026-12-22T05:32:50.227Z,Test,Buyer,buyer@example.test,cus_01MAE3SWTYW0WNQPA0QH787MVX,Example Street 1,,de,Berlin,10115,reg_01M70XZZXEGXRXTCSXMSQJ4FC9,partially_fulfilled,authorized,23.5,5.355,0,4.465,27.965,eur"
   },
   "export_filtered": {
     "status": 202,
@@ -563,7 +563,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "transaction_id": "auto-01M7ZBNV5PF6GY0JV55VVHEH0J"
+      "transaction_id": "auto-01MAE3SXHE90579DSVGS9ZE3C2"
     }
   },
   "notifications2": {
@@ -579,11 +579,11 @@
     "body": {
       "notifications": [
         {
-          "id": "noti_01M7ZBNV0ANA0BVWPK4JYCAT41",
+          "id": "noti_01MAE3SXBR19G6SXHR1XPGB093",
           "data": {
             "file": {
-              "url": "http://localhost:9000/static/private-1795275025375-1795275025375-order-exports.csv",
-              "filename": "1795275025375-order-exports.csv",
+              "url": "http://localhost:9000/static/private-1797917570392-1797917570391-order-exports.csv",
+              "filename": "1797917570391-order-exports.csv",
               "mimeType": "text/csv"
             },
             "title": "Order export",
@@ -591,11 +591,11 @@
           }
         },
         {
-          "id": "noti_01M7ZBNV74HNA6RJEX92GW5H7D",
+          "id": "noti_01MAE3SXJ6FK34ZZPK9SCCKJRT",
           "data": {
             "file": {
-              "url": "http://localhost:9000/static/private-1795275025611-1795275025610-order-exports.csv",
-              "filename": "1795275025610-order-exports.csv",
+              "url": "http://localhost:9000/static/private-1797917570617-1797917570617-order-exports.csv",
+              "filename": "1797917570617-order-exports.csv",
               "mimeType": "text/csv"
             },
             "title": "Order export",
@@ -614,9 +614,9 @@
       "Content-Type": "text/csv; charset=utf-8",
       "X-Content-Type-Options": "nosniff",
       "X-Frame-Options": "SAMEORIGIN",
-      "Content-Security-Policy": "frame-ancestors 'self'"
+      "Content-Security-Policy": "frame-ancestors 'self', default-src 'none'; style-src 'unsafe-inline'; sandbox"
     },
-    "body": "Order_ID,Display_ID,Order status,Customer First name,Customer Last name,Customer Email,Customer ID,Shipping Address 1,Shipping Address 2,Shipping Country Code,Shipping City,Shipping Postal Code,Fulfillment Status,Payment Status\norder_01M7ZBNTQD39T66G529DGYF5RA,1,pending,Test,Buyer,buyer@example.test,cus_01M7ZBNT4WZJ6PPPHXJZ6758BJ,Example Street 1,,de,Berlin,10115,partially_fulfilled,authorized"
+    "body": "Order_ID,Display_ID,Customer First name,Customer Last name,Customer Email,Customer ID,Shipping Address 1,Shipping Address 2,Shipping Country Code,Shipping City,Shipping Postal Code\norder_01MAE3SX5HH6G07Y12KJB7QXBZ,1,,,,,,,,,"
   },
   "executions": {
     "status": 200,
@@ -631,9 +631,9 @@
     "body": {
       "workflow_executions": [
         {
-          "id": "wf_exec_01M7ZBNTNP18WZSX4FQTEX1B5Y",
+          "id": "wf_exec_01MAE3SX4AT03Y3C8HSWXGBSVN",
           "workflow_id": "complete-cart",
-          "transaction_id": "auto-01M7ZBNTNHMMQH5GR89HEECQ6P",
+          "transaction_id": "auto-01MAE3SX47V12TETW1B3DTKCX9",
           "state": "done"
         }
       ],
@@ -654,9 +654,9 @@
     },
     "body": {
       "workflow_execution": {
-        "id": "wf_exec_01M7ZBNTNP18WZSX4FQTEX1B5Y",
+        "id": "wf_exec_01MAE3SX4AT03Y3C8HSWXGBSVN",
         "workflow_id": "complete-cart",
-        "transaction_id": "auto-01M7ZBNTNHMMQH5GR89HEECQ6P",
+        "transaction_id": "auto-01MAE3SX47V12TETW1B3DTKCX9",
         "state": "done"
       }
     }

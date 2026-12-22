@@ -1,0 +1,820 @@
+{
+  "login": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTczNTYsImV4cCI6MTc5ODAwMzc1Nn0.puS42E47DtqFpVEN1_iRJle8gjfIHQSrdhf-1V7c-tg"
+    }
+  },
+  "pk": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "api_key": {
+        "id": "apk_01MAE3KCR86ED7XPZMVVRTDMAM",
+        "token": "pk_6047e66f84745fbc0653b2dee3448259e32f8af2e4e8453df8fbec02a8ef0795",
+        "redacted": "pk_604***795",
+        "title": "Store",
+        "type": "publishable",
+        "last_used_at": null,
+        "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
+        "revoked_by": null,
+        "revoked_at": null,
+        "created_at": "2026-12-22T05:29:16.808Z",
+        "updated_at": "2026-12-22T05:29:16.808Z",
+        "deleted_at": null
+      }
+    }
+  },
+  "channels": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "sales_channels": [
+        {
+          "id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
+          "name": "Default Sales Channel"
+        },
+        {
+          "id": "sc_01M70XZZXA6H8R3VPGTTWJMHK3",
+          "name": "Webshop"
+        }
+      ],
+      "count": 2,
+      "offset": 0,
+      "limit": 20
+    }
+  },
+  "link": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "api_key": {
+        "id": "apk_01MAE3KCR86ED7XPZMVVRTDMAM"
+      }
+    }
+  },
+  "regions": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "regions": [
+        {
+          "id": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9",
+          "name": "Europe"
+        },
+        {
+          "id": "reg_01M70XZZXEVGVSAJJZV0JE97QY",
+          "name": "United States"
+        }
+      ],
+      "count": 2,
+      "offset": 0,
+      "limit": 50
+    }
+  },
+  "p": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "product": {
+        "id": "prod_01MAE3KCSF1F2C3MDBX6A4HMGG",
+        "options": [
+          {
+            "id": "opt_01MAE3KCSF0KYY890F917KXWW1",
+            "title": "size",
+            "values": [
+              {
+                "value": "large",
+                "rank": 0
+              },
+              {
+                "value": "small",
+                "rank": 1
+              }
+            ]
+          },
+          {
+            "id": "opt_01MAE3KCSFF0DDB14AJED7EB17",
+            "title": "color",
+            "values": [
+              {
+                "value": "green",
+                "rank": 0
+              }
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "title": "V",
+            "id": "variant_01MAE3KCTV2VMEZ4YJ56KR8YN9",
+            "options": [
+              {
+                "value": "large",
+                "option_id": "opt_01MAE3KCSF0KYY890F917KXWW1"
+              },
+              {
+                "value": "green",
+                "option_id": "opt_01MAE3KCSFF0DDB14AJED7EB17"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "global": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "product_option": {
+        "id": "opt_01MAE3KCWQDVAAW2NWCTYB2T91",
+        "title": "Material",
+        "is_exclusive": false,
+        "values": [
+          {
+            "value": "Cotton",
+            "rank": 1
+          },
+          {
+            "value": "Wool",
+            "rank": 0
+          }
+        ]
+      }
+    }
+  },
+  "append": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "product": {
+        "id": "prod_01MAE3KCSF1F2C3MDBX6A4HMGG",
+        "options": [
+          {
+            "id": "opt_01MAE3KCSF0KYY890F917KXWW1",
+            "title": "size",
+            "values": [
+              {
+                "value": "large",
+                "rank": 0
+              },
+              {
+                "value": "small",
+                "rank": 1
+              }
+            ]
+          },
+          {
+            "id": "opt_01MAE3KCSFF0DDB14AJED7EB17",
+            "title": "color",
+            "values": [
+              {
+                "value": "green",
+                "rank": 0
+              }
+            ]
+          },
+          {
+            "id": "opt_01MAE3KCWQDVAAW2NWCTYB2T91",
+            "title": "Material",
+            "values": [
+              {
+                "value": "Wool",
+                "rank": 0
+              },
+              {
+                "value": "Cotton",
+                "rank": 1
+              }
+            ]
+          },
+          {
+            "id": "opt_01MAE3KCX1ZNR2NMN9CZA42YF1",
+            "title": "new",
+            "values": [
+              {
+                "value": "A",
+                "rank": 0
+              },
+              {
+                "value": "B",
+                "rank": 1
+              }
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "title": "V",
+            "id": "variant_01MAE3KCTV2VMEZ4YJ56KR8YN9",
+            "options": [
+              {
+                "value": "large",
+                "option_id": "opt_01MAE3KCSF0KYY890F917KXWW1"
+              },
+              {
+                "value": "green",
+                "option_id": "opt_01MAE3KCSFF0DDB14AJED7EB17"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "reorder": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "product": {
+        "id": "prod_01MAE3KCSF1F2C3MDBX6A4HMGG",
+        "options": [
+          {
+            "id": "opt_01MAE3KCWQDVAAW2NWCTYB2T91",
+            "title": "Material",
+            "values": [
+              {
+                "value": "Wool",
+                "rank": 0
+              },
+              {
+                "value": "Cotton",
+                "rank": 1
+              }
+            ]
+          },
+          {
+            "id": "opt_01MAE3KCSFF0DDB14AJED7EB17",
+            "title": "color",
+            "values": [
+              {
+                "value": "green",
+                "rank": 0
+              }
+            ]
+          },
+          {
+            "id": "opt_01MAE3KCX1ZNR2NMN9CZA42YF1",
+            "title": "new",
+            "values": [
+              {
+                "value": "A",
+                "rank": 0
+              },
+              {
+                "value": "B",
+                "rank": 1
+              }
+            ]
+          },
+          {
+            "id": "opt_01MAE3KCSF0KYY890F917KXWW1",
+            "title": "size",
+            "values": [
+              {
+                "value": "large",
+                "rank": 0
+              },
+              {
+                "value": "small",
+                "rank": 1
+              }
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "title": "V",
+            "id": "variant_01MAE3KCTV2VMEZ4YJ56KR8YN9",
+            "options": [
+              {
+                "value": "green",
+                "option_id": "opt_01MAE3KCSFF0DDB14AJED7EB17"
+              },
+              {
+                "value": "large",
+                "option_id": "opt_01MAE3KCSF0KYY890F917KXWW1"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rank_unlinked": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "invalid_data",
+      "message": "Cannot rank product options that aren't linked to the product: [Missing]"
+    }
+  },
+  "rank_values": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "product": {
+        "id": "prod_01MAE3KCSF1F2C3MDBX6A4HMGG",
+        "options": [
+          {
+            "id": "opt_01MAE3KCWQDVAAW2NWCTYB2T91",
+            "title": "Material",
+            "values": [
+              {
+                "value": "Wool",
+                "rank": 0
+              },
+              {
+                "value": "Cotton",
+                "rank": 1
+              }
+            ]
+          },
+          {
+            "id": "opt_01MAE3KCSFF0DDB14AJED7EB17",
+            "title": "color",
+            "values": [
+              {
+                "value": "green",
+                "rank": 0
+              }
+            ]
+          },
+          {
+            "id": "opt_01MAE3KCX1ZNR2NMN9CZA42YF1",
+            "title": "new",
+            "values": [
+              {
+                "value": "A",
+                "rank": 0
+              },
+              {
+                "value": "B",
+                "rank": 1
+              }
+            ]
+          },
+          {
+            "id": "opt_01MAE3KCSF0KYY890F917KXWW1",
+            "title": "size",
+            "values": [
+              {
+                "value": "small",
+                "rank": 0
+              },
+              {
+                "value": "medium",
+                "rank": 1
+              },
+              {
+                "value": "large",
+                "rank": 2
+              }
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "title": "V",
+            "id": "variant_01MAE3KCTV2VMEZ4YJ56KR8YN9",
+            "options": [
+              {
+                "value": "green",
+                "option_id": "opt_01MAE3KCSFF0DDB14AJED7EB17"
+              },
+              {
+                "value": "large",
+                "option_id": "opt_01MAE3KCSF0KYY890F917KXWW1"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rank_unknown_value": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "invalid_data",
+      "message": "Value \"huge\" is assigned a rank but is not defined in the list of values."
+    }
+  },
+  "rank_global_values": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "not_allowed",
+      "message": "The values of global product options can only be ranked by updating the option itself: [opt_01MAE3KCWQDVAAW2NWCTYB2T91]"
+    }
+  },
+  "by_ids": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "product": {
+        "id": "prod_01MAE3KCSF1F2C3MDBX6A4HMGG",
+        "options": [
+          {
+            "id": "opt_01MAE3KCSFF0DDB14AJED7EB17",
+            "title": "color",
+            "values": [
+              {
+                "value": "green",
+                "rank": 0
+              }
+            ]
+          },
+          {
+            "id": "opt_01MAE3KCSF0KYY890F917KXWW1",
+            "title": "size",
+            "values": [
+              {
+                "value": "small",
+                "rank": 0
+              },
+              {
+                "value": "medium",
+                "rank": 1
+              },
+              {
+                "value": "large",
+                "rank": 2
+              }
+            ]
+          },
+          {
+            "id": "opt_01MAE3KCWQDVAAW2NWCTYB2T91",
+            "title": "Material",
+            "values": [
+              {
+                "value": "Wool",
+                "rank": 0
+              },
+              {
+                "value": "Cotton",
+                "rank": 1
+              }
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "title": "V",
+            "id": "variant_01MAE3KCTV2VMEZ4YJ56KR8YN9",
+            "options": [
+              {
+                "value": "green",
+                "option_id": "opt_01MAE3KCSFF0DDB14AJED7EB17"
+              },
+              {
+                "value": "large",
+                "option_id": "opt_01MAE3KCSF0KYY890F917KXWW1"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "get": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "product": {
+        "id": "prod_01MAE3KCSF1F2C3MDBX6A4HMGG",
+        "options": [
+          {
+            "id": "opt_01MAE3KCSFF0DDB14AJED7EB17",
+            "title": "color",
+            "values": [
+              {
+                "value": "green",
+                "rank": 0
+              }
+            ]
+          },
+          {
+            "id": "opt_01MAE3KCSF0KYY890F917KXWW1",
+            "title": "size",
+            "values": [
+              {
+                "value": "small",
+                "rank": 0
+              },
+              {
+                "value": "medium",
+                "rank": 1
+              },
+              {
+                "value": "large",
+                "rank": 2
+              }
+            ]
+          },
+          {
+            "id": "opt_01MAE3KCWQDVAAW2NWCTYB2T91",
+            "title": "Material",
+            "values": [
+              {
+                "value": "Wool",
+                "rank": 0
+              },
+              {
+                "value": "Cotton",
+                "rank": 1
+              }
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "title": "V",
+            "id": "variant_01MAE3KCTV2VMEZ4YJ56KR8YN9",
+            "options": [
+              {
+                "value": "green",
+                "option_id": "opt_01MAE3KCSFF0DDB14AJED7EB17"
+              },
+              {
+                "value": "large",
+                "option_id": "opt_01MAE3KCSF0KYY890F917KXWW1"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "store": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "products": [
+        {
+          "id": "prod_01MAE3KCSF1F2C3MDBX6A4HMGG",
+          "options": [
+            {
+              "title": "color",
+              "values": [
+                {
+                  "value": "green",
+                  "rank": 0
+                }
+              ]
+            },
+            {
+              "title": "size",
+              "values": [
+                {
+                  "value": "small",
+                  "rank": 0
+                },
+                {
+                  "value": "medium",
+                  "rank": 1
+                },
+                {
+                  "value": "large",
+                  "rank": 2
+                }
+              ]
+            },
+            {
+              "title": "Material",
+              "values": [
+                {
+                  "value": "Wool",
+                  "rank": 0
+                },
+                {
+                  "value": "Cotton",
+                  "rank": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "count": 1,
+      "offset": 0,
+      "limit": 50
+    }
+  },
+  "global_ranks": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "product_option": {
+        "id": "opt_01MAE3KCWQDVAAW2NWCTYB2T91",
+        "values": [
+          {
+            "value": "Cotton",
+            "rank": 0
+          },
+          {
+            "value": "Wool",
+            "rank": 1
+          }
+        ]
+      }
+    }
+  },
+  "get_after": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "product": {
+        "id": "prod_01MAE3KCSF1F2C3MDBX6A4HMGG",
+        "options": [
+          {
+            "id": "opt_01MAE3KCSFF0DDB14AJED7EB17",
+            "title": "color",
+            "values": [
+              {
+                "value": "green",
+                "rank": 0
+              }
+            ]
+          },
+          {
+            "id": "opt_01MAE3KCSF0KYY890F917KXWW1",
+            "title": "size",
+            "values": [
+              {
+                "value": "small",
+                "rank": 0
+              },
+              {
+                "value": "medium",
+                "rank": 1
+              },
+              {
+                "value": "large",
+                "rank": 2
+              }
+            ]
+          },
+          {
+            "id": "opt_01MAE3KCWQDVAAW2NWCTYB2T91",
+            "title": "Material",
+            "values": [
+              {
+                "value": "Cotton",
+                "rank": 0
+              },
+              {
+                "value": "Wool",
+                "rank": 1
+              }
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "title": "V",
+            "id": "variant_01MAE3KCTV2VMEZ4YJ56KR8YN9",
+            "options": [
+              {
+                "value": "green",
+                "option_id": "opt_01MAE3KCSFF0DDB14AJED7EB17"
+              },
+              {
+                "value": "large",
+                "option_id": "opt_01MAE3KCSF0KYY890F917KXWW1"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

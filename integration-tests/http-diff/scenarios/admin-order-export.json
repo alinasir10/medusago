@@ -326,7 +326,7 @@
     "name": "executions",
     "method": "GET",
     "bearer": "login",
-    "path": "/admin/workflows-executions?fields=id,workflow_id,transaction_id,state"
+    "path": "/admin/workflows-executions?fields=id,workflow_id,transaction_id,state", "until_absent": "workflow_executions.1"
   },
   {
     "name": "execution_detail",

@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUwNjMsImV4cCI6MTc5NTM2MTQ2M30.kAGE9tD0PCbUCciKg6NvpfWAP6figEDalXMN1XQ3fTQ"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY4MzgsImV4cCI6MTc5ODAwMzIzOH0.k_mGjeQ67gVlWcw8j1M3YrZMWBd7xLyAUdVwZlBZBmQ"
     }
   },
   "pk": {
@@ -25,17 +25,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZBQ03DT6PQNX4BY1MBJ156",
-        "token": "pk_84dab01a70a82a08518e8174e95b3130c71b4f6830942949c67a1461be2cf98f",
-        "redacted": "pk_84d***98f",
+        "id": "apk_01MAE33JJ21RWSFY7QWSB7N9E2",
+        "token": "pk_9acbdc4faac0a861e4aae50afe5fad75374fd849ad3469d07d170723460b785f",
+        "redacted": "pk_9ac***85f",
         "title": "Store",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-11-21T15:31:03.406Z",
-        "updated_at": "2026-11-21T15:31:03.406Z",
+        "created_at": "2026-12-22T05:20:38.466Z",
+        "updated_at": "2026-12-22T05:20:38.466Z",
         "deleted_at": null
       }
     }
@@ -78,7 +78,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZBQ03DT6PQNX4BY1MBJ156"
+        "id": "apk_01MAE33JJ21RWSFY7QWSB7N9E2"
       }
     }
   },
@@ -139,7 +139,7 @@
         "id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
         "fulfillment_sets": [
           {
-            "id": "fuset_01M7ZBQ04RY4TN80YGYDCHBZ6J"
+            "id": "fuset_01MAE33JK3RS0PHZEF873P2CR7"
           }
         ]
       }
@@ -157,10 +157,10 @@
     },
     "body": {
       "fulfillment_set": {
-        "id": "fuset_01M7ZBQ04RY4TN80YGYDCHBZ6J",
+        "id": "fuset_01MAE33JK3RS0PHZEF873P2CR7",
         "service_zones": [
           {
-            "id": "serzo_01M7ZBQ05RKC9HQ35HXE2M7C2Y"
+            "id": "serzo_01MAE33JKJJD4PG3CZXGFJHD07"
           }
         ]
       }
@@ -220,7 +220,7 @@
     },
     "body": {
       "shipping_option": {
-        "id": "so_01M7ZBQ076HMATT84SPQTXGJ3S"
+        "id": "so_01MAE33JMQRGCDRTBAWCVVAVBN"
       }
     }
   },
@@ -299,7 +299,7 @@
     },
     "body": {
       "tax_rate": {
-        "id": "txr_01M7ZBQ08TQZHYJSBDJ6ZVMEQY"
+        "id": "txr_01MAE33JNZSCFEN3Z5CVXCDXS6"
       }
     }
   },
@@ -314,7 +314,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNN1pCUTBBUDFKRFI3UVNOUzI2ME44WEciLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7fSwidXNlcl9tZXRhZGF0YSI6e30sImlhdCI6MTc5NTI3NTA2MywiZXhwIjoxNzk1MzYxNDYzfQ.gBSLXNMOnKsRl7-MYTciTGWCntIqSyr2oWlXoJv_o7U"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQUUzM0pRTU02WldLNzVNVFBLTjNaRUMiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7fSwidXNlcl9tZXRhZGF0YSI6e30sImlhdCI6MTc5NzkxNjgzOCwiZXhwIjoxNzk4MDAzMjM4fQ.Ycg33IRGhd7wgQVYfqjIBD30Cw_2sAVNzcjxpbiepJM"
     }
   },
   "customer": {
@@ -329,7 +329,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZBQ0BA7K0EH9B4D15SAXWM"
+        "id": "cus_01MAE33JR1SYJ5VGN8ASMBW02N"
       }
     }
   },
@@ -344,7 +344,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMU03WkJRMEJBN0swRUg5QjREMTVTQVhXTSIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNN1pCUTBBUDFKRFI3UVNOUzI2ME44WEciLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxTTdaQlEwQkE3SzBFSDlCNEQxNVNBWFdNIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUwNjMsImV4cCI6MTc5NTM2MTQ2M30.sjUMmmoXnLUltlZa6ZgMAD79jDZFudrLrc34TyTOalU"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMU1BRTMzSlIxU1lKNVZHTjhBU01CVzAyTiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQUUzM0pRTU02WldLNzVNVFBLTjNaRUMiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxTUFFMzNKUjFTWUo1VkdOOEFTTUJXMDJOIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY4MzgsImV4cCI6MTc5ODAwMzIzOH0.7ugJW9bUDudgpxH2B02QDrXD5Rims5Atcjt2eWAXjew"
     }
   },
   "tr_product": {
@@ -360,7 +360,7 @@
     "body": {
       "created": [
         {
-          "id": "trans_01M7ZBQ0DPDZ2NJC52QXA66D39",
+          "id": "trans_01MAE33JSZASPBXEFAH1HW54XW",
           "reference_id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
           "reference": "product",
           "locale_code": "fr-FR",
@@ -392,7 +392,7 @@
     "body": {
       "created": [
         {
-          "id": "trans_01M7ZBQ0E8M8KGGVHPK4NT3RGC",
+          "id": "trans_01MAE33JT8NBJV6FC7V580J25Z",
           "reference_id": "variant_01M70Y000GD1GFQ2A5BCFM4S8Q",
           "reference": "product_variant",
           "locale_code": "fr-FR",
@@ -422,8 +422,8 @@
     "body": {
       "created": [
         {
-          "id": "trans_01M7ZBQ0EPKNBVEE1759856GV1",
-          "reference_id": "so_01M7ZBQ076HMATT84SPQTXGJ3S",
+          "id": "trans_01MAE33JTGK7QHYA2KDSCE1H95",
+          "reference_id": "so_01MAE33JMQRGCDRTBAWCVVAVBN",
           "reference": "shipping_option",
           "locale_code": "fr-FR",
           "translations": {
@@ -452,8 +452,8 @@
     "body": {
       "created": [
         {
-          "id": "trans_01M7ZBQ0F6C97GWQ7Q0RYPX006",
-          "reference_id": "txr_01M7ZBQ08TQZHYJSBDJ6ZVMEQY",
+          "id": "trans_01MAE33JTQCNY8S99Z0D32DKV9",
+          "reference_id": "txr_01MAE33JNZSCFEN3Z5CVXCDXS6",
           "reference": "tax_rate",
           "locale_code": "fr-FR",
           "translations": {
@@ -482,7 +482,7 @@
     "body": {
       "created": [
         {
-          "id": "trans_01M7ZBQ0FGW84PRB26X9DZ9Z68",
+          "id": "trans_01MAE33JTZNCSP2PPFFPFSGJGM",
           "reference_id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
           "reference": "product",
           "locale_code": "de-DE",
@@ -511,10 +511,10 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZBQ0H47N5PRHYVSNCRS8F4",
+        "id": "cart_01MAE33JWK5F7E6BQYKVAGVK0V",
         "items": [
           {
-            "id": "cali_01M7ZBQ0H5K2MW7SYVXQC0JW8Z"
+            "id": "cali_01MAE33JWKNV4NNDV7VF77010F"
           }
         ]
       }
@@ -532,7 +532,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZBQ0H47N5PRHYVSNCRS8F4"
+        "id": "cart_01MAE33JWK5F7E6BQYKVAGVK0V"
       }
     }
   },
@@ -548,7 +548,7 @@
     },
     "body": {
       "payment_collection": {
-        "id": "pay_col_01M7ZBQ0TK7VV7ZX6PAYD2PAG9"
+        "id": "pay_col_01MAE33K4XZE8DQ1PRCB0X7RJ6"
       }
     }
   },
@@ -564,7 +564,7 @@
     },
     "body": {
       "payment_collection": {
-        "id": "pay_col_01M7ZBQ0TK7VV7ZX6PAYD2PAG9"
+        "id": "pay_col_01MAE33K4XZE8DQ1PRCB0X7RJ6"
       }
     }
   },
@@ -581,10 +581,10 @@
     "body": {
       "type": "order",
       "order": {
-        "id": "order_01M7ZBQ0Y5RK8QZVMZCNX54CG7",
+        "id": "order_01MAE33K8FRMAXN9Q6VXK2EE0K",
         "items": [
           {
-            "id": "ordli_01M7ZBQ0Y6A7HNW7KXH3VS7TC6"
+            "id": "ordli_01MAE33K8GD5KNNWZ0VCDCD3D0"
           }
         ]
       }
@@ -602,7 +602,7 @@
     },
     "body": {
       "order": {
-        "id": "order_01M7ZBQ0Y5RK8QZVMZCNX54CG7",
+        "id": "order_01MAE33K8FRMAXN9Q6VXK2EE0K",
         "locale": null,
         "status": "pending",
         "version": 1,
@@ -634,30 +634,8 @@
         ],
         "payment_collections": [
           {
-            "id": "pay_col_01M7ZBQ0TK7VV7ZX6PAYD2PAG9",
-            "currency_code": "eur",
-            "completed_at": null,
+            "id": "pay_col_01MAE33K4XZE8DQ1PRCB0X7RJ6",
             "status": "authorized",
-            "metadata": null,
-            "raw_amount": {
-              "value": "27.965",
-              "precision": 20
-            },
-            "raw_authorized_amount": {
-              "value": "27.965",
-              "precision": 20
-            },
-            "raw_captured_amount": {
-              "value": "0",
-              "precision": 20
-            },
-            "raw_refunded_amount": {
-              "value": "0",
-              "precision": 20
-            },
-            "created_at": "2026-11-21T15:31:04.147Z",
-            "updated_at": "2026-11-21T15:31:04.335Z",
-            "deleted_at": null,
             "amount": 27.965,
             "authorized_amount": 27.965,
             "captured_amount": 0,
@@ -682,7 +660,7 @@
     },
     "body": {
       "order": {
-        "id": "order_01M7ZBQ0Y5RK8QZVMZCNX54CG7",
+        "id": "order_01MAE33K8FRMAXN9Q6VXK2EE0K",
         "locale": "fr-FR",
         "items": [
           {
@@ -725,7 +703,7 @@
     },
     "body": {
       "order": {
-        "id": "order_01M7ZBQ0Y5RK8QZVMZCNX54CG7",
+        "id": "order_01MAE33K8FRMAXN9Q6VXK2EE0K",
         "locale": "fr-FR",
         "status": "pending",
         "version": 1,
@@ -757,30 +735,8 @@
         ],
         "payment_collections": [
           {
-            "id": "pay_col_01M7ZBQ0TK7VV7ZX6PAYD2PAG9",
-            "currency_code": "eur",
-            "completed_at": null,
+            "id": "pay_col_01MAE33K4XZE8DQ1PRCB0X7RJ6",
             "status": "authorized",
-            "metadata": null,
-            "raw_amount": {
-              "value": "27.965",
-              "precision": 20
-            },
-            "raw_authorized_amount": {
-              "value": "27.965",
-              "precision": 20
-            },
-            "raw_captured_amount": {
-              "value": "0",
-              "precision": 20
-            },
-            "raw_refunded_amount": {
-              "value": "0",
-              "precision": 20
-            },
-            "created_at": "2026-11-21T15:31:04.147Z",
-            "updated_at": "2026-11-21T15:31:04.335Z",
-            "deleted_at": null,
             "amount": 27.965,
             "authorized_amount": 27.965,
             "captured_amount": 0,
@@ -808,7 +764,7 @@
         {
           "change_type": "update_order",
           "status": "confirmed",
-          "id": "ordch_01M7ZBQ12AKZEJET2JQBT309SE",
+          "id": "ordch_01MAE33KDA1EM3GENYZYYR8F8R",
           "actions": [
             {
               "action": "UPDATE_ORDER_PROPERTIES",
@@ -835,7 +791,7 @@
     },
     "body": {
       "order": {
-        "id": "order_01M7ZBQ0Y5RK8QZVMZCNX54CG7",
+        "id": "order_01MAE33K8FRMAXN9Q6VXK2EE0K",
         "locale": "fr-FR"
       }
     }
@@ -852,7 +808,7 @@
     },
     "body": {
       "order": {
-        "id": "order_01M7ZBQ0Y5RK8QZVMZCNX54CG7",
+        "id": "order_01MAE33K8FRMAXN9Q6VXK2EE0K",
         "locale": "de-DE",
         "items": [
           {
@@ -895,7 +851,7 @@
     },
     "body": {
       "order": {
-        "id": "order_01M7ZBQ0Y5RK8QZVMZCNX54CG7",
+        "id": "order_01MAE33K8FRMAXN9Q6VXK2EE0K",
         "locale": "xx-XX",
         "items": [
           {
@@ -938,7 +894,7 @@
     },
     "body": {
       "order": {
-        "id": "order_01M7ZBQ0Y5RK8QZVMZCNX54CG7",
+        "id": "order_01MAE33K8FRMAXN9Q6VXK2EE0K",
         "locale": "xx-XX",
         "status": "pending",
         "version": 1,
@@ -970,30 +926,8 @@
         ],
         "payment_collections": [
           {
-            "id": "pay_col_01M7ZBQ0TK7VV7ZX6PAYD2PAG9",
-            "currency_code": "eur",
-            "completed_at": null,
+            "id": "pay_col_01MAE33K4XZE8DQ1PRCB0X7RJ6",
             "status": "authorized",
-            "metadata": null,
-            "raw_amount": {
-              "value": "27.965",
-              "precision": 20
-            },
-            "raw_authorized_amount": {
-              "value": "27.965",
-              "precision": 20
-            },
-            "raw_captured_amount": {
-              "value": "0",
-              "precision": 20
-            },
-            "raw_refunded_amount": {
-              "value": "0",
-              "precision": 20
-            },
-            "created_at": "2026-11-21T15:31:04.147Z",
-            "updated_at": "2026-11-21T15:31:04.335Z",
-            "deleted_at": null,
             "amount": 27.965,
             "authorized_amount": 27.965,
             "captured_amount": 0,
@@ -1018,7 +952,7 @@
     },
     "body": {
       "draft_order": {
-        "id": "order_01M7ZBQ19Z4H3QVR1HFJ25KJEV"
+        "id": "order_01MAE33KP2H0Z3JTH4B30Q5GGJ"
       }
     }
   },
@@ -1034,7 +968,7 @@
     },
     "body": {
       "draft_order": {
-        "id": "order_01M7ZBQ19Z4H3QVR1HFJ25KJEV",
+        "id": "order_01MAE33KP2H0Z3JTH4B30Q5GGJ",
         "locale": null,
         "status": "draft",
         "version": 1,
@@ -1083,7 +1017,7 @@
     },
     "body": {
       "draft_order": {
-        "id": "order_01M7ZBQ19Z4H3QVR1HFJ25KJEV",
+        "id": "order_01MAE33KP2H0Z3JTH4B30Q5GGJ",
         "locale": "fr-FR",
         "items": [
           {
@@ -1126,7 +1060,7 @@
     },
     "body": {
       "draft_order": {
-        "id": "order_01M7ZBQ19Z4H3QVR1HFJ25KJEV",
+        "id": "order_01MAE33KP2H0Z3JTH4B30Q5GGJ",
         "locale": "fr-FR",
         "status": "draft",
         "version": 1,
@@ -1175,7 +1109,7 @@
     },
     "body": {
       "draft_order": {
-        "id": "order_01M7ZBQ19Z4H3QVR1HFJ25KJEV",
+        "id": "order_01MAE33KP2H0Z3JTH4B30Q5GGJ",
         "locale": "de-DE",
         "items": [
           {
@@ -1203,7 +1137,7 @@
     },
     "body": {
       "draft_order": {
-        "id": "order_01M7ZBQ19Z4H3QVR1HFJ25KJEV",
+        "id": "order_01MAE33KP2H0Z3JTH4B30Q5GGJ",
         "locale": "de-DE",
         "status": "draft",
         "version": 1,

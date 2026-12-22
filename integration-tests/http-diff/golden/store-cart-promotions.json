@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzYxNjMsImV4cCI6MTc5NTM2MjU2M30.UiO5Q_3jFTDhCk35HnZaVsGpk4QUcw1-FlKh5msQgys"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcxMjcsImV4cCI6MTc5ODAwMzUyN30.wTBZMwFFnf-QNO-oK42dVObh6e-Raj0nC4KmqQABIPM"
     }
   },
   "pk": {
@@ -25,17 +25,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZCRHYRR0CDQSDY735WBSEC",
-        "token": "pk_b43bb82719b47de0d9a010309a71ac02b0839491708686b27b28677ba64871f5",
-        "redacted": "pk_b43***1f5",
+        "id": "apk_01MAE3CD4V9G2DPFRMXKR6A380",
+        "token": "pk_4d9b9202cf8e51227320bf8931883b8f6c9ddb7aa70c88762325c38efe3efe08",
+        "redacted": "pk_4d9***e08",
         "title": "Store",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-11-21T15:49:23.032Z",
-        "updated_at": "2026-11-21T15:49:23.032Z",
+        "created_at": "2026-12-22T05:25:27.835Z",
+        "updated_at": "2026-12-22T05:25:27.835Z",
         "deleted_at": null
       }
     }
@@ -78,7 +78,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZCRHYRR0CDQSDY735WBSEC"
+        "id": "apk_01MAE3CD4V9G2DPFRMXKR6A380"
       }
     }
   },
@@ -187,7 +187,7 @@
     },
     "body": {
       "tax_rate": {
-        "id": "txr_01M7ZCRJ14RWT6G13RFM4JDW1W"
+        "id": "txr_01MAE3CD6P17NJPGD73NZWQCGZ"
       }
     }
   },
@@ -203,7 +203,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCRJ313BZYZSZPBWQ3EP5T",
+        "id": "cart_01MAE3CD99BTGYB1J371CH1V83",
         "total": 58.31,
         "subtotal": 49,
         "discount_total": 0,
@@ -213,7 +213,7 @@
         "item_total": 58.31,
         "items": [
           {
-            "id": "cali_01M7ZCRJ32SNDW72GGRCXY74W8",
+            "id": "cali_01MAE3CD9A08S84J3VEC7FDZKR",
             "quantity": 2,
             "unit_price": 9.5,
             "total": 22.61,
@@ -221,7 +221,7 @@
             "adjustments": []
           },
           {
-            "id": "cali_01M7ZCRJ32AR3BK9Q2F89Q367B",
+            "id": "cali_01MAE3CD9ABXWPADD6Z03038HC",
             "quantity": 1,
             "unit_price": 30,
             "total": 35.7,
@@ -245,7 +245,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCRJ313BZYZSZPBWQ3EP5T",
+        "id": "cart_01MAE3CD99BTGYB1J371CH1V83",
         "total": 58.31,
         "subtotal": 49,
         "discount_total": 0,
@@ -255,7 +255,7 @@
         "item_total": 58.31,
         "items": [
           {
-            "id": "cali_01M7ZCRJ32SNDW72GGRCXY74W8",
+            "id": "cali_01MAE3CD9A08S84J3VEC7FDZKR",
             "quantity": 2,
             "unit_price": 9.5,
             "total": 22.61,
@@ -263,7 +263,7 @@
             "adjustments": []
           },
           {
-            "id": "cali_01M7ZCRJ32AR3BK9Q2F89Q367B",
+            "id": "cali_01MAE3CD9ABXWPADD6Z03038HC",
             "quantity": 1,
             "unit_price": 30,
             "total": 35.7,
@@ -317,7 +317,7 @@
     },
     "body": {
       "promotion": {
-        "id": "promo_01M7ZCRJ8WEGQ4P5PRSW9G32E8",
+        "id": "promo_01MAE3CDFCCQF4AMFNQ3M1Y1VA",
         "code": "FIX5"
       }
     }
@@ -334,7 +334,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCRJ313BZYZSZPBWQ3EP5T",
+        "id": "cart_01MAE3CD99BTGYB1J371CH1V83",
         "total": 52.36,
         "subtotal": 49,
         "discount_total": 5.949999999999999,
@@ -344,7 +344,7 @@
         "item_total": 52.36,
         "items": [
           {
-            "id": "cali_01M7ZCRJ32SNDW72GGRCXY74W8",
+            "id": "cali_01MAE3CD9A08S84J3VEC7FDZKR",
             "quantity": 2,
             "unit_price": 9.5,
             "total": 20.302857142857142,
@@ -358,7 +358,7 @@
             ]
           },
           {
-            "id": "cali_01M7ZCRJ32AR3BK9Q2F89Q367B",
+            "id": "cali_01MAE3CD9ABXWPADD6Z03038HC",
             "quantity": 1,
             "unit_price": 30,
             "total": 32.05714285714286,
@@ -375,7 +375,7 @@
         "promotions": [
           {
             "code": "FIX5",
-            "id": "promo_01M7ZCRJ8WEGQ4P5PRSW9G32E8"
+            "id": "promo_01MAE3CDFCCQF4AMFNQ3M1Y1VA"
           }
         ]
       }
@@ -393,7 +393,7 @@
     },
     "body": {
       "promotion": {
-        "id": "promo_01M7ZCRJB2RMD4PZ7J6ZEVSZ6F",
+        "id": "promo_01MAE3CDHJ1B46FCPARH97BM0Q",
         "code": "PCT10"
       }
     }
@@ -410,7 +410,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCRJ313BZYZSZPBWQ3EP5T",
+        "id": "cart_01MAE3CD99BTGYB1J371CH1V83",
         "total": 51.2295,
         "subtotal": 49,
         "discount_total": 7.0805,
@@ -420,7 +420,7 @@
         "item_total": 51.2295,
         "items": [
           {
-            "id": "cali_01M7ZCRJ32SNDW72GGRCXY74W8",
+            "id": "cali_01MAE3CD9A08S84J3VEC7FDZKR",
             "quantity": 2,
             "unit_price": 9.5,
             "total": 19.244380332986474,
@@ -439,7 +439,7 @@
             ]
           },
           {
-            "id": "cali_01M7ZCRJ32AR3BK9Q2F89Q367B",
+            "id": "cali_01MAE3CD9ABXWPADD6Z03038HC",
             "quantity": 1,
             "unit_price": 30,
             "total": 31.985119667013528,
@@ -456,11 +456,11 @@
         "promotions": [
           {
             "code": "FIX5",
-            "id": "promo_01M7ZCRJ8WEGQ4P5PRSW9G32E8"
+            "id": "promo_01MAE3CDFCCQF4AMFNQ3M1Y1VA"
           },
           {
             "code": "PCT10",
-            "id": "promo_01M7ZCRJB2RMD4PZ7J6ZEVSZ6F"
+            "id": "promo_01MAE3CDHJ1B46FCPARH97BM0Q"
           }
         ]
       }
@@ -478,7 +478,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCRJ313BZYZSZPBWQ3EP5T",
+        "id": "cart_01MAE3CD99BTGYB1J371CH1V83",
         "total": 57.1795,
         "subtotal": 49,
         "discount_total": 1.1305,
@@ -488,7 +488,7 @@
         "item_total": 57.1795,
         "items": [
           {
-            "id": "cali_01M7ZCRJ32SNDW72GGRCXY74W8",
+            "id": "cali_01MAE3CD9A08S84J3VEC7FDZKR",
             "quantity": 2,
             "unit_price": 9.5,
             "total": 21.4795,
@@ -502,7 +502,7 @@
             ]
           },
           {
-            "id": "cali_01M7ZCRJ32AR3BK9Q2F89Q367B",
+            "id": "cali_01MAE3CD9ABXWPADD6Z03038HC",
             "quantity": 1,
             "unit_price": 30,
             "total": 35.7,
@@ -513,7 +513,7 @@
         "promotions": [
           {
             "code": "PCT10",
-            "id": "promo_01M7ZCRJB2RMD4PZ7J6ZEVSZ6F"
+            "id": "promo_01MAE3CDHJ1B46FCPARH97BM0Q"
           }
         ]
       }
@@ -531,7 +531,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCRJ313BZYZSZPBWQ3EP5T",
+        "id": "cart_01MAE3CD99BTGYB1J371CH1V83",
         "total": 58.31,
         "subtotal": 49,
         "discount_total": 0,
@@ -541,7 +541,7 @@
         "item_total": 58.31,
         "items": [
           {
-            "id": "cali_01M7ZCRJ32SNDW72GGRCXY74W8",
+            "id": "cali_01MAE3CD9A08S84J3VEC7FDZKR",
             "quantity": 2,
             "unit_price": 9.5,
             "total": 22.61,
@@ -549,7 +549,7 @@
             "adjustments": []
           },
           {
-            "id": "cali_01M7ZCRJ32AR3BK9Q2F89Q367B",
+            "id": "cali_01MAE3CD9ABXWPADD6Z03038HC",
             "quantity": 1,
             "unit_price": 30,
             "total": 35.7,
@@ -573,7 +573,7 @@
     },
     "body": {
       "promotion": {
-        "id": "promo_01M7ZCRJH04YPJ2MHM78C8VGSV",
+        "id": "promo_01MAE3CDQ1AXK5NNK923P6NMF7",
         "code": "AUTO3"
       }
     }
@@ -590,7 +590,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCRJ313BZYZSZPBWQ3EP5T",
+        "id": "cart_01MAE3CD99BTGYB1J371CH1V83",
         "total": 67.52655,
         "subtotal": 58.5,
         "discount_total": 2.08845,
@@ -600,7 +600,7 @@
         "item_total": 67.52655,
         "items": [
           {
-            "id": "cali_01M7ZCRJ32SNDW72GGRCXY74W8",
+            "id": "cali_01MAE3CD9A08S84J3VEC7FDZKR",
             "quantity": 3,
             "unit_price": 9.5,
             "total": 32.89755,
@@ -614,7 +614,7 @@
             ]
           },
           {
-            "id": "cali_01M7ZCRJ32AR3BK9Q2F89Q367B",
+            "id": "cali_01MAE3CD9ABXWPADD6Z03038HC",
             "quantity": 1,
             "unit_price": 30,
             "total": 34.629,
@@ -631,7 +631,7 @@
         "promotions": [
           {
             "code": "AUTO3",
-            "id": "promo_01M7ZCRJH04YPJ2MHM78C8VGSV"
+            "id": "promo_01MAE3CDQ1AXK5NNK923P6NMF7"
           }
         ]
       }
@@ -679,13 +679,13 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCRJ313BZYZSZPBWQ3EP5T",
+        "id": "cart_01MAE3CD99BTGYB1J371CH1V83",
         "currency_code": "eur",
         "email": null,
         "locale": null,
         "region_id": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9",
-        "created_at": "2026-11-21T15:49:23.170Z",
-        "updated_at": "2026-11-21T15:49:23.170Z",
+        "created_at": "2026-12-22T05:25:27.978Z",
+        "updated_at": "2026-12-22T05:25:27.978Z",
         "completed_at": null,
         "total": 67.52655,
         "subtotal": 58.5,
@@ -714,11 +714,11 @@
         "credit_line_total": 0,
         "metadata": null,
         "sales_channel_id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
-        "shipping_address_id": "caaddr_01M7ZCRJ32DDF4AW4NPV81AA11",
+        "shipping_address_id": "caaddr_01MAE3CD9961YQ6C6GTGWTZSGN",
         "customer_id": null,
         "items": [
           {
-            "id": "cali_01M7ZCRJ32SNDW72GGRCXY74W8",
+            "id": "cali_01MAE3CD9A08S84J3VEC7FDZKR",
             "thumbnail": "https://example.com/shirt-front.png",
             "variant_id": "variant_01M70Y000GD1GFQ2A5BCFM4S8Q",
             "product_id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
@@ -735,8 +735,8 @@
             "variant_title": "S / Black",
             "requires_shipping": true,
             "metadata": {},
-            "created_at": "2026-11-21T15:49:23.171Z",
-            "updated_at": "2026-11-21T15:49:23.668Z",
+            "created_at": "2026-12-22T05:25:27.978Z",
+            "updated_at": "2026-12-22T05:25:28.479Z",
             "title": "Medusa T-Shirt",
             "quantity": 3,
             "unit_price": 9.5,
@@ -744,7 +744,7 @@
             "is_tax_inclusive": false,
             "tax_lines": [
               {
-                "id": "calitxl_01M7ZCRJ40NA447NWC311ZDA3A",
+                "id": "calitxl_01MAE3CDA7DZ0CWW00M5XRCF1Z",
                 "description": "DE VAT",
                 "code": "DE19",
                 "rate": 19,
@@ -755,9 +755,9 @@
             ],
             "adjustments": [
               {
-                "id": "caliadj_01M7ZCRJMBJT3Q7G2SW7F1EVF1",
+                "id": "caliadj_01MAE3CDV1V5TJ80A92A2GQBD4",
                 "code": "AUTO3",
-                "promotion_id": "promo_01M7ZCRJH04YPJ2MHM78C8VGSV",
+                "promotion_id": "promo_01MAE3CDQ1AXK5NNK923P6NMF7",
                 "amount": 0.855,
                 "is_tax_inclusive": false
               }
@@ -782,7 +782,7 @@
             }
           },
           {
-            "id": "cali_01M7ZCRJ32AR3BK9Q2F89Q367B",
+            "id": "cali_01MAE3CD9ABXWPADD6Z03038HC",
             "thumbnail": null,
             "variant_id": "variant_01M70Y000GVS02WWBRV8TTXVZ4",
             "product_id": "prod_01M70XZZZ4QCEP179PD336GCSV",
@@ -799,8 +799,8 @@
             "variant_title": "M",
             "requires_shipping": true,
             "metadata": {},
-            "created_at": "2026-11-21T15:49:23.171Z",
-            "updated_at": "2026-11-21T15:49:23.171Z",
+            "created_at": "2026-12-22T05:25:27.979Z",
+            "updated_at": "2026-12-22T05:25:27.979Z",
             "title": "Medusa Sweatpants",
             "quantity": 1,
             "unit_price": 30,
@@ -808,7 +808,7 @@
             "is_tax_inclusive": false,
             "tax_lines": [
               {
-                "id": "calitxl_01M7ZCRJ408SYWRA325KDZ1CQF",
+                "id": "calitxl_01MAE3CDA7ZJS25993RNA8AJ35",
                 "description": "DE VAT",
                 "code": "DE19",
                 "rate": 19,
@@ -819,9 +819,9 @@
             ],
             "adjustments": [
               {
-                "id": "caliadj_01M7ZCRJMB5864R5Q77RJYDTN6",
+                "id": "caliadj_01MAE3CDV10TK8NKNDT12J5SPY",
                 "code": "AUTO3",
-                "promotion_id": "promo_01M7ZCRJH04YPJ2MHM78C8VGSV",
+                "promotion_id": "promo_01MAE3CDQ1AXK5NNK923P6NMF7",
                 "amount": 0.9,
                 "is_tax_inclusive": false
               }
@@ -841,7 +841,7 @@
         ],
         "shipping_methods": [],
         "shipping_address": {
-          "id": "caaddr_01M7ZCRJ32DDF4AW4NPV81AA11",
+          "id": "caaddr_01MAE3CD9961YQ6C6GTGWTZSGN",
           "first_name": null,
           "last_name": null,
           "company": null,
@@ -901,7 +901,7 @@
         },
         "promotions": [
           {
-            "id": "promo_01M7ZCRJH04YPJ2MHM78C8VGSV",
+            "id": "promo_01MAE3CDQ1AXK5NNK923P6NMF7",
             "code": "AUTO3",
             "is_automatic": true,
             "is_tax_inclusive": false,
@@ -909,7 +909,7 @@
               "value": 3,
               "type": "percentage",
               "currency_code": null,
-              "id": "proappmet_01M7ZCRJH0XWPSVMSP88QJZSNV"
+              "id": "proappmet_01MAE3CDQ14DW3DBGPPJGXKPH3"
             }
           }
         ]

@@ -77,6 +77,9 @@ type Step struct {
 	// Totp names a body path ("step.path") holding a TOTP secret: the
 	// current code replaces "__TOTP__" in the body.
 	Totp string `json:"totp,omitempty"`
+	// TotpStep shifts the code by that many time steps (a code is single
+	// use; the servers accept the previous and the next step too).
+	TotpStep int `json:"totp_step,omitempty"`
 	// Parallel groups consecutive steps sent concurrently (e.g. two
 	// completions of one cart); they may only reference earlier steps.
 	Parallel string `json:"parallel,omitempty"`
@@ -413,7 +416,7 @@ func runScenario(t *testing.T, baseURL string, steps []Step) map[string]Response
 				if step.Totp != "" {
 					stepName, path, _ := strings.Cut(step.Totp, ".")
 					secret := fmt.Sprint(lookupPath(bodies[stepName], path))
-					code, err := mfautils.GenerateTotpCode(secret, 6, 30, time.Now())
+					code, err := mfautils.GenerateTotpCode(secret, 6, 30, time.Now().Add(time.Duration(step.TotpStep)*30*time.Second))
 					if err != nil {
 						return Response{}, fmt.Errorf("%s: totp: %v", step.Name, err)
 					}

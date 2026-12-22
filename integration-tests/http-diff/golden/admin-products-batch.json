@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUyMDMsImV4cCI6MTc5NTM2MTYwM30.ZoiihPFdB1-tkID3eUyvMQcmjGDWTj4U8eTVo9yttlU"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY4NzcsImV4cCI6MTc5ODAwMzI3N30.Pm1Ru531mJVKvuLIkB3Fxap7c9-GuGdBnRWglD0nKfo"
     }
   },
   "refs": {
@@ -55,7 +55,7 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZBV8RENK3C76Y22PVM6GF1"
+        "id": "prod_01MAE34RETFW1YJXX147D0VRAD"
       }
     }
   },
@@ -71,15 +71,15 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZBV8T9BQQ7MNAPYN4RQ8V2",
+        "id": "prod_01MAE34RGX8QFB3DCG9RDC1VPS",
         "variants": [
           {
-            "id": "variant_01M7ZBV8VMYFG0TYDTEY9D4BVH"
+            "id": "variant_01MAE34RHXD0FZ9HDCNWX47AYQ"
           }
         ],
         "options": [
           {
-            "id": "opt_01M7ZBV8T9AWA9R493SZSAZ6QA"
+            "id": "opt_01MAE34RGXMFPD0FT7CPF1V3T1"
           }
         ]
       }
@@ -98,13 +98,13 @@
     "body": {
       "created": [
         {
-          "id": "prod_01M7ZBV8XTG3WBA1NKVQQ7J57T",
+          "id": "prod_01MAE34RKFDSJH130DCQPH9G4E",
           "title": "Scarf",
           "handle": "scarf",
           "status": "published",
           "variants": [
             {
-              "id": "variant_01M7ZBV8ZNWGWQRNH19WJ4D17K",
+              "id": "variant_01MAE34RMKGZ7FFWNEH3NRKQ7T",
               "title": "Grey",
               "sku": null,
               "barcode": null,
@@ -123,9 +123,9 @@
               "metadata": null,
               "variant_rank": 0,
               "thumbnail": null,
-              "product_id": "prod_01M7ZBV8XTG3WBA1NKVQQ7J57T",
-              "created_at": "2026-11-21T15:33:23.573Z",
-              "updated_at": "2026-11-21T15:33:23.573Z",
+              "product_id": "prod_01MAE34RKFDSJH130DCQPH9G4E",
+              "created_at": "2026-12-22T05:21:17.459Z",
+              "updated_at": "2026-12-22T05:21:17.459Z",
               "deleted_at": null,
               "options": [
                 {
@@ -134,10 +134,10 @@
               ],
               "prices": [
                 {
-                  "id": "price_01M7ZBV90Q4CYXNGTNYM334E6D",
+                  "id": "price_01MAE34RN36VBYRSR5XTV6QKD5",
                   "amount": 20,
                   "currency_code": "eur",
-                  "variant_id": "variant_01M7ZBV8ZNWGWQRNH19WJ4D17K",
+                  "variant_id": "variant_01MAE34RMKGZ7FFWNEH3NRKQ7T",
                   "rules": {}
                 }
               ]
@@ -145,12 +145,12 @@
           ],
           "options": [
             {
-              "id": "opt_01M7ZBV8XTRP2RWZ4RJVBPAM08",
+              "id": "opt_01MAE34RKF54EJWY03P06XAD0D",
               "title": "Color",
               "is_exclusive": true,
               "metadata": null,
-              "created_at": "2026-11-21T15:33:23.515Z",
-              "updated_at": "2026-11-21T15:33:23.515Z",
+              "created_at": "2026-12-22T05:21:17.424Z",
+              "updated_at": "2026-12-22T05:21:17.424Z",
               "deleted_at": null
             }
           ]
@@ -158,13 +158,13 @@
       ],
       "updated": [
         {
-          "id": "prod_01M7ZBV8T9BQQ7MNAPYN4RQ8V2",
+          "id": "prod_01MAE34RGX8QFB3DCG9RDC1VPS",
           "title": "Cap v2",
           "handle": "cap",
           "status": "draft",
           "variants": [
             {
-              "id": "variant_01M7ZBV8VMYFG0TYDTEY9D4BVH",
+              "id": "variant_01MAE34RHXD0FZ9HDCNWX47AYQ",
               "title": "One size",
               "sku": null,
               "barcode": null,
@@ -183,9 +183,9 @@
               "metadata": null,
               "variant_rank": 0,
               "thumbnail": null,
-              "product_id": "prod_01M7ZBV8T9BQQ7MNAPYN4RQ8V2",
-              "created_at": "2026-11-21T15:33:23.445Z",
-              "updated_at": "2026-11-21T15:33:23.558Z",
+              "product_id": "prod_01MAE34RGX8QFB3DCG9RDC1VPS",
+              "created_at": "2026-12-22T05:21:17.373Z",
+              "updated_at": "2026-12-22T05:21:17.464Z",
               "deleted_at": null,
               "options": [
                 {
@@ -194,10 +194,10 @@
               ],
               "prices": [
                 {
-                  "id": "price_01M7ZBV8ZTBBG6D14QKXSEB3E8",
+                  "id": "price_01MAE34RN62M301WFKQ5H4538M",
                   "amount": 6,
                   "currency_code": "eur",
-                  "variant_id": "variant_01M7ZBV8VMYFG0TYDTEY9D4BVH",
+                  "variant_id": "variant_01MAE34RHXD0FZ9HDCNWX47AYQ",
                   "rules": {}
                 }
               ]
@@ -205,12 +205,12 @@
           ],
           "options": [
             {
-              "id": "opt_01M7ZBV8T9AWA9R493SZSAZ6QA",
+              "id": "opt_01MAE34RGXMFPD0FT7CPF1V3T1",
               "title": "Size",
               "is_exclusive": true,
               "metadata": null,
-              "created_at": "2026-11-21T15:33:23.401Z",
-              "updated_at": "2026-11-21T15:33:23.401Z",
+              "created_at": "2026-12-22T05:21:17.341Z",
+              "updated_at": "2026-12-22T05:21:17.341Z",
               "deleted_at": null
             }
           ]
@@ -218,7 +218,7 @@
       ],
       "deleted": {
         "ids": [
-          "prod_01M7ZBV8RENK3C76Y22PVM6GF1"
+          "prod_01MAE34RETFW1YJXX147D0VRAD"
         ],
         "object": "product",
         "deleted": true

@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzU3OTYsImV4cCI6MTc5NTM2MjE5Nn0.Fyv_GYWpb5cD9LLfaOat0YUaNDA6ihKp3zGHtFlXgHM"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcwNDAsImV4cCI6MTc5ODAwMzQ0MH0.yE0rzSYWUvzuj_pbaD91ocnCzsmjFi6d0HeG410dVb4"
     }
   },
   "events_start": {
@@ -37,35 +37,35 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZCDC89KQGZQPZTAXANF9M0",
+        "id": "prod_01MAE39QSX42P1RAQ0DXE8TR7C",
         "options": [
           {
-            "id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
+            "id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
             "title": "Size",
             "is_exclusive": true,
             "metadata": null,
-            "created_at": "2026-11-21T15:43:16.746Z",
-            "updated_at": "2026-11-21T15:43:16.746Z",
+            "created_at": "2026-12-22T05:24:00.446Z",
+            "updated_at": "2026-12-22T05:24:00.446Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7ZCDC8AY68PK3Z8JRXEHBYD",
-                "value": "M",
-                "rank": null,
+                "id": "optval_01MAE39QSYQ2734ZRX2FXT3SP2",
+                "value": "S",
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
-                "created_at": "2026-11-21T15:43:16.746Z",
-                "updated_at": "2026-11-21T15:43:16.746Z",
+                "option_id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
+                "created_at": "2026-12-22T05:24:00.446Z",
+                "updated_at": "2026-12-22T05:24:00.446Z",
                 "deleted_at": null
               },
               {
-                "id": "optval_01M7ZCDC8AYGCXDYP5JAJ5R09F",
-                "value": "S",
-                "rank": null,
+                "id": "optval_01MAE39QSYXT709QXFTVY20B39",
+                "value": "M",
+                "rank": 1,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
-                "created_at": "2026-11-21T15:43:16.746Z",
-                "updated_at": "2026-11-21T15:43:16.746Z",
+                "option_id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
+                "created_at": "2026-12-22T05:24:00.446Z",
+                "updated_at": "2026-12-22T05:24:00.446Z",
                 "deleted_at": null
               }
             ]
@@ -87,13 +87,13 @@
         {
           "name": "product.product-option.created",
           "data": {
-            "id": "opt_01M7ZCDC8987P8A1Q36K44HYTB"
+            "id": "opt_01MAE39QSXNQ6MP96AW2M22GCA"
           },
           "metadata": {
             "source": "product",
             "object": "product_option",
             "action": "created",
-            "eventGroupId": "01M7ZCDC835581YRPDJEH327XN"
+            "eventGroupId": "01MAE39QSQZSE4YHD90XF75A71"
           },
           "options": {
             "internal": true
@@ -102,13 +102,13 @@
         {
           "name": "product.product-option-value.created",
           "data": {
-            "id": "optval_01M7ZCDC8AYGCXDYP5JAJ5R09F"
+            "id": "optval_01MAE39QSYQ2734ZRX2FXT3SP2"
           },
           "metadata": {
             "source": "product",
             "object": "product_option_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDC835581YRPDJEH327XN"
+            "eventGroupId": "01MAE39QSQZSE4YHD90XF75A71"
           },
           "options": {
             "internal": true
@@ -117,13 +117,13 @@
         {
           "name": "product.product-option-value.created",
           "data": {
-            "id": "optval_01M7ZCDC8AY68PK3Z8JRXEHBYD"
+            "id": "optval_01MAE39QSYXT709QXFTVY20B39"
           },
           "metadata": {
             "source": "product",
             "object": "product_option_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDC835581YRPDJEH327XN"
+            "eventGroupId": "01MAE39QSQZSE4YHD90XF75A71"
           },
           "options": {
             "internal": true
@@ -132,13 +132,13 @@
         {
           "name": "product.product.created",
           "data": {
-            "id": "prod_01M7ZCDC89KQGZQPZTAXANF9M0"
+            "id": "prod_01MAE39QSX42P1RAQ0DXE8TR7C"
           },
           "metadata": {
             "source": "product",
             "object": "product",
             "action": "created",
-            "eventGroupId": "01M7ZCDC835581YRPDJEH327XN"
+            "eventGroupId": "01MAE39QSQZSE4YHD90XF75A71"
           },
           "options": {
             "internal": true
@@ -147,13 +147,13 @@
         {
           "name": "product.product-product-option.created",
           "data": {
-            "id": "prodopt_01M7ZCDC8HGFNC3HCYH4AZC80Q"
+            "id": "prodopt_01MAE39QTANW145SMF8G20AYB4"
           },
           "metadata": {
             "source": "product",
             "object": "product_product_option",
             "action": "created",
-            "eventGroupId": "01M7ZCDC835581YRPDJEH327XN"
+            "eventGroupId": "01MAE39QSQZSE4YHD90XF75A71"
           },
           "options": {
             "internal": true
@@ -162,13 +162,13 @@
         {
           "name": "product.product-product-option-value.created",
           "data": {
-            "id": "prodoptval_01M7ZCDC8JWN5CJWB5JKH3RTEC"
+            "id": "prodoptval_01MAE39QTAFGH91CPVAF107AYT"
           },
           "metadata": {
             "source": "product",
             "object": "product_product_option_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDC835581YRPDJEH327XN"
+            "eventGroupId": "01MAE39QSQZSE4YHD90XF75A71"
           },
           "options": {
             "internal": true
@@ -177,13 +177,13 @@
         {
           "name": "product.product-product-option-value.created",
           "data": {
-            "id": "prodoptval_01M7ZCDC8JKSMP6N73VVW5X257"
+            "id": "prodoptval_01MAE39QTAFPBSMN4E2VQBKGD2"
           },
           "metadata": {
             "source": "product",
             "object": "product_product_option_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDC835581YRPDJEH327XN"
+            "eventGroupId": "01MAE39QSQZSE4YHD90XF75A71"
           },
           "options": {
             "internal": true
@@ -192,10 +192,10 @@
         {
           "name": "product.created",
           "data": {
-            "id": "prod_01M7ZCDC89KQGZQPZTAXANF9M0"
+            "id": "prod_01MAE39QSX42P1RAQ0DXE8TR7C"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDC835581YRPDJEH327XN"
+            "eventGroupId": "01MAE39QSQZSE4YHD90XF75A71"
           },
           "options": {}
         }
@@ -226,66 +226,66 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZCDC89KQGZQPZTAXANF9M0",
+        "id": "prod_01MAE39QSX42P1RAQ0DXE8TR7C",
         "options": [
           {
-            "id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
+            "id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
             "title": "Size",
             "is_exclusive": true,
             "metadata": null,
-            "created_at": "2026-11-21T15:43:16.746Z",
-            "updated_at": "2026-11-21T15:43:16.746Z",
+            "created_at": "2026-12-22T05:24:00.446Z",
+            "updated_at": "2026-12-22T05:24:00.446Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7ZCDC8AYGCXDYP5JAJ5R09F",
+                "id": "optval_01MAE39QSYQ2734ZRX2FXT3SP2",
                 "value": "S",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
-                "created_at": "2026-11-21T15:43:16.746Z",
-                "updated_at": "2026-11-21T15:43:16.746Z",
+                "option_id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
+                "created_at": "2026-12-22T05:24:00.446Z",
+                "updated_at": "2026-12-22T05:24:00.446Z",
                 "deleted_at": null
               },
               {
-                "id": "optval_01M7ZCDC8AY68PK3Z8JRXEHBYD",
+                "id": "optval_01MAE39QSYXT709QXFTVY20B39",
                 "value": "M",
-                "rank": null,
+                "rank": 1,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
-                "created_at": "2026-11-21T15:43:16.746Z",
-                "updated_at": "2026-11-21T15:43:16.746Z",
+                "option_id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
+                "created_at": "2026-12-22T05:24:00.446Z",
+                "updated_at": "2026-12-22T05:24:00.446Z",
                 "deleted_at": null
               }
             ]
           },
           {
-            "id": "opt_01M7ZCDCAF8SNVFK9T6PWFYVAZ",
+            "id": "opt_01MAE39QVZY9PB5XAKQQE0581F",
             "title": "Color",
             "is_exclusive": false,
             "metadata": null,
-            "created_at": "2026-11-21T15:43:16.815Z",
-            "updated_at": "2026-11-21T15:43:16.815Z",
+            "created_at": "2026-12-22T05:24:00.511Z",
+            "updated_at": "2026-12-22T05:24:00.511Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7ZCDCAFD9M9CBZMMB06QZVF",
+                "id": "optval_01MAE39QVZX3959V7X0XC70EYX",
                 "value": "Red",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDCAF8SNVFK9T6PWFYVAZ",
-                "created_at": "2026-11-21T15:43:16.815Z",
-                "updated_at": "2026-11-21T15:43:16.815Z",
+                "option_id": "opt_01MAE39QVZY9PB5XAKQQE0581F",
+                "created_at": "2026-12-22T05:24:00.511Z",
+                "updated_at": "2026-12-22T05:24:00.511Z",
                 "deleted_at": null
               },
               {
-                "id": "optval_01M7ZCDCAFERGA41XH7XJW5QDS",
+                "id": "optval_01MAE39QVZTCX6X60JXEBGQM3E",
                 "value": "Blue",
-                "rank": null,
+                "rank": 1,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDCAF8SNVFK9T6PWFYVAZ",
-                "created_at": "2026-11-21T15:43:16.815Z",
-                "updated_at": "2026-11-21T15:43:16.815Z",
+                "option_id": "opt_01MAE39QVZY9PB5XAKQQE0581F",
+                "created_at": "2026-12-22T05:24:00.511Z",
+                "updated_at": "2026-12-22T05:24:00.511Z",
                 "deleted_at": null
               }
             ]
@@ -307,13 +307,13 @@
         {
           "name": "product.product-option.created",
           "data": {
-            "id": "opt_01M7ZCDCAF8SNVFK9T6PWFYVAZ"
+            "id": "opt_01MAE39QVZY9PB5XAKQQE0581F"
           },
           "metadata": {
             "source": "product",
             "object": "product_option",
             "action": "created",
-            "eventGroupId": "01M7ZCDCADG2M014K6NM72FRP9"
+            "eventGroupId": "01MAE39QVWSEPYFAR68NA604DV"
           },
           "options": {
             "internal": true
@@ -322,13 +322,13 @@
         {
           "name": "product.product-option-value.created",
           "data": {
-            "id": "optval_01M7ZCDCAFD9M9CBZMMB06QZVF"
+            "id": "optval_01MAE39QVZX3959V7X0XC70EYX"
           },
           "metadata": {
             "source": "product",
             "object": "product_option_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDCADG2M014K6NM72FRP9"
+            "eventGroupId": "01MAE39QVWSEPYFAR68NA604DV"
           },
           "options": {
             "internal": true
@@ -337,13 +337,13 @@
         {
           "name": "product.product-option-value.created",
           "data": {
-            "id": "optval_01M7ZCDCAFERGA41XH7XJW5QDS"
+            "id": "optval_01MAE39QVZTCX6X60JXEBGQM3E"
           },
           "metadata": {
             "source": "product",
             "object": "product_option_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDCADG2M014K6NM72FRP9"
+            "eventGroupId": "01MAE39QVWSEPYFAR68NA604DV"
           },
           "options": {
             "internal": true
@@ -352,13 +352,13 @@
         {
           "name": "product.product-product-option.created",
           "data": {
-            "id": "prodopt_01M7ZCDCAP34BGWH3B77ZYGBQB"
+            "id": "prodopt_01MAE39QW8GKM4WP7Y9ZF2DYRP"
           },
           "metadata": {
             "source": "product",
             "object": "product_product_option",
             "action": "created",
-            "eventGroupId": "01M7ZCDCADG2M014K6NM72FRP9"
+            "eventGroupId": "01MAE39QVWSEPYFAR68NA604DV"
           },
           "options": {
             "internal": true
@@ -367,13 +367,13 @@
         {
           "name": "product.product-product-option-value.created",
           "data": {
-            "id": "prodoptval_01M7ZCDCAP6TQA52E87TDXJE1A"
+            "id": "prodoptval_01MAE39QW85QZFY4WZNH7ZNP6V"
           },
           "metadata": {
             "source": "product",
             "object": "product_product_option_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDCADG2M014K6NM72FRP9"
+            "eventGroupId": "01MAE39QVWSEPYFAR68NA604DV"
           },
           "options": {
             "internal": true
@@ -382,13 +382,13 @@
         {
           "name": "product.product-product-option-value.created",
           "data": {
-            "id": "prodoptval_01M7ZCDCAPR0YB0HEN9HN4898H"
+            "id": "prodoptval_01MAE39QW8JE7Z6FHHXTGMA1EV"
           },
           "metadata": {
             "source": "product",
             "object": "product_product_option_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDCADG2M014K6NM72FRP9"
+            "eventGroupId": "01MAE39QVWSEPYFAR68NA604DV"
           },
           "options": {
             "internal": true
@@ -397,10 +397,10 @@
         {
           "name": "product.updated",
           "data": {
-            "id": "prod_01M7ZCDC89KQGZQPZTAXANF9M0"
+            "id": "prod_01MAE39QSX42P1RAQ0DXE8TR7C"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDCADG2M014K6NM72FRP9"
+            "eventGroupId": "01MAE39QVWSEPYFAR68NA604DV"
           },
           "options": {}
         }
@@ -431,7 +431,7 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZCDC89KQGZQPZTAXANF9M0"
+        "id": "prod_01MAE39QSX42P1RAQ0DXE8TR7C"
       }
     }
   },
@@ -448,13 +448,13 @@
         {
           "name": "product.product-variant.created",
           "data": {
-            "id": "variant_01M7ZCDCBB9KGB24AK00MTQV65"
+            "id": "variant_01MAE39QX37VTF20ZZVTFSWRNV"
           },
           "metadata": {
             "source": "product",
             "object": "product_variant",
             "action": "created",
-            "eventGroupId": "01M7ZCDCB3Z03WR3P0BGJDYH6M"
+            "eventGroupId": "01MAE39QWPF2HPC7FP9GMZB5ME"
           },
           "options": {
             "internal": true
@@ -463,13 +463,13 @@
         {
           "name": "inventory.inventory-item.created",
           "data": {
-            "id": "iitem_01M7ZCDCBPX6V5Q6SZKDQR45QP"
+            "id": "iitem_01MAE39QXHRNH8NT8EFM10FZDT"
           },
           "metadata": {
             "source": "inventory",
             "object": "inventory_item",
             "action": "created",
-            "eventGroupId": "01M7ZCDCB3Z03WR3P0BGJDYH6M"
+            "eventGroupId": "01MAE39QWPF2HPC7FP9GMZB5ME"
           },
           "options": {
             "internal": true
@@ -478,23 +478,23 @@
         {
           "name": "inventory-item.created",
           "data": {
-            "id": "iitem_01M7ZCDCBPX6V5Q6SZKDQR45QP"
+            "id": "iitem_01MAE39QXHRNH8NT8EFM10FZDT"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDCB3Z03WR3P0BGJDYH6M"
+            "eventGroupId": "01MAE39QWPF2HPC7FP9GMZB5ME"
           },
           "options": {}
         },
         {
           "name": "LinkProductVariantInventoryItem.attached",
           "data": {
-            "id": "pvitem_01M7ZCDCBZDKQV9531G5ZSEQFX"
+            "id": "pvitem_01MAE39QYGGGXEENH3F96FEZ3H"
           },
           "metadata": {
             "source": "ProductVariantInventoryInventoryItemLink",
             "object": "LinkProductVariantInventoryItem",
             "action": "attached",
-            "eventGroupId": "01M7ZCDCB3Z03WR3P0BGJDYH6M"
+            "eventGroupId": "01MAE39QWPF2HPC7FP9GMZB5ME"
           },
           "options": {
             "internal": true
@@ -503,13 +503,13 @@
         {
           "name": "pricing.price-set.created",
           "data": {
-            "id": "pset_01M7ZCDCC51NARXXZR8JJ1GZT9"
+            "id": "pset_01MAE39QZA5SFJHT2GH1FDN00P"
           },
           "metadata": {
             "source": "pricing",
             "object": "price_set",
             "action": "created",
-            "eventGroupId": "01M7ZCDCB3Z03WR3P0BGJDYH6M"
+            "eventGroupId": "01MAE39QWPF2HPC7FP9GMZB5ME"
           },
           "options": {
             "internal": true
@@ -518,13 +518,13 @@
         {
           "name": "LinkProductVariantPriceSet.attached",
           "data": {
-            "id": "pvps_01M7ZCDCCEJQR0VE34BRN69FPY"
+            "id": "pvps_01MAE39R0RG9FT9Q8C4XP1CJWN"
           },
           "metadata": {
             "source": "ProductVariantPricingPriceSetLink",
             "object": "LinkProductVariantPriceSet",
             "action": "attached",
-            "eventGroupId": "01M7ZCDCB3Z03WR3P0BGJDYH6M"
+            "eventGroupId": "01MAE39QWPF2HPC7FP9GMZB5ME"
           },
           "options": {
             "internal": true
@@ -533,10 +533,10 @@
         {
           "name": "product-variant.created",
           "data": {
-            "id": "variant_01M7ZCDCBB9KGB24AK00MTQV65"
+            "id": "variant_01MAE39QX37VTF20ZZVTFSWRNV"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDCB3Z03WR3P0BGJDYH6M"
+            "eventGroupId": "01MAE39QWPF2HPC7FP9GMZB5ME"
           },
           "options": {}
         }
@@ -567,7 +567,7 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZCDC89KQGZQPZTAXANF9M0"
+        "id": "prod_01MAE39QSX42P1RAQ0DXE8TR7C"
       }
     }
   },
@@ -584,13 +584,13 @@
         {
           "name": "product.product-variant.created",
           "data": {
-            "id": "variant_01M7ZCDCD1DZVBQQZ66WH0RS28"
+            "id": "variant_01MAE39R2EP0WKN4WEVTTAZ3AN"
           },
           "metadata": {
             "source": "product",
             "object": "product_variant",
             "action": "created",
-            "eventGroupId": "01M7ZCDCCR3DQR6DJQ5JVFNJW7"
+            "eventGroupId": "01MAE39R1TV8E8XE27FSZ4G6D4"
           },
           "options": {
             "internal": true
@@ -599,13 +599,13 @@
         {
           "name": "inventory.inventory-item.created",
           "data": {
-            "id": "iitem_01M7ZCDCD77KMSQF380HVG3TKE"
+            "id": "iitem_01MAE39R2SK8QDVX1MRCGHBV7X"
           },
           "metadata": {
             "source": "inventory",
             "object": "inventory_item",
             "action": "created",
-            "eventGroupId": "01M7ZCDCCR3DQR6DJQ5JVFNJW7"
+            "eventGroupId": "01MAE39R1TV8E8XE27FSZ4G6D4"
           },
           "options": {
             "internal": true
@@ -614,23 +614,23 @@
         {
           "name": "inventory-item.created",
           "data": {
-            "id": "iitem_01M7ZCDCD77KMSQF380HVG3TKE"
+            "id": "iitem_01MAE39R2SK8QDVX1MRCGHBV7X"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDCCR3DQR6DJQ5JVFNJW7"
+            "eventGroupId": "01MAE39R1TV8E8XE27FSZ4G6D4"
           },
           "options": {}
         },
         {
           "name": "LinkProductVariantInventoryItem.attached",
           "data": {
-            "id": "pvitem_01M7ZCDCDDMEEJ81Y22E0BYEEB"
+            "id": "pvitem_01MAE39R32EW99K9WYHH0G7K7W"
           },
           "metadata": {
             "source": "ProductVariantInventoryInventoryItemLink",
             "object": "LinkProductVariantInventoryItem",
             "action": "attached",
-            "eventGroupId": "01M7ZCDCCR3DQR6DJQ5JVFNJW7"
+            "eventGroupId": "01MAE39R1TV8E8XE27FSZ4G6D4"
           },
           "options": {
             "internal": true
@@ -639,13 +639,13 @@
         {
           "name": "pricing.price-set.created",
           "data": {
-            "id": "pset_01M7ZCDCDGP3BX233YRQV96EXX"
+            "id": "pset_01MAE39R38YD3DHB62EGY3QCMR"
           },
           "metadata": {
             "source": "pricing",
             "object": "price_set",
             "action": "created",
-            "eventGroupId": "01M7ZCDCCR3DQR6DJQ5JVFNJW7"
+            "eventGroupId": "01MAE39R1TV8E8XE27FSZ4G6D4"
           },
           "options": {
             "internal": true
@@ -654,13 +654,13 @@
         {
           "name": "LinkProductVariantPriceSet.attached",
           "data": {
-            "id": "pvps_01M7ZCDCDNCE693XNAZ7KVWN1A"
+            "id": "pvps_01MAE39R3HR6XDSND50Y21KQDP"
           },
           "metadata": {
             "source": "ProductVariantPricingPriceSetLink",
             "object": "LinkProductVariantPriceSet",
             "action": "attached",
-            "eventGroupId": "01M7ZCDCCR3DQR6DJQ5JVFNJW7"
+            "eventGroupId": "01MAE39R1TV8E8XE27FSZ4G6D4"
           },
           "options": {
             "internal": true
@@ -669,10 +669,10 @@
         {
           "name": "product-variant.created",
           "data": {
-            "id": "variant_01M7ZCDCD1DZVBQQZ66WH0RS28"
+            "id": "variant_01MAE39R2EP0WKN4WEVTTAZ3AN"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDCCR3DQR6DJQ5JVFNJW7"
+            "eventGroupId": "01MAE39R1TV8E8XE27FSZ4G6D4"
           },
           "options": {}
         }
@@ -703,41 +703,41 @@
     },
     "body": {
       "product_option": {
-        "id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
+        "id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
         "title": "Material",
         "is_exclusive": false,
-        "created_at": "2026-11-21T15:43:16.926Z",
-        "updated_at": "2026-11-21T15:43:16.926Z",
+        "created_at": "2026-12-22T05:24:00.770Z",
+        "updated_at": "2026-12-22T05:24:00.770Z",
         "metadata": null,
         "values": [
           {
-            "id": "optval_01M7ZCDCDY0QYPE45X1W0P9JFV",
+            "id": "optval_01MAE39R42QEKV25TABYM7HBZ0",
             "value": "Cotton",
             "rank": 2,
             "metadata": null,
-            "option_id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
-            "created_at": "2026-11-21T15:43:16.926Z",
-            "updated_at": "2026-11-21T15:43:16.926Z",
+            "option_id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
+            "created_at": "2026-12-22T05:24:00.770Z",
+            "updated_at": "2026-12-22T05:24:00.770Z",
             "deleted_at": null
           },
           {
-            "id": "optval_01M7ZCDCDYDWQFJ9QD5PD8HJSP",
+            "id": "optval_01MAE39R427G5TJBNGR8SNCC6P",
             "value": "Silk",
             "rank": null,
             "metadata": null,
-            "option_id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
-            "created_at": "2026-11-21T15:43:16.926Z",
-            "updated_at": "2026-11-21T15:43:16.926Z",
+            "option_id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
+            "created_at": "2026-12-22T05:24:00.770Z",
+            "updated_at": "2026-12-22T05:24:00.770Z",
             "deleted_at": null
           },
           {
-            "id": "optval_01M7ZCDCDY00J5JX291TJZP4NW",
+            "id": "optval_01MAE39R42M4N9TKVB6CPKR57Z",
             "value": "Wool",
             "rank": 1,
             "metadata": null,
-            "option_id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
-            "created_at": "2026-11-21T15:43:16.926Z",
-            "updated_at": "2026-11-21T15:43:16.926Z",
+            "option_id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
+            "created_at": "2026-12-22T05:24:00.770Z",
+            "updated_at": "2026-12-22T05:24:00.770Z",
             "deleted_at": null
           }
         ],
@@ -758,13 +758,13 @@
         {
           "name": "product.product-option.created",
           "data": {
-            "id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP"
+            "id": "opt_01MAE39R420ZHMDCNASTEV3WJN"
           },
           "metadata": {
             "source": "product",
             "object": "product_option",
             "action": "created",
-            "eventGroupId": "01M7ZCDCDW6H6YT2N3KJ9Z448Q"
+            "eventGroupId": "01MAE39R3Z7A4HB944SX5C19TS"
           },
           "options": {
             "internal": true
@@ -773,13 +773,13 @@
         {
           "name": "product.product-option-value.created",
           "data": {
-            "id": "optval_01M7ZCDCDY0QYPE45X1W0P9JFV"
+            "id": "optval_01MAE39R42QEKV25TABYM7HBZ0"
           },
           "metadata": {
             "source": "product",
             "object": "product_option_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDCDW6H6YT2N3KJ9Z448Q"
+            "eventGroupId": "01MAE39R3Z7A4HB944SX5C19TS"
           },
           "options": {
             "internal": true
@@ -788,13 +788,13 @@
         {
           "name": "product.product-option-value.created",
           "data": {
-            "id": "optval_01M7ZCDCDY00J5JX291TJZP4NW"
+            "id": "optval_01MAE39R42M4N9TKVB6CPKR57Z"
           },
           "metadata": {
             "source": "product",
             "object": "product_option_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDCDW6H6YT2N3KJ9Z448Q"
+            "eventGroupId": "01MAE39R3Z7A4HB944SX5C19TS"
           },
           "options": {
             "internal": true
@@ -803,13 +803,13 @@
         {
           "name": "product.product-option-value.created",
           "data": {
-            "id": "optval_01M7ZCDCDYDWQFJ9QD5PD8HJSP"
+            "id": "optval_01MAE39R427G5TJBNGR8SNCC6P"
           },
           "metadata": {
             "source": "product",
             "object": "product_option_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDCDW6H6YT2N3KJ9Z448Q"
+            "eventGroupId": "01MAE39R3Z7A4HB944SX5C19TS"
           },
           "options": {
             "internal": true
@@ -818,10 +818,10 @@
         {
           "name": "product-option.created",
           "data": {
-            "id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP"
+            "id": "opt_01MAE39R420ZHMDCNASTEV3WJN"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDCDW6H6YT2N3KJ9Z448Q"
+            "eventGroupId": "01MAE39R3Z7A4HB944SX5C19TS"
           },
           "options": {}
         }
@@ -891,41 +891,41 @@
     },
     "body": {
       "product_option": {
-        "id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
+        "id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
         "title": "Material",
         "is_exclusive": false,
-        "created_at": "2026-11-21T15:43:16.926Z",
-        "updated_at": "2026-11-21T15:43:16.926Z",
+        "created_at": "2026-12-22T05:24:00.770Z",
+        "updated_at": "2026-12-22T05:24:00.770Z",
         "metadata": null,
         "values": [
           {
-            "id": "optval_01M7ZCDCDY0QYPE45X1W0P9JFV",
+            "id": "optval_01MAE39R42QEKV25TABYM7HBZ0",
             "value": "Cotton",
             "rank": 2,
             "metadata": null,
-            "option_id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
-            "created_at": "2026-11-21T15:43:16.926Z",
-            "updated_at": "2026-11-21T15:43:16.926Z",
+            "option_id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
+            "created_at": "2026-12-22T05:24:00.770Z",
+            "updated_at": "2026-12-22T05:24:00.770Z",
             "deleted_at": null
           },
           {
-            "id": "optval_01M7ZCDCDYDWQFJ9QD5PD8HJSP",
+            "id": "optval_01MAE39R427G5TJBNGR8SNCC6P",
             "value": "Silk",
             "rank": null,
             "metadata": null,
-            "option_id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
-            "created_at": "2026-11-21T15:43:16.926Z",
-            "updated_at": "2026-11-21T15:43:16.926Z",
+            "option_id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
+            "created_at": "2026-12-22T05:24:00.770Z",
+            "updated_at": "2026-12-22T05:24:00.770Z",
             "deleted_at": null
           },
           {
-            "id": "optval_01M7ZCDCDY00J5JX291TJZP4NW",
+            "id": "optval_01MAE39R42M4N9TKVB6CPKR57Z",
             "value": "Wool",
             "rank": 1,
             "metadata": null,
-            "option_id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
-            "created_at": "2026-11-21T15:43:16.926Z",
-            "updated_at": "2026-11-21T15:43:16.926Z",
+            "option_id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
+            "created_at": "2026-12-22T05:24:00.770Z",
+            "updated_at": "2026-12-22T05:24:00.770Z",
             "deleted_at": null
           }
         ],
@@ -957,27 +957,27 @@
     },
     "body": {
       "product_option": {
-        "id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
+        "id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
         "title": "Fabric",
         "values": [
           {
-            "id": "optval_01M7ZCDCDY0QYPE45X1W0P9JFV",
+            "id": "optval_01MAE39R42QEKV25TABYM7HBZ0",
             "value": "Cotton",
             "rank": 2,
             "metadata": null,
-            "option_id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
-            "created_at": "2026-11-21T15:43:16.926Z",
-            "updated_at": "2026-11-21T15:43:16.990Z",
+            "option_id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
+            "created_at": "2026-12-22T05:24:00.770Z",
+            "updated_at": "2026-12-22T05:24:00.827Z",
             "deleted_at": null
           },
           {
-            "id": "optval_01M7ZCDCFMZNGVX6QRQPWS1KQH",
+            "id": "optval_01MAE39R5RT917ZBCVFQBB5XTC",
             "value": "Linen",
             "rank": 0,
             "metadata": null,
-            "option_id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
-            "created_at": "2026-11-21T15:43:16.969Z",
-            "updated_at": "2026-11-21T15:43:16.969Z",
+            "option_id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
+            "created_at": "2026-12-22T05:24:00.832Z",
+            "updated_at": "2026-12-22T05:24:00.832Z",
             "deleted_at": null
           }
         ]
@@ -997,13 +997,13 @@
         {
           "name": "product.product-option-value.created",
           "data": {
-            "id": "optval_01M7ZCDCFMZNGVX6QRQPWS1KQH"
+            "id": "optval_01MAE39R5RT917ZBCVFQBB5XTC"
           },
           "metadata": {
             "source": "product",
             "object": "product_option_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDCF1Y0HSM9VTR2R8XTHV"
+            "eventGroupId": "01MAE39R5FHFW54YWNQ5X0QZQM"
           },
           "options": {
             "internal": true
@@ -1012,13 +1012,13 @@
         {
           "name": "product.product-option.updated",
           "data": {
-            "id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP"
+            "id": "opt_01MAE39R420ZHMDCNASTEV3WJN"
           },
           "metadata": {
             "source": "product",
             "object": "product_option",
             "action": "updated",
-            "eventGroupId": "01M7ZCDCF1Y0HSM9VTR2R8XTHV"
+            "eventGroupId": "01MAE39R5FHFW54YWNQ5X0QZQM"
           },
           "options": {
             "internal": true
@@ -1027,13 +1027,13 @@
         {
           "name": "product.product-option-value.updated",
           "data": {
-            "id": "optval_01M7ZCDCDY0QYPE45X1W0P9JFV"
+            "id": "optval_01MAE39R42QEKV25TABYM7HBZ0"
           },
           "metadata": {
             "source": "product",
             "object": "product_option_value",
             "action": "updated",
-            "eventGroupId": "01M7ZCDCF1Y0HSM9VTR2R8XTHV"
+            "eventGroupId": "01MAE39R5FHFW54YWNQ5X0QZQM"
           },
           "options": {
             "internal": true
@@ -1042,13 +1042,13 @@
         {
           "name": "product.product-option-value.deleted",
           "data": {
-            "id": "optval_01M7ZCDCDY00J5JX291TJZP4NW"
+            "id": "optval_01MAE39R42M4N9TKVB6CPKR57Z"
           },
           "metadata": {
             "source": "product",
             "object": "product_option_value",
             "action": "deleted",
-            "eventGroupId": "01M7ZCDCF1Y0HSM9VTR2R8XTHV"
+            "eventGroupId": "01MAE39R5FHFW54YWNQ5X0QZQM"
           },
           "options": {
             "internal": true
@@ -1057,13 +1057,13 @@
         {
           "name": "product.product-option-value.deleted",
           "data": {
-            "id": "optval_01M7ZCDCDYDWQFJ9QD5PD8HJSP"
+            "id": "optval_01MAE39R427G5TJBNGR8SNCC6P"
           },
           "metadata": {
             "source": "product",
             "object": "product_option_value",
             "action": "deleted",
-            "eventGroupId": "01M7ZCDCF1Y0HSM9VTR2R8XTHV"
+            "eventGroupId": "01MAE39R5FHFW54YWNQ5X0QZQM"
           },
           "options": {
             "internal": true
@@ -1072,10 +1072,10 @@
         {
           "name": "product-option.updated",
           "data": {
-            "id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP"
+            "id": "opt_01MAE39R420ZHMDCNASTEV3WJN"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDCF1Y0HSM9VTR2R8XTHV"
+            "eventGroupId": "01MAE39R5FHFW54YWNQ5X0QZQM"
           },
           "options": {}
         }
@@ -1146,11 +1146,11 @@
     "body": {
       "product_options": [
         {
-          "id": "opt_01M7ZCDCAF8SNVFK9T6PWFYVAZ",
+          "id": "opt_01MAE39QVZY9PB5XAKQQE0581F",
           "title": "Color"
         },
         {
-          "id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
+          "id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
           "title": "Size"
         }
       ],
@@ -1171,97 +1171,97 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZCDC89KQGZQPZTAXANF9M0",
+        "id": "prod_01MAE39QSX42P1RAQ0DXE8TR7C",
         "options": [
           {
-            "id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
+            "id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
             "title": "Size",
             "is_exclusive": true,
             "metadata": null,
-            "created_at": "2026-11-21T15:43:16.746Z",
-            "updated_at": "2026-11-21T15:43:16.746Z",
+            "created_at": "2026-12-22T05:24:00.446Z",
+            "updated_at": "2026-12-22T05:24:00.446Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7ZCDC8AYGCXDYP5JAJ5R09F",
+                "id": "optval_01MAE39QSYQ2734ZRX2FXT3SP2",
                 "value": "S",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
-                "created_at": "2026-11-21T15:43:16.746Z",
-                "updated_at": "2026-11-21T15:43:16.746Z",
+                "option_id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
+                "created_at": "2026-12-22T05:24:00.446Z",
+                "updated_at": "2026-12-22T05:24:00.446Z",
                 "deleted_at": null
               },
               {
-                "id": "optval_01M7ZCDC8AY68PK3Z8JRXEHBYD",
+                "id": "optval_01MAE39QSYXT709QXFTVY20B39",
                 "value": "M",
-                "rank": null,
+                "rank": 1,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
-                "created_at": "2026-11-21T15:43:16.746Z",
-                "updated_at": "2026-11-21T15:43:16.746Z",
+                "option_id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
+                "created_at": "2026-12-22T05:24:00.446Z",
+                "updated_at": "2026-12-22T05:24:00.446Z",
                 "deleted_at": null
               }
             ]
           },
           {
-            "id": "opt_01M7ZCDCAF8SNVFK9T6PWFYVAZ",
+            "id": "opt_01MAE39QVZY9PB5XAKQQE0581F",
             "title": "Color",
             "is_exclusive": false,
             "metadata": null,
-            "created_at": "2026-11-21T15:43:16.815Z",
-            "updated_at": "2026-11-21T15:43:16.815Z",
+            "created_at": "2026-12-22T05:24:00.511Z",
+            "updated_at": "2026-12-22T05:24:00.511Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7ZCDCAFD9M9CBZMMB06QZVF",
+                "id": "optval_01MAE39QVZX3959V7X0XC70EYX",
                 "value": "Red",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDCAF8SNVFK9T6PWFYVAZ",
-                "created_at": "2026-11-21T15:43:16.815Z",
-                "updated_at": "2026-11-21T15:43:16.815Z",
+                "option_id": "opt_01MAE39QVZY9PB5XAKQQE0581F",
+                "created_at": "2026-12-22T05:24:00.511Z",
+                "updated_at": "2026-12-22T05:24:00.511Z",
                 "deleted_at": null
               },
               {
-                "id": "optval_01M7ZCDCAFERGA41XH7XJW5QDS",
+                "id": "optval_01MAE39QVZTCX6X60JXEBGQM3E",
                 "value": "Blue",
-                "rank": null,
+                "rank": 1,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDCAF8SNVFK9T6PWFYVAZ",
-                "created_at": "2026-11-21T15:43:16.815Z",
-                "updated_at": "2026-11-21T15:43:16.815Z",
+                "option_id": "opt_01MAE39QVZY9PB5XAKQQE0581F",
+                "created_at": "2026-12-22T05:24:00.511Z",
+                "updated_at": "2026-12-22T05:24:00.511Z",
                 "deleted_at": null
               }
             ]
           },
           {
-            "id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
+            "id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
             "title": "Fabric",
             "is_exclusive": false,
             "metadata": null,
-            "created_at": "2026-11-21T15:43:16.926Z",
-            "updated_at": "2026-11-21T15:43:16.978Z",
+            "created_at": "2026-12-22T05:24:00.770Z",
+            "updated_at": "2026-12-22T05:24:00.823Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7ZCDCDY0QYPE45X1W0P9JFV",
-                "value": "Cotton",
-                "rank": 2,
-                "metadata": null,
-                "option_id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
-                "created_at": "2026-11-21T15:43:16.926Z",
-                "updated_at": "2026-11-21T15:43:16.990Z",
-                "deleted_at": null
-              },
-              {
-                "id": "optval_01M7ZCDCFMZNGVX6QRQPWS1KQH",
+                "id": "optval_01MAE39R5RT917ZBCVFQBB5XTC",
                 "value": "Linen",
                 "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
-                "created_at": "2026-11-21T15:43:16.969Z",
-                "updated_at": "2026-11-21T15:43:16.969Z",
+                "option_id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
+                "created_at": "2026-12-22T05:24:00.832Z",
+                "updated_at": "2026-12-22T05:24:00.832Z",
+                "deleted_at": null
+              },
+              {
+                "id": "optval_01MAE39R42QEKV25TABYM7HBZ0",
+                "value": "Cotton",
+                "rank": 2,
+                "metadata": null,
+                "option_id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
+                "created_at": "2026-12-22T05:24:00.770Z",
+                "updated_at": "2026-12-22T05:24:00.827Z",
                 "deleted_at": null
               }
             ]
@@ -1283,13 +1283,13 @@
         {
           "name": "product.product-product-option.created",
           "data": {
-            "id": "prodopt_01M7ZCDCHMETNNX83G8VN18SEK"
+            "id": "prodopt_01MAE39R6KAZHWSH9J5VMFC1GC"
           },
           "metadata": {
             "source": "product",
             "object": "product_product_option",
             "action": "created",
-            "eventGroupId": "01M7ZCDCHEDYQ0W0ZJT3RANEVF"
+            "eventGroupId": "01MAE39R6DWSJ2VTJSZY36HK7R"
           },
           "options": {
             "internal": true
@@ -1298,13 +1298,13 @@
         {
           "name": "product.product-product-option-value.created",
           "data": {
-            "id": "prodoptval_01M7ZCDCHNFFMT38ZYFZGF6DN0"
+            "id": "prodoptval_01MAE39R6KJXHCKN4PREVB0TGT"
           },
           "metadata": {
             "source": "product",
             "object": "product_product_option_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDCHEDYQ0W0ZJT3RANEVF"
+            "eventGroupId": "01MAE39R6DWSJ2VTJSZY36HK7R"
           },
           "options": {
             "internal": true
@@ -1313,13 +1313,13 @@
         {
           "name": "product.product-product-option-value.created",
           "data": {
-            "id": "prodoptval_01M7ZCDCHNFSNJ24BX4FZE514F"
+            "id": "prodoptval_01MAE39R6KJ7JTP0SYAR4ZD4Y4"
           },
           "metadata": {
             "source": "product",
             "object": "product_product_option_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDCHEDYQ0W0ZJT3RANEVF"
+            "eventGroupId": "01MAE39R6DWSJ2VTJSZY36HK7R"
           },
           "options": {
             "internal": true
@@ -1328,10 +1328,10 @@
         {
           "name": "product.updated",
           "data": {
-            "id": "prod_01M7ZCDC89KQGZQPZTAXANF9M0"
+            "id": "prod_01MAE39QSX42P1RAQ0DXE8TR7C"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDCHEDYQ0W0ZJT3RANEVF"
+            "eventGroupId": "01MAE39R6DWSJ2VTJSZY36HK7R"
           },
           "options": {}
         }
@@ -1362,128 +1362,128 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZCDC89KQGZQPZTAXANF9M0",
+        "id": "prod_01MAE39QSX42P1RAQ0DXE8TR7C",
         "options": [
           {
-            "id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
+            "id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
             "title": "Size",
             "is_exclusive": true,
             "metadata": null,
-            "created_at": "2026-11-21T15:43:16.746Z",
-            "updated_at": "2026-11-21T15:43:16.746Z",
+            "created_at": "2026-12-22T05:24:00.446Z",
+            "updated_at": "2026-12-22T05:24:00.446Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7ZCDC8AYGCXDYP5JAJ5R09F",
+                "id": "optval_01MAE39QSYQ2734ZRX2FXT3SP2",
                 "value": "S",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
-                "created_at": "2026-11-21T15:43:16.746Z",
-                "updated_at": "2026-11-21T15:43:16.746Z",
+                "option_id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
+                "created_at": "2026-12-22T05:24:00.446Z",
+                "updated_at": "2026-12-22T05:24:00.446Z",
                 "deleted_at": null
               },
               {
-                "id": "optval_01M7ZCDC8AY68PK3Z8JRXEHBYD",
+                "id": "optval_01MAE39QSYXT709QXFTVY20B39",
                 "value": "M",
-                "rank": null,
+                "rank": 1,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
-                "created_at": "2026-11-21T15:43:16.746Z",
-                "updated_at": "2026-11-21T15:43:16.746Z",
+                "option_id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
+                "created_at": "2026-12-22T05:24:00.446Z",
+                "updated_at": "2026-12-22T05:24:00.446Z",
                 "deleted_at": null
               }
             ]
           },
           {
-            "id": "opt_01M7ZCDCAF8SNVFK9T6PWFYVAZ",
+            "id": "opt_01MAE39QVZY9PB5XAKQQE0581F",
             "title": "Color",
             "is_exclusive": false,
             "metadata": null,
-            "created_at": "2026-11-21T15:43:16.815Z",
-            "updated_at": "2026-11-21T15:43:16.815Z",
+            "created_at": "2026-12-22T05:24:00.511Z",
+            "updated_at": "2026-12-22T05:24:00.511Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7ZCDCAFD9M9CBZMMB06QZVF",
+                "id": "optval_01MAE39QVZX3959V7X0XC70EYX",
                 "value": "Red",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDCAF8SNVFK9T6PWFYVAZ",
-                "created_at": "2026-11-21T15:43:16.815Z",
-                "updated_at": "2026-11-21T15:43:16.815Z",
+                "option_id": "opt_01MAE39QVZY9PB5XAKQQE0581F",
+                "created_at": "2026-12-22T05:24:00.511Z",
+                "updated_at": "2026-12-22T05:24:00.511Z",
                 "deleted_at": null
               },
               {
-                "id": "optval_01M7ZCDCAFERGA41XH7XJW5QDS",
+                "id": "optval_01MAE39QVZTCX6X60JXEBGQM3E",
                 "value": "Blue",
-                "rank": null,
+                "rank": 1,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDCAF8SNVFK9T6PWFYVAZ",
-                "created_at": "2026-11-21T15:43:16.815Z",
-                "updated_at": "2026-11-21T15:43:16.815Z",
+                "option_id": "opt_01MAE39QVZY9PB5XAKQQE0581F",
+                "created_at": "2026-12-22T05:24:00.511Z",
+                "updated_at": "2026-12-22T05:24:00.511Z",
                 "deleted_at": null
               }
             ]
           },
           {
-            "id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
+            "id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
             "title": "Fabric",
             "is_exclusive": false,
             "metadata": null,
-            "created_at": "2026-11-21T15:43:16.926Z",
-            "updated_at": "2026-11-21T15:43:16.978Z",
+            "created_at": "2026-12-22T05:24:00.770Z",
+            "updated_at": "2026-12-22T05:24:00.823Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7ZCDCDY0QYPE45X1W0P9JFV",
-                "value": "Cotton",
-                "rank": 2,
-                "metadata": null,
-                "option_id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
-                "created_at": "2026-11-21T15:43:16.926Z",
-                "updated_at": "2026-11-21T15:43:16.990Z",
-                "deleted_at": null
-              },
-              {
-                "id": "optval_01M7ZCDCFMZNGVX6QRQPWS1KQH",
+                "id": "optval_01MAE39R5RT917ZBCVFQBB5XTC",
                 "value": "Linen",
                 "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
-                "created_at": "2026-11-21T15:43:16.969Z",
-                "updated_at": "2026-11-21T15:43:16.969Z",
+                "option_id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
+                "created_at": "2026-12-22T05:24:00.832Z",
+                "updated_at": "2026-12-22T05:24:00.832Z",
+                "deleted_at": null
+              },
+              {
+                "id": "optval_01MAE39R42QEKV25TABYM7HBZ0",
+                "value": "Cotton",
+                "rank": 2,
+                "metadata": null,
+                "option_id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
+                "created_at": "2026-12-22T05:24:00.770Z",
+                "updated_at": "2026-12-22T05:24:00.827Z",
                 "deleted_at": null
               }
             ]
           },
           {
-            "id": "opt_01M7ZCDCJ6B20N4R63MXXMFBN4",
+            "id": "opt_01MAE39R6ZTAERR2TT61555GFP",
             "title": "Fit",
             "is_exclusive": false,
             "metadata": null,
-            "created_at": "2026-11-21T15:43:17.062Z",
-            "updated_at": "2026-11-21T15:43:17.062Z",
+            "created_at": "2026-12-22T05:24:00.863Z",
+            "updated_at": "2026-12-22T05:24:00.863Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7ZCDCJ63Q4FVEYZ25P4KB9P",
+                "id": "optval_01MAE39R6ZSEC6JT7NG5HN49TT",
                 "value": "Slim",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDCJ6B20N4R63MXXMFBN4",
-                "created_at": "2026-11-21T15:43:17.062Z",
-                "updated_at": "2026-11-21T15:43:17.062Z",
+                "option_id": "opt_01MAE39R6ZTAERR2TT61555GFP",
+                "created_at": "2026-12-22T05:24:00.863Z",
+                "updated_at": "2026-12-22T05:24:00.863Z",
                 "deleted_at": null
               },
               {
-                "id": "optval_01M7ZCDCJ6TB6FJ5E9X619Z163",
+                "id": "optval_01MAE39R6ZERRAW88XW08WA6X9",
                 "value": "Regular",
-                "rank": null,
+                "rank": 1,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDCJ6B20N4R63MXXMFBN4",
-                "created_at": "2026-11-21T15:43:17.062Z",
-                "updated_at": "2026-11-21T15:43:17.062Z",
+                "option_id": "opt_01MAE39R6ZTAERR2TT61555GFP",
+                "created_at": "2026-12-22T05:24:00.863Z",
+                "updated_at": "2026-12-22T05:24:00.863Z",
                 "deleted_at": null
               }
             ]
@@ -1505,13 +1505,13 @@
         {
           "name": "product.product-option.created",
           "data": {
-            "id": "opt_01M7ZCDCJ6B20N4R63MXXMFBN4"
+            "id": "opt_01MAE39R6ZTAERR2TT61555GFP"
           },
           "metadata": {
             "source": "product",
             "object": "product_option",
             "action": "created",
-            "eventGroupId": "01M7ZCDCJ5N3KNWNB6TH12BDTS"
+            "eventGroupId": "01MAE39R6XDJ4WNQTTYQCYV2HV"
           },
           "options": {
             "internal": true
@@ -1520,13 +1520,13 @@
         {
           "name": "product.product-option-value.created",
           "data": {
-            "id": "optval_01M7ZCDCJ63Q4FVEYZ25P4KB9P"
+            "id": "optval_01MAE39R6ZSEC6JT7NG5HN49TT"
           },
           "metadata": {
             "source": "product",
             "object": "product_option_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDCJ5N3KNWNB6TH12BDTS"
+            "eventGroupId": "01MAE39R6XDJ4WNQTTYQCYV2HV"
           },
           "options": {
             "internal": true
@@ -1535,13 +1535,13 @@
         {
           "name": "product.product-option-value.created",
           "data": {
-            "id": "optval_01M7ZCDCJ6TB6FJ5E9X619Z163"
+            "id": "optval_01MAE39R6ZERRAW88XW08WA6X9"
           },
           "metadata": {
             "source": "product",
             "object": "product_option_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDCJ5N3KNWNB6TH12BDTS"
+            "eventGroupId": "01MAE39R6XDJ4WNQTTYQCYV2HV"
           },
           "options": {
             "internal": true
@@ -1550,13 +1550,13 @@
         {
           "name": "product.product-product-option.created",
           "data": {
-            "id": "prodopt_01M7ZCDCJFX58HDGCFWPGV3XDP"
+            "id": "prodopt_01MAE39R74Z1C5SPNMY2Z15P1Z"
           },
           "metadata": {
             "source": "product",
             "object": "product_product_option",
             "action": "created",
-            "eventGroupId": "01M7ZCDCJ5N3KNWNB6TH12BDTS"
+            "eventGroupId": "01MAE39R6XDJ4WNQTTYQCYV2HV"
           },
           "options": {
             "internal": true
@@ -1565,13 +1565,13 @@
         {
           "name": "product.product-product-option-value.created",
           "data": {
-            "id": "prodoptval_01M7ZCDCJFDEJVJ4J9Y9XPB0E0"
+            "id": "prodoptval_01MAE39R741M0E4DDC4NJ5R0P1"
           },
           "metadata": {
             "source": "product",
             "object": "product_product_option_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDCJ5N3KNWNB6TH12BDTS"
+            "eventGroupId": "01MAE39R6XDJ4WNQTTYQCYV2HV"
           },
           "options": {
             "internal": true
@@ -1580,13 +1580,13 @@
         {
           "name": "product.product-product-option-value.created",
           "data": {
-            "id": "prodoptval_01M7ZCDCJFSD6YREHFTC3JEHT9"
+            "id": "prodoptval_01MAE39R74WWAVGWHB8V3Q8KS3"
           },
           "metadata": {
             "source": "product",
             "object": "product_product_option_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDCJ5N3KNWNB6TH12BDTS"
+            "eventGroupId": "01MAE39R6XDJ4WNQTTYQCYV2HV"
           },
           "options": {
             "internal": true
@@ -1595,10 +1595,10 @@
         {
           "name": "product.updated",
           "data": {
-            "id": "prod_01M7ZCDC89KQGZQPZTAXANF9M0"
+            "id": "prod_01MAE39QSX42P1RAQ0DXE8TR7C"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDCJ5N3KNWNB6TH12BDTS"
+            "eventGroupId": "01MAE39R6XDJ4WNQTTYQCYV2HV"
           },
           "options": {}
         }
@@ -1629,7 +1629,7 @@
     },
     "body": {
       "type": "invalid_data",
-      "message": "Cannot change product option: opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP from global to exclusive."
+      "message": "Cannot change product option: opt_01MAE39R420ZHMDCNASTEV3WJN from global to exclusive."
     }
   },
   "events__global_exclusive": {
@@ -1707,128 +1707,128 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZCDC89KQGZQPZTAXANF9M0",
+        "id": "prod_01MAE39QSX42P1RAQ0DXE8TR7C",
         "options": [
           {
-            "id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
+            "id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
             "title": "Size",
             "is_exclusive": true,
             "metadata": null,
-            "created_at": "2026-11-21T15:43:16.746Z",
-            "updated_at": "2026-11-21T15:43:16.746Z",
+            "created_at": "2026-12-22T05:24:00.446Z",
+            "updated_at": "2026-12-22T05:24:00.446Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7ZCDC8AYGCXDYP5JAJ5R09F",
+                "id": "optval_01MAE39QSYQ2734ZRX2FXT3SP2",
                 "value": "S",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
-                "created_at": "2026-11-21T15:43:16.746Z",
-                "updated_at": "2026-11-21T15:43:16.746Z",
+                "option_id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
+                "created_at": "2026-12-22T05:24:00.446Z",
+                "updated_at": "2026-12-22T05:24:00.446Z",
                 "deleted_at": null
               },
               {
-                "id": "optval_01M7ZCDC8AY68PK3Z8JRXEHBYD",
+                "id": "optval_01MAE39QSYXT709QXFTVY20B39",
                 "value": "M",
-                "rank": null,
+                "rank": 1,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
-                "created_at": "2026-11-21T15:43:16.746Z",
-                "updated_at": "2026-11-21T15:43:16.746Z",
+                "option_id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
+                "created_at": "2026-12-22T05:24:00.446Z",
+                "updated_at": "2026-12-22T05:24:00.446Z",
                 "deleted_at": null
               }
             ]
           },
           {
-            "id": "opt_01M7ZCDCAF8SNVFK9T6PWFYVAZ",
+            "id": "opt_01MAE39QVZY9PB5XAKQQE0581F",
             "title": "Color",
             "is_exclusive": false,
             "metadata": null,
-            "created_at": "2026-11-21T15:43:16.815Z",
-            "updated_at": "2026-11-21T15:43:16.815Z",
+            "created_at": "2026-12-22T05:24:00.511Z",
+            "updated_at": "2026-12-22T05:24:00.511Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7ZCDCAFD9M9CBZMMB06QZVF",
+                "id": "optval_01MAE39QVZX3959V7X0XC70EYX",
                 "value": "Red",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDCAF8SNVFK9T6PWFYVAZ",
-                "created_at": "2026-11-21T15:43:16.815Z",
-                "updated_at": "2026-11-21T15:43:16.815Z",
+                "option_id": "opt_01MAE39QVZY9PB5XAKQQE0581F",
+                "created_at": "2026-12-22T05:24:00.511Z",
+                "updated_at": "2026-12-22T05:24:00.511Z",
                 "deleted_at": null
               },
               {
-                "id": "optval_01M7ZCDCAFERGA41XH7XJW5QDS",
+                "id": "optval_01MAE39QVZTCX6X60JXEBGQM3E",
                 "value": "Blue",
-                "rank": null,
+                "rank": 1,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDCAF8SNVFK9T6PWFYVAZ",
-                "created_at": "2026-11-21T15:43:16.815Z",
-                "updated_at": "2026-11-21T15:43:16.815Z",
+                "option_id": "opt_01MAE39QVZY9PB5XAKQQE0581F",
+                "created_at": "2026-12-22T05:24:00.511Z",
+                "updated_at": "2026-12-22T05:24:00.511Z",
                 "deleted_at": null
               }
             ]
           },
           {
-            "id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
+            "id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
             "title": "Fabric",
             "is_exclusive": false,
             "metadata": null,
-            "created_at": "2026-11-21T15:43:16.926Z",
-            "updated_at": "2026-11-21T15:43:17.115Z",
+            "created_at": "2026-12-22T05:24:00.770Z",
+            "updated_at": "2026-12-22T05:24:00.904Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7ZCDCFMZNGVX6QRQPWS1KQH",
+                "id": "optval_01MAE39R5RT917ZBCVFQBB5XTC",
                 "value": "Linen",
                 "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
-                "created_at": "2026-11-21T15:43:16.969Z",
-                "updated_at": "2026-11-21T15:43:17.117Z",
+                "option_id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
+                "created_at": "2026-12-22T05:24:00.832Z",
+                "updated_at": "2026-12-22T05:24:00.906Z",
                 "deleted_at": null
               },
               {
-                "id": "optval_01M7ZCDCKWKP40W03PWQHE4E4C",
+                "id": "optval_01MAE39R88VP6TXRQTG4PXVR1D",
                 "value": "Denim",
                 "rank": null,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
-                "created_at": "2026-11-21T15:43:17.107Z",
-                "updated_at": "2026-11-21T15:43:17.107Z",
+                "option_id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
+                "created_at": "2026-12-22T05:24:00.910Z",
+                "updated_at": "2026-12-22T05:24:00.910Z",
                 "deleted_at": null
               }
             ]
           },
           {
-            "id": "opt_01M7ZCDCJ6B20N4R63MXXMFBN4",
+            "id": "opt_01MAE39R6ZTAERR2TT61555GFP",
             "title": "Fit",
             "is_exclusive": false,
             "metadata": null,
-            "created_at": "2026-11-21T15:43:17.062Z",
-            "updated_at": "2026-11-21T15:43:17.062Z",
+            "created_at": "2026-12-22T05:24:00.863Z",
+            "updated_at": "2026-12-22T05:24:00.863Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7ZCDCJ63Q4FVEYZ25P4KB9P",
+                "id": "optval_01MAE39R6ZSEC6JT7NG5HN49TT",
                 "value": "Slim",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDCJ6B20N4R63MXXMFBN4",
-                "created_at": "2026-11-21T15:43:17.062Z",
-                "updated_at": "2026-11-21T15:43:17.062Z",
+                "option_id": "opt_01MAE39R6ZTAERR2TT61555GFP",
+                "created_at": "2026-12-22T05:24:00.863Z",
+                "updated_at": "2026-12-22T05:24:00.863Z",
                 "deleted_at": null
               },
               {
-                "id": "optval_01M7ZCDCJ6TB6FJ5E9X619Z163",
+                "id": "optval_01MAE39R6ZERRAW88XW08WA6X9",
                 "value": "Regular",
-                "rank": null,
+                "rank": 1,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDCJ6B20N4R63MXXMFBN4",
-                "created_at": "2026-11-21T15:43:17.062Z",
-                "updated_at": "2026-11-21T15:43:17.062Z",
+                "option_id": "opt_01MAE39R6ZTAERR2TT61555GFP",
+                "created_at": "2026-12-22T05:24:00.863Z",
+                "updated_at": "2026-12-22T05:24:00.863Z",
                 "deleted_at": null
               }
             ]
@@ -1850,13 +1850,13 @@
         {
           "name": "product.product-option-value.created",
           "data": {
-            "id": "optval_01M7ZCDCKWKP40W03PWQHE4E4C"
+            "id": "optval_01MAE39R88VP6TXRQTG4PXVR1D"
           },
           "metadata": {
             "source": "product",
             "object": "product_option_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDCKD2HXKYCK6RWRSM3P0"
+            "eventGroupId": "01MAE39R7TZT2CBYJGVP2Z068E"
           },
           "options": {
             "internal": true
@@ -1865,13 +1865,13 @@
         {
           "name": "product.product-option.updated",
           "data": {
-            "id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP"
+            "id": "opt_01MAE39R420ZHMDCNASTEV3WJN"
           },
           "metadata": {
             "source": "product",
             "object": "product_option",
             "action": "updated",
-            "eventGroupId": "01M7ZCDCKD2HXKYCK6RWRSM3P0"
+            "eventGroupId": "01MAE39R7TZT2CBYJGVP2Z068E"
           },
           "options": {
             "internal": true
@@ -1880,13 +1880,13 @@
         {
           "name": "product.product-option-value.updated",
           "data": {
-            "id": "optval_01M7ZCDCDY0QYPE45X1W0P9JFV"
+            "id": "optval_01MAE39R42QEKV25TABYM7HBZ0"
           },
           "metadata": {
             "source": "product",
             "object": "product_option_value",
             "action": "updated",
-            "eventGroupId": "01M7ZCDCKD2HXKYCK6RWRSM3P0"
+            "eventGroupId": "01MAE39R7TZT2CBYJGVP2Z068E"
           },
           "options": {
             "internal": true
@@ -1895,13 +1895,13 @@
         {
           "name": "product.product-option-value.updated",
           "data": {
-            "id": "optval_01M7ZCDCFMZNGVX6QRQPWS1KQH"
+            "id": "optval_01MAE39R5RT917ZBCVFQBB5XTC"
           },
           "metadata": {
             "source": "product",
             "object": "product_option_value",
             "action": "updated",
-            "eventGroupId": "01M7ZCDCKD2HXKYCK6RWRSM3P0"
+            "eventGroupId": "01MAE39R7TZT2CBYJGVP2Z068E"
           },
           "options": {
             "internal": true
@@ -1910,13 +1910,13 @@
         {
           "name": "product.product-product-option-value.deleted",
           "data": {
-            "id": "prodoptval_01M7ZCDCHNFFMT38ZYFZGF6DN0"
+            "id": "prodoptval_01MAE39R6KJXHCKN4PREVB0TGT"
           },
           "metadata": {
             "source": "product",
             "object": "product_product_option_value",
             "action": "deleted",
-            "eventGroupId": "01M7ZCDCKD2HXKYCK6RWRSM3P0"
+            "eventGroupId": "01MAE39R7TZT2CBYJGVP2Z068E"
           },
           "options": {
             "internal": true
@@ -1925,13 +1925,13 @@
         {
           "name": "product.product-product-option-value.created",
           "data": {
-            "id": "prodoptval_01M7ZCDCM0ZJE61QD6YAYH1F5Q"
+            "id": "prodoptval_01MAE39R8CRNTB68YSGSSEAE2C"
           },
           "metadata": {
             "source": "product",
             "object": "product_product_option_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDCKD2HXKYCK6RWRSM3P0"
+            "eventGroupId": "01MAE39R7TZT2CBYJGVP2Z068E"
           },
           "options": {
             "internal": true
@@ -1940,10 +1940,10 @@
         {
           "name": "product.updated",
           "data": {
-            "id": "prod_01M7ZCDC89KQGZQPZTAXANF9M0"
+            "id": "prod_01MAE39QSX42P1RAQ0DXE8TR7C"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDCKD2HXKYCK6RWRSM3P0"
+            "eventGroupId": "01MAE39R7TZT2CBYJGVP2Z068E"
           },
           "options": {}
         }
@@ -2013,39 +2013,39 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZCDC89KQGZQPZTAXANF9M0",
+        "id": "prod_01MAE39QSX42P1RAQ0DXE8TR7C",
         "options": [
           {
-            "id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
+            "id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
             "title": "Size",
             "is_exclusive": true,
             "metadata": null,
-            "created_at": "2026-11-21T15:43:16.746Z",
-            "updated_at": "2026-11-21T15:43:16.746Z",
+            "created_at": "2026-12-22T05:24:00.446Z",
+            "updated_at": "2026-12-22T05:24:00.446Z",
             "deleted_at": null
           },
           {
-            "id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
+            "id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
             "title": "Fabric",
             "is_exclusive": false,
             "metadata": null,
-            "created_at": "2026-11-21T15:43:16.926Z",
-            "updated_at": "2026-11-21T15:43:17.115Z",
+            "created_at": "2026-12-22T05:24:00.770Z",
+            "updated_at": "2026-12-22T05:24:00.904Z",
             "deleted_at": null
           },
           {
-            "id": "opt_01M7ZCDCJ6B20N4R63MXXMFBN4",
+            "id": "opt_01MAE39R6ZTAERR2TT61555GFP",
             "title": "Fit",
             "is_exclusive": false,
             "metadata": null,
-            "created_at": "2026-11-21T15:43:17.062Z",
-            "updated_at": "2026-11-21T15:43:17.062Z",
+            "created_at": "2026-12-22T05:24:00.863Z",
+            "updated_at": "2026-12-22T05:24:00.863Z",
             "deleted_at": null
           }
         ],
         "variants": [
           {
-            "id": "variant_01M7ZCDCBB9KGB24AK00MTQV65",
+            "id": "variant_01MAE39QX37VTF20ZZVTFSWRNV",
             "title": "S Red",
             "sku": "OL-SR",
             "barcode": null,
@@ -2064,34 +2064,34 @@
             "metadata": null,
             "variant_rank": 0,
             "thumbnail": null,
-            "product_id": "prod_01M7ZCDC89KQGZQPZTAXANF9M0",
-            "created_at": "2026-11-21T15:43:16.843Z",
-            "updated_at": "2026-11-21T15:43:16.843Z",
+            "product_id": "prod_01MAE39QSX42P1RAQ0DXE8TR7C",
+            "created_at": "2026-12-22T05:24:00.547Z",
+            "updated_at": "2026-12-22T05:24:00.547Z",
             "deleted_at": null,
             "options": [
               {
-                "id": "optval_01M7ZCDC8AYGCXDYP5JAJ5R09F",
+                "id": "optval_01MAE39QSYQ2734ZRX2FXT3SP2",
                 "value": "S",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
+                "option_id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
                 "option": {
-                  "id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
+                  "id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
                   "title": "Size",
                   "is_exclusive": true,
                   "metadata": null,
-                  "created_at": "2026-11-21T15:43:16.746Z",
-                  "updated_at": "2026-11-21T15:43:16.746Z",
+                  "created_at": "2026-12-22T05:24:00.446Z",
+                  "updated_at": "2026-12-22T05:24:00.446Z",
                   "deleted_at": null
                 },
-                "created_at": "2026-11-21T15:43:16.746Z",
-                "updated_at": "2026-11-21T15:43:16.746Z",
+                "created_at": "2026-12-22T05:24:00.446Z",
+                "updated_at": "2026-12-22T05:24:00.446Z",
                 "deleted_at": null
               }
             ]
           },
           {
-            "id": "variant_01M7ZCDCD1DZVBQQZ66WH0RS28",
+            "id": "variant_01MAE39R2EP0WKN4WEVTTAZ3AN",
             "title": "M Red",
             "sku": "OL-MR",
             "barcode": null,
@@ -2110,28 +2110,28 @@
             "metadata": null,
             "variant_rank": 0,
             "thumbnail": null,
-            "product_id": "prod_01M7ZCDC89KQGZQPZTAXANF9M0",
-            "created_at": "2026-11-21T15:43:16.897Z",
-            "updated_at": "2026-11-21T15:43:16.897Z",
+            "product_id": "prod_01MAE39QSX42P1RAQ0DXE8TR7C",
+            "created_at": "2026-12-22T05:24:00.718Z",
+            "updated_at": "2026-12-22T05:24:00.718Z",
             "deleted_at": null,
             "options": [
               {
-                "id": "optval_01M7ZCDC8AY68PK3Z8JRXEHBYD",
+                "id": "optval_01MAE39QSYXT709QXFTVY20B39",
                 "value": "M",
-                "rank": null,
+                "rank": 1,
                 "metadata": null,
-                "option_id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
+                "option_id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
                 "option": {
-                  "id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
+                  "id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
                   "title": "Size",
                   "is_exclusive": true,
                   "metadata": null,
-                  "created_at": "2026-11-21T15:43:16.746Z",
-                  "updated_at": "2026-11-21T15:43:16.746Z",
+                  "created_at": "2026-12-22T05:24:00.446Z",
+                  "updated_at": "2026-12-22T05:24:00.446Z",
                   "deleted_at": null
                 },
-                "created_at": "2026-11-21T15:43:16.746Z",
-                "updated_at": "2026-11-21T15:43:16.746Z",
+                "created_at": "2026-12-22T05:24:00.446Z",
+                "updated_at": "2026-12-22T05:24:00.446Z",
                 "deleted_at": null
               }
             ]
@@ -2153,13 +2153,13 @@
         {
           "name": "product.product-product-option-value.deleted",
           "data": {
-            "id": "prodoptval_01M7ZCDCAP6TQA52E87TDXJE1A"
+            "id": "prodoptval_01MAE39QW85QZFY4WZNH7ZNP6V"
           },
           "metadata": {
             "source": "product",
             "object": "product_product_option_value",
             "action": "deleted",
-            "eventGroupId": "01M7ZCDCMZMY9V944TH9QGMZA0"
+            "eventGroupId": "01MAE39R97FPS29TS1Y854R622"
           },
           "options": {
             "internal": true
@@ -2168,13 +2168,13 @@
         {
           "name": "product.product-product-option-value.deleted",
           "data": {
-            "id": "prodoptval_01M7ZCDCAPR0YB0HEN9HN4898H"
+            "id": "prodoptval_01MAE39QW8JE7Z6FHHXTGMA1EV"
           },
           "metadata": {
             "source": "product",
             "object": "product_product_option_value",
             "action": "deleted",
-            "eventGroupId": "01M7ZCDCMZMY9V944TH9QGMZA0"
+            "eventGroupId": "01MAE39R97FPS29TS1Y854R622"
           },
           "options": {
             "internal": true
@@ -2183,13 +2183,13 @@
         {
           "name": "product.product-product-option.deleted",
           "data": {
-            "id": "prodopt_01M7ZCDCAP34BGWH3B77ZYGBQB"
+            "id": "prodopt_01MAE39QW8GKM4WP7Y9ZF2DYRP"
           },
           "metadata": {
             "source": "product",
             "object": "product_product_option",
             "action": "deleted",
-            "eventGroupId": "01M7ZCDCMZMY9V944TH9QGMZA0"
+            "eventGroupId": "01MAE39R97FPS29TS1Y854R622"
           },
           "options": {
             "internal": true
@@ -2198,10 +2198,10 @@
         {
           "name": "product.updated",
           "data": {
-            "id": "prod_01M7ZCDC89KQGZQPZTAXANF9M0"
+            "id": "prod_01MAE39QSX42P1RAQ0DXE8TR7C"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDCMZMY9V944TH9QGMZA0"
+            "eventGroupId": "01MAE39R97FPS29TS1Y854R622"
           },
           "options": {}
         }
@@ -2233,28 +2233,28 @@
     "body": {
       "product_options": [
         {
-          "id": "opt_01M7ZCDCAF8SNVFK9T6PWFYVAZ",
+          "id": "opt_01MAE39QVZY9PB5XAKQQE0581F",
           "title": "Color",
           "is_exclusive": false,
           "values": [
             {
-              "id": "optval_01M7ZCDCAFD9M9CBZMMB06QZVF",
+              "id": "optval_01MAE39QVZX3959V7X0XC70EYX",
               "value": "Red",
-              "rank": null,
+              "rank": 0,
               "metadata": null,
-              "option_id": "opt_01M7ZCDCAF8SNVFK9T6PWFYVAZ",
-              "created_at": "2026-11-21T15:43:16.815Z",
-              "updated_at": "2026-11-21T15:43:16.815Z",
+              "option_id": "opt_01MAE39QVZY9PB5XAKQQE0581F",
+              "created_at": "2026-12-22T05:24:00.511Z",
+              "updated_at": "2026-12-22T05:24:00.511Z",
               "deleted_at": null
             },
             {
-              "id": "optval_01M7ZCDCAFERGA41XH7XJW5QDS",
+              "id": "optval_01MAE39QVZTCX6X60JXEBGQM3E",
               "value": "Blue",
-              "rank": null,
+              "rank": 1,
               "metadata": null,
-              "option_id": "opt_01M7ZCDCAF8SNVFK9T6PWFYVAZ",
-              "created_at": "2026-11-21T15:43:16.815Z",
-              "updated_at": "2026-11-21T15:43:16.815Z",
+              "option_id": "opt_01MAE39QVZY9PB5XAKQQE0581F",
+              "created_at": "2026-12-22T05:24:00.511Z",
+              "updated_at": "2026-12-22T05:24:00.511Z",
               "deleted_at": null
             }
           ]
@@ -2304,92 +2304,92 @@
           ]
         },
         {
-          "id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
+          "id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
           "title": "Fabric",
           "is_exclusive": false,
           "values": [
             {
-              "id": "optval_01M7ZCDCDY0QYPE45X1W0P9JFV",
+              "id": "optval_01MAE39R42QEKV25TABYM7HBZ0",
               "value": "Cotton",
               "rank": 2,
               "metadata": null,
-              "option_id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
-              "created_at": "2026-11-21T15:43:16.926Z",
-              "updated_at": "2026-11-21T15:43:17.117Z",
+              "option_id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
+              "created_at": "2026-12-22T05:24:00.770Z",
+              "updated_at": "2026-12-22T05:24:00.906Z",
               "deleted_at": null
             },
             {
-              "id": "optval_01M7ZCDCFMZNGVX6QRQPWS1KQH",
+              "id": "optval_01MAE39R5RT917ZBCVFQBB5XTC",
               "value": "Linen",
               "rank": 0,
               "metadata": null,
-              "option_id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
-              "created_at": "2026-11-21T15:43:16.969Z",
-              "updated_at": "2026-11-21T15:43:17.117Z",
+              "option_id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
+              "created_at": "2026-12-22T05:24:00.832Z",
+              "updated_at": "2026-12-22T05:24:00.906Z",
               "deleted_at": null
             },
             {
-              "id": "optval_01M7ZCDCKWKP40W03PWQHE4E4C",
+              "id": "optval_01MAE39R88VP6TXRQTG4PXVR1D",
               "value": "Denim",
               "rank": null,
               "metadata": null,
-              "option_id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
-              "created_at": "2026-11-21T15:43:17.107Z",
-              "updated_at": "2026-11-21T15:43:17.107Z",
+              "option_id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
+              "created_at": "2026-12-22T05:24:00.910Z",
+              "updated_at": "2026-12-22T05:24:00.910Z",
               "deleted_at": null
             }
           ]
         },
         {
-          "id": "opt_01M7ZCDCJ6B20N4R63MXXMFBN4",
+          "id": "opt_01MAE39R6ZTAERR2TT61555GFP",
           "title": "Fit",
           "is_exclusive": false,
           "values": [
             {
-              "id": "optval_01M7ZCDCJ63Q4FVEYZ25P4KB9P",
+              "id": "optval_01MAE39R6ZSEC6JT7NG5HN49TT",
               "value": "Slim",
-              "rank": null,
+              "rank": 0,
               "metadata": null,
-              "option_id": "opt_01M7ZCDCJ6B20N4R63MXXMFBN4",
-              "created_at": "2026-11-21T15:43:17.062Z",
-              "updated_at": "2026-11-21T15:43:17.062Z",
+              "option_id": "opt_01MAE39R6ZTAERR2TT61555GFP",
+              "created_at": "2026-12-22T05:24:00.863Z",
+              "updated_at": "2026-12-22T05:24:00.863Z",
               "deleted_at": null
             },
             {
-              "id": "optval_01M7ZCDCJ6TB6FJ5E9X619Z163",
+              "id": "optval_01MAE39R6ZERRAW88XW08WA6X9",
               "value": "Regular",
-              "rank": null,
+              "rank": 1,
               "metadata": null,
-              "option_id": "opt_01M7ZCDCJ6B20N4R63MXXMFBN4",
-              "created_at": "2026-11-21T15:43:17.062Z",
-              "updated_at": "2026-11-21T15:43:17.062Z",
+              "option_id": "opt_01MAE39R6ZTAERR2TT61555GFP",
+              "created_at": "2026-12-22T05:24:00.863Z",
+              "updated_at": "2026-12-22T05:24:00.863Z",
               "deleted_at": null
             }
           ]
         },
         {
-          "id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
+          "id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
           "title": "Size",
           "is_exclusive": true,
           "values": [
             {
-              "id": "optval_01M7ZCDC8AYGCXDYP5JAJ5R09F",
+              "id": "optval_01MAE39QSYQ2734ZRX2FXT3SP2",
               "value": "S",
-              "rank": null,
+              "rank": 0,
               "metadata": null,
-              "option_id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
-              "created_at": "2026-11-21T15:43:16.746Z",
-              "updated_at": "2026-11-21T15:43:16.746Z",
+              "option_id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
+              "created_at": "2026-12-22T05:24:00.446Z",
+              "updated_at": "2026-12-22T05:24:00.446Z",
               "deleted_at": null
             },
             {
-              "id": "optval_01M7ZCDC8AY68PK3Z8JRXEHBYD",
+              "id": "optval_01MAE39QSYXT709QXFTVY20B39",
               "value": "M",
-              "rank": null,
+              "rank": 1,
               "metadata": null,
-              "option_id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
-              "created_at": "2026-11-21T15:43:16.746Z",
-              "updated_at": "2026-11-21T15:43:16.746Z",
+              "option_id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
+              "created_at": "2026-12-22T05:24:00.446Z",
+              "updated_at": "2026-12-22T05:24:00.446Z",
               "deleted_at": null
             }
           ]
@@ -2505,24 +2505,24 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZCDC89KQGZQPZTAXANF9M0",
+        "id": "prod_01MAE39QSX42P1RAQ0DXE8TR7C",
         "options": [
           {
-            "id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
+            "id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
             "title": "Size",
             "is_exclusive": true,
             "metadata": null,
-            "created_at": "2026-11-21T15:43:16.746Z",
-            "updated_at": "2026-11-21T15:43:16.746Z",
+            "created_at": "2026-12-22T05:24:00.446Z",
+            "updated_at": "2026-12-22T05:24:00.446Z",
             "deleted_at": null
           },
           {
-            "id": "opt_01M7ZCDCJ6B20N4R63MXXMFBN4",
+            "id": "opt_01MAE39R6ZTAERR2TT61555GFP",
             "title": "Fit",
             "is_exclusive": false,
             "metadata": null,
-            "created_at": "2026-11-21T15:43:17.062Z",
-            "updated_at": "2026-11-21T15:43:17.062Z",
+            "created_at": "2026-12-22T05:24:00.863Z",
+            "updated_at": "2026-12-22T05:24:00.863Z",
             "deleted_at": null
           }
         ]
@@ -2542,13 +2542,13 @@
         {
           "name": "product.product-product-option-value.deleted",
           "data": {
-            "id": "prodoptval_01M7ZCDCHNFSNJ24BX4FZE514F"
+            "id": "prodoptval_01MAE39R6KJ7JTP0SYAR4ZD4Y4"
           },
           "metadata": {
             "source": "product",
             "object": "product_product_option_value",
             "action": "deleted",
-            "eventGroupId": "01M7ZCDCP4H7EMSJB22A6A94X2"
+            "eventGroupId": "01MAE39RA7X43DM18HT0WWJB9K"
           },
           "options": {
             "internal": true
@@ -2557,13 +2557,13 @@
         {
           "name": "product.product-product-option-value.deleted",
           "data": {
-            "id": "prodoptval_01M7ZCDCM0ZJE61QD6YAYH1F5Q"
+            "id": "prodoptval_01MAE39R8CRNTB68YSGSSEAE2C"
           },
           "metadata": {
             "source": "product",
             "object": "product_product_option_value",
             "action": "deleted",
-            "eventGroupId": "01M7ZCDCP4H7EMSJB22A6A94X2"
+            "eventGroupId": "01MAE39RA7X43DM18HT0WWJB9K"
           },
           "options": {
             "internal": true
@@ -2572,13 +2572,13 @@
         {
           "name": "product.product-product-option.deleted",
           "data": {
-            "id": "prodopt_01M7ZCDCHMETNNX83G8VN18SEK"
+            "id": "prodopt_01MAE39R6KAZHWSH9J5VMFC1GC"
           },
           "metadata": {
             "source": "product",
             "object": "product_product_option",
             "action": "deleted",
-            "eventGroupId": "01M7ZCDCP4H7EMSJB22A6A94X2"
+            "eventGroupId": "01MAE39RA7X43DM18HT0WWJB9K"
           },
           "options": {
             "internal": true
@@ -2587,10 +2587,10 @@
         {
           "name": "product.updated",
           "data": {
-            "id": "prod_01M7ZCDC89KQGZQPZTAXANF9M0"
+            "id": "prod_01MAE39QSX42P1RAQ0DXE8TR7C"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDCP4H7EMSJB22A6A94X2"
+            "eventGroupId": "01MAE39RA7X43DM18HT0WWJB9K"
           },
           "options": {}
         }
@@ -2620,7 +2620,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP",
+      "id": "opt_01MAE39R420ZHMDCNASTEV3WJN",
       "object": "product_option",
       "deleted": true
     }
@@ -2638,13 +2638,13 @@
         {
           "name": "product.product-option.deleted",
           "data": {
-            "id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP"
+            "id": "opt_01MAE39R420ZHMDCNASTEV3WJN"
           },
           "metadata": {
             "source": "product",
             "object": "product_option",
             "action": "deleted",
-            "eventGroupId": "01M7ZCDCPPNEWQFXPZ5CS1CBS4"
+            "eventGroupId": "01MAE39RAV3JRKKNDENY266F46"
           },
           "options": {
             "internal": true
@@ -2653,10 +2653,10 @@
         {
           "name": "product-option.deleted",
           "data": {
-            "id": "opt_01M7ZCDCDYEZKR7SBBYTE3ZZCP"
+            "id": "opt_01MAE39R420ZHMDCNASTEV3WJN"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDCPPNEWQFXPZ5CS1CBS4"
+            "eventGroupId": "01MAE39RAV3JRKKNDENY266F46"
           },
           "options": {}
         }
@@ -2688,28 +2688,28 @@
     "body": {
       "product_options": [
         {
-          "id": "opt_01M7ZCDCAF8SNVFK9T6PWFYVAZ",
+          "id": "opt_01MAE39QVZY9PB5XAKQQE0581F",
           "title": "Color",
           "is_exclusive": false,
           "values": [
             {
-              "id": "optval_01M7ZCDCAFD9M9CBZMMB06QZVF",
+              "id": "optval_01MAE39QVZX3959V7X0XC70EYX",
               "value": "Red",
-              "rank": null,
+              "rank": 0,
               "metadata": null,
-              "option_id": "opt_01M7ZCDCAF8SNVFK9T6PWFYVAZ",
-              "created_at": "2026-11-21T15:43:16.815Z",
-              "updated_at": "2026-11-21T15:43:16.815Z",
+              "option_id": "opt_01MAE39QVZY9PB5XAKQQE0581F",
+              "created_at": "2026-12-22T05:24:00.511Z",
+              "updated_at": "2026-12-22T05:24:00.511Z",
               "deleted_at": null
             },
             {
-              "id": "optval_01M7ZCDCAFERGA41XH7XJW5QDS",
+              "id": "optval_01MAE39QVZTCX6X60JXEBGQM3E",
               "value": "Blue",
-              "rank": null,
+              "rank": 1,
               "metadata": null,
-              "option_id": "opt_01M7ZCDCAF8SNVFK9T6PWFYVAZ",
-              "created_at": "2026-11-21T15:43:16.815Z",
-              "updated_at": "2026-11-21T15:43:16.815Z",
+              "option_id": "opt_01MAE39QVZY9PB5XAKQQE0581F",
+              "created_at": "2026-12-22T05:24:00.511Z",
+              "updated_at": "2026-12-22T05:24:00.511Z",
               "deleted_at": null
             }
           ]
@@ -2759,28 +2759,28 @@
           ]
         },
         {
-          "id": "opt_01M7ZCDCJ6B20N4R63MXXMFBN4",
+          "id": "opt_01MAE39R6ZTAERR2TT61555GFP",
           "title": "Fit",
           "is_exclusive": false,
           "values": [
             {
-              "id": "optval_01M7ZCDCJ63Q4FVEYZ25P4KB9P",
+              "id": "optval_01MAE39R6ZSEC6JT7NG5HN49TT",
               "value": "Slim",
-              "rank": null,
+              "rank": 0,
               "metadata": null,
-              "option_id": "opt_01M7ZCDCJ6B20N4R63MXXMFBN4",
-              "created_at": "2026-11-21T15:43:17.062Z",
-              "updated_at": "2026-11-21T15:43:17.062Z",
+              "option_id": "opt_01MAE39R6ZTAERR2TT61555GFP",
+              "created_at": "2026-12-22T05:24:00.863Z",
+              "updated_at": "2026-12-22T05:24:00.863Z",
               "deleted_at": null
             },
             {
-              "id": "optval_01M7ZCDCJ6TB6FJ5E9X619Z163",
+              "id": "optval_01MAE39R6ZERRAW88XW08WA6X9",
               "value": "Regular",
-              "rank": null,
+              "rank": 1,
               "metadata": null,
-              "option_id": "opt_01M7ZCDCJ6B20N4R63MXXMFBN4",
-              "created_at": "2026-11-21T15:43:17.062Z",
-              "updated_at": "2026-11-21T15:43:17.062Z",
+              "option_id": "opt_01MAE39R6ZTAERR2TT61555GFP",
+              "created_at": "2026-12-22T05:24:00.863Z",
+              "updated_at": "2026-12-22T05:24:00.863Z",
               "deleted_at": null
             }
           ]
@@ -2813,28 +2813,28 @@
           ]
         },
         {
-          "id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
+          "id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
           "title": "Size",
           "is_exclusive": true,
           "values": [
             {
-              "id": "optval_01M7ZCDC8AYGCXDYP5JAJ5R09F",
+              "id": "optval_01MAE39QSYQ2734ZRX2FXT3SP2",
               "value": "S",
-              "rank": null,
+              "rank": 0,
               "metadata": null,
-              "option_id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
-              "created_at": "2026-11-21T15:43:16.746Z",
-              "updated_at": "2026-11-21T15:43:16.746Z",
+              "option_id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
+              "created_at": "2026-12-22T05:24:00.446Z",
+              "updated_at": "2026-12-22T05:24:00.446Z",
               "deleted_at": null
             },
             {
-              "id": "optval_01M7ZCDC8AY68PK3Z8JRXEHBYD",
+              "id": "optval_01MAE39QSYXT709QXFTVY20B39",
               "value": "M",
-              "rank": null,
+              "rank": 1,
               "metadata": null,
-              "option_id": "opt_01M7ZCDC8987P8A1Q36K44HYTB",
-              "created_at": "2026-11-21T15:43:16.746Z",
-              "updated_at": "2026-11-21T15:43:16.746Z",
+              "option_id": "opt_01MAE39QSXNQ6MP96AW2M22GCA",
+              "created_at": "2026-12-22T05:24:00.446Z",
+              "updated_at": "2026-12-22T05:24:00.446Z",
               "deleted_at": null
             }
           ]

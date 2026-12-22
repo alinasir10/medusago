@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzU0OTIsImV4cCI6MTc5NTM2MTg5Mn0.rYfbgTeiJJLbgbdV0oivFojBbFm_dZiDWSaiqbhrZ74"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcyNzAsImV4cCI6MTc5ODAwMzY3MH0.wHp7xLaEQ1iB2zERwt6AjRBoozkfo3GXra9eTkq6xwY"
     }
   },
   "seeded_collection": {
@@ -166,7 +166,8 @@
               "sortable": true,
               "facetable": false
             }
-          ]
+          ],
+          "last_synced_at": "2026-12-22T05:27:30.498Z"
         },
         {
           "name": "product",
@@ -294,7 +295,8 @@
               "sortable": false,
               "facetable": false
             }
-          ]
+          ],
+          "last_synced_at": "2026-12-22T05:27:30.460Z"
         }
       ],
       "enabled": true
@@ -695,17 +697,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZC43HJYHN14VAYD4T37A6F",
-        "token": "pk_18a1d5fe090a89bf4448b8756e4b8aaa4e355f2100d8d2a9a69e8c1366627afa",
-        "redacted": "pk_18a***afa",
+        "id": "apk_01MAE3GRBV6VNQ2EMNFC6D4ZGJ",
+        "token": "pk_9f47e97b7d214093a5a56e5d2cd2480918d4de03edb1fcf2642142d8ca25ce81",
+        "redacted": "pk_9f4***e81",
         "title": "Search",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-11-21T15:38:12.914Z",
-        "updated_at": "2026-11-21T15:38:12.914Z",
+        "created_at": "2026-12-22T05:27:50.395Z",
+        "updated_at": "2026-12-22T05:27:50.395Z",
         "deleted_at": null
       }
     }
@@ -722,17 +724,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZC43HR070A340Q1NCQE271",
-        "token": "pk_967d5ba509e810dff436db724c29e96ecae9b79618e8a33dd951550913e08459",
-        "redacted": "pk_967***459",
+        "id": "apk_01MAE3GRC722S6QVSM13XGWNCD",
+        "token": "pk_702b520f25efc0e170eefde55b05ef029194054f04a0156386164ab983cb7cdd",
+        "redacted": "pk_702***cdd",
         "title": "No channels",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-11-21T15:38:12.920Z",
-        "updated_at": "2026-11-21T15:38:12.920Z",
+        "created_at": "2026-12-22T05:27:50.407Z",
+        "updated_at": "2026-12-22T05:27:50.407Z",
         "deleted_at": null
       }
     }
@@ -775,7 +777,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZC43HJYHN14VAYD4T37A6F"
+        "id": "apk_01MAE3GRBV6VNQ2EMNFC6D4ZGJ"
       }
     }
   },
@@ -1276,7 +1278,7 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZC43MENCGF0JWKZ2PTP4HM",
+        "id": "prod_01MAE3GRFN3VJ9A3AR706K8DYP",
         "title": "Zebra Jacket"
       }
     }
@@ -1296,16 +1298,16 @@
         {
           "hits": [
             {
-              "id": "prod_01M7ZC43MENCGF0JWKZ2PTP4HM",
+              "id": "prod_01MAE3GRFN3VJ9A3AR706K8DYP",
               "document": {
-                "id": "prod_01M7ZC43MENCGF0JWKZ2PTP4HM",
+                "id": "prod_01MAE3GRFN3VJ9A3AR706K8DYP",
                 "title": "Zebra Jacket",
                 "subtitle": null,
                 "handle": "zebra-jacket",
                 "status": "published",
                 "is_giftcard": false,
                 "discountable": true,
-                "created_at": "2026-11-21T15:38:13.007Z",
+                "created_at": "2026-12-22T05:27:50.518Z",
                 "sales_channel_ids": [
                   "sc_01M70XZZVJETKWXXT8RHV5DWRZ"
                 ],
@@ -1372,7 +1374,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "job_id": "auto-01M7ZC4410E81KZRG48AYK572K",
+      "job_id": "auto-01MAE3GRXE6WCB2BJPTWK3Z6XK",
       "indexes": [
         "product"
       ]
@@ -1389,7 +1391,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "job_id": "auto-01M7ZC442NMDX1MTKPJPBWY0E3",
+      "job_id": "auto-01MAE3GS6D7NJR8MK906RFSJKK",
       "indexes": [
         "collection"
       ]
@@ -1411,14 +1413,14 @@
           "entity": "product",
           "data": [
             {
-              "id": "prod_01M7ZC43MENCGF0JWKZ2PTP4HM",
+              "id": "prod_01MAE3GRFN3VJ9A3AR706K8DYP",
               "title": "Zebra Jacket",
               "subtitle": null,
               "handle": "zebra-jacket",
               "status": "published",
               "is_giftcard": false,
               "discountable": true,
-              "created_at": "2026-11-21T15:38:13.007Z",
+              "created_at": "2026-12-22T05:27:50.518Z",
               "sales_channel_ids": [
                 "sc_01M70XZZVJETKWXXT8RHV5DWRZ"
               ],
@@ -1514,7 +1516,8 @@
               "sortable": true,
               "facetable": false
             }
-          ]
+          ],
+          "last_synced_at": null
         },
         {
           "name": "product",
@@ -1642,7 +1645,8 @@
               "sortable": false,
               "facetable": false
             }
-          ]
+          ],
+          "last_synced_at": "2026-12-22T05:27:30.460Z"
         }
       ],
       "enabled": true

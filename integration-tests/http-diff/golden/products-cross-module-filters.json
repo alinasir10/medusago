@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzYwNTksImV4cCI6MTc5NTM2MjQ1OX0.JKm20wvYYZb4FeHr-IeXqFsf-58QplaBsSNX9PUKOeo"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcwNzksImV4cCI6MTc5ODAwMzQ3OX0.5C9isGQzslyiJXNaw-uaY803T2ElBxJBb3bUwbj1jC8"
     }
   },
   "lists": {
@@ -77,12 +77,12 @@
     },
     "body": {
       "sales_channel": {
-        "id": "sc_01M7ZCNCKS5HVAR8EN8HP5N378",
+        "id": "sc_01MAE3AXRKEDS74HM8ZCEQKHSK",
         "name": "Second channel",
         "description": null,
         "is_disabled": false,
-        "created_at": "2026-11-21T15:47:39.257Z",
-        "updated_at": "2026-11-21T15:47:39.257Z",
+        "created_at": "2026-12-22T05:24:39.315Z",
+        "updated_at": "2026-12-22T05:24:39.315Z",
         "deleted_at": null,
         "metadata": null
       }
@@ -156,12 +156,12 @@
     },
     "body": {
       "sales_channel": {
-        "id": "sc_01M7ZCNCKS5HVAR8EN8HP5N378",
+        "id": "sc_01MAE3AXRKEDS74HM8ZCEQKHSK",
         "name": "Second channel",
         "description": null,
         "is_disabled": false,
-        "created_at": "2026-11-21T15:47:39.257Z",
-        "updated_at": "2026-11-21T15:47:39.257Z",
+        "created_at": "2026-12-22T05:24:39.315Z",
+        "updated_at": "2026-12-22T05:24:39.315Z",
         "deleted_at": null,
         "metadata": null
       }
@@ -396,13 +396,13 @@
               "deleted_at": null
             },
             {
-              "id": "sc_01M7ZCNCKS5HVAR8EN8HP5N378",
+              "id": "sc_01MAE3AXRKEDS74HM8ZCEQKHSK",
               "name": "Second channel",
               "description": null,
               "is_disabled": false,
               "metadata": null,
-              "created_at": "2026-11-21T15:47:39.257Z",
-              "updated_at": "2026-11-21T15:47:39.257Z",
+              "created_at": "2026-12-22T05:24:39.315Z",
+              "updated_at": "2026-12-22T05:24:39.315Z",
               "deleted_at": null
             }
           ]
@@ -425,17 +425,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZCNCPFFTZ0MNREQ7PR1RTS",
-        "token": "pk_28f8f715bbed2e7b723f51fc109071d7341d87f1acacf7cd6be4d2b131b8a6db",
-        "redacted": "pk_28f***6db",
+        "id": "apk_01MAE3AXV17HH0V4XB762D8KJ5",
+        "token": "pk_164f41d89a7369fb5d9dc1b59264fcb06c359536ae7cf45dd6d88028ee800c27",
+        "redacted": "pk_164***c27",
         "title": "Storefront",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-11-21T15:47:39.343Z",
-        "updated_at": "2026-11-21T15:47:39.343Z",
+        "created_at": "2026-12-22T05:24:39.393Z",
+        "updated_at": "2026-12-22T05:24:39.393Z",
         "deleted_at": null
       }
     }
@@ -452,14 +452,14 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZCNCPFFTZ0MNREQ7PR1RTS",
+        "id": "apk_01MAE3AXV17HH0V4XB762D8KJ5",
         "title": "Storefront",
-        "token": "pk_28f8f715bbed2e7b723f51fc109071d7341d87f1acacf7cd6be4d2b131b8a6db",
-        "redacted": "pk_28f***6db",
+        "token": "pk_164f41d89a7369fb5d9dc1b59264fcb06c359536ae7cf45dd6d88028ee800c27",
+        "redacted": "pk_164***c27",
         "type": "publishable",
         "last_used_at": null,
-        "updated_at": "2026-11-21T15:47:39.343Z",
-        "created_at": "2026-11-21T15:47:39.343Z",
+        "updated_at": "2026-12-22T05:24:39.393Z",
+        "created_at": "2026-12-22T05:24:39.393Z",
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_at": null,
         "revoked_by": null,
@@ -469,7 +469,7 @@
             "name": "Default Sales Channel"
           },
           {
-            "id": "sc_01M7ZCNCKS5HVAR8EN8HP5N378",
+            "id": "sc_01MAE3AXRKEDS74HM8ZCEQKHSK",
             "name": "Second channel"
           }
         ]

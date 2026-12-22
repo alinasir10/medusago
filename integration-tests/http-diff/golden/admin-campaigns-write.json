@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzQ2NzYsImV4cCI6MTc5NTM2MTA3Nn0.z1ffKh3MLBhJUzDLzqePpmYX6550dWtRNKVK8AlJIpo"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY3NjIsImV4cCI6MTc5ODAwMzE2Mn0.yRb1Z25kHM2Ydd-fv2eo_Z91HLFN_YdDsD8Ykel7r8g"
     }
   },
   "promos": {
@@ -51,17 +51,17 @@
     },
     "body": {
       "campaign": {
-        "id": "procamp_01M7ZBB62MHMNSS8MDWY5DPMH5",
+        "id": "procamp_01MAE318AYHM9FHXRTWSE4DTWR",
         "name": "Summer",
         "description": "Summer campaign",
         "campaign_identifier": "SUMMER",
         "starts_at": "2026-06-01T00:00:00.000Z",
         "ends_at": "2026-09-01T00:00:00.000Z",
-        "created_at": "2026-11-21T15:24:36.308Z",
-        "updated_at": "2026-11-21T15:24:36.308Z",
+        "created_at": "2026-12-22T05:19:22.462Z",
+        "updated_at": "2026-12-22T05:19:22.462Z",
         "deleted_at": null,
         "budget": {
-          "id": "probudg_01M7ZBB62MEASBXAD2XK71ZWHG",
+          "id": "probudg_01MAE318AYZ0T8SAK11G29FMRJ",
           "type": "usage",
           "currency_code": null,
           "attribute": null,
@@ -73,10 +73,10 @@
             "value": "0",
             "precision": 20
           },
-          "created_at": "2026-11-21T15:24:36.308Z",
-          "updated_at": "2026-11-21T15:24:36.308Z",
+          "created_at": "2026-12-22T05:19:22.462Z",
+          "updated_at": "2026-12-22T05:19:22.462Z",
           "deleted_at": null,
-          "campaign_id": "procamp_01M7ZBB62MHMNSS8MDWY5DPMH5",
+          "campaign_id": "procamp_01MAE318AYHM9FHXRTWSE4DTWR",
           "limit": 100,
           "used": 0
         }
@@ -170,14 +170,14 @@
     },
     "body": {
       "campaign": {
-        "id": "procamp_01M7ZBB664XHR7RV5Y5PANNJJ9",
+        "id": "procamp_01MAE318C6YA2J0QFX38AQZ0VN",
         "name": "Plain",
         "description": null,
         "campaign_identifier": "PLAIN",
         "starts_at": null,
         "ends_at": null,
-        "created_at": "2026-11-21T15:24:36.420Z",
-        "updated_at": "2026-11-21T15:24:36.420Z",
+        "created_at": "2026-12-22T05:19:22.503Z",
+        "updated_at": "2026-12-22T05:19:22.503Z",
         "deleted_at": null,
         "budget": null
       }
@@ -195,10 +195,10 @@
     },
     "body": {
       "campaign": {
-        "id": "procamp_01M7ZBB66K2VT82Q80GJS0T4JV",
+        "id": "procamp_01MAE318CWQMTN3KMNFVX68XPS",
         "name": "Spend",
         "budget": {
-          "id": "probudg_01M7ZBB66K169WNC91WHN8WSXJ",
+          "id": "probudg_01MAE318CWD7YX2BQAGFDYZ2JV",
           "type": "spend",
           "currency_code": "usd",
           "attribute": null,
@@ -210,10 +210,10 @@
             "value": "0",
             "precision": 20
           },
-          "created_at": "2026-11-21T15:24:36.435Z",
-          "updated_at": "2026-11-21T15:24:36.435Z",
+          "created_at": "2026-12-22T05:19:22.524Z",
+          "updated_at": "2026-12-22T05:19:22.524Z",
           "deleted_at": null,
-          "campaign_id": "procamp_01M7ZBB66K2VT82Q80GJS0T4JV",
+          "campaign_id": "procamp_01MAE318CWQMTN3KMNFVX68XPS",
           "limit": 50,
           "used": 0
         }
@@ -232,10 +232,10 @@
     },
     "body": {
       "campaign": {
-        "id": "procamp_01M7ZBB678PJET4KEPXZTF8QZA",
+        "id": "procamp_01MAE318D84NBJZM9Q6NTPGRBZ",
         "name": "Per customer",
         "budget": {
-          "id": "probudg_01M7ZBB6786VYTT28G5GQQ7WGA",
+          "id": "probudg_01MAE318D9566REK5M7B5RRCGJ",
           "type": "use_by_attribute",
           "currency_code": null,
           "attribute": "customer_id",
@@ -247,10 +247,10 @@
             "value": "0",
             "precision": 20
           },
-          "created_at": "2026-11-21T15:24:36.456Z",
-          "updated_at": "2026-11-21T15:24:36.456Z",
+          "created_at": "2026-12-22T05:19:22.537Z",
+          "updated_at": "2026-12-22T05:19:22.537Z",
           "deleted_at": null,
-          "campaign_id": "procamp_01M7ZBB678PJET4KEPXZTF8QZA",
+          "campaign_id": "procamp_01MAE318D84NBJZM9Q6NTPGRBZ",
           "limit": 1,
           "used": 0
         }
@@ -269,17 +269,17 @@
     },
     "body": {
       "campaign": {
-        "id": "procamp_01M7ZBB62MHMNSS8MDWY5DPMH5",
+        "id": "procamp_01MAE318AYHM9FHXRTWSE4DTWR",
         "name": "Summer",
         "description": "Summer campaign",
         "campaign_identifier": "SUMMER",
         "starts_at": "2026-06-01T00:00:00.000Z",
         "ends_at": "2026-09-01T00:00:00.000Z",
-        "created_at": "2026-11-21T15:24:36.308Z",
-        "updated_at": "2026-11-21T15:24:36.308Z",
+        "created_at": "2026-12-22T05:19:22.462Z",
+        "updated_at": "2026-12-22T05:19:22.462Z",
         "deleted_at": null,
         "budget": {
-          "id": "probudg_01M7ZBB62MEASBXAD2XK71ZWHG",
+          "id": "probudg_01MAE318AYZ0T8SAK11G29FMRJ",
           "type": "usage",
           "currency_code": null,
           "attribute": null,
@@ -291,10 +291,10 @@
             "value": "0",
             "precision": 20
           },
-          "created_at": "2026-11-21T15:24:36.308Z",
-          "updated_at": "2026-11-21T15:24:36.308Z",
+          "created_at": "2026-12-22T05:19:22.462Z",
+          "updated_at": "2026-12-22T05:19:22.462Z",
           "deleted_at": null,
-          "campaign_id": "procamp_01M7ZBB62MHMNSS8MDWY5DPMH5",
+          "campaign_id": "procamp_01MAE318AYHM9FHXRTWSE4DTWR",
           "limit": 100,
           "used": 0
         }
@@ -313,17 +313,17 @@
     },
     "body": {
       "campaign": {
-        "id": "procamp_01M7ZBB62MHMNSS8MDWY5DPMH5",
+        "id": "procamp_01MAE318AYHM9FHXRTWSE4DTWR",
         "name": "Summer 2",
         "description": null,
         "campaign_identifier": "SUMMER",
         "starts_at": "2026-06-01T00:00:00.000Z",
         "ends_at": null,
-        "created_at": "2026-11-21T15:24:36.308Z",
-        "updated_at": "2026-11-21T15:24:36.488Z",
+        "created_at": "2026-12-22T05:19:22.462Z",
+        "updated_at": "2026-12-22T05:19:22.557Z",
         "deleted_at": null,
         "budget": {
-          "id": "probudg_01M7ZBB62MEASBXAD2XK71ZWHG",
+          "id": "probudg_01MAE318AYZ0T8SAK11G29FMRJ",
           "type": "usage",
           "currency_code": null,
           "attribute": null,
@@ -335,10 +335,10 @@
             "value": "0",
             "precision": 20
           },
-          "created_at": "2026-11-21T15:24:36.308Z",
-          "updated_at": "2026-11-21T15:24:36.488Z",
+          "created_at": "2026-12-22T05:19:22.462Z",
+          "updated_at": "2026-12-22T05:19:22.558Z",
           "deleted_at": null,
-          "campaign_id": "procamp_01M7ZBB62MHMNSS8MDWY5DPMH5",
+          "campaign_id": "procamp_01MAE318AYHM9FHXRTWSE4DTWR",
           "limit": 200,
           "used": 0
         }
@@ -403,7 +403,7 @@
     },
     "body": {
       "campaign": {
-        "id": "procamp_01M7ZBB62MHMNSS8MDWY5DPMH5",
+        "id": "procamp_01MAE318AYHM9FHXRTWSE4DTWR",
         "promotions": [
           {
             "code": "FREESHIP",
@@ -425,7 +425,7 @@
     },
     "body": {
       "campaign": {
-        "id": "procamp_01M7ZBB62MHMNSS8MDWY5DPMH5",
+        "id": "procamp_01MAE318AYHM9FHXRTWSE4DTWR",
         "promotions": [
           {
             "code": "FREESHIP",
@@ -447,7 +447,7 @@
     },
     "body": {
       "campaign": {
-        "id": "procamp_01M7ZBB66K2VT82Q80GJS0T4JV",
+        "id": "procamp_01MAE318CWQMTN3KMNFVX68XPS",
         "promotions": []
       }
     }
@@ -464,7 +464,7 @@
     },
     "body": {
       "campaign": {
-        "id": "procamp_01M7ZBB62MHMNSS8MDWY5DPMH5",
+        "id": "procamp_01MAE318AYHM9FHXRTWSE4DTWR",
         "promotions": []
       }
     }
@@ -481,7 +481,7 @@
     },
     "body": {
       "campaign": {
-        "id": "procamp_01M7ZBB62MHMNSS8MDWY5DPMH5"
+        "id": "procamp_01MAE318AYHM9FHXRTWSE4DTWR"
       }
     }
   },
@@ -512,17 +512,17 @@
     },
     "body": {
       "campaign": {
-        "id": "procamp_01M7ZBB62MHMNSS8MDWY5DPMH5",
+        "id": "procamp_01MAE318AYHM9FHXRTWSE4DTWR",
         "name": "Summer 2",
         "description": null,
         "campaign_identifier": "SUMMER",
         "starts_at": "2026-06-01T00:00:00.000Z",
         "ends_at": null,
-        "created_at": "2026-11-21T15:24:36.308Z",
-        "updated_at": "2026-11-21T15:24:36.488Z",
+        "created_at": "2026-12-22T05:19:22.462Z",
+        "updated_at": "2026-12-22T05:19:22.557Z",
         "deleted_at": null,
         "budget": {
-          "id": "probudg_01M7ZBB62MEASBXAD2XK71ZWHG",
+          "id": "probudg_01MAE318AYZ0T8SAK11G29FMRJ",
           "type": "usage",
           "currency_code": null,
           "attribute": null,
@@ -534,10 +534,10 @@
             "value": "0",
             "precision": 20
           },
-          "created_at": "2026-11-21T15:24:36.308Z",
-          "updated_at": "2026-11-21T15:24:36.488Z",
+          "created_at": "2026-12-22T05:19:22.462Z",
+          "updated_at": "2026-12-22T05:19:22.558Z",
           "deleted_at": null,
-          "campaign_id": "procamp_01M7ZBB62MHMNSS8MDWY5DPMH5",
+          "campaign_id": "procamp_01MAE318AYHM9FHXRTWSE4DTWR",
           "limit": 200,
           "used": 0
         },
@@ -560,7 +560,7 @@
         {
           "name": "Per customer",
           "campaign_identifier": "PERCUS",
-          "id": "procamp_01M7ZBB678PJET4KEPXZTF8QZA",
+          "id": "procamp_01MAE318D84NBJZM9Q6NTPGRBZ",
           "budget": {
             "limit": 1,
             "type": "use_by_attribute"
@@ -569,13 +569,13 @@
         {
           "name": "Plain",
           "campaign_identifier": "PLAIN",
-          "id": "procamp_01M7ZBB664XHR7RV5Y5PANNJJ9",
+          "id": "procamp_01MAE318C6YA2J0QFX38AQZ0VN",
           "budget": null
         },
         {
           "name": "Spend",
           "campaign_identifier": "SPEND",
-          "id": "procamp_01M7ZBB66K2VT82Q80GJS0T4JV",
+          "id": "procamp_01MAE318CWQMTN3KMNFVX68XPS",
           "budget": {
             "limit": 50,
             "type": "spend"
@@ -593,7 +593,7 @@
         {
           "name": "Summer 2",
           "campaign_identifier": "SUMMER",
-          "id": "procamp_01M7ZBB62MHMNSS8MDWY5DPMH5",
+          "id": "procamp_01MAE318AYHM9FHXRTWSE4DTWR",
           "budget": {
             "limit": 200,
             "type": "usage"
@@ -616,7 +616,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "procamp_01M7ZBB62MHMNSS8MDWY5DPMH5",
+      "id": "procamp_01MAE318AYHM9FHXRTWSE4DTWR",
       "object": "campaign",
       "deleted": true
     }
@@ -633,7 +633,7 @@
     },
     "body": {
       "type": "not_found",
-      "message": "Campaign with id: procamp_01M7ZBB62MHMNSS8MDWY5DPMH5 was not found"
+      "message": "Campaign with id: procamp_01MAE318AYHM9FHXRTWSE4DTWR was not found"
     }
   },
   "list_after": {
@@ -650,15 +650,15 @@
       "campaigns": [
         {
           "name": "Per customer",
-          "id": "procamp_01M7ZBB678PJET4KEPXZTF8QZA"
+          "id": "procamp_01MAE318D84NBJZM9Q6NTPGRBZ"
         },
         {
           "name": "Plain",
-          "id": "procamp_01M7ZBB664XHR7RV5Y5PANNJJ9"
+          "id": "procamp_01MAE318C6YA2J0QFX38AQZ0VN"
         },
         {
           "name": "Spend",
-          "id": "procamp_01M7ZBB66K2VT82Q80GJS0T4JV"
+          "id": "procamp_01MAE318CWQMTN3KMNFVX68XPS"
         },
         {
           "name": "Spring campaign",

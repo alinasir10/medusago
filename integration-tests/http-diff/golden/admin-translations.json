@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUzNTYsImV4cCI6MTc5NTM2MTc1Nn0.4kskVmw2W3lsKiYzntsz8M9-cxmUlQUlUHwdjroF0UU"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY5MzUsImV4cCI6MTc5ODAwMzMzNX0.wbS-iOLSNG5-vfCvskwYQG1NW9fAxzn7VMVfOmC18Sw"
     }
   },
   "modules": {
@@ -26,13 +26,13 @@
     "body": {
       "modules": [
         {
-          "key": "cache"
-        },
-        {
           "key": "event_bus"
         },
         {
           "key": "locking"
+        },
+        {
+          "key": "caching"
         },
         {
           "key": "search"
@@ -44,7 +44,7 @@
           "key": "inventory"
         },
         {
-          "key": "product"
+          "key": "pricing"
         },
         {
           "key": "promotion"
@@ -53,10 +53,10 @@
           "key": "customer"
         },
         {
-          "key": "sales_channel"
+          "key": "product"
         },
         {
-          "key": "pricing"
+          "key": "sales_channel"
         },
         {
           "key": "cart"
@@ -68,10 +68,10 @@
           "key": "store"
         },
         {
-          "key": "order"
+          "key": "settings"
         },
         {
-          "key": "settings"
+          "key": "order"
         },
         {
           "key": "user"
@@ -92,12 +92,6 @@
           "key": "currency"
         },
         {
-          "key": "payment"
-        },
-        {
-          "key": "notification"
-        },
-        {
           "key": "tax"
         },
         {
@@ -105,6 +99,12 @@
         },
         {
           "key": "translation"
+        },
+        {
+          "key": "notification"
+        },
+        {
+          "key": "payment"
         }
       ]
     }
@@ -122,7 +122,7 @@
     "body": {
       "translation_settings": {
         "product": {
-          "id": "trset_01M7ZBZVFHJM0ERVA50MYE49NJ",
+          "id": "trset_01MAE36E0XX95SAEX7XA096B3F",
           "fields": [
             "title",
             "subtitle",
@@ -148,7 +148,7 @@
     "body": {
       "translation_settings": {
         "product_variant": {
-          "id": "trset_01M7ZBZVFHGAYNSREEMT1K307E",
+          "id": "trset_01MAE36E0XJ01H3DE65YVTMVEH",
           "fields": [
             "title",
             "material"
@@ -255,17 +255,17 @@
         {
           "code": "zh-CN",
           "name": "Chinese Simplified (China)",
-          "id": "loc_01M7ZBZTS9021AZ7SK3TZMCVQA"
+          "id": "loc_01MAE36D78HPKFGS0854Q8R2ZP"
         },
         {
           "code": "vi-VN",
           "name": "Vietnamese (Vietnam)",
-          "id": "loc_01M7ZBZTS9DE6W797M1KX6Z3FN"
+          "id": "loc_01MAE36D78EYM2MM2Y2X97R9ZH"
         },
         {
           "code": "uk-UA",
           "name": "Ukrainian (Ukraine)",
-          "id": "loc_01M7ZBZTS89N6A271K6Z1QYVDM"
+          "id": "loc_01MAE36D7813KS0K3T5XKBW047"
         }
       ],
       "count": 52,
@@ -359,7 +359,7 @@
     "body": {
       "locale": {
         "code": "de-DE",
-        "id": "loc_01M7ZBZTS8DHRFEAA9MF97WW76"
+        "id": "loc_01MAE36D774D8BPWHZ2GJFG0FY"
       }
     }
   },
@@ -476,7 +476,7 @@
         "default_location_id": null,
         "metadata": null,
         "created_at": "2026-11-09T19:54:05.054Z",
-        "updated_at": "2026-11-21T15:35:56.192Z",
+        "updated_at": "2026-12-22T05:22:15.480Z",
         "supported_currencies": [
           {
             "id": "stocur_01M70XZZX0GYPBFZT50SNMMW4E",
@@ -529,34 +529,34 @@
         ],
         "supported_locales": [
           {
-            "id": "stloc_01M7ZBZY125GRRMQPK1NJMM2HP",
+            "id": "stloc_01MAE36H9S1EHHA06SCJV7R620",
             "locale_code": "fr-FR",
             "store_id": "store_01M70XZZVZGMCRNBFVVWA8Q8A3",
-            "created_at": "2026-11-21T15:35:56.190Z",
-            "updated_at": "2026-11-21T15:35:56.190Z",
+            "created_at": "2026-12-22T05:22:15.490Z",
+            "updated_at": "2026-12-22T05:22:15.490Z",
             "deleted_at": null,
             "locale": {
-              "id": "loc_01M7ZBZTS8P07QQB0A9H4EH1R9",
+              "id": "loc_01MAE36D77EDD5P50VTN924F3T",
               "code": "fr-FR",
               "name": "French (France)",
-              "created_at": "2026-11-21T15:35:52.873Z",
-              "updated_at": "2026-11-21T15:35:52.873Z",
+              "created_at": "2026-12-22T05:22:11.304Z",
+              "updated_at": "2026-12-22T05:22:11.304Z",
               "deleted_at": null
             }
           },
           {
-            "id": "stloc_01M7ZBZY1208Q37889NJD2QTAN",
+            "id": "stloc_01MAE36H9S2TTQZW74VNRH1M6Z",
             "locale_code": "de-DE",
             "store_id": "store_01M70XZZVZGMCRNBFVVWA8Q8A3",
-            "created_at": "2026-11-21T15:35:56.190Z",
-            "updated_at": "2026-11-21T15:35:56.190Z",
+            "created_at": "2026-12-22T05:22:15.490Z",
+            "updated_at": "2026-12-22T05:22:15.490Z",
             "deleted_at": null,
             "locale": {
-              "id": "loc_01M7ZBZTS8DHRFEAA9MF97WW76",
+              "id": "loc_01MAE36D774D8BPWHZ2GJFG0FY",
               "code": "de-DE",
               "name": "German (Germany)",
-              "created_at": "2026-11-21T15:35:52.873Z",
-              "updated_at": "2026-11-21T15:35:52.873Z",
+              "created_at": "2026-12-22T05:22:11.304Z",
+              "updated_at": "2026-12-22T05:22:11.304Z",
               "deleted_at": null
             }
           }
@@ -691,7 +691,7 @@
     "body": {
       "created": [
         {
-          "id": "trans_01M7ZBZY2A0QJDDYJW71TJQCV3",
+          "id": "trans_01MAE36HAY7X4YZ8JNW4Q3AH3P",
           "reference_id": "prod_01M70XZZZ49MK9W0NV0YSF74CE",
           "reference": "product",
           "locale_code": "fr-FR",
@@ -722,7 +722,7 @@
     "body": {
       "created": [
         {
-          "id": "trans_01M7ZBZY2SC0NAG43JH88RR68B",
+          "id": "trans_01MAE36HBBPYAPGDFSCR23D43Y",
           "reference_id": "prod_01M70XZZZ49MK9W0NV0YSF74CE",
           "reference": "product",
           "locale_code": "de-DE",
@@ -753,7 +753,7 @@
     "body": {
       "created": [
         {
-          "id": "trans_01M7ZBZY35NGWHP12RQGVQFXHF",
+          "id": "trans_01MAE36HBN34XPXAJFV4507P81",
           "reference_id": "variant_01M70Y000G904MD1KJ0SDSRS44",
           "reference": "product_variant",
           "locale_code": "fr-FR",
@@ -784,7 +784,7 @@
     "body": {
       "created": [
         {
-          "id": "trans_01M7ZBZY3GPGXGA3EDGYW764NS",
+          "id": "trans_01MAE36HC1GP8GEJ3V2B6F9RQX",
           "reference_id": "pcat_01M70XZZYR1AEAYH942Q4KFQG5",
           "reference": "product_category",
           "locale_code": "fr-FR",
@@ -815,7 +815,7 @@
     "body": {
       "created": [
         {
-          "id": "trans_01M7ZBZY3VYRTXB9DBXR9X5AWP",
+          "id": "trans_01MAE36HCABRRDCDGGJZJPJ7ZG",
           "reference_id": "ship_fictional_01",
           "reference": "spaceship",
           "locale_code": "fr-FR",
@@ -888,7 +888,7 @@
     "body": {
       "translations": [
         {
-          "id": "trans_01M7ZBZY2A0QJDDYJW71TJQCV3",
+          "id": "trans_01MAE36HAY7X4YZ8JNW4Q3AH3P",
           "reference_id": "prod_01M70XZZZ49MK9W0NV0YSF74CE",
           "reference": "product",
           "locale_code": "fr-FR",
@@ -898,7 +898,7 @@
           }
         },
         {
-          "id": "trans_01M7ZBZY2SC0NAG43JH88RR68B",
+          "id": "trans_01MAE36HBBPYAPGDFSCR23D43Y",
           "reference_id": "prod_01M70XZZZ49MK9W0NV0YSF74CE",
           "reference": "product",
           "locale_code": "de-DE",
@@ -908,7 +908,7 @@
           }
         },
         {
-          "id": "trans_01M7ZBZY35NGWHP12RQGVQFXHF",
+          "id": "trans_01MAE36HBN34XPXAJFV4507P81",
           "reference_id": "variant_01M70Y000G904MD1KJ0SDSRS44",
           "reference": "product_variant",
           "locale_code": "fr-FR",
@@ -918,7 +918,7 @@
           }
         },
         {
-          "id": "trans_01M7ZBZY3GPGXGA3EDGYW764NS",
+          "id": "trans_01MAE36HC1GP8GEJ3V2B6F9RQX",
           "reference_id": "pcat_01M70XZZYR1AEAYH942Q4KFQG5",
           "reference": "product_category",
           "locale_code": "fr-FR",
@@ -928,7 +928,7 @@
           }
         },
         {
-          "id": "trans_01M7ZBZY3VYRTXB9DBXR9X5AWP",
+          "id": "trans_01MAE36HCABRRDCDGGJZJPJ7ZG",
           "reference_id": "ship_fictional_01",
           "reference": "spaceship",
           "locale_code": "fr-FR",
@@ -953,34 +953,34 @@
     "body": {
       "translations": [
         {
-          "id": "trans_01M7ZBZY2A0QJDDYJW71TJQCV3",
+          "id": "trans_01MAE36HAY7X4YZ8JNW4Q3AH3P",
           "locale_code": "fr-FR",
           "translated_field_count": 2,
-          "created_at": "2026-11-21T15:35:56.234Z"
+          "created_at": "2026-12-22T05:22:15.518Z"
         },
         {
-          "id": "trans_01M7ZBZY2SC0NAG43JH88RR68B",
+          "id": "trans_01MAE36HBBPYAPGDFSCR23D43Y",
           "locale_code": "de-DE",
           "translated_field_count": 1,
-          "created_at": "2026-11-21T15:35:56.249Z"
+          "created_at": "2026-12-22T05:22:15.531Z"
         },
         {
-          "id": "trans_01M7ZBZY35NGWHP12RQGVQFXHF",
+          "id": "trans_01MAE36HBN34XPXAJFV4507P81",
           "locale_code": "fr-FR",
           "translated_field_count": 1,
-          "created_at": "2026-11-21T15:35:56.261Z"
+          "created_at": "2026-12-22T05:22:15.541Z"
         },
         {
-          "id": "trans_01M7ZBZY3GPGXGA3EDGYW764NS",
+          "id": "trans_01MAE36HC1GP8GEJ3V2B6F9RQX",
           "locale_code": "fr-FR",
           "translated_field_count": 2,
-          "created_at": "2026-11-21T15:35:56.272Z"
+          "created_at": "2026-12-22T05:22:15.553Z"
         },
         {
-          "id": "trans_01M7ZBZY3VYRTXB9DBXR9X5AWP",
+          "id": "trans_01MAE36HCABRRDCDGGJZJPJ7ZG",
           "locale_code": "fr-FR",
           "translated_field_count": 0,
-          "created_at": "2026-11-21T15:35:56.283Z"
+          "created_at": "2026-12-22T05:22:15.562Z"
         }
       ],
       "count": 5,
@@ -1001,7 +1001,7 @@
     "body": {
       "translations": [
         {
-          "id": "trans_01M7ZBZY2A0QJDDYJW71TJQCV3",
+          "id": "trans_01MAE36HAY7X4YZ8JNW4Q3AH3P",
           "reference_id": "prod_01M70XZZZ49MK9W0NV0YSF74CE",
           "reference": "product",
           "locale_code": "fr-FR",
@@ -1011,7 +1011,7 @@
           }
         },
         {
-          "id": "trans_01M7ZBZY35NGWHP12RQGVQFXHF",
+          "id": "trans_01MAE36HBN34XPXAJFV4507P81",
           "reference_id": "variant_01M70Y000G904MD1KJ0SDSRS44",
           "reference": "product_variant",
           "locale_code": "fr-FR",
@@ -1039,7 +1039,7 @@
     "body": {
       "translations": [
         {
-          "id": "trans_01M7ZBZY2SC0NAG43JH88RR68B",
+          "id": "trans_01MAE36HBBPYAPGDFSCR23D43Y",
           "reference_id": "prod_01M70XZZZ49MK9W0NV0YSF74CE",
           "reference": "product",
           "locale_code": "de-DE",
@@ -1049,7 +1049,7 @@
           }
         },
         {
-          "id": "trans_01M7ZBZY2A0QJDDYJW71TJQCV3",
+          "id": "trans_01MAE36HAY7X4YZ8JNW4Q3AH3P",
           "reference_id": "prod_01M70XZZZ49MK9W0NV0YSF74CE",
           "reference": "product",
           "locale_code": "fr-FR",
@@ -1077,7 +1077,7 @@
     "body": {
       "translations": [
         {
-          "id": "trans_01M7ZBZY2A0QJDDYJW71TJQCV3",
+          "id": "trans_01MAE36HAY7X4YZ8JNW4Q3AH3P",
           "reference_id": "prod_01M70XZZZ49MK9W0NV0YSF74CE",
           "reference": "product",
           "locale_code": "fr-FR",
@@ -1122,7 +1122,7 @@
     "body": {
       "translations": [
         {
-          "id": "trans_01M7ZBZY35NGWHP12RQGVQFXHF",
+          "id": "trans_01MAE36HBN34XPXAJFV4507P81",
           "reference_id": "variant_01M70Y000G904MD1KJ0SDSRS44",
           "reference": "product_variant",
           "locale_code": "fr-FR",
@@ -1132,7 +1132,7 @@
           }
         },
         {
-          "id": "trans_01M7ZBZY3GPGXGA3EDGYW764NS",
+          "id": "trans_01MAE36HC1GP8GEJ3V2B6F9RQX",
           "reference_id": "pcat_01M70XZZYR1AEAYH942Q4KFQG5",
           "reference": "product_category",
           "locale_code": "fr-FR",
@@ -1176,7 +1176,7 @@
       "created": [],
       "updated": [
         {
-          "id": "trans_01M7ZBZY2A0QJDDYJW71TJQCV3",
+          "id": "trans_01MAE36HAY7X4YZ8JNW4Q3AH3P",
           "reference_id": "prod_01M70XZZZ49MK9W0NV0YSF74CE",
           "reference": "product",
           "locale_code": "fr-FR",
@@ -1222,7 +1222,7 @@
       "created": [],
       "updated": [
         {
-          "id": "trans_01M7ZBZY35NGWHP12RQGVQFXHF",
+          "id": "trans_01MAE36HBN34XPXAJFV4507P81",
           "reference_id": "variant_01M70Y000G904MD1KJ0SDSRS44",
           "reference": "product_variant",
           "locale_code": "fr-FR",
@@ -1253,7 +1253,7 @@
       "created": [],
       "updated": [
         {
-          "id": "trans_01M7ZBZY3GPGXGA3EDGYW764NS",
+          "id": "trans_01MAE36HC1GP8GEJ3V2B6F9RQX",
           "reference_id": "pcat_01M70XZZYR1AEAYH942Q4KFQG5",
           "reference": "product_category",
           "locale_code": "fr-BE",
@@ -1445,7 +1445,7 @@
           "material": null,
           "translations": [
             {
-              "id": "trans_01M7ZBZY2A0QJDDYJW71TJQCV3",
+              "id": "trans_01MAE36HAY7X4YZ8JNW4Q3AH3P",
               "reference_id": "prod_01M70XZZZ49MK9W0NV0YSF74CE",
               "reference": "product",
               "locale_code": "fr-FR",
@@ -1454,12 +1454,12 @@
                 "description": "Une chemise douce"
               },
               "translated_field_count": 1,
-              "created_at": "2026-11-21T15:35:56.234Z",
-              "updated_at": "2026-11-21T15:35:56.338Z",
+              "created_at": "2026-12-22T05:22:15.518Z",
+              "updated_at": "2026-12-22T05:22:15.617Z",
               "deleted_at": null
             },
             {
-              "id": "trans_01M7ZBZY2SC0NAG43JH88RR68B",
+              "id": "trans_01MAE36HBBPYAPGDFSCR23D43Y",
               "reference_id": "prod_01M70XZZZ49MK9W0NV0YSF74CE",
               "reference": "product",
               "locale_code": "de-DE",
@@ -1468,8 +1468,8 @@
                 "subtitle": ""
               },
               "translated_field_count": 1,
-              "created_at": "2026-11-21T15:35:56.249Z",
-              "updated_at": "2026-11-21T15:35:56.249Z",
+              "created_at": "2026-12-22T05:22:15.531Z",
+              "updated_at": "2026-12-22T05:22:15.531Z",
               "deleted_at": null
             }
           ]
@@ -1514,7 +1514,7 @@
           "material": null,
           "translations": [
             {
-              "id": "trans_01M7ZBZY35NGWHP12RQGVQFXHF",
+              "id": "trans_01MAE36HBN34XPXAJFV4507P81",
               "reference_id": "variant_01M70Y000G904MD1KJ0SDSRS44",
               "reference": "product_variant",
               "locale_code": "fr-FR",
@@ -1523,8 +1523,8 @@
                 "material": "Coton"
               },
               "translated_field_count": 2,
-              "created_at": "2026-11-21T15:35:56.261Z",
-              "updated_at": "2026-11-21T15:35:56.357Z",
+              "created_at": "2026-12-22T05:22:15.541Z",
+              "updated_at": "2026-12-22T05:22:15.635Z",
               "deleted_at": null
             }
           ]
@@ -1553,7 +1553,7 @@
           "description": "",
           "translations": [
             {
-              "id": "trans_01M7ZBZY3GPGXGA3EDGYW764NS",
+              "id": "trans_01MAE36HC1GP8GEJ3V2B6F9RQX",
               "reference_id": "pcat_01M70XZZYR1AEAYH942Q4KFQG5",
               "reference": "product_category",
               "locale_code": "fr-BE",
@@ -1562,8 +1562,8 @@
                 "description": "Tout"
               },
               "translated_field_count": 2,
-              "created_at": "2026-11-21T15:35:56.272Z",
-              "updated_at": "2026-11-21T15:35:56.383Z",
+              "created_at": "2026-12-22T05:22:15.553Z",
+              "updated_at": "2026-12-22T05:22:15.649Z",
               "deleted_at": null
             }
           ]
@@ -1620,14 +1620,14 @@
       "created": [],
       "updated": [
         {
-          "id": "trset_01M7ZBZVFHJM0ERVA50MYE49NJ",
+          "id": "trset_01MAE36E0XX95SAEX7XA096B3F",
           "entity_type": "product",
           "fields": [
             "title"
           ],
           "is_active": true,
-          "created_at": "2026-11-21T15:35:53.585Z",
-          "updated_at": "2026-11-21T15:35:56.454Z",
+          "created_at": "2026-12-22T05:22:12.126Z",
+          "updated_at": "2026-12-22T05:22:15.714Z",
           "deleted_at": null
         }
       ],
@@ -1651,7 +1651,7 @@
     "body": {
       "translations": [
         {
-          "id": "trans_01M7ZBZY2SC0NAG43JH88RR68B",
+          "id": "trans_01MAE36HBBPYAPGDFSCR23D43Y",
           "locale_code": "de-DE",
           "translations": {
             "title": "Mondhemd"
@@ -1659,7 +1659,7 @@
           "translated_field_count": 1
         },
         {
-          "id": "trans_01M7ZBZY2A0QJDDYJW71TJQCV3",
+          "id": "trans_01MAE36HAY7X4YZ8JNW4Q3AH3P",
           "locale_code": "fr-FR",
           "translations": {
             "title": "Chemise Solaire"
@@ -1685,7 +1685,7 @@
     "body": {
       "translation_settings": {
         "product": {
-          "id": "trset_01M7ZBZVFHJM0ERVA50MYE49NJ",
+          "id": "trset_01MAE36E0XX95SAEX7XA096B3F",
           "fields": [
             "title"
           ],
@@ -1745,15 +1745,15 @@
       "created": [],
       "updated": [
         {
-          "id": "trset_01M7ZBZVFHGAYNSREEMT1K307E",
+          "id": "trset_01MAE36E0XJ01H3DE65YVTMVEH",
           "entity_type": "product_variant",
           "fields": [
             "title",
             "material"
           ],
           "is_active": false,
-          "created_at": "2026-11-21T15:35:53.585Z",
-          "updated_at": "2026-11-21T15:35:56.505Z",
+          "created_at": "2026-12-22T05:22:12.126Z",
+          "updated_at": "2026-12-22T05:22:15.737Z",
           "deleted_at": null
         }
       ],
@@ -1777,7 +1777,7 @@
     "body": {
       "translation_settings": {
         "product_variant": {
-          "id": "trset_01M7ZBZVFHGAYNSREEMT1K307E",
+          "id": "trset_01MAE36E0XJ01H3DE65YVTMVEH",
           "fields": [],
           "inactive_fields": [
             "title",
@@ -1801,7 +1801,7 @@
     "body": {
       "translations": [
         {
-          "id": "trans_01M7ZBZY35NGWHP12RQGVQFXHF",
+          "id": "trans_01MAE36HBN34XPXAJFV4507P81",
           "translations": {},
           "translated_field_count": 0
         }
@@ -1884,7 +1884,7 @@
     "body": {
       "translation_settings": {
         "product_tag": {
-          "id": "trset_01M7ZBZVFHAZQTN163MBGS244M",
+          "id": "trset_01MAE36E0X8J24K5ZD1P3KJB2Z",
           "fields": [
             "value"
           ],
@@ -1909,7 +1909,7 @@
       "updated": [],
       "deleted": {
         "ids": [
-          "trset_01M7ZBZVFHAZQTN163MBGS244M"
+          "trset_01MAE36E0X8J24K5ZD1P3KJB2Z"
         ],
         "object": "translation_settings",
         "deleted": true
@@ -1943,14 +1943,14 @@
     "body": {
       "created": [
         {
-          "id": "trset_01M7ZBZYD7SCYX231PPDS9V86C",
+          "id": "trset_01MAE36HKEK83CA77HDQYFDB5M",
           "entity_type": "product_tag",
           "fields": [
             "value"
           ],
           "is_active": false,
-          "created_at": "2026-11-21T15:35:56.583Z",
-          "updated_at": "2026-11-21T15:35:56.583Z",
+          "created_at": "2026-12-22T05:22:15.790Z",
+          "updated_at": "2026-12-22T05:22:15.790Z",
           "deleted_at": null
         }
       ],
@@ -1975,7 +1975,7 @@
     "body": {
       "translation_settings": {
         "product_tag": {
-          "id": "trset_01M7ZBZYD7SCYX231PPDS9V86C",
+          "id": "trset_01MAE36HKEK83CA77HDQYFDB5M",
           "fields": [],
           "inactive_fields": [
             "value"
@@ -2000,7 +2000,7 @@
       "updated": [],
       "deleted": {
         "ids": [
-          "trans_01M7ZBZY2SC0NAG43JH88RR68B"
+          "trans_01MAE36HBBPYAPGDFSCR23D43Y"
         ],
         "object": "translation",
         "deleted": true
@@ -2020,7 +2020,7 @@
     "body": {
       "translations": [
         {
-          "id": "trans_01M7ZBZY2A0QJDDYJW71TJQCV3",
+          "id": "trans_01MAE36HAY7X4YZ8JNW4Q3AH3P",
           "locale_code": "fr-FR"
         }
       ],
@@ -2084,7 +2084,7 @@
     "body": {
       "created": [
         {
-          "id": "trans_01M7ZBZYE9KX58R87BEVMXG4JB",
+          "id": "trans_01MAE36HMEV07E7D5ZQWVHVWFT",
           "reference_id": "prod_01M70XZZZ49MK9W0NV0YSF74CE",
           "reference": "product",
           "locale_code": "de-DE",

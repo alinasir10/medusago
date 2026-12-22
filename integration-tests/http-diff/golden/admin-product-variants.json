@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUxNzcsImV4cCI6MTc5NTM2MTU3N30.0aHfLsZap9BUasz6ZKxlVzqhF5LcwPojDfoG-7kmY28"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY4NzMsImV4cCI6MTc5ODAwMzI3M30.xMQGNgrx2MhnH3IshIOuvlvoWC9FVFgkzxrRwcD9OqM"
     }
   },
   "refs": {
@@ -69,8 +69,8 @@
               "deleted_at": null,
               "values": [
                 {
-                  "id": "optval_01M70XZZZ5FRYNZQFJET8FF6S7",
-                  "value": "Black",
+                  "id": "optval_01M70XZZZ57SGF5PDPJ2JG6EJN",
+                  "value": "White",
                   "rank": null,
                   "metadata": null,
                   "option_id": "opt_01M70XZZZ4S5Y9QDKWGS85RWED",
@@ -79,8 +79,8 @@
                   "deleted_at": null
                 },
                 {
-                  "id": "optval_01M70XZZZ57SGF5PDPJ2JG6EJN",
-                  "value": "White",
+                  "id": "optval_01M70XZZZ5FRYNZQFJET8FF6S7",
+                  "value": "Black",
                   "rank": null,
                   "metadata": null,
                   "option_id": "opt_01M70XZZZ4S5Y9QDKWGS85RWED",
@@ -268,45 +268,45 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZBTFCGY0CGWNEYYM07GR8N",
+        "id": "prod_01MAE34N8D5NV8WH9YXXMMQBM4",
         "options": [
           {
-            "id": "opt_01M7ZBTFCG535PETRC54DNAPN4",
+            "id": "opt_01MAE34N8DYPVS1X41FRXQCXNV",
             "title": "Size",
             "is_exclusive": true,
             "metadata": null,
-            "created_at": "2026-11-21T15:32:57.362Z",
-            "updated_at": "2026-11-21T15:32:57.362Z",
+            "created_at": "2026-12-22T05:21:13.998Z",
+            "updated_at": "2026-12-22T05:21:13.998Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7ZBTFCHXM5PB035FQR97WSH",
-                "value": "L",
-                "rank": null,
-                "metadata": null,
-                "option_id": "opt_01M7ZBTFCG535PETRC54DNAPN4",
-                "created_at": "2026-11-21T15:32:57.362Z",
-                "updated_at": "2026-11-21T15:32:57.362Z",
-                "deleted_at": null
-              },
-              {
-                "id": "optval_01M7ZBTFCHQSFGBP169TGHTFHT",
-                "value": "M",
-                "rank": null,
-                "metadata": null,
-                "option_id": "opt_01M7ZBTFCG535PETRC54DNAPN4",
-                "created_at": "2026-11-21T15:32:57.362Z",
-                "updated_at": "2026-11-21T15:32:57.362Z",
-                "deleted_at": null
-              },
-              {
-                "id": "optval_01M7ZBTFCHGPC0XFMQBENKCG5A",
+                "id": "optval_01MAE34N8EY022VJXTXHR4PPQ5",
                 "value": "S",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZBTFCG535PETRC54DNAPN4",
-                "created_at": "2026-11-21T15:32:57.362Z",
-                "updated_at": "2026-11-21T15:32:57.362Z",
+                "option_id": "opt_01MAE34N8DYPVS1X41FRXQCXNV",
+                "created_at": "2026-12-22T05:21:13.999Z",
+                "updated_at": "2026-12-22T05:21:13.999Z",
+                "deleted_at": null
+              },
+              {
+                "id": "optval_01MAE34N8E4SDG2VM6AH1RX4QQ",
+                "value": "M",
+                "rank": 1,
+                "metadata": null,
+                "option_id": "opt_01MAE34N8DYPVS1X41FRXQCXNV",
+                "created_at": "2026-12-22T05:21:13.999Z",
+                "updated_at": "2026-12-22T05:21:13.999Z",
+                "deleted_at": null
+              },
+              {
+                "id": "optval_01MAE34N8ECRWEE0520VYBGRFJ",
+                "value": "L",
+                "rank": 2,
+                "metadata": null,
+                "option_id": "opt_01MAE34N8DYPVS1X41FRXQCXNV",
+                "created_at": "2026-12-22T05:21:13.999Z",
+                "updated_at": "2026-12-22T05:21:13.999Z",
                 "deleted_at": null
               }
             ]
@@ -327,10 +327,10 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZBTFCGY0CGWNEYYM07GR8N",
+        "id": "prod_01MAE34N8D5NV8WH9YXXMMQBM4",
         "variants": [
           {
-            "id": "variant_01M7ZBTFDQW0TFXWBBTJ1Y0KZC",
+            "id": "variant_01MAE34N9N86ZGBSM1ZCP4D9NW",
             "title": "S",
             "sku": "LAB-S",
             "barcode": null,
@@ -349,52 +349,52 @@
             "metadata": null,
             "variant_rank": 0,
             "thumbnail": null,
-            "product_id": "prod_01M7ZBTFCGY0CGWNEYYM07GR8N",
-            "created_at": "2026-11-21T15:32:57.399Z",
-            "updated_at": "2026-11-21T15:32:57.399Z",
+            "product_id": "prod_01MAE34N8D5NV8WH9YXXMMQBM4",
+            "created_at": "2026-12-22T05:21:14.038Z",
+            "updated_at": "2026-12-22T05:21:14.038Z",
             "deleted_at": null,
             "options": [
               {
-                "id": "optval_01M7ZBTFCHGPC0XFMQBENKCG5A",
+                "id": "optval_01MAE34N8EY022VJXTXHR4PPQ5",
                 "value": "S",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZBTFCG535PETRC54DNAPN4",
+                "option_id": "opt_01MAE34N8DYPVS1X41FRXQCXNV",
                 "option": {
-                  "id": "opt_01M7ZBTFCG535PETRC54DNAPN4"
+                  "id": "opt_01MAE34N8DYPVS1X41FRXQCXNV"
                 },
-                "created_at": "2026-11-21T15:32:57.362Z",
-                "updated_at": "2026-11-21T15:32:57.362Z",
+                "created_at": "2026-12-22T05:21:13.999Z",
+                "updated_at": "2026-12-22T05:21:13.999Z",
                 "deleted_at": null
               }
             ],
             "prices": [
               {
-                "id": "price_01M7ZBTFEJ93TQG1NPPEK8X0VC",
+                "id": "price_01MAE34NABNFK7EJJTHVYNE0Y3",
                 "amount": 10,
                 "currency_code": "eur",
                 "min_quantity": null,
                 "max_quantity": null,
-                "variant_id": "variant_01M7ZBTFDQW0TFXWBBTJ1Y0KZC",
-                "created_at": "2026-11-21T15:32:57.427Z",
-                "updated_at": "2026-11-21T15:32:57.427Z",
+                "variant_id": "variant_01MAE34N9N86ZGBSM1ZCP4D9NW",
+                "created_at": "2026-12-22T05:21:14.059Z",
+                "updated_at": "2026-12-22T05:21:14.059Z",
                 "rules": {}
               },
               {
-                "id": "price_01M7ZBTFEJCJ7RM9Y6PZHS2QT7",
+                "id": "price_01MAE34NABNKX1N8Y1FMD7B1TT",
                 "amount": 12,
                 "currency_code": "usd",
                 "min_quantity": null,
                 "max_quantity": null,
-                "variant_id": "variant_01M7ZBTFDQW0TFXWBBTJ1Y0KZC",
-                "created_at": "2026-11-21T15:32:57.427Z",
-                "updated_at": "2026-11-21T15:32:57.427Z",
+                "variant_id": "variant_01MAE34N9N86ZGBSM1ZCP4D9NW",
+                "created_at": "2026-12-22T05:21:14.059Z",
+                "updated_at": "2026-12-22T05:21:14.059Z",
                 "rules": {}
               }
             ]
           },
           {
-            "id": "variant_01M7ZBTFFW32HR5798QAZAY5A8",
+            "id": "variant_01MAE34NBD45WARF1H67KMRDRV",
             "title": "M",
             "sku": "LAB-M",
             "barcode": null,
@@ -413,35 +413,35 @@
             "metadata": null,
             "variant_rank": 0,
             "thumbnail": null,
-            "product_id": "prod_01M7ZBTFCGY0CGWNEYYM07GR8N",
-            "created_at": "2026-11-21T15:32:57.468Z",
-            "updated_at": "2026-11-21T15:32:57.468Z",
+            "product_id": "prod_01MAE34N8D5NV8WH9YXXMMQBM4",
+            "created_at": "2026-12-22T05:21:14.093Z",
+            "updated_at": "2026-12-22T05:21:14.093Z",
             "deleted_at": null,
             "options": [
               {
-                "id": "optval_01M7ZBTFCHQSFGBP169TGHTFHT",
+                "id": "optval_01MAE34N8E4SDG2VM6AH1RX4QQ",
                 "value": "M",
-                "rank": null,
+                "rank": 1,
                 "metadata": null,
-                "option_id": "opt_01M7ZBTFCG535PETRC54DNAPN4",
+                "option_id": "opt_01MAE34N8DYPVS1X41FRXQCXNV",
                 "option": {
-                  "id": "opt_01M7ZBTFCG535PETRC54DNAPN4"
+                  "id": "opt_01MAE34N8DYPVS1X41FRXQCXNV"
                 },
-                "created_at": "2026-11-21T15:32:57.362Z",
-                "updated_at": "2026-11-21T15:32:57.362Z",
+                "created_at": "2026-12-22T05:21:13.999Z",
+                "updated_at": "2026-12-22T05:21:13.999Z",
                 "deleted_at": null
               }
             ],
             "prices": [
               {
-                "id": "price_01M7ZBTFH6DWHK0X3S6VEQKJ4F",
+                "id": "price_01MAE34NBSWMCW0Y9WKA89DXJP",
                 "amount": 11,
                 "currency_code": "eur",
                 "min_quantity": null,
                 "max_quantity": null,
-                "variant_id": "variant_01M7ZBTFFW32HR5798QAZAY5A8",
-                "created_at": "2026-11-21T15:32:57.511Z",
-                "updated_at": "2026-11-21T15:32:57.511Z",
+                "variant_id": "variant_01MAE34NBD45WARF1H67KMRDRV",
+                "created_at": "2026-12-22T05:21:14.105Z",
+                "updated_at": "2026-12-22T05:21:14.105Z",
                 "rules": {}
               }
             ]
@@ -508,82 +508,82 @@
     "body": {
       "variants": [
         {
-          "id": "variant_01M7ZBTFDQW0TFXWBBTJ1Y0KZC",
+          "id": "variant_01MAE34N9N86ZGBSM1ZCP4D9NW",
           "title": "S",
           "sku": "LAB-S",
           "manage_inventory": true,
           "options": [
             {
-              "id": "optval_01M7ZBTFCHGPC0XFMQBENKCG5A",
+              "id": "optval_01MAE34N8EY022VJXTXHR4PPQ5",
               "value": "S",
-              "rank": null,
+              "rank": 0,
               "metadata": null,
-              "option_id": "opt_01M7ZBTFCG535PETRC54DNAPN4",
+              "option_id": "opt_01MAE34N8DYPVS1X41FRXQCXNV",
               "option": {
-                "id": "opt_01M7ZBTFCG535PETRC54DNAPN4"
+                "id": "opt_01MAE34N8DYPVS1X41FRXQCXNV"
               },
-              "created_at": "2026-11-21T15:32:57.362Z",
-              "updated_at": "2026-11-21T15:32:57.362Z",
+              "created_at": "2026-12-22T05:21:13.999Z",
+              "updated_at": "2026-12-22T05:21:13.999Z",
               "deleted_at": null
             }
           ],
           "inventory_quantity": 0,
           "prices": [
             {
-              "id": "price_01M7ZBTFEJ93TQG1NPPEK8X0VC",
+              "id": "price_01MAE34NABNFK7EJJTHVYNE0Y3",
               "amount": 10,
               "currency_code": "eur",
               "min_quantity": null,
               "max_quantity": null,
-              "variant_id": "variant_01M7ZBTFDQW0TFXWBBTJ1Y0KZC",
-              "created_at": "2026-11-21T15:32:57.427Z",
-              "updated_at": "2026-11-21T15:32:57.427Z",
+              "variant_id": "variant_01MAE34N9N86ZGBSM1ZCP4D9NW",
+              "created_at": "2026-12-22T05:21:14.059Z",
+              "updated_at": "2026-12-22T05:21:14.059Z",
               "rules": {}
             },
             {
-              "id": "price_01M7ZBTFEJCJ7RM9Y6PZHS2QT7",
+              "id": "price_01MAE34NABNKX1N8Y1FMD7B1TT",
               "amount": 12,
               "currency_code": "usd",
               "min_quantity": null,
               "max_quantity": null,
-              "variant_id": "variant_01M7ZBTFDQW0TFXWBBTJ1Y0KZC",
-              "created_at": "2026-11-21T15:32:57.427Z",
-              "updated_at": "2026-11-21T15:32:57.427Z",
+              "variant_id": "variant_01MAE34N9N86ZGBSM1ZCP4D9NW",
+              "created_at": "2026-12-22T05:21:14.059Z",
+              "updated_at": "2026-12-22T05:21:14.059Z",
               "rules": {}
             }
           ]
         },
         {
-          "id": "variant_01M7ZBTFFW32HR5798QAZAY5A8",
+          "id": "variant_01MAE34NBD45WARF1H67KMRDRV",
           "title": "M",
           "sku": "LAB-M",
           "manage_inventory": true,
           "options": [
             {
-              "id": "optval_01M7ZBTFCHQSFGBP169TGHTFHT",
+              "id": "optval_01MAE34N8E4SDG2VM6AH1RX4QQ",
               "value": "M",
-              "rank": null,
+              "rank": 1,
               "metadata": null,
-              "option_id": "opt_01M7ZBTFCG535PETRC54DNAPN4",
+              "option_id": "opt_01MAE34N8DYPVS1X41FRXQCXNV",
               "option": {
-                "id": "opt_01M7ZBTFCG535PETRC54DNAPN4"
+                "id": "opt_01MAE34N8DYPVS1X41FRXQCXNV"
               },
-              "created_at": "2026-11-21T15:32:57.362Z",
-              "updated_at": "2026-11-21T15:32:57.362Z",
+              "created_at": "2026-12-22T05:21:13.999Z",
+              "updated_at": "2026-12-22T05:21:13.999Z",
               "deleted_at": null
             }
           ],
           "inventory_quantity": 0,
           "prices": [
             {
-              "id": "price_01M7ZBTFH6DWHK0X3S6VEQKJ4F",
+              "id": "price_01MAE34NBSWMCW0Y9WKA89DXJP",
               "amount": 11,
               "currency_code": "eur",
               "min_quantity": null,
               "max_quantity": null,
-              "variant_id": "variant_01M7ZBTFFW32HR5798QAZAY5A8",
-              "created_at": "2026-11-21T15:32:57.511Z",
-              "updated_at": "2026-11-21T15:32:57.511Z",
+              "variant_id": "variant_01MAE34NBD45WARF1H67KMRDRV",
+              "created_at": "2026-12-22T05:21:14.105Z",
+              "updated_at": "2026-12-22T05:21:14.105Z",
               "rules": {}
             }
           ]
@@ -606,7 +606,7 @@
     },
     "body": {
       "variant": {
-        "id": "variant_01M7ZBTFDQW0TFXWBBTJ1Y0KZC",
+        "id": "variant_01MAE34N9N86ZGBSM1ZCP4D9NW",
         "title": "S",
         "sku": "LAB-S",
         "thumbnail": null,
@@ -625,46 +625,46 @@
         "width": null,
         "metadata": null,
         "variant_rank": 0,
-        "product_id": "prod_01M7ZBTFCGY0CGWNEYYM07GR8N",
-        "created_at": "2026-11-21T15:32:57.399Z",
-        "updated_at": "2026-11-21T15:32:57.399Z",
+        "product_id": "prod_01MAE34N8D5NV8WH9YXXMMQBM4",
+        "created_at": "2026-12-22T05:21:14.038Z",
+        "updated_at": "2026-12-22T05:21:14.038Z",
         "deleted_at": null,
         "options": [
           {
-            "id": "optval_01M7ZBTFCHGPC0XFMQBENKCG5A",
+            "id": "optval_01MAE34N8EY022VJXTXHR4PPQ5",
             "value": "S",
-            "rank": null,
+            "rank": 0,
             "metadata": null,
-            "option_id": "opt_01M7ZBTFCG535PETRC54DNAPN4",
+            "option_id": "opt_01MAE34N8DYPVS1X41FRXQCXNV",
             "option": {
-              "id": "opt_01M7ZBTFCG535PETRC54DNAPN4"
+              "id": "opt_01MAE34N8DYPVS1X41FRXQCXNV"
             },
-            "created_at": "2026-11-21T15:32:57.362Z",
-            "updated_at": "2026-11-21T15:32:57.362Z",
+            "created_at": "2026-12-22T05:21:13.999Z",
+            "updated_at": "2026-12-22T05:21:13.999Z",
             "deleted_at": null
           }
         ],
         "prices": [
           {
-            "id": "price_01M7ZBTFEJ93TQG1NPPEK8X0VC",
+            "id": "price_01MAE34NABNFK7EJJTHVYNE0Y3",
             "amount": 10,
             "currency_code": "eur",
             "min_quantity": null,
             "max_quantity": null,
-            "variant_id": "variant_01M7ZBTFDQW0TFXWBBTJ1Y0KZC",
-            "created_at": "2026-11-21T15:32:57.427Z",
-            "updated_at": "2026-11-21T15:32:57.427Z",
+            "variant_id": "variant_01MAE34N9N86ZGBSM1ZCP4D9NW",
+            "created_at": "2026-12-22T05:21:14.059Z",
+            "updated_at": "2026-12-22T05:21:14.059Z",
             "rules": {}
           },
           {
-            "id": "price_01M7ZBTFEJCJ7RM9Y6PZHS2QT7",
+            "id": "price_01MAE34NABNKX1N8Y1FMD7B1TT",
             "amount": 12,
             "currency_code": "usd",
             "min_quantity": null,
             "max_quantity": null,
-            "variant_id": "variant_01M7ZBTFDQW0TFXWBBTJ1Y0KZC",
-            "created_at": "2026-11-21T15:32:57.427Z",
-            "updated_at": "2026-11-21T15:32:57.427Z",
+            "variant_id": "variant_01MAE34N9N86ZGBSM1ZCP4D9NW",
+            "created_at": "2026-12-22T05:21:14.059Z",
+            "updated_at": "2026-12-22T05:21:14.059Z",
             "rules": {}
           }
         ]
@@ -695,10 +695,10 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZBTFCGY0CGWNEYYM07GR8N",
+        "id": "prod_01MAE34N8D5NV8WH9YXXMMQBM4",
         "variants": [
           {
-            "id": "variant_01M7ZBTFDQW0TFXWBBTJ1Y0KZC",
+            "id": "variant_01MAE34N9N86ZGBSM1ZCP4D9NW",
             "title": "Small",
             "sku": "LAB-SMALL",
             "barcode": null,
@@ -719,13 +719,13 @@
             },
             "variant_rank": 0,
             "thumbnail": null,
-            "product_id": "prod_01M7ZBTFCGY0CGWNEYYM07GR8N",
-            "created_at": "2026-11-21T15:32:57.399Z",
-            "updated_at": "2026-11-21T15:32:57.612Z",
+            "product_id": "prod_01MAE34N8D5NV8WH9YXXMMQBM4",
+            "created_at": "2026-12-22T05:21:14.038Z",
+            "updated_at": "2026-12-22T05:21:14.182Z",
             "deleted_at": null
           },
           {
-            "id": "variant_01M7ZBTFFW32HR5798QAZAY5A8",
+            "id": "variant_01MAE34NBD45WARF1H67KMRDRV",
             "title": "M",
             "sku": "LAB-M",
             "barcode": null,
@@ -744,9 +744,9 @@
             "metadata": null,
             "variant_rank": 0,
             "thumbnail": null,
-            "product_id": "prod_01M7ZBTFCGY0CGWNEYYM07GR8N",
-            "created_at": "2026-11-21T15:32:57.468Z",
-            "updated_at": "2026-11-21T15:32:57.468Z",
+            "product_id": "prod_01MAE34N8D5NV8WH9YXXMMQBM4",
+            "created_at": "2026-12-22T05:21:14.093Z",
+            "updated_at": "2026-12-22T05:21:14.093Z",
             "deleted_at": null
           }
         ]
@@ -765,47 +765,47 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZBTFCGY0CGWNEYYM07GR8N",
+        "id": "prod_01MAE34N8D5NV8WH9YXXMMQBM4",
         "variants": [
           {
-            "id": "variant_01M7ZBTFDQW0TFXWBBTJ1Y0KZC",
+            "id": "variant_01MAE34N9N86ZGBSM1ZCP4D9NW",
             "prices": [
               {
-                "id": "price_01M7ZBTFEJ93TQG1NPPEK8X0VC",
+                "id": "price_01MAE34NABNFK7EJJTHVYNE0Y3",
                 "amount": 15,
                 "currency_code": "eur",
                 "min_quantity": null,
                 "max_quantity": null,
-                "variant_id": "variant_01M7ZBTFDQW0TFXWBBTJ1Y0KZC",
-                "created_at": "2026-11-21T15:32:57.427Z",
-                "updated_at": "2026-11-21T15:32:57.657Z",
+                "variant_id": "variant_01MAE34N9N86ZGBSM1ZCP4D9NW",
+                "created_at": "2026-12-22T05:21:14.059Z",
+                "updated_at": "2026-12-22T05:21:14.202Z",
                 "rules": {}
               },
               {
-                "id": "price_01M7ZBTFNK6Z3GMK24223PVK4Y",
+                "id": "price_01MAE34NEQ6CYS1XXKE2J1YE6Q",
                 "amount": 99,
                 "currency_code": "gbp",
                 "min_quantity": null,
                 "max_quantity": null,
-                "variant_id": "variant_01M7ZBTFDQW0TFXWBBTJ1Y0KZC",
-                "created_at": "2026-11-21T15:32:57.651Z",
-                "updated_at": "2026-11-21T15:32:57.651Z",
+                "variant_id": "variant_01MAE34N9N86ZGBSM1ZCP4D9NW",
+                "created_at": "2026-12-22T05:21:14.199Z",
+                "updated_at": "2026-12-22T05:21:14.199Z",
                 "rules": {}
               }
             ]
           },
           {
-            "id": "variant_01M7ZBTFFW32HR5798QAZAY5A8",
+            "id": "variant_01MAE34NBD45WARF1H67KMRDRV",
             "prices": [
               {
-                "id": "price_01M7ZBTFH6DWHK0X3S6VEQKJ4F",
+                "id": "price_01MAE34NBSWMCW0Y9WKA89DXJP",
                 "amount": 11,
                 "currency_code": "eur",
                 "min_quantity": null,
                 "max_quantity": null,
-                "variant_id": "variant_01M7ZBTFFW32HR5798QAZAY5A8",
-                "created_at": "2026-11-21T15:32:57.511Z",
-                "updated_at": "2026-11-21T15:32:57.511Z",
+                "variant_id": "variant_01MAE34NBD45WARF1H67KMRDRV",
+                "created_at": "2026-12-22T05:21:14.105Z",
+                "updated_at": "2026-12-22T05:21:14.105Z",
                 "rules": {
                   "region_id": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9"
                 }
@@ -828,20 +828,20 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZBTFCGY0CGWNEYYM07GR8N",
+        "id": "prod_01MAE34N8D5NV8WH9YXXMMQBM4",
         "variants": [
           {
-            "id": "variant_01M7ZBTFDQW0TFXWBBTJ1Y0KZC",
+            "id": "variant_01MAE34N9N86ZGBSM1ZCP4D9NW",
             "prices": [
               {
-                "id": "price_01M7ZBTFEJ93TQG1NPPEK8X0VC",
+                "id": "price_01MAE34NABNFK7EJJTHVYNE0Y3",
                 "amount": 16,
                 "currency_code": "eur",
                 "min_quantity": null,
                 "max_quantity": null,
-                "variant_id": "variant_01M7ZBTFDQW0TFXWBBTJ1Y0KZC",
-                "created_at": "2026-11-21T15:32:57.427Z",
-                "updated_at": "2026-11-21T15:32:57.699Z",
+                "variant_id": "variant_01MAE34N9N86ZGBSM1ZCP4D9NW",
+                "created_at": "2026-12-22T05:21:14.059Z",
+                "updated_at": "2026-12-22T05:21:14.228Z",
                 "rules": {
                   "region_id": "reg_01M70XZZXEVGVSAJJZV0JE97QY"
                 }
@@ -849,17 +849,17 @@
             ]
           },
           {
-            "id": "variant_01M7ZBTFFW32HR5798QAZAY5A8",
+            "id": "variant_01MAE34NBD45WARF1H67KMRDRV",
             "prices": [
               {
-                "id": "price_01M7ZBTFH6DWHK0X3S6VEQKJ4F",
+                "id": "price_01MAE34NBSWMCW0Y9WKA89DXJP",
                 "amount": 11,
                 "currency_code": "eur",
                 "min_quantity": null,
                 "max_quantity": null,
-                "variant_id": "variant_01M7ZBTFFW32HR5798QAZAY5A8",
-                "created_at": "2026-11-21T15:32:57.511Z",
-                "updated_at": "2026-11-21T15:32:57.511Z",
+                "variant_id": "variant_01MAE34NBD45WARF1H67KMRDRV",
+                "created_at": "2026-12-22T05:21:14.105Z",
+                "updated_at": "2026-12-22T05:21:14.105Z",
                 "rules": {
                   "region_id": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9"
                 }
@@ -882,40 +882,40 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZBTFCGY0CGWNEYYM07GR8N",
+        "id": "prod_01MAE34N8D5NV8WH9YXXMMQBM4",
         "variants": [
           {
-            "id": "variant_01M7ZBTFDQW0TFXWBBTJ1Y0KZC",
+            "id": "variant_01MAE34N9N86ZGBSM1ZCP4D9NW",
             "options": [
               {
-                "id": "optval_01M7ZBTFCHXM5PB035FQR97WSH",
+                "id": "optval_01MAE34N8ECRWEE0520VYBGRFJ",
                 "value": "L",
-                "rank": null,
+                "rank": 2,
                 "metadata": null,
-                "option_id": "opt_01M7ZBTFCG535PETRC54DNAPN4",
+                "option_id": "opt_01MAE34N8DYPVS1X41FRXQCXNV",
                 "option": {
-                  "id": "opt_01M7ZBTFCG535PETRC54DNAPN4"
+                  "id": "opt_01MAE34N8DYPVS1X41FRXQCXNV"
                 },
-                "created_at": "2026-11-21T15:32:57.362Z",
-                "updated_at": "2026-11-21T15:32:57.362Z",
+                "created_at": "2026-12-22T05:21:13.999Z",
+                "updated_at": "2026-12-22T05:21:13.999Z",
                 "deleted_at": null
               }
             ]
           },
           {
-            "id": "variant_01M7ZBTFFW32HR5798QAZAY5A8",
+            "id": "variant_01MAE34NBD45WARF1H67KMRDRV",
             "options": [
               {
-                "id": "optval_01M7ZBTFCHQSFGBP169TGHTFHT",
+                "id": "optval_01MAE34N8E4SDG2VM6AH1RX4QQ",
                 "value": "M",
-                "rank": null,
+                "rank": 1,
                 "metadata": null,
-                "option_id": "opt_01M7ZBTFCG535PETRC54DNAPN4",
+                "option_id": "opt_01MAE34N8DYPVS1X41FRXQCXNV",
                 "option": {
-                  "id": "opt_01M7ZBTFCG535PETRC54DNAPN4"
+                  "id": "opt_01MAE34N8DYPVS1X41FRXQCXNV"
                 },
-                "created_at": "2026-11-21T15:32:57.362Z",
-                "updated_at": "2026-11-21T15:32:57.362Z",
+                "created_at": "2026-12-22T05:21:13.999Z",
+                "updated_at": "2026-12-22T05:21:13.999Z",
                 "deleted_at": null
               }
             ]
@@ -951,24 +951,24 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZBTFCGY0CGWNEYYM07GR8N",
+        "id": "prod_01MAE34N8D5NV8WH9YXXMMQBM4",
         "variants": [
           {
             "manage_inventory": false,
-            "id": "variant_01M7ZBTFDQW0TFXWBBTJ1Y0KZC",
+            "id": "variant_01MAE34N9N86ZGBSM1ZCP4D9NW",
             "inventory_items": []
           },
           {
             "manage_inventory": true,
-            "id": "variant_01M7ZBTFFW32HR5798QAZAY5A8",
+            "id": "variant_01MAE34NBD45WARF1H67KMRDRV",
             "inventory_items": [
               {
-                "variant_id": "variant_01M7ZBTFFW32HR5798QAZAY5A8",
-                "inventory_item_id": "iitem_01M7ZBTFGH80JHQVDGN67RZ4GX",
-                "id": "pvitem_01M7ZBTFGW2DRQCJ6J1CPBWJVV",
+                "variant_id": "variant_01MAE34NBD45WARF1H67KMRDRV",
+                "inventory_item_id": "iitem_01MAE34NBJ0W6ADSRF9SRR97JP",
+                "id": "pvitem_01MAE34NBQC66A6THD58TF1FTV",
                 "required_quantity": 1,
-                "created_at": "2026-11-21T15:32:57.500Z",
-                "updated_at": "2026-11-21T15:32:57.500Z",
+                "created_at": "2026-12-22T05:21:14.115Z",
+                "updated_at": "2026-12-22T05:21:14.115Z",
                 "deleted_at": null
               }
             ]
@@ -989,34 +989,34 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZBTFCGY0CGWNEYYM07GR8N",
+        "id": "prod_01MAE34N8D5NV8WH9YXXMMQBM4",
         "variants": [
           {
             "manage_inventory": true,
-            "id": "variant_01M7ZBTFDQW0TFXWBBTJ1Y0KZC",
+            "id": "variant_01MAE34N9N86ZGBSM1ZCP4D9NW",
             "inventory_items": [
               {
                 "required_quantity": 1,
-                "variant_id": "variant_01M7ZBTFDQW0TFXWBBTJ1Y0KZC",
-                "inventory_item_id": "iitem_01M7ZBTFTSJM44RX43CDB6Q86V",
+                "variant_id": "variant_01MAE34N9N86ZGBSM1ZCP4D9NW",
+                "inventory_item_id": "iitem_01MAE34NHYBSSD8J66KV7G1VHC",
                 "inventory": {
                   "sku": "LAB-SMALL",
-                  "id": "iitem_01M7ZBTFTSJM44RX43CDB6Q86V"
+                  "id": "iitem_01MAE34NHYBSSD8J66KV7G1VHC"
                 }
               }
             ]
           },
           {
             "manage_inventory": true,
-            "id": "variant_01M7ZBTFFW32HR5798QAZAY5A8",
+            "id": "variant_01MAE34NBD45WARF1H67KMRDRV",
             "inventory_items": [
               {
                 "required_quantity": 1,
-                "variant_id": "variant_01M7ZBTFFW32HR5798QAZAY5A8",
-                "inventory_item_id": "iitem_01M7ZBTFGH80JHQVDGN67RZ4GX",
+                "variant_id": "variant_01MAE34NBD45WARF1H67KMRDRV",
+                "inventory_item_id": "iitem_01MAE34NBJ0W6ADSRF9SRR97JP",
                 "inventory": {
                   "sku": "LAB-M",
-                  "id": "iitem_01M7ZBTFGH80JHQVDGN67RZ4GX"
+                  "id": "iitem_01MAE34NBJ0W6ADSRF9SRR97JP"
                 }
               }
             ]
@@ -1068,7 +1068,7 @@
     },
     "body": {
       "type": "not_found",
-      "message": "Variant with id: variant_01M7ZBTFDQW0TFXWBBTJ1Y0KZC was not found on product with id: prod_01M70XZZZ4FBS8GYD7B7RQYZPR"
+      "message": "Variant with id: variant_01MAE34N9N86ZGBSM1ZCP4D9NW was not found on product with id: prod_01M70XZZZ4FBS8GYD7B7RQYZPR"
     }
   },
   "del_variant": {
@@ -1082,14 +1082,14 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "variant_01M7ZBTFFW32HR5798QAZAY5A8",
+      "id": "variant_01MAE34NBD45WARF1H67KMRDRV",
       "object": "variant",
       "deleted": true,
       "parent": {
-        "id": "prod_01M7ZBTFCGY0CGWNEYYM07GR8N",
+        "id": "prod_01MAE34N8D5NV8WH9YXXMMQBM4",
         "variants": [
           {
-            "id": "variant_01M7ZBTFDQW0TFXWBBTJ1Y0KZC",
+            "id": "variant_01MAE34N9N86ZGBSM1ZCP4D9NW",
             "title": "Small",
             "sku": "LAB-SMALL",
             "barcode": null,
@@ -1110,9 +1110,9 @@
             },
             "variant_rank": 0,
             "thumbnail": null,
-            "product_id": "prod_01M7ZBTFCGY0CGWNEYYM07GR8N",
-            "created_at": "2026-11-21T15:32:57.399Z",
-            "updated_at": "2026-11-21T15:32:57.804Z",
+            "product_id": "prod_01MAE34N8D5NV8WH9YXXMMQBM4",
+            "created_at": "2026-12-22T05:21:14.038Z",
+            "updated_at": "2026-12-22T05:21:14.293Z",
             "deleted_at": null
           }
         ]
@@ -1134,7 +1134,7 @@
       "object": "variant",
       "deleted": true,
       "parent": {
-        "id": "prod_01M7ZBTFCGY0CGWNEYYM07GR8N"
+        "id": "prod_01MAE34N8D5NV8WH9YXXMMQBM4"
       }
     }
   },
@@ -1151,7 +1151,7 @@
     "body": {
       "variants": [
         {
-          "id": "variant_01M7ZBTFDQW0TFXWBBTJ1Y0KZC",
+          "id": "variant_01MAE34N9N86ZGBSM1ZCP4D9NW",
           "title": "Small",
           "sku": "LAB-SMALL",
           "allow_backorder": true,
@@ -1161,30 +1161,30 @@
           "manage_inventory": true,
           "options": [
             {
-              "id": "optval_01M7ZBTFCHXM5PB035FQR97WSH",
+              "id": "optval_01MAE34N8ECRWEE0520VYBGRFJ",
               "value": "L",
-              "rank": null,
+              "rank": 2,
               "metadata": null,
-              "option_id": "opt_01M7ZBTFCG535PETRC54DNAPN4",
+              "option_id": "opt_01MAE34N8DYPVS1X41FRXQCXNV",
               "option": {
-                "id": "opt_01M7ZBTFCG535PETRC54DNAPN4"
+                "id": "opt_01MAE34N8DYPVS1X41FRXQCXNV"
               },
-              "created_at": "2026-11-21T15:32:57.362Z",
-              "updated_at": "2026-11-21T15:32:57.362Z",
+              "created_at": "2026-12-22T05:21:13.999Z",
+              "updated_at": "2026-12-22T05:21:13.999Z",
               "deleted_at": null
             }
           ],
           "inventory_quantity": 0,
           "prices": [
             {
-              "id": "price_01M7ZBTFEJ93TQG1NPPEK8X0VC",
+              "id": "price_01MAE34NABNFK7EJJTHVYNE0Y3",
               "amount": 16,
               "currency_code": "eur",
               "min_quantity": null,
               "max_quantity": null,
-              "variant_id": "variant_01M7ZBTFDQW0TFXWBBTJ1Y0KZC",
-              "created_at": "2026-11-21T15:32:57.427Z",
-              "updated_at": "2026-11-21T15:32:57.699Z",
+              "variant_id": "variant_01MAE34N9N86ZGBSM1ZCP4D9NW",
+              "created_at": "2026-12-22T05:21:14.059Z",
+              "updated_at": "2026-12-22T05:21:14.228Z",
               "rules": {}
             }
           ]

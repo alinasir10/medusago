@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzU0MjMsImV4cCI6MTc5NTM2MTgyM30.jcROdfX5MEEYGStp9ylHc2-lGGLJtzxJ4IijtteAUWA"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcxMzcsImV4cCI6MTc5ODAwMzUzN30.1UUIyQwsR_yAsNFTrg6YG-VudYzVBtm9en_DuPNPqAc"
     }
   },
   "up_a": {
@@ -26,8 +26,8 @@
     "body": {
       "files": [
         {
-          "id": "1795275423774-detail_a.csv",
-          "url": "http://localhost:9000/static/1795275423774-detail_a.csv"
+          "id": "1797917137039-detail_a.csv",
+          "url": "http://localhost:9000/static/1797917137039-detail_a.csv"
         }
       ]
     }
@@ -43,7 +43,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "transaction_id": "auto-01M7ZC2010GYY4GFGBQX4ZVGCV",
+      "transaction_id": "auto-01MAE3CP4JVAP92MNMWWXSF71X",
       "summary": {
         "toCreate": 1,
         "toUpdate": 0
@@ -189,7 +189,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZC2010GYY4GFGBQX4ZVGCV",
+        "transactionId": "auto-01MAE3CP4JVAP92MNMWWXSF71X",
         "workflowId": "import-products-as-chunks",
         "hasFinished": false,
         "hasFailed": false,
@@ -285,9 +285,9 @@
     "body": {
       "workflow_executions": [
         {
-          "id": "wf_exec_01M7ZC2015VG3PK627ETW28W70",
+          "id": "wf_exec_01MAE3CP4QWQ3KF2JP9HHMH5ZZ",
           "state": "waiting_to_compensate",
-          "transaction_id": "auto-01M7ZC2010GYY4GFGBQX4ZVGCV"
+          "transaction_id": "auto-01MAE3CP4JVAP92MNMWWXSF71X"
         }
       ],
       "count": 1,

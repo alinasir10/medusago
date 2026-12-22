@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzYzNDMsImV4cCI6MTc5NTM2Mjc0M30.3AuImOld_P0nO8DTPSdax1c2RHpdRvnMhp-KSRI6ZZs"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTczMzIsImV4cCI6MTc5ODAwMzczMn0.FT9nCcD9JQb2UEIPuZJwW0U1JOr3exWEtbGUeR_9rxg"
     }
   },
   "locations": {
@@ -49,62 +49,62 @@
         {
           "event_type": "onBegin",
           "workflow_id": "create-inventory-items-workflow",
-          "transaction_id": "auto-01M7ZCY3GQEB6J6J7AJ481KWD6"
+          "transaction_id": "auto-01MAE3JPR23SA9K1BY9QB8VQ92"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-inventory-items-workflow",
-          "transaction_id": "auto-01M7ZCY3GQEB6J6J7AJ481KWD6",
+          "transaction_id": "auto-01MAE3JPR23SA9K1BY9QB8VQ92",
           "step": {
             "stepFailed": false,
             "id": "_root.create-inventory-items",
-            "uuid": "01M7ZCXZCH4N91EHWHZW1NVSVT",
+            "uuid": "01MAE3JH5SW9JAWHV2GZSA47J0",
             "depth": 1,
             "definition": {
               "action": "create-inventory-items",
-              "uuid": "01M7ZCXZCH4N91EHWHZW1NVSVT",
+              "uuid": "01MAE3JH5SW9JAWHV2GZSA47J0",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276344862,
+            "lastAttempt": 1797917334278,
             "next": [
               "_root.create-inventory-items.create-inventory-levels-workflow-as-step"
             ],
             "_v": 0,
-            "startedAt": 1795276344862
+            "startedAt": 1797917334278
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "create-inventory-items-workflow",
-          "transaction_id": "auto-01M7ZCY3GQEB6J6J7AJ481KWD6",
+          "transaction_id": "auto-01MAE3JPR23SA9K1BY9QB8VQ92",
           "step": {
             "stepFailed": false,
             "id": "_root.create-inventory-items",
-            "uuid": "01M7ZCXZCH4N91EHWHZW1NVSVT",
+            "uuid": "01MAE3JH5SW9JAWHV2GZSA47J0",
             "depth": 1,
             "definition": {
               "action": "create-inventory-items",
-              "uuid": "01M7ZCXZCH4N91EHWHZW1NVSVT",
+              "uuid": "01MAE3JH5SW9JAWHV2GZSA47J0",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276344862,
+            "lastAttempt": 1797917334278,
             "next": [
               "_root.create-inventory-items.create-inventory-levels-workflow-as-step"
             ],
             "_v": 0,
-            "startedAt": 1795276344862
+            "startedAt": 1797917334278
           },
           "response": [
             {
-              "id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
+              "id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
               "sku": "WF-SKU-1",
               "origin_country": null,
               "hs_code": null,
@@ -122,8 +122,8 @@
               "metadata": {
                 "k": "v"
               },
-              "created_at": "2026-11-21T15:52:24.864Z",
-              "updated_at": "2026-11-21T15:52:24.864Z",
+              "created_at": "2026-12-22T05:28:54.280Z",
+              "updated_at": "2026-12-22T05:28:54.280Z",
               "deleted_at": null,
               "location_levels": [],
               "reservation_items": [],
@@ -135,66 +135,66 @@
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-inventory-items-workflow",
-          "transaction_id": "auto-01M7ZCY3GQEB6J6J7AJ481KWD6",
+          "transaction_id": "auto-01MAE3JPR23SA9K1BY9QB8VQ92",
           "step": {
             "stepFailed": false,
             "id": "_root.create-inventory-items.create-inventory-levels-workflow-as-step",
-            "uuid": "01M7ZCXZCHJWEJGHA1J1GWWW82",
+            "uuid": "01MAE3JH5S6YD73940A29Z0BV9",
             "depth": 2,
             "definition": {
               "action": "create-inventory-levels-workflow-as-step",
               "name": "create-inventory-levels-workflow-as-step",
               "async": false,
               "nested": false,
-              "uuid": "01M7ZCXZCHJWEJGHA1J1GWWW82",
+              "uuid": "01MAE3JH5S6YD73940A29Z0BV9",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276344870,
+            "lastAttempt": 1797917334283,
             "next": [
               "_root.create-inventory-items.create-inventory-levels-workflow-as-step.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276344870
+            "startedAt": 1797917334283
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "create-inventory-items-workflow",
-          "transaction_id": "auto-01M7ZCY3GQEB6J6J7AJ481KWD6",
+          "transaction_id": "auto-01MAE3JPR23SA9K1BY9QB8VQ92",
           "step": {
             "stepFailed": false,
             "id": "_root.create-inventory-items.create-inventory-levels-workflow-as-step",
-            "uuid": "01M7ZCXZCHJWEJGHA1J1GWWW82",
+            "uuid": "01MAE3JH5S6YD73940A29Z0BV9",
             "depth": 2,
             "definition": {
               "action": "create-inventory-levels-workflow-as-step",
               "name": "create-inventory-levels-workflow-as-step",
               "async": false,
               "nested": false,
-              "uuid": "01M7ZCXZCHJWEJGHA1J1GWWW82",
+              "uuid": "01MAE3JH5S6YD73940A29Z0BV9",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276344870,
+            "lastAttempt": 1797917334283,
             "next": [
               "_root.create-inventory-items.create-inventory-levels-workflow-as-step.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276344870
+            "startedAt": 1797917334283
           },
           "response": [
             {
-              "id": "ilev_01M7ZCY3HBKN70Z7NKBRV6D5H5",
+              "id": "ilev_01MAE3JPRGWREN9MAKPTD1W923",
               "location_id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
               "metadata": null,
-              "inventory_item_id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
+              "inventory_item_id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
               "raw_stocked_quantity": {
                 "value": "5",
                 "precision": 20
@@ -207,8 +207,8 @@
                 "value": "0",
                 "precision": 20
               },
-              "created_at": "2026-11-21T15:52:24.875Z",
-              "updated_at": "2026-11-21T15:52:24.875Z",
+              "created_at": "2026-12-22T05:28:54.288Z",
+              "updated_at": "2026-12-22T05:28:54.288Z",
               "deleted_at": null,
               "stocked_quantity": 5,
               "reserved_quantity": 0,
@@ -219,62 +219,62 @@
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-inventory-items-workflow",
-          "transaction_id": "auto-01M7ZCY3GQEB6J6J7AJ481KWD6",
+          "transaction_id": "auto-01MAE3JPR23SA9K1BY9QB8VQ92",
           "step": {
             "stepFailed": false,
             "id": "_root.create-inventory-items.create-inventory-levels-workflow-as-step.emit-event-step",
-            "uuid": "01M7ZCXZCHMV3M0MK094AGP98D",
+            "uuid": "01MAE3JH5SC51QXERVYD0Z3Y6Z",
             "depth": 3,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCXZCHMV3M0MK094AGP98D",
+              "uuid": "01MAE3JH5SC51QXERVYD0Z3Y6Z",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276344881,
+            "lastAttempt": 1797917334316,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276344881
+            "startedAt": 1797917334316
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "create-inventory-items-workflow",
-          "transaction_id": "auto-01M7ZCY3GQEB6J6J7AJ481KWD6",
+          "transaction_id": "auto-01MAE3JPR23SA9K1BY9QB8VQ92",
           "step": {
             "stepFailed": false,
             "id": "_root.create-inventory-items.create-inventory-levels-workflow-as-step.emit-event-step",
-            "uuid": "01M7ZCXZCHMV3M0MK094AGP98D",
+            "uuid": "01MAE3JH5SC51QXERVYD0Z3Y6Z",
             "depth": 3,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCXZCHMV3M0MK094AGP98D",
+              "uuid": "01MAE3JH5SC51QXERVYD0Z3Y6Z",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276344881,
+            "lastAttempt": 1797917334316,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276344881
+            "startedAt": 1797917334316
           },
           "response": {
-            "eventGroupId": "01M7ZCY3GRZK6BDXH8ZDDSJ54Y",
+            "eventGroupId": "01MAE3JPR3Z0JEQX3WYAYFMPVF",
             "eventName": "inventory-item.created"
           }
         },
         {
           "event_type": "onFinish",
           "workflow_id": "create-inventory-items-workflow",
-          "transaction_id": "auto-01M7ZCY3GQEB6J6J7AJ481KWD6",
+          "transaction_id": "auto-01MAE3JPR23SA9K1BY9QB8VQ92",
           "result": [
             {
-              "id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
+              "id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
               "sku": "WF-SKU-1",
               "origin_country": null,
               "hs_code": null,
@@ -292,8 +292,8 @@
               "metadata": {
                 "k": "v"
               },
-              "created_at": "2026-11-21T15:52:24.864Z",
-              "updated_at": "2026-11-21T15:52:24.864Z",
+              "created_at": "2026-12-22T05:28:54.280Z",
+              "updated_at": "2026-12-22T05:28:54.280Z",
               "deleted_at": null,
               "location_levels": [],
               "reservation_items": [],
@@ -318,7 +318,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZCY3GQEB6J6J7AJ481KWD6",
+        "transactionId": "auto-01MAE3JPR23SA9K1BY9QB8VQ92",
         "workflowId": "create-inventory-items-workflow",
         "hasFinished": true,
         "hasFailed": false
@@ -338,7 +338,7 @@
     "body": {
       "inventory_items": [
         {
-          "id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
+          "id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
           "sku": "WF-SKU-1"
         }
       ],
@@ -362,56 +362,56 @@
         {
           "event_type": "onBegin",
           "workflow_id": "create-inventory-items-workflow",
-          "transaction_id": "auto-01M7ZCY50QTRJRCCF2Y1D4WEJD"
+          "transaction_id": "auto-01MAE3JR8J87EH8D667Q36SNX9"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-inventory-items-workflow",
-          "transaction_id": "auto-01M7ZCY50QTRJRCCF2Y1D4WEJD",
+          "transaction_id": "auto-01MAE3JR8J87EH8D667Q36SNX9",
           "step": {
             "id": "_root.create-inventory-items",
-            "uuid": "01M7ZCXZCH4N91EHWHZW1NVSVT",
+            "uuid": "01MAE3JH5SW9JAWHV2GZSA47J0",
             "depth": 1,
             "definition": {
               "action": "create-inventory-items",
-              "uuid": "01M7ZCXZCH4N91EHWHZW1NVSVT",
+              "uuid": "01MAE3JH5SW9JAWHV2GZSA47J0",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276346393,
+            "lastAttempt": 1797917335830,
             "next": [
               "_root.create-inventory-items.create-inventory-levels-workflow-as-step"
             ],
             "_v": 0,
-            "startedAt": 1795276346393
+            "startedAt": 1797917335830
           }
         },
         {
           "event_type": "onStepFailure",
           "workflow_id": "create-inventory-items-workflow",
-          "transaction_id": "auto-01M7ZCY50QTRJRCCF2Y1D4WEJD",
+          "transaction_id": "auto-01MAE3JR8J87EH8D667Q36SNX9",
           "step": {
             "id": "_root.create-inventory-items",
-            "uuid": "01M7ZCXZCH4N91EHWHZW1NVSVT",
+            "uuid": "01MAE3JH5SW9JAWHV2GZSA47J0",
             "depth": 1,
             "definition": {
               "action": "create-inventory-items",
-              "uuid": "01M7ZCXZCH4N91EHWHZW1NVSVT",
+              "uuid": "01MAE3JH5SW9JAWHV2GZSA47J0",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276346401,
+            "lastAttempt": 1797917335842,
             "next": [
               "_root.create-inventory-items.create-inventory-levels-workflow-as-step"
             ],
             "_v": 0,
-            "startedAt": 1795276346393
+            "startedAt": 1797917335830
           },
           "errors": [
             {
@@ -422,7 +422,7 @@
                 "name": "Error",
                 "__isMedusaError": true,
                 "type": "invalid_data",
-                "date": "2026-11-21T15:52:26.398Z"
+                "date": "2026-12-22T05:28:55.835Z"
               }
             }
           ]
@@ -430,63 +430,63 @@
         {
           "event_type": "onCompensateBegin",
           "workflow_id": "create-inventory-items-workflow",
-          "transaction_id": "auto-01M7ZCY50QTRJRCCF2Y1D4WEJD"
+          "transaction_id": "auto-01MAE3JR8J87EH8D667Q36SNX9"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-inventory-items-workflow",
-          "transaction_id": "auto-01M7ZCY50QTRJRCCF2Y1D4WEJD",
+          "transaction_id": "auto-01MAE3JR8J87EH8D667Q36SNX9",
           "step": {
             "id": "_root.create-inventory-items",
-            "uuid": "01M7ZCXZCH4N91EHWHZW1NVSVT",
+            "uuid": "01MAE3JH5SW9JAWHV2GZSA47J0",
             "depth": 1,
             "definition": {
               "action": "create-inventory-items",
-              "uuid": "01M7ZCXZCH4N91EHWHZW1NVSVT",
+              "uuid": "01MAE3JH5SW9JAWHV2GZSA47J0",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276346401,
+            "lastAttempt": 1797917335842,
             "next": [
               "_root.create-inventory-items.create-inventory-levels-workflow-as-step"
             ],
             "_v": 0,
-            "startedAt": 1795276346393
+            "startedAt": 1797917335830
           }
         },
         {
           "event_type": "onCompensateStepSuccess",
           "workflow_id": "create-inventory-items-workflow",
-          "transaction_id": "auto-01M7ZCY50QTRJRCCF2Y1D4WEJD",
+          "transaction_id": "auto-01MAE3JR8J87EH8D667Q36SNX9",
           "step": {
             "id": "_root.create-inventory-items",
-            "uuid": "01M7ZCXZCH4N91EHWHZW1NVSVT",
+            "uuid": "01MAE3JH5SW9JAWHV2GZSA47J0",
             "depth": 1,
             "definition": {
               "action": "create-inventory-items",
-              "uuid": "01M7ZCXZCH4N91EHWHZW1NVSVT",
+              "uuid": "01MAE3JH5SW9JAWHV2GZSA47J0",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276346401,
+            "lastAttempt": 1797917335842,
             "next": [
               "_root.create-inventory-items.create-inventory-levels-workflow-as-step"
             ],
             "_v": 0,
-            "startedAt": 1795276346393
+            "startedAt": 1797917335830
           },
           "response": {}
         },
         {
           "event_type": "onFinish",
           "workflow_id": "create-inventory-items-workflow",
-          "transaction_id": "auto-01M7ZCY50QTRJRCCF2Y1D4WEJD",
+          "transaction_id": "auto-01MAE3JR8J87EH8D667Q36SNX9",
           "errors": [
             {
               "action": "create-inventory-items",
@@ -496,7 +496,7 @@
                 "name": "Error",
                 "__isMedusaError": true,
                 "type": "invalid_data",
-                "date": "2026-11-21T15:52:26.398Z"
+                "date": "2026-12-22T05:28:55.835Z"
               }
             }
           ]
@@ -534,62 +534,62 @@
         {
           "event_type": "onBegin",
           "workflow_id": "update-inventory-items-workflow",
-          "transaction_id": "auto-01M7ZCY6G20MJFPWVF3AEEN157"
+          "transaction_id": "auto-01MAE3JSR5AAH13JA8FB6FTP66"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-inventory-items-workflow",
-          "transaction_id": "auto-01M7ZCY6G20MJFPWVF3AEEN157",
+          "transaction_id": "auto-01MAE3JSR5AAH13JA8FB6FTP66",
           "step": {
             "stepFailed": false,
             "id": "_root.update-inventory-items-step",
-            "uuid": "01M7ZCXZCK6P6N61CEZDVJNJ8C",
+            "uuid": "01MAE3JH5V8K3KGY6N6FV6J7NZ",
             "depth": 1,
             "definition": {
               "action": "update-inventory-items-step",
-              "uuid": "01M7ZCXZCK6P6N61CEZDVJNJ8C",
+              "uuid": "01MAE3JH5V8K3KGY6N6FV6J7NZ",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276347908,
+            "lastAttempt": 1797917337351,
             "next": [
               "_root.update-inventory-items-step.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276347908
+            "startedAt": 1797917337351
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "update-inventory-items-workflow",
-          "transaction_id": "auto-01M7ZCY6G20MJFPWVF3AEEN157",
+          "transaction_id": "auto-01MAE3JSR5AAH13JA8FB6FTP66",
           "step": {
             "stepFailed": false,
             "id": "_root.update-inventory-items-step",
-            "uuid": "01M7ZCXZCK6P6N61CEZDVJNJ8C",
+            "uuid": "01MAE3JH5V8K3KGY6N6FV6J7NZ",
             "depth": 1,
             "definition": {
               "action": "update-inventory-items-step",
-              "uuid": "01M7ZCXZCK6P6N61CEZDVJNJ8C",
+              "uuid": "01MAE3JH5V8K3KGY6N6FV6J7NZ",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276347908,
+            "lastAttempt": 1797917337351,
             "next": [
               "_root.update-inventory-items-step.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276347908
+            "startedAt": 1797917337351
           },
           "response": [
             {
-              "id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
+              "id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
               "sku": "WF-SKU-1",
               "origin_country": null,
               "hs_code": null,
@@ -607,8 +607,8 @@
               "metadata": {
                 "k": "v"
               },
-              "created_at": "2026-11-21T15:52:24.864Z",
-              "updated_at": "2026-11-21T15:52:27.911Z",
+              "created_at": "2026-12-22T05:28:54.280Z",
+              "updated_at": "2026-12-22T05:28:57.354Z",
               "deleted_at": null,
               "reserved_quantity": null,
               "stocked_quantity": null
@@ -618,62 +618,62 @@
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-inventory-items-workflow",
-          "transaction_id": "auto-01M7ZCY6G20MJFPWVF3AEEN157",
+          "transaction_id": "auto-01MAE3JSR5AAH13JA8FB6FTP66",
           "step": {
             "stepFailed": false,
             "id": "_root.update-inventory-items-step.emit-event-step",
-            "uuid": "01M7ZCXZCKPK5FPHJ9HG2M9N3F",
+            "uuid": "01MAE3JH5VQMM2DEGK14DENQ8E",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCXZCKPK5FPHJ9HG2M9N3F",
+              "uuid": "01MAE3JH5VQMM2DEGK14DENQ8E",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276347914,
+            "lastAttempt": 1797917337356,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276347914
+            "startedAt": 1797917337356
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "update-inventory-items-workflow",
-          "transaction_id": "auto-01M7ZCY6G20MJFPWVF3AEEN157",
+          "transaction_id": "auto-01MAE3JSR5AAH13JA8FB6FTP66",
           "step": {
             "stepFailed": false,
             "id": "_root.update-inventory-items-step.emit-event-step",
-            "uuid": "01M7ZCXZCKPK5FPHJ9HG2M9N3F",
+            "uuid": "01MAE3JH5VQMM2DEGK14DENQ8E",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCXZCKPK5FPHJ9HG2M9N3F",
+              "uuid": "01MAE3JH5VQMM2DEGK14DENQ8E",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276347914,
+            "lastAttempt": 1797917337356,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276347914
+            "startedAt": 1797917337356
           },
           "response": {
-            "eventGroupId": "01M7ZCY6G2FFQ22HG8BHP50APR",
+            "eventGroupId": "01MAE3JSR5KHXC1HRHD8BDW2XJ",
             "eventName": "inventory-item.updated"
           }
         },
         {
           "event_type": "onFinish",
           "workflow_id": "update-inventory-items-workflow",
-          "transaction_id": "auto-01M7ZCY6G20MJFPWVF3AEEN157",
+          "transaction_id": "auto-01MAE3JSR5AAH13JA8FB6FTP66",
           "result": [
             {
-              "id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
+              "id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
               "sku": "WF-SKU-1",
               "origin_country": null,
               "hs_code": null,
@@ -691,8 +691,8 @@
               "metadata": {
                 "k": "v"
               },
-              "created_at": "2026-11-21T15:52:24.864Z",
-              "updated_at": "2026-11-21T15:52:27.911Z",
+              "created_at": "2026-12-22T05:28:54.280Z",
+              "updated_at": "2026-12-22T05:28:57.354Z",
               "deleted_at": null,
               "reserved_quantity": null,
               "stocked_quantity": null
@@ -715,7 +715,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZCY6G20MJFPWVF3AEEN157",
+        "transactionId": "auto-01MAE3JSR5AAH13JA8FB6FTP66",
         "workflowId": "update-inventory-items-workflow",
         "hasFinished": true,
         "hasFailed": false
@@ -734,7 +734,7 @@
     },
     "body": {
       "stock_location": {
-        "id": "sloc_01M7ZCY6GFX6K4EN3CYZVF2AK5"
+        "id": "sloc_01MAE3JSRHZ21KWSM4XRJT3H0K"
       }
     }
   },
@@ -753,117 +753,117 @@
         {
           "event_type": "onBegin",
           "workflow_id": "create-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCY7ZJVRHMF3BR0CDT5B0T"
+          "transaction_id": "auto-01MAE3JV7PWE6G9PT6Z9KYEFP1"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCY7ZJVRHMF3BR0CDT5B0T",
+          "transaction_id": "auto-01MAE3JV7PWE6G9PT6Z9KYEFP1",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-inventory-levels-step",
-            "uuid": "01M7ZCXZCHF65B606JE7FHKSPT",
+            "uuid": "01MAE3JH5SKMC6JV0QFAXQBBZJ",
             "depth": 1,
             "definition": {
               "action": "validate-inventory-levels-step",
-              "uuid": "01M7ZCXZCHF65B606JE7FHKSPT",
+              "uuid": "01MAE3JH5SKMC6JV0QFAXQBBZJ",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276349428,
+            "lastAttempt": 1797917338872,
             "next": [
               "_root.validate-inventory-levels-step.create-inventory-levels"
             ],
             "_v": 0,
-            "startedAt": 1795276349428
+            "startedAt": 1797917338872
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "create-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCY7ZJVRHMF3BR0CDT5B0T",
+          "transaction_id": "auto-01MAE3JV7PWE6G9PT6Z9KYEFP1",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-inventory-levels-step",
-            "uuid": "01M7ZCXZCHF65B606JE7FHKSPT",
+            "uuid": "01MAE3JH5SKMC6JV0QFAXQBBZJ",
             "depth": 1,
             "definition": {
               "action": "validate-inventory-levels-step",
-              "uuid": "01M7ZCXZCHF65B606JE7FHKSPT",
+              "uuid": "01MAE3JH5SKMC6JV0QFAXQBBZJ",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276349428,
+            "lastAttempt": 1797917338872,
             "next": [
               "_root.validate-inventory-levels-step.create-inventory-levels"
             ],
             "_v": 0,
-            "startedAt": 1795276349428
+            "startedAt": 1797917338872
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCY7ZJVRHMF3BR0CDT5B0T",
+          "transaction_id": "auto-01MAE3JV7PWE6G9PT6Z9KYEFP1",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-inventory-levels-step.create-inventory-levels",
-            "uuid": "01M7ZCXZCHD9FAY6WD8AF4J99F",
+            "uuid": "01MAE3JH5S4AJRFSK6PBJ0831J",
             "depth": 2,
             "definition": {
               "action": "create-inventory-levels",
-              "uuid": "01M7ZCXZCHD9FAY6WD8AF4J99F",
+              "uuid": "01MAE3JH5S4AJRFSK6PBJ0831J",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276349430,
+            "lastAttempt": 1797917338873,
             "next": [
               "_root.validate-inventory-levels-step.create-inventory-levels.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276349430
+            "startedAt": 1797917338873
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "create-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCY7ZJVRHMF3BR0CDT5B0T",
+          "transaction_id": "auto-01MAE3JV7PWE6G9PT6Z9KYEFP1",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-inventory-levels-step.create-inventory-levels",
-            "uuid": "01M7ZCXZCHD9FAY6WD8AF4J99F",
+            "uuid": "01MAE3JH5S4AJRFSK6PBJ0831J",
             "depth": 2,
             "definition": {
               "action": "create-inventory-levels",
-              "uuid": "01M7ZCXZCHD9FAY6WD8AF4J99F",
+              "uuid": "01MAE3JH5S4AJRFSK6PBJ0831J",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276349430,
+            "lastAttempt": 1797917338873,
             "next": [
               "_root.validate-inventory-levels-step.create-inventory-levels.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276349430
+            "startedAt": 1797917338873
           },
           "response": [
             {
-              "id": "ilev_01M7ZCY7ZQ3FQTPRCSJW9WC84F",
-              "location_id": "sloc_01M7ZCY6GFX6K4EN3CYZVF2AK5",
+              "id": "ilev_01MAE3JV7TJGJXDTDPFDSW167V",
+              "location_id": "sloc_01MAE3JSRHZ21KWSM4XRJT3H0K",
               "metadata": null,
-              "inventory_item_id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
+              "inventory_item_id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
               "raw_stocked_quantity": {
                 "value": "3",
                 "precision": 20
@@ -876,8 +876,8 @@
                 "value": "0",
                 "precision": 20
               },
-              "created_at": "2026-11-21T15:52:29.431Z",
-              "updated_at": "2026-11-21T15:52:29.431Z",
+              "created_at": "2026-12-22T05:28:58.874Z",
+              "updated_at": "2026-12-22T05:28:58.874Z",
               "deleted_at": null,
               "stocked_quantity": 3,
               "reserved_quantity": 0,
@@ -888,65 +888,65 @@
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCY7ZJVRHMF3BR0CDT5B0T",
+          "transaction_id": "auto-01MAE3JV7PWE6G9PT6Z9KYEFP1",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-inventory-levels-step.create-inventory-levels.emit-event-step",
-            "uuid": "01M7ZCXZCHX7BS00K26DNJ0F1Z",
+            "uuid": "01MAE3JH5S7GHJGHJWYZM1RACW",
             "depth": 3,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCXZCHX7BS00K26DNJ0F1Z",
+              "uuid": "01MAE3JH5S7GHJGHJWYZM1RACW",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276349434,
+            "lastAttempt": 1797917338879,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276349434
+            "startedAt": 1797917338879
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "create-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCY7ZJVRHMF3BR0CDT5B0T",
+          "transaction_id": "auto-01MAE3JV7PWE6G9PT6Z9KYEFP1",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-inventory-levels-step.create-inventory-levels.emit-event-step",
-            "uuid": "01M7ZCXZCHX7BS00K26DNJ0F1Z",
+            "uuid": "01MAE3JH5S7GHJGHJWYZM1RACW",
             "depth": 3,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCXZCHX7BS00K26DNJ0F1Z",
+              "uuid": "01MAE3JH5S7GHJGHJWYZM1RACW",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276349434,
+            "lastAttempt": 1797917338879,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276349434
+            "startedAt": 1797917338879
           },
           "response": {
-            "eventGroupId": "01M7ZCY7ZJDWJ7J83FJCQ1ZGGY",
+            "eventGroupId": "01MAE3JV7P0ZZMMPZHG417MK1P",
             "eventName": "inventory-level.created"
           }
         },
         {
           "event_type": "onFinish",
           "workflow_id": "create-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCY7ZJVRHMF3BR0CDT5B0T",
+          "transaction_id": "auto-01MAE3JV7PWE6G9PT6Z9KYEFP1",
           "result": [
             {
-              "id": "ilev_01M7ZCY7ZQ3FQTPRCSJW9WC84F",
-              "location_id": "sloc_01M7ZCY6GFX6K4EN3CYZVF2AK5",
+              "id": "ilev_01MAE3JV7TJGJXDTDPFDSW167V",
+              "location_id": "sloc_01MAE3JSRHZ21KWSM4XRJT3H0K",
               "metadata": null,
-              "inventory_item_id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
+              "inventory_item_id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
               "raw_stocked_quantity": {
                 "value": "3",
                 "precision": 20
@@ -959,8 +959,8 @@
                 "value": "0",
                 "precision": 20
               },
-              "created_at": "2026-11-21T15:52:29.431Z",
-              "updated_at": "2026-11-21T15:52:29.431Z",
+              "created_at": "2026-12-22T05:28:58.874Z",
+              "updated_at": "2026-12-22T05:28:58.874Z",
               "deleted_at": null,
               "stocked_quantity": 3,
               "reserved_quantity": 0,
@@ -984,7 +984,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZCY7ZJVRHMF3BR0CDT5B0T",
+        "transactionId": "auto-01MAE3JV7PWE6G9PT6Z9KYEFP1",
         "workflowId": "create-inventory-levels-workflow",
         "hasFinished": true,
         "hasFailed": false
@@ -1006,117 +1006,117 @@
         {
           "event_type": "onBegin",
           "workflow_id": "create-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCY9ET94EDN5AW8GFEHZG7"
+          "transaction_id": "auto-01MAE3JWPYX6KHN09HSCWAJ3W5"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCY9ET94EDN5AW8GFEHZG7",
+          "transaction_id": "auto-01MAE3JWPYX6KHN09HSCWAJ3W5",
           "step": {
             "id": "_root.validate-inventory-levels-step",
-            "uuid": "01M7ZCXZCHF65B606JE7FHKSPT",
+            "uuid": "01MAE3JH5SKMC6JV0QFAXQBBZJ",
             "depth": 1,
             "definition": {
               "action": "validate-inventory-levels-step",
-              "uuid": "01M7ZCXZCHF65B606JE7FHKSPT",
+              "uuid": "01MAE3JH5SKMC6JV0QFAXQBBZJ",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276350940,
+            "lastAttempt": 1797917340386,
             "next": [
               "_root.validate-inventory-levels-step.create-inventory-levels"
             ],
             "_v": 0,
-            "startedAt": 1795276350940
+            "startedAt": 1797917340386
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "create-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCY9ET94EDN5AW8GFEHZG7",
+          "transaction_id": "auto-01MAE3JWPYX6KHN09HSCWAJ3W5",
           "step": {
             "id": "_root.validate-inventory-levels-step",
-            "uuid": "01M7ZCXZCHF65B606JE7FHKSPT",
+            "uuid": "01MAE3JH5SKMC6JV0QFAXQBBZJ",
             "depth": 1,
             "definition": {
               "action": "validate-inventory-levels-step",
-              "uuid": "01M7ZCXZCHF65B606JE7FHKSPT",
+              "uuid": "01MAE3JH5SKMC6JV0QFAXQBBZJ",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276350940,
+            "lastAttempt": 1797917340386,
             "next": [
               "_root.validate-inventory-levels-step.create-inventory-levels"
             ],
             "_v": 0,
-            "startedAt": 1795276350940
+            "startedAt": 1797917340386
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCY9ET94EDN5AW8GFEHZG7",
+          "transaction_id": "auto-01MAE3JWPYX6KHN09HSCWAJ3W5",
           "step": {
             "id": "_root.validate-inventory-levels-step.create-inventory-levels",
-            "uuid": "01M7ZCXZCHD9FAY6WD8AF4J99F",
+            "uuid": "01MAE3JH5S4AJRFSK6PBJ0831J",
             "depth": 2,
             "definition": {
               "action": "create-inventory-levels",
-              "uuid": "01M7ZCXZCHD9FAY6WD8AF4J99F",
+              "uuid": "01MAE3JH5S4AJRFSK6PBJ0831J",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276350941,
+            "lastAttempt": 1797917340388,
             "next": [
               "_root.validate-inventory-levels-step.create-inventory-levels.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276350941
+            "startedAt": 1797917340388
           }
         },
         {
           "event_type": "onStepFailure",
           "workflow_id": "create-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCY9ET94EDN5AW8GFEHZG7",
+          "transaction_id": "auto-01MAE3JWPYX6KHN09HSCWAJ3W5",
           "step": {
             "id": "_root.validate-inventory-levels-step.create-inventory-levels",
-            "uuid": "01M7ZCXZCHD9FAY6WD8AF4J99F",
+            "uuid": "01MAE3JH5S4AJRFSK6PBJ0831J",
             "depth": 2,
             "definition": {
               "action": "create-inventory-levels",
-              "uuid": "01M7ZCXZCHD9FAY6WD8AF4J99F",
+              "uuid": "01MAE3JH5S4AJRFSK6PBJ0831J",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276350945,
+            "lastAttempt": 1797917340392,
             "next": [
               "_root.validate-inventory-levels-step.create-inventory-levels.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276350941
+            "startedAt": 1797917340388
           },
           "errors": [
             {
               "action": "create-inventory-levels",
               "handlerType": "invoke",
               "error": {
-                "message": "Inventory level with inventory_item_id: iitem_01M7ZCY3H0J6P3MA7ZZXSKX675, location_id: sloc_01M7ZCY6GFX6K4EN3CYZVF2AK5, already exists.",
+                "message": "Inventory level with inventory_item_id: iitem_01MAE3JPR8VNR5V2T94JHBWW9X, location_id: sloc_01MAE3JSRHZ21KWSM4XRJT3H0K, already exists.",
                 "name": "Error",
                 "__isMedusaError": true,
                 "type": "invalid_data",
-                "date": "2026-11-21T15:52:30.944Z"
+                "date": "2026-12-22T05:29:00.391Z"
               }
             }
           ]
@@ -1124,73 +1124,73 @@
         {
           "event_type": "onCompensateBegin",
           "workflow_id": "create-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCY9ET94EDN5AW8GFEHZG7"
+          "transaction_id": "auto-01MAE3JWPYX6KHN09HSCWAJ3W5"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCY9ET94EDN5AW8GFEHZG7",
+          "transaction_id": "auto-01MAE3JWPYX6KHN09HSCWAJ3W5",
           "step": {
             "id": "_root.validate-inventory-levels-step.create-inventory-levels",
-            "uuid": "01M7ZCXZCHD9FAY6WD8AF4J99F",
+            "uuid": "01MAE3JH5S4AJRFSK6PBJ0831J",
             "depth": 2,
             "definition": {
               "action": "create-inventory-levels",
-              "uuid": "01M7ZCXZCHD9FAY6WD8AF4J99F",
+              "uuid": "01MAE3JH5S4AJRFSK6PBJ0831J",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276350945,
+            "lastAttempt": 1797917340392,
             "next": [
               "_root.validate-inventory-levels-step.create-inventory-levels.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276350941
+            "startedAt": 1797917340388
           }
         },
         {
           "event_type": "onCompensateStepSuccess",
           "workflow_id": "create-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCY9ET94EDN5AW8GFEHZG7",
+          "transaction_id": "auto-01MAE3JWPYX6KHN09HSCWAJ3W5",
           "step": {
             "id": "_root.validate-inventory-levels-step.create-inventory-levels",
-            "uuid": "01M7ZCXZCHD9FAY6WD8AF4J99F",
+            "uuid": "01MAE3JH5S4AJRFSK6PBJ0831J",
             "depth": 2,
             "definition": {
               "action": "create-inventory-levels",
-              "uuid": "01M7ZCXZCHD9FAY6WD8AF4J99F",
+              "uuid": "01MAE3JH5S4AJRFSK6PBJ0831J",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276350945,
+            "lastAttempt": 1797917340392,
             "next": [
               "_root.validate-inventory-levels-step.create-inventory-levels.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276350941
+            "startedAt": 1797917340388
           },
           "response": {}
         },
         {
           "event_type": "onFinish",
           "workflow_id": "create-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCY9ET94EDN5AW8GFEHZG7",
+          "transaction_id": "auto-01MAE3JWPYX6KHN09HSCWAJ3W5",
           "errors": [
             {
               "action": "create-inventory-levels",
               "handlerType": "invoke",
               "error": {
-                "message": "Inventory level with inventory_item_id: iitem_01M7ZCY3H0J6P3MA7ZZXSKX675, location_id: sloc_01M7ZCY6GFX6K4EN3CYZVF2AK5, already exists.",
+                "message": "Inventory level with inventory_item_id: iitem_01MAE3JPR8VNR5V2T94JHBWW9X, location_id: sloc_01MAE3JSRHZ21KWSM4XRJT3H0K, already exists.",
                 "name": "Error",
                 "__isMedusaError": true,
                 "type": "invalid_data",
-                "date": "2026-11-21T15:52:30.944Z"
+                "date": "2026-12-22T05:29:00.391Z"
               }
             }
           ]
@@ -1210,7 +1210,7 @@
     },
     "body": {
       "type": "invalid_data",
-      "message": "Inventory level with inventory_item_id: iitem_01M7ZCY3H0J6P3MA7ZZXSKX675, location_id: sloc_01M7ZCY6GFX6K4EN3CYZVF2AK5, already exists."
+      "message": "Inventory level with inventory_item_id: iitem_01MAE3JPR8VNR5V2T94JHBWW9X, location_id: sloc_01MAE3JSRHZ21KWSM4XRJT3H0K, already exists."
     }
   },
   "events_run_levels_update": {
@@ -1228,67 +1228,67 @@
         {
           "event_type": "onBegin",
           "workflow_id": "update-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYAY1C2Q597HE0YVF740Z"
+          "transaction_id": "auto-01MAE3JY6AQKVNCBJ1P8BQQ581"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYAY1C2Q597HE0YVF740Z",
+          "transaction_id": "auto-01MAE3JY6AQKVNCBJ1P8BQQ581",
           "step": {
             "stepFailed": false,
             "id": "_root.update-inventory-levels-step",
-            "uuid": "01M7ZCXZCKNSAVWAWMG2HQJVWR",
+            "uuid": "01MAE3JH5VTEETEB9RJNGQZC54",
             "depth": 1,
             "definition": {
               "action": "update-inventory-levels-step",
-              "uuid": "01M7ZCXZCKNSAVWAWMG2HQJVWR",
+              "uuid": "01MAE3JH5VTEETEB9RJNGQZC54",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276352452,
+            "lastAttempt": 1797917341902,
             "next": [
               "_root.update-inventory-levels-step.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276352452
+            "startedAt": 1797917341902
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "update-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYAY1C2Q597HE0YVF740Z",
+          "transaction_id": "auto-01MAE3JY6AQKVNCBJ1P8BQQ581",
           "step": {
             "stepFailed": false,
             "id": "_root.update-inventory-levels-step",
-            "uuid": "01M7ZCXZCKNSAVWAWMG2HQJVWR",
+            "uuid": "01MAE3JH5VTEETEB9RJNGQZC54",
             "depth": 1,
             "definition": {
               "action": "update-inventory-levels-step",
-              "uuid": "01M7ZCXZCKNSAVWAWMG2HQJVWR",
+              "uuid": "01MAE3JH5VTEETEB9RJNGQZC54",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276352452,
+            "lastAttempt": 1797917341902,
             "next": [
               "_root.update-inventory-levels-step.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276352452
+            "startedAt": 1797917341902
           },
           "response": [
             {
-              "id": "ilev_01M7ZCY7ZQ3FQTPRCSJW9WC84F",
-              "location_id": "sloc_01M7ZCY6GFX6K4EN3CYZVF2AK5",
+              "id": "ilev_01MAE3JV7TJGJXDTDPFDSW167V",
+              "location_id": "sloc_01MAE3JSRHZ21KWSM4XRJT3H0K",
               "metadata": null,
-              "inventory_item_id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
+              "inventory_item_id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
               "inventory_item": {
-                "id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
+                "id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
                 "reserved_quantity": null,
                 "stocked_quantity": null
               },
@@ -1304,8 +1304,8 @@
                 "value": "1",
                 "precision": 20
               },
-              "created_at": "2026-11-21T15:52:29.431Z",
-              "updated_at": "2026-11-21T15:52:32.457Z",
+              "created_at": "2026-12-22T05:28:58.874Z",
+              "updated_at": "2026-12-22T05:29:01.916Z",
               "deleted_at": null,
               "available_quantity": 3,
               "stocked_quantity": 4,
@@ -1317,67 +1317,67 @@
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYAY1C2Q597HE0YVF740Z",
+          "transaction_id": "auto-01MAE3JY6AQKVNCBJ1P8BQQ581",
           "step": {
             "stepFailed": false,
             "id": "_root.update-inventory-levels-step.emit-event-step",
-            "uuid": "01M7ZCXZCK61S75W1HWQW1KKVD",
+            "uuid": "01MAE3JH5V8N3DGHB1XC6JFCG6",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCXZCK61S75W1HWQW1KKVD",
+              "uuid": "01MAE3JH5V8N3DGHB1XC6JFCG6",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276352459,
+            "lastAttempt": 1797917341923,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276352459
+            "startedAt": 1797917341923
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "update-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYAY1C2Q597HE0YVF740Z",
+          "transaction_id": "auto-01MAE3JY6AQKVNCBJ1P8BQQ581",
           "step": {
             "stepFailed": false,
             "id": "_root.update-inventory-levels-step.emit-event-step",
-            "uuid": "01M7ZCXZCK61S75W1HWQW1KKVD",
+            "uuid": "01MAE3JH5V8N3DGHB1XC6JFCG6",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCXZCK61S75W1HWQW1KKVD",
+              "uuid": "01MAE3JH5V8N3DGHB1XC6JFCG6",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276352459,
+            "lastAttempt": 1797917341923,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276352459
+            "startedAt": 1797917341923
           },
           "response": {
-            "eventGroupId": "01M7ZCYAY19YF6RKDWWAWX5A4T",
+            "eventGroupId": "01MAE3JY6BP0XHNG1X5GWJWE7G",
             "eventName": "inventory-level.updated"
           }
         },
         {
           "event_type": "onFinish",
           "workflow_id": "update-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYAY1C2Q597HE0YVF740Z",
+          "transaction_id": "auto-01MAE3JY6AQKVNCBJ1P8BQQ581",
           "result": [
             {
-              "id": "ilev_01M7ZCY7ZQ3FQTPRCSJW9WC84F",
-              "location_id": "sloc_01M7ZCY6GFX6K4EN3CYZVF2AK5",
+              "id": "ilev_01MAE3JV7TJGJXDTDPFDSW167V",
+              "location_id": "sloc_01MAE3JSRHZ21KWSM4XRJT3H0K",
               "metadata": null,
-              "inventory_item_id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
+              "inventory_item_id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
               "inventory_item": {
-                "id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
+                "id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
                 "reserved_quantity": null,
                 "stocked_quantity": null
               },
@@ -1393,8 +1393,8 @@
                 "value": "1",
                 "precision": 20
               },
-              "created_at": "2026-11-21T15:52:29.431Z",
-              "updated_at": "2026-11-21T15:52:32.457Z",
+              "created_at": "2026-12-22T05:28:58.874Z",
+              "updated_at": "2026-12-22T05:29:01.916Z",
               "deleted_at": null,
               "available_quantity": 3,
               "stocked_quantity": 4,
@@ -1419,7 +1419,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZCYAY1C2Q597HE0YVF740Z",
+        "transactionId": "auto-01MAE3JY6AQKVNCBJ1P8BQQ581",
         "workflowId": "update-inventory-levels-workflow",
         "hasFinished": true,
         "hasFailed": false
@@ -1441,172 +1441,172 @@
         {
           "event_type": "onBegin",
           "workflow_id": "batch-inventory-item-levels-workflow",
-          "transaction_id": "auto-01M7ZCYCDB90RAA8D1WSMD8AJ6"
+          "transaction_id": "auto-01MAE3JZP5ATA876SQC07Z8R7Y"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "batch-inventory-item-levels-workflow",
-          "transaction_id": "auto-01M7ZCYCDB90RAA8D1WSMD8AJ6",
+          "transaction_id": "auto-01MAE3JZP5ATA876SQC07Z8R7Y",
           "step": {
             "stepFailed": false,
             "id": "_root.create-inventory-levels",
-            "uuid": "01M7ZCXZCGRGGA546369ATTNTC",
+            "uuid": "01MAE3JH5R7CFAK2PYHBD8D407",
             "depth": 1,
             "definition": {
               "action": "create-inventory-levels",
-              "uuid": "01M7ZCXZCGRGGA546369ATTNTC",
+              "uuid": "01MAE3JH5R7CFAK2PYHBD8D407",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276353965,
+            "lastAttempt": 1797917343431,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276353965
+            "startedAt": 1797917343431
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "batch-inventory-item-levels-workflow",
-          "transaction_id": "auto-01M7ZCYCDB90RAA8D1WSMD8AJ6",
+          "transaction_id": "auto-01MAE3JZP5ATA876SQC07Z8R7Y",
           "step": {
             "stepFailed": false,
             "id": "_root.update-inventory-levels-step",
-            "uuid": "01M7ZCXZCGXX6D5AG2EG3QC37N",
+            "uuid": "01MAE3JH5RQR0M1KJST01DNWGE",
             "depth": 1,
             "definition": {
               "action": "update-inventory-levels-step",
-              "uuid": "01M7ZCXZCGXX6D5AG2EG3QC37N",
+              "uuid": "01MAE3JH5RQR0M1KJST01DNWGE",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276353965,
+            "lastAttempt": 1797917343431,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276353965
+            "startedAt": 1797917343431
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "batch-inventory-item-levels-workflow",
-          "transaction_id": "auto-01M7ZCYCDB90RAA8D1WSMD8AJ6",
+          "transaction_id": "auto-01MAE3JZP5ATA876SQC07Z8R7Y",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-inventory-levels-workflow-as-step",
-            "uuid": "01M7ZCXZCG79AXFYMASAJSW2JP",
+            "uuid": "01MAE3JH5RAP54BEB7Z96XMXPQ",
             "depth": 1,
             "definition": {
               "action": "delete-inventory-levels-workflow-as-step",
               "name": "delete-inventory-levels-workflow-as-step",
               "async": false,
               "nested": false,
-              "uuid": "01M7ZCXZCG79AXFYMASAJSW2JP",
+              "uuid": "01MAE3JH5RAP54BEB7Z96XMXPQ",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276353965,
+            "lastAttempt": 1797917343431,
             "next": [
               "_root.delete-inventory-levels-workflow-as-step.emit-inventory-level-created",
               "_root.delete-inventory-levels-workflow-as-step.emit-inventory-level-updated"
             ],
             "_v": 0,
-            "startedAt": 1795276353965
+            "startedAt": 1797917343431
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "batch-inventory-item-levels-workflow",
-          "transaction_id": "auto-01M7ZCYCDB90RAA8D1WSMD8AJ6",
+          "transaction_id": "auto-01MAE3JZP5ATA876SQC07Z8R7Y",
           "step": {
             "stepFailed": false,
             "id": "_root.create-inventory-levels",
-            "uuid": "01M7ZCXZCGRGGA546369ATTNTC",
+            "uuid": "01MAE3JH5R7CFAK2PYHBD8D407",
             "depth": 1,
             "definition": {
               "action": "create-inventory-levels",
-              "uuid": "01M7ZCXZCGRGGA546369ATTNTC",
+              "uuid": "01MAE3JH5R7CFAK2PYHBD8D407",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276353965,
+            "lastAttempt": 1797917343431,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276353965
+            "startedAt": 1797917343431
           },
           "response": []
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "batch-inventory-item-levels-workflow",
-          "transaction_id": "auto-01M7ZCYCDB90RAA8D1WSMD8AJ6",
+          "transaction_id": "auto-01MAE3JZP5ATA876SQC07Z8R7Y",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-inventory-levels-workflow-as-step",
-            "uuid": "01M7ZCXZCG79AXFYMASAJSW2JP",
+            "uuid": "01MAE3JH5RAP54BEB7Z96XMXPQ",
             "depth": 1,
             "definition": {
               "action": "delete-inventory-levels-workflow-as-step",
               "name": "delete-inventory-levels-workflow-as-step",
               "async": false,
               "nested": false,
-              "uuid": "01M7ZCXZCG79AXFYMASAJSW2JP",
+              "uuid": "01MAE3JH5RAP54BEB7Z96XMXPQ",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276353965,
+            "lastAttempt": 1797917343431,
             "next": [
               "_root.delete-inventory-levels-workflow-as-step.emit-inventory-level-created",
               "_root.delete-inventory-levels-workflow-as-step.emit-inventory-level-updated"
             ],
             "_v": 0,
-            "startedAt": 1795276353965
+            "startedAt": 1797917343431
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "batch-inventory-item-levels-workflow",
-          "transaction_id": "auto-01M7ZCYCDB90RAA8D1WSMD8AJ6",
+          "transaction_id": "auto-01MAE3JZP5ATA876SQC07Z8R7Y",
           "step": {
             "stepFailed": false,
             "id": "_root.update-inventory-levels-step",
-            "uuid": "01M7ZCXZCGXX6D5AG2EG3QC37N",
+            "uuid": "01MAE3JH5RQR0M1KJST01DNWGE",
             "depth": 1,
             "definition": {
               "action": "update-inventory-levels-step",
-              "uuid": "01M7ZCXZCGXX6D5AG2EG3QC37N",
+              "uuid": "01MAE3JH5RQR0M1KJST01DNWGE",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276353965,
+            "lastAttempt": 1797917343431,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276353965
+            "startedAt": 1797917343431
           },
           "response": [
             {
-              "id": "ilev_01M7ZCY3HBKN70Z7NKBRV6D5H5",
+              "id": "ilev_01MAE3JPRGWREN9MAKPTD1W923",
               "location_id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
               "metadata": null,
-              "inventory_item_id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
+              "inventory_item_id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
               "inventory_item": {
-                "id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
+                "id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
                 "reserved_quantity": null,
                 "stocked_quantity": null
               },
@@ -1622,8 +1622,8 @@
                 "value": "0",
                 "precision": 20
               },
-              "created_at": "2026-11-21T15:52:24.875Z",
-              "updated_at": "2026-11-21T15:52:33.971Z",
+              "created_at": "2026-12-22T05:28:54.288Z",
+              "updated_at": "2026-12-22T05:29:03.446Z",
               "deleted_at": null,
               "available_quantity": 5,
               "stocked_quantity": 9,
@@ -1635,15 +1635,15 @@
         {
           "event_type": "onStepBegin",
           "workflow_id": "batch-inventory-item-levels-workflow",
-          "transaction_id": "auto-01M7ZCYCDB90RAA8D1WSMD8AJ6",
+          "transaction_id": "auto-01MAE3JZP5ATA876SQC07Z8R7Y",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-inventory-levels-workflow-as-step.emit-inventory-level-created",
-            "uuid": "01M7ZCXZCGA3A7MME57P2G6S87",
+            "uuid": "01MAE3JH5RK9SSPEKDJB7RYBTD",
             "depth": 2,
             "definition": {
               "action": "emit-inventory-level-created",
-              "uuid": "01M7ZCXZCGA3A7MME57P2G6S87",
+              "uuid": "01MAE3JH5RK9SSPEKDJB7RYBTD",
               "noCompensation": false,
               "async": false,
               "compensateAsync": false,
@@ -1652,24 +1652,24 @@
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276353974,
+            "lastAttempt": 1797917343450,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276353974
+            "startedAt": 1797917343450
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "batch-inventory-item-levels-workflow",
-          "transaction_id": "auto-01M7ZCYCDB90RAA8D1WSMD8AJ6",
+          "transaction_id": "auto-01MAE3JZP5ATA876SQC07Z8R7Y",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-inventory-levels-workflow-as-step.emit-inventory-level-updated",
-            "uuid": "01M7ZCXZCGNAEG4TYRBJ1E6YN6",
+            "uuid": "01MAE3JH5RRZDM6FWMENR6PDYJ",
             "depth": 2,
             "definition": {
               "action": "emit-inventory-level-updated",
-              "uuid": "01M7ZCXZCGNAEG4TYRBJ1E6YN6",
+              "uuid": "01MAE3JH5RRZDM6FWMENR6PDYJ",
               "noCompensation": false,
               "async": false,
               "compensateAsync": false,
@@ -1678,24 +1678,24 @@
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276353974,
+            "lastAttempt": 1797917343450,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276353974
+            "startedAt": 1797917343450
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "batch-inventory-item-levels-workflow",
-          "transaction_id": "auto-01M7ZCYCDB90RAA8D1WSMD8AJ6",
+          "transaction_id": "auto-01MAE3JZP5ATA876SQC07Z8R7Y",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-inventory-levels-workflow-as-step.emit-inventory-level-created",
-            "uuid": "01M7ZCXZCGA3A7MME57P2G6S87",
+            "uuid": "01MAE3JH5RK9SSPEKDJB7RYBTD",
             "depth": 2,
             "definition": {
               "action": "emit-inventory-level-created",
-              "uuid": "01M7ZCXZCGA3A7MME57P2G6S87",
+              "uuid": "01MAE3JH5RK9SSPEKDJB7RYBTD",
               "noCompensation": false,
               "async": false,
               "compensateAsync": false,
@@ -1704,24 +1704,24 @@
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276353974,
+            "lastAttempt": 1797917343450,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276353974
+            "startedAt": 1797917343450
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "batch-inventory-item-levels-workflow",
-          "transaction_id": "auto-01M7ZCYCDB90RAA8D1WSMD8AJ6",
+          "transaction_id": "auto-01MAE3JZP5ATA876SQC07Z8R7Y",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-inventory-levels-workflow-as-step.emit-inventory-level-updated",
-            "uuid": "01M7ZCXZCGNAEG4TYRBJ1E6YN6",
+            "uuid": "01MAE3JH5RRZDM6FWMENR6PDYJ",
             "depth": 2,
             "definition": {
               "action": "emit-inventory-level-updated",
-              "uuid": "01M7ZCXZCGNAEG4TYRBJ1E6YN6",
+              "uuid": "01MAE3JH5RRZDM6FWMENR6PDYJ",
               "noCompensation": false,
               "async": false,
               "compensateAsync": false,
@@ -1730,30 +1730,30 @@
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276353974,
+            "lastAttempt": 1797917343450,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276353974
+            "startedAt": 1797917343450
           },
           "response": {
-            "eventGroupId": "01M7ZCYCDB55V950RW5QWR0DTP",
+            "eventGroupId": "01MAE3JZP5CXNQR4XDS6DTS9BT",
             "eventName": "inventory-level.updated"
           }
         },
         {
           "event_type": "onFinish",
           "workflow_id": "batch-inventory-item-levels-workflow",
-          "transaction_id": "auto-01M7ZCYCDB90RAA8D1WSMD8AJ6",
+          "transaction_id": "auto-01MAE3JZP5ATA876SQC07Z8R7Y",
           "result": {
             "created": [],
             "updated": [
               {
-                "id": "ilev_01M7ZCY3HBKN70Z7NKBRV6D5H5",
+                "id": "ilev_01MAE3JPRGWREN9MAKPTD1W923",
                 "location_id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
                 "metadata": null,
-                "inventory_item_id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
+                "inventory_item_id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
                 "inventory_item": {
-                  "id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
+                  "id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
                   "reserved_quantity": null,
                   "stocked_quantity": null
                 },
@@ -1769,8 +1769,8 @@
                   "value": "0",
                   "precision": 20
                 },
-                "created_at": "2026-11-21T15:52:24.875Z",
-                "updated_at": "2026-11-21T15:52:33.971Z",
+                "created_at": "2026-12-22T05:28:54.288Z",
+                "updated_at": "2026-12-22T05:29:03.446Z",
                 "deleted_at": null,
                 "available_quantity": 5,
                 "stocked_quantity": 9,
@@ -1797,7 +1797,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZCYCDB90RAA8D1WSMD8AJ6",
+        "transactionId": "auto-01MAE3JZP5ATA876SQC07Z8R7Y",
         "workflowId": "batch-inventory-item-levels-workflow",
         "hasFinished": true,
         "hasFailed": false
@@ -1817,7 +1817,7 @@
     "body": {
       "inventory_levels": [
         {
-          "id": "ilev_01M7ZCY7ZQ3FQTPRCSJW9WC84F"
+          "id": "ilev_01MAE3JV7TJGJXDTDPFDSW167V"
         }
       ],
       "count": 1,
@@ -1840,62 +1840,62 @@
         {
           "event_type": "onBegin",
           "workflow_id": "create-reservations-workflow",
-          "transaction_id": "auto-01M7ZCYDWTEH6GZ07XGZXBGBP6"
+          "transaction_id": "auto-01MAE3K162V3JSKSYHKF8PCP97"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-reservations-workflow",
-          "transaction_id": "auto-01M7ZCYDWTEH6GZ07XGZXBGBP6",
+          "transaction_id": "auto-01MAE3K162V3JSKSYHKF8PCP97",
           "step": {
             "stepFailed": false,
             "id": "_root.create-reservations-step",
-            "uuid": "01M7ZCXZCMCM8EZW191K7RM2X5",
+            "uuid": "01MAE3JH5WQ1K187X7AB7Q2WTX",
             "depth": 1,
             "definition": {
               "action": "create-reservations-step",
-              "uuid": "01M7ZCXZCMCM8EZW191K7RM2X5",
+              "uuid": "01MAE3JH5WQ1K187X7AB7Q2WTX",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276355484,
+            "lastAttempt": 1797917344963,
             "next": [
               "_root.create-reservations-step.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276355484
+            "startedAt": 1797917344963
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "create-reservations-workflow",
-          "transaction_id": "auto-01M7ZCYDWTEH6GZ07XGZXBGBP6",
+          "transaction_id": "auto-01MAE3K162V3JSKSYHKF8PCP97",
           "step": {
             "stepFailed": false,
             "id": "_root.create-reservations-step",
-            "uuid": "01M7ZCXZCMCM8EZW191K7RM2X5",
+            "uuid": "01MAE3JH5WQ1K187X7AB7Q2WTX",
             "depth": 1,
             "definition": {
               "action": "create-reservations-step",
-              "uuid": "01M7ZCXZCMCM8EZW191K7RM2X5",
+              "uuid": "01MAE3JH5WQ1K187X7AB7Q2WTX",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276355484,
+            "lastAttempt": 1797917344963,
             "next": [
               "_root.create-reservations-step.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276355484
+            "startedAt": 1797917344963
           },
           "response": [
             {
-              "id": "resitem_01M7ZCYDWYK1RG9A8QDSAWX8X8",
+              "id": "resitem_01MAE3K16834S34SE9RSVDY8EK",
               "line_item_id": null,
               "allow_backorder": false,
               "location_id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
@@ -1909,9 +1909,9 @@
               "metadata": {
                 "r": 1
               },
-              "inventory_item_id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
-              "created_at": "2026-11-21T15:52:35.488Z",
-              "updated_at": "2026-11-21T15:52:35.488Z",
+              "inventory_item_id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
+              "created_at": "2026-12-22T05:29:04.969Z",
+              "updated_at": "2026-12-22T05:29:04.969Z",
               "deleted_at": null,
               "quantity": 2
             }
@@ -1920,62 +1920,62 @@
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-reservations-workflow",
-          "transaction_id": "auto-01M7ZCYDWTEH6GZ07XGZXBGBP6",
+          "transaction_id": "auto-01MAE3K162V3JSKSYHKF8PCP97",
           "step": {
             "stepFailed": false,
             "id": "_root.create-reservations-step.emit-event-step",
-            "uuid": "01M7ZCXZCMR9E9BNWHPH0RPT2V",
+            "uuid": "01MAE3JH5WN5G3GWM523Y9A32Q",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCXZCMR9E9BNWHPH0RPT2V",
+              "uuid": "01MAE3JH5WN5G3GWM523Y9A32Q",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276355496,
+            "lastAttempt": 1797917344976,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276355496
+            "startedAt": 1797917344976
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "create-reservations-workflow",
-          "transaction_id": "auto-01M7ZCYDWTEH6GZ07XGZXBGBP6",
+          "transaction_id": "auto-01MAE3K162V3JSKSYHKF8PCP97",
           "step": {
             "stepFailed": false,
             "id": "_root.create-reservations-step.emit-event-step",
-            "uuid": "01M7ZCXZCMR9E9BNWHPH0RPT2V",
+            "uuid": "01MAE3JH5WN5G3GWM523Y9A32Q",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCXZCMR9E9BNWHPH0RPT2V",
+              "uuid": "01MAE3JH5WN5G3GWM523Y9A32Q",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276355496,
+            "lastAttempt": 1797917344976,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276355496
+            "startedAt": 1797917344976
           },
           "response": {
-            "eventGroupId": "01M7ZCYDWT7EVA0Q8WBE0QY70V",
+            "eventGroupId": "01MAE3K16269P5H5AVFCXB1P7B",
             "eventName": "reservation-item.created"
           }
         },
         {
           "event_type": "onFinish",
           "workflow_id": "create-reservations-workflow",
-          "transaction_id": "auto-01M7ZCYDWTEH6GZ07XGZXBGBP6",
+          "transaction_id": "auto-01MAE3K162V3JSKSYHKF8PCP97",
           "result": [
             {
-              "id": "resitem_01M7ZCYDWYK1RG9A8QDSAWX8X8",
+              "id": "resitem_01MAE3K16834S34SE9RSVDY8EK",
               "line_item_id": null,
               "allow_backorder": false,
               "location_id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
@@ -1989,9 +1989,9 @@
               "metadata": {
                 "r": 1
               },
-              "inventory_item_id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
-              "created_at": "2026-11-21T15:52:35.488Z",
-              "updated_at": "2026-11-21T15:52:35.488Z",
+              "inventory_item_id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
+              "created_at": "2026-12-22T05:29:04.969Z",
+              "updated_at": "2026-12-22T05:29:04.969Z",
               "deleted_at": null,
               "quantity": 2
             }
@@ -2013,7 +2013,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZCYDWTEH6GZ07XGZXBGBP6",
+        "transactionId": "auto-01MAE3K162V3JSKSYHKF8PCP97",
         "workflowId": "create-reservations-workflow",
         "hasFinished": true,
         "hasFailed": false
@@ -2033,7 +2033,7 @@
     "body": {
       "reservations": [
         {
-          "id": "resitem_01M7ZCYDWYK1RG9A8QDSAWX8X8"
+          "id": "resitem_01MAE3K16834S34SE9RSVDY8EK"
         }
       ],
       "count": 1,
@@ -2056,62 +2056,62 @@
         {
           "event_type": "onBegin",
           "workflow_id": "update-reservations-workflow",
-          "transaction_id": "auto-01M7ZCYFCC9MA3EAWQZC3Y7P6Y"
+          "transaction_id": "auto-01MAE3K2NSK69V5W1HS89CMTSB"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-reservations-workflow",
-          "transaction_id": "auto-01M7ZCYFCC9MA3EAWQZC3Y7P6Y",
+          "transaction_id": "auto-01MAE3K2NSK69V5W1HS89CMTSB",
           "step": {
             "stepFailed": false,
             "id": "_root.update-reservations-step",
-            "uuid": "01M7ZCXZCNRJV5C2XPQCYEQ7EM",
+            "uuid": "01MAE3JH5X457AATFAYJ77GK3K",
             "depth": 1,
             "definition": {
               "action": "update-reservations-step",
-              "uuid": "01M7ZCXZCNRJV5C2XPQCYEQ7EM",
+              "uuid": "01MAE3JH5X457AATFAYJ77GK3K",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276357006,
+            "lastAttempt": 1797917346492,
             "next": [
               "_root.update-reservations-step.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276357006
+            "startedAt": 1797917346492
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "update-reservations-workflow",
-          "transaction_id": "auto-01M7ZCYFCC9MA3EAWQZC3Y7P6Y",
+          "transaction_id": "auto-01MAE3K2NSK69V5W1HS89CMTSB",
           "step": {
             "stepFailed": false,
             "id": "_root.update-reservations-step",
-            "uuid": "01M7ZCXZCNRJV5C2XPQCYEQ7EM",
+            "uuid": "01MAE3JH5X457AATFAYJ77GK3K",
             "depth": 1,
             "definition": {
               "action": "update-reservations-step",
-              "uuid": "01M7ZCXZCNRJV5C2XPQCYEQ7EM",
+              "uuid": "01MAE3JH5X457AATFAYJ77GK3K",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276357006,
+            "lastAttempt": 1797917346492,
             "next": [
               "_root.update-reservations-step.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276357006
+            "startedAt": 1797917346492
           },
           "response": [
             {
-              "id": "resitem_01M7ZCYDWYK1RG9A8QDSAWX8X8",
+              "id": "resitem_01MAE3K16834S34SE9RSVDY8EK",
               "line_item_id": null,
               "allow_backorder": false,
               "location_id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
@@ -2125,14 +2125,14 @@
               "metadata": {
                 "r": 1
               },
-              "inventory_item_id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
+              "inventory_item_id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
               "inventory_item": {
-                "id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
+                "id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
                 "reserved_quantity": null,
                 "stocked_quantity": null
               },
-              "created_at": "2026-11-21T15:52:35.488Z",
-              "updated_at": "2026-11-21T15:52:37.013Z",
+              "created_at": "2026-12-22T05:29:04.969Z",
+              "updated_at": "2026-12-22T05:29:06.499Z",
               "deleted_at": null,
               "quantity": 3
             }
@@ -2141,62 +2141,62 @@
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-reservations-workflow",
-          "transaction_id": "auto-01M7ZCYFCC9MA3EAWQZC3Y7P6Y",
+          "transaction_id": "auto-01MAE3K2NSK69V5W1HS89CMTSB",
           "step": {
             "stepFailed": false,
             "id": "_root.update-reservations-step.emit-event-step",
-            "uuid": "01M7ZCXZCN0NVSY2B5DTDAAYKN",
+            "uuid": "01MAE3JH5XD385BF2TF04VK7AY",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCXZCN0NVSY2B5DTDAAYKN",
+              "uuid": "01MAE3JH5XD385BF2TF04VK7AY",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276357030,
+            "lastAttempt": 1797917346502,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276357030
+            "startedAt": 1797917346502
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "update-reservations-workflow",
-          "transaction_id": "auto-01M7ZCYFCC9MA3EAWQZC3Y7P6Y",
+          "transaction_id": "auto-01MAE3K2NSK69V5W1HS89CMTSB",
           "step": {
             "stepFailed": false,
             "id": "_root.update-reservations-step.emit-event-step",
-            "uuid": "01M7ZCXZCN0NVSY2B5DTDAAYKN",
+            "uuid": "01MAE3JH5XD385BF2TF04VK7AY",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCXZCN0NVSY2B5DTDAAYKN",
+              "uuid": "01MAE3JH5XD385BF2TF04VK7AY",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276357030,
+            "lastAttempt": 1797917346502,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276357030
+            "startedAt": 1797917346502
           },
           "response": {
-            "eventGroupId": "01M7ZCYFCCKYBQE20EQ3Z5KESB",
+            "eventGroupId": "01MAE3K2NS6FPMWC8NW2BP1YKE",
             "eventName": "reservation-item.updated"
           }
         },
         {
           "event_type": "onFinish",
           "workflow_id": "update-reservations-workflow",
-          "transaction_id": "auto-01M7ZCYFCC9MA3EAWQZC3Y7P6Y",
+          "transaction_id": "auto-01MAE3K2NSK69V5W1HS89CMTSB",
           "result": [
             {
-              "id": "resitem_01M7ZCYDWYK1RG9A8QDSAWX8X8",
+              "id": "resitem_01MAE3K16834S34SE9RSVDY8EK",
               "line_item_id": null,
               "allow_backorder": false,
               "location_id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
@@ -2210,14 +2210,14 @@
               "metadata": {
                 "r": 1
               },
-              "inventory_item_id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
+              "inventory_item_id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
               "inventory_item": {
-                "id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
+                "id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
                 "reserved_quantity": null,
                 "stocked_quantity": null
               },
-              "created_at": "2026-11-21T15:52:35.488Z",
-              "updated_at": "2026-11-21T15:52:37.013Z",
+              "created_at": "2026-12-22T05:29:04.969Z",
+              "updated_at": "2026-12-22T05:29:06.499Z",
               "deleted_at": null,
               "quantity": 3
             }
@@ -2239,7 +2239,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZCYFCC9MA3EAWQZC3Y7P6Y",
+        "transactionId": "auto-01MAE3K2NSK69V5W1HS89CMTSB",
         "workflowId": "update-reservations-workflow",
         "hasFinished": true,
         "hasFailed": false
@@ -2261,56 +2261,56 @@
         {
           "event_type": "onBegin",
           "workflow_id": "update-reservations-workflow",
-          "transaction_id": "auto-01M7ZCYGW6Q372TW7KKCBT0XHB"
+          "transaction_id": "auto-01MAE3K456VS1Z3B6G3290VK1P"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-reservations-workflow",
-          "transaction_id": "auto-01M7ZCYGW6Q372TW7KKCBT0XHB",
+          "transaction_id": "auto-01MAE3K456VS1Z3B6G3290VK1P",
           "step": {
             "id": "_root.update-reservations-step",
-            "uuid": "01M7ZCXZCNRJV5C2XPQCYEQ7EM",
+            "uuid": "01MAE3JH5X457AATFAYJ77GK3K",
             "depth": 1,
             "definition": {
               "action": "update-reservations-step",
-              "uuid": "01M7ZCXZCNRJV5C2XPQCYEQ7EM",
+              "uuid": "01MAE3JH5X457AATFAYJ77GK3K",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276358536,
+            "lastAttempt": 1797917348009,
             "next": [
               "_root.update-reservations-step.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276358536
+            "startedAt": 1797917348009
           }
         },
         {
           "event_type": "onStepFailure",
           "workflow_id": "update-reservations-workflow",
-          "transaction_id": "auto-01M7ZCYGW6Q372TW7KKCBT0XHB",
+          "transaction_id": "auto-01MAE3K456VS1Z3B6G3290VK1P",
           "step": {
             "id": "_root.update-reservations-step",
-            "uuid": "01M7ZCXZCNRJV5C2XPQCYEQ7EM",
+            "uuid": "01MAE3JH5X457AATFAYJ77GK3K",
             "depth": 1,
             "definition": {
               "action": "update-reservations-step",
-              "uuid": "01M7ZCXZCNRJV5C2XPQCYEQ7EM",
+              "uuid": "01MAE3JH5X457AATFAYJ77GK3K",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276358545,
+            "lastAttempt": 1797917348015,
             "next": [
               "_root.update-reservations-step.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276358536
+            "startedAt": 1797917348009
           },
           "errors": [
             {
@@ -2321,7 +2321,7 @@
                 "name": "Error",
                 "__isMedusaError": true,
                 "type": "invalid_data",
-                "date": "2026-11-21T15:52:38.541Z"
+                "date": "2026-12-22T05:29:08.011Z"
               }
             }
           ]
@@ -2329,63 +2329,63 @@
         {
           "event_type": "onCompensateBegin",
           "workflow_id": "update-reservations-workflow",
-          "transaction_id": "auto-01M7ZCYGW6Q372TW7KKCBT0XHB"
+          "transaction_id": "auto-01MAE3K456VS1Z3B6G3290VK1P"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-reservations-workflow",
-          "transaction_id": "auto-01M7ZCYGW6Q372TW7KKCBT0XHB",
+          "transaction_id": "auto-01MAE3K456VS1Z3B6G3290VK1P",
           "step": {
             "id": "_root.update-reservations-step",
-            "uuid": "01M7ZCXZCNRJV5C2XPQCYEQ7EM",
+            "uuid": "01MAE3JH5X457AATFAYJ77GK3K",
             "depth": 1,
             "definition": {
               "action": "update-reservations-step",
-              "uuid": "01M7ZCXZCNRJV5C2XPQCYEQ7EM",
+              "uuid": "01MAE3JH5X457AATFAYJ77GK3K",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276358545,
+            "lastAttempt": 1797917348015,
             "next": [
               "_root.update-reservations-step.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276358536
+            "startedAt": 1797917348009
           }
         },
         {
           "event_type": "onCompensateStepSuccess",
           "workflow_id": "update-reservations-workflow",
-          "transaction_id": "auto-01M7ZCYGW6Q372TW7KKCBT0XHB",
+          "transaction_id": "auto-01MAE3K456VS1Z3B6G3290VK1P",
           "step": {
             "id": "_root.update-reservations-step",
-            "uuid": "01M7ZCXZCNRJV5C2XPQCYEQ7EM",
+            "uuid": "01MAE3JH5X457AATFAYJ77GK3K",
             "depth": 1,
             "definition": {
               "action": "update-reservations-step",
-              "uuid": "01M7ZCXZCNRJV5C2XPQCYEQ7EM",
+              "uuid": "01MAE3JH5X457AATFAYJ77GK3K",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276358545,
+            "lastAttempt": 1797917348015,
             "next": [
               "_root.update-reservations-step.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276358536
+            "startedAt": 1797917348009
           },
           "response": {}
         },
         {
           "event_type": "onFinish",
           "workflow_id": "update-reservations-workflow",
-          "transaction_id": "auto-01M7ZCYGW6Q372TW7KKCBT0XHB",
+          "transaction_id": "auto-01MAE3K456VS1Z3B6G3290VK1P",
           "errors": [
             {
               "action": "update-reservations-step",
@@ -2395,7 +2395,7 @@
                 "name": "Error",
                 "__isMedusaError": true,
                 "type": "invalid_data",
-                "date": "2026-11-21T15:52:38.541Z"
+                "date": "2026-12-22T05:29:08.011Z"
               }
             }
           ]
@@ -2433,116 +2433,116 @@
         {
           "event_type": "onBegin",
           "workflow_id": "delete-reservations",
-          "transaction_id": "auto-01M7ZCYJBHB9M4WCA2FY53XX6N"
+          "transaction_id": "auto-01MAE3K5MFV3HTRFG4K11F3J92"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "delete-reservations",
-          "transaction_id": "auto-01M7ZCYJBHB9M4WCA2FY53XX6N",
+          "transaction_id": "auto-01MAE3K5MFV3HTRFG4K11F3J92",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-reservations",
-            "uuid": "01M7ZCXZCMEQMJR8XJCJFCJF9C",
+            "uuid": "01MAE3JH5WKBMPSGNNY08BR5W7",
             "depth": 1,
             "definition": {
               "action": "delete-reservations",
-              "uuid": "01M7ZCXZCMEQMJR8XJCJFCJF9C",
+              "uuid": "01MAE3JH5WKBMPSGNNY08BR5W7",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276360051,
+            "lastAttempt": 1797917349522,
             "next": [
               "_root.delete-reservations.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276360051
+            "startedAt": 1797917349522
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "delete-reservations",
-          "transaction_id": "auto-01M7ZCYJBHB9M4WCA2FY53XX6N",
+          "transaction_id": "auto-01MAE3K5MFV3HTRFG4K11F3J92",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-reservations",
-            "uuid": "01M7ZCXZCMEQMJR8XJCJFCJF9C",
+            "uuid": "01MAE3JH5WKBMPSGNNY08BR5W7",
             "depth": 1,
             "definition": {
               "action": "delete-reservations",
-              "uuid": "01M7ZCXZCMEQMJR8XJCJFCJF9C",
+              "uuid": "01MAE3JH5WKBMPSGNNY08BR5W7",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276360051,
+            "lastAttempt": 1797917349522,
             "next": [
               "_root.delete-reservations.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276360051
+            "startedAt": 1797917349522
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "delete-reservations",
-          "transaction_id": "auto-01M7ZCYJBHB9M4WCA2FY53XX6N",
+          "transaction_id": "auto-01MAE3K5MFV3HTRFG4K11F3J92",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-reservations.emit-event-step",
-            "uuid": "01M7ZCXZCN7RGPHBCK1B5K0VZC",
+            "uuid": "01MAE3JH5WKZQD336X1DGXR46V",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCXZCN7RGPHBCK1B5K0VZC",
+              "uuid": "01MAE3JH5WKZQD336X1DGXR46V",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276360073,
+            "lastAttempt": 1797917349532,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276360073
+            "startedAt": 1797917349532
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "delete-reservations",
-          "transaction_id": "auto-01M7ZCYJBHB9M4WCA2FY53XX6N",
+          "transaction_id": "auto-01MAE3K5MFV3HTRFG4K11F3J92",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-reservations.emit-event-step",
-            "uuid": "01M7ZCXZCN7RGPHBCK1B5K0VZC",
+            "uuid": "01MAE3JH5WKZQD336X1DGXR46V",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCXZCN7RGPHBCK1B5K0VZC",
+              "uuid": "01MAE3JH5WKZQD336X1DGXR46V",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276360073,
+            "lastAttempt": 1797917349532,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276360073
+            "startedAt": 1797917349532
           },
           "response": {
-            "eventGroupId": "01M7ZCYJBHS4GXJJPVK9JW5HQD",
+            "eventGroupId": "01MAE3K5MGK92X2W5BAWW7P9BT",
             "eventName": "reservation-item.deleted"
           }
         },
         {
           "event_type": "onFinish",
           "workflow_id": "delete-reservations",
-          "transaction_id": "auto-01M7ZCYJBHB9M4WCA2FY53XX6N",
+          "transaction_id": "auto-01MAE3K5MFV3HTRFG4K11F3J92",
           "errors": []
         }
       ]
@@ -2560,7 +2560,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZCYJBHB9M4WCA2FY53XX6N",
+        "transactionId": "auto-01MAE3K5MFV3HTRFG4K11F3J92",
         "workflowId": "delete-reservations",
         "hasFinished": true,
         "hasFailed": false
@@ -2582,125 +2582,125 @@
         {
           "event_type": "onBegin",
           "workflow_id": "delete-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYKV8NP59G4TDBWH0YF0Y"
+          "transaction_id": "auto-01MAE3K73XYJ5VX54MEQMP042Y"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "delete-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYKV8NP59G4TDBWH0YF0Y",
+          "transaction_id": "auto-01MAE3K73XYJ5VX54MEQMP042Y",
           "step": {
             "id": "_root.use-remote-query",
-            "uuid": "01M7ZCXZCGB5AH2SCT24EWN73T",
+            "uuid": "01MAE3JH5RDZ1JENE6E40HMZ02",
             "depth": 1,
             "definition": {
               "action": "use-remote-query",
-              "uuid": "01M7ZCXZCGB5AH2SCT24EWN73T",
+              "uuid": "01MAE3JH5RDZ1JENE6E40HMZ02",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276361578,
+            "lastAttempt": 1797917351038,
             "next": [
               "_root.use-remote-query.validate-inventory-levels-delete"
             ],
             "_v": 0,
-            "startedAt": 1795276361578
+            "startedAt": 1797917351038
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "delete-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYKV8NP59G4TDBWH0YF0Y",
+          "transaction_id": "auto-01MAE3K73XYJ5VX54MEQMP042Y",
           "step": {
             "id": "_root.use-remote-query",
-            "uuid": "01M7ZCXZCGB5AH2SCT24EWN73T",
+            "uuid": "01MAE3JH5RDZ1JENE6E40HMZ02",
             "depth": 1,
             "definition": {
               "action": "use-remote-query",
-              "uuid": "01M7ZCXZCGB5AH2SCT24EWN73T",
+              "uuid": "01MAE3JH5RDZ1JENE6E40HMZ02",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276361595,
+            "lastAttempt": 1797917351043,
             "next": [
               "_root.use-remote-query.validate-inventory-levels-delete"
             ],
             "_v": 0,
-            "startedAt": 1795276361578
+            "startedAt": 1797917351038
           },
           "response": [
             {
-              "id": "ilev_01M7ZCY7ZQ3FQTPRCSJW9WC84F",
+              "id": "ilev_01MAE3JV7TJGJXDTDPFDSW167V",
               "stocked_quantity": 4,
               "reserved_quantity": 0,
-              "location_id": "sloc_01M7ZCY6GFX6K4EN3CYZVF2AK5"
+              "location_id": "sloc_01MAE3JSRHZ21KWSM4XRJT3H0K"
             }
           ]
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "delete-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYKV8NP59G4TDBWH0YF0Y",
+          "transaction_id": "auto-01MAE3K73XYJ5VX54MEQMP042Y",
           "step": {
             "id": "_root.use-remote-query.validate-inventory-levels-delete",
-            "uuid": "01M7ZCXZCG8N8NJJB5FHWGN8J7",
+            "uuid": "01MAE3JH5RWXQAS3WGQADHES6X",
             "depth": 2,
             "definition": {
               "action": "validate-inventory-levels-delete",
-              "uuid": "01M7ZCXZCG8N8NJJB5FHWGN8J7",
+              "uuid": "01MAE3JH5RWXQAS3WGQADHES6X",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276361595,
+            "lastAttempt": 1797917351043,
             "next": [
               "_root.use-remote-query.validate-inventory-levels-delete.delete-entities-step"
             ],
             "_v": 0,
-            "startedAt": 1795276361579
+            "startedAt": 1797917351039
           }
         },
         {
           "event_type": "onStepFailure",
           "workflow_id": "delete-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYKV8NP59G4TDBWH0YF0Y",
+          "transaction_id": "auto-01MAE3K73XYJ5VX54MEQMP042Y",
           "step": {
             "id": "_root.use-remote-query.validate-inventory-levels-delete",
-            "uuid": "01M7ZCXZCG8N8NJJB5FHWGN8J7",
+            "uuid": "01MAE3JH5RWXQAS3WGQADHES6X",
             "depth": 2,
             "definition": {
               "action": "validate-inventory-levels-delete",
-              "uuid": "01M7ZCXZCG8N8NJJB5FHWGN8J7",
+              "uuid": "01MAE3JH5RWXQAS3WGQADHES6X",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276361595,
+            "lastAttempt": 1797917351043,
             "next": [
               "_root.use-remote-query.validate-inventory-levels-delete.delete-entities-step"
             ],
             "_v": 0,
-            "startedAt": 1795276361579
+            "startedAt": 1797917351039
           },
           "errors": [
             {
               "action": "validate-inventory-levels-delete",
               "handlerType": "invoke",
               "error": {
-                "message": "Cannot remove Inventory Levels for sloc_01M7ZCY6GFX6K4EN3CYZVF2AK5 because there are stocked items at the locations. Use force flag to delete anyway.",
+                "message": "Cannot remove Inventory Levels for sloc_01MAE3JSRHZ21KWSM4XRJT3H0K because there are stocked items at the locations. Use force flag to delete anyway.",
                 "name": "Error",
                 "__isMedusaError": true,
                 "type": "not_allowed",
-                "date": "2026-11-21T15:52:41.579Z"
+                "date": "2026-12-22T05:29:11.039Z"
               }
             }
           ]
@@ -2708,22 +2708,22 @@
         {
           "event_type": "onCompensateBegin",
           "workflow_id": "delete-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYKV8NP59G4TDBWH0YF0Y"
+          "transaction_id": "auto-01MAE3K73XYJ5VX54MEQMP042Y"
         },
         {
           "event_type": "onFinish",
           "workflow_id": "delete-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYKV8NP59G4TDBWH0YF0Y",
+          "transaction_id": "auto-01MAE3K73XYJ5VX54MEQMP042Y",
           "errors": [
             {
               "action": "validate-inventory-levels-delete",
               "handlerType": "invoke",
               "error": {
-                "message": "Cannot remove Inventory Levels for sloc_01M7ZCY6GFX6K4EN3CYZVF2AK5 because there are stocked items at the locations. Use force flag to delete anyway.",
+                "message": "Cannot remove Inventory Levels for sloc_01MAE3JSRHZ21KWSM4XRJT3H0K because there are stocked items at the locations. Use force flag to delete anyway.",
                 "name": "Error",
                 "__isMedusaError": true,
                 "type": "not_allowed",
-                "date": "2026-11-21T15:52:41.579Z"
+                "date": "2026-12-22T05:29:11.039Z"
               }
             }
           ]
@@ -2743,7 +2743,7 @@
     },
     "body": {
       "type": "not_allowed",
-      "message": "Cannot remove Inventory Levels for sloc_01M7ZCY6GFX6K4EN3CYZVF2AK5 because there are stocked items at the locations. Use force flag to delete anyway."
+      "message": "Cannot remove Inventory Levels for sloc_01MAE3JSRHZ21KWSM4XRJT3H0K because there are stocked items at the locations. Use force flag to delete anyway."
     }
   },
   "events_run_levels_zero": {
@@ -2761,67 +2761,67 @@
         {
           "event_type": "onBegin",
           "workflow_id": "update-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYNAV8RE705M7H1QXBMBB"
+          "transaction_id": "auto-01MAE3K8K3TJEARETAEZ413SDX"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYNAV8RE705M7H1QXBMBB",
+          "transaction_id": "auto-01MAE3K8K3TJEARETAEZ413SDX",
           "step": {
             "stepFailed": false,
             "id": "_root.update-inventory-levels-step",
-            "uuid": "01M7ZCXZCKNSAVWAWMG2HQJVWR",
+            "uuid": "01MAE3JH5VTEETEB9RJNGQZC54",
             "depth": 1,
             "definition": {
               "action": "update-inventory-levels-step",
-              "uuid": "01M7ZCXZCKNSAVWAWMG2HQJVWR",
+              "uuid": "01MAE3JH5VTEETEB9RJNGQZC54",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276363102,
+            "lastAttempt": 1797917352548,
             "next": [
               "_root.update-inventory-levels-step.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276363102
+            "startedAt": 1797917352548
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "update-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYNAV8RE705M7H1QXBMBB",
+          "transaction_id": "auto-01MAE3K8K3TJEARETAEZ413SDX",
           "step": {
             "stepFailed": false,
             "id": "_root.update-inventory-levels-step",
-            "uuid": "01M7ZCXZCKNSAVWAWMG2HQJVWR",
+            "uuid": "01MAE3JH5VTEETEB9RJNGQZC54",
             "depth": 1,
             "definition": {
               "action": "update-inventory-levels-step",
-              "uuid": "01M7ZCXZCKNSAVWAWMG2HQJVWR",
+              "uuid": "01MAE3JH5VTEETEB9RJNGQZC54",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276363102,
+            "lastAttempt": 1797917352548,
             "next": [
               "_root.update-inventory-levels-step.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276363102
+            "startedAt": 1797917352548
           },
           "response": [
             {
-              "id": "ilev_01M7ZCY7ZQ3FQTPRCSJW9WC84F",
-              "location_id": "sloc_01M7ZCY6GFX6K4EN3CYZVF2AK5",
+              "id": "ilev_01MAE3JV7TJGJXDTDPFDSW167V",
+              "location_id": "sloc_01MAE3JSRHZ21KWSM4XRJT3H0K",
               "metadata": null,
-              "inventory_item_id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
+              "inventory_item_id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
               "inventory_item": {
-                "id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
+                "id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
                 "reserved_quantity": null,
                 "stocked_quantity": null
               },
@@ -2837,8 +2837,8 @@
                 "value": "1",
                 "precision": 20
               },
-              "created_at": "2026-11-21T15:52:29.431Z",
-              "updated_at": "2026-11-21T15:52:43.106Z",
+              "created_at": "2026-12-22T05:28:58.874Z",
+              "updated_at": "2026-12-22T05:29:12.553Z",
               "deleted_at": null,
               "available_quantity": 4,
               "stocked_quantity": 0,
@@ -2850,67 +2850,67 @@
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYNAV8RE705M7H1QXBMBB",
+          "transaction_id": "auto-01MAE3K8K3TJEARETAEZ413SDX",
           "step": {
             "stepFailed": false,
             "id": "_root.update-inventory-levels-step.emit-event-step",
-            "uuid": "01M7ZCXZCK61S75W1HWQW1KKVD",
+            "uuid": "01MAE3JH5V8N3DGHB1XC6JFCG6",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCXZCK61S75W1HWQW1KKVD",
+              "uuid": "01MAE3JH5V8N3DGHB1XC6JFCG6",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276363116,
+            "lastAttempt": 1797917352554,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276363116
+            "startedAt": 1797917352554
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "update-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYNAV8RE705M7H1QXBMBB",
+          "transaction_id": "auto-01MAE3K8K3TJEARETAEZ413SDX",
           "step": {
             "stepFailed": false,
             "id": "_root.update-inventory-levels-step.emit-event-step",
-            "uuid": "01M7ZCXZCK61S75W1HWQW1KKVD",
+            "uuid": "01MAE3JH5V8N3DGHB1XC6JFCG6",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCXZCK61S75W1HWQW1KKVD",
+              "uuid": "01MAE3JH5V8N3DGHB1XC6JFCG6",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276363116,
+            "lastAttempt": 1797917352554,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276363116
+            "startedAt": 1797917352554
           },
           "response": {
-            "eventGroupId": "01M7ZCYNAV2T7HKBR2XZVXS815",
+            "eventGroupId": "01MAE3K8K3KREC38GRCKW594V1",
             "eventName": "inventory-level.updated"
           }
         },
         {
           "event_type": "onFinish",
           "workflow_id": "update-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYNAV8RE705M7H1QXBMBB",
+          "transaction_id": "auto-01MAE3K8K3TJEARETAEZ413SDX",
           "result": [
             {
-              "id": "ilev_01M7ZCY7ZQ3FQTPRCSJW9WC84F",
-              "location_id": "sloc_01M7ZCY6GFX6K4EN3CYZVF2AK5",
+              "id": "ilev_01MAE3JV7TJGJXDTDPFDSW167V",
+              "location_id": "sloc_01MAE3JSRHZ21KWSM4XRJT3H0K",
               "metadata": null,
-              "inventory_item_id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
+              "inventory_item_id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
               "inventory_item": {
-                "id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
+                "id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
                 "reserved_quantity": null,
                 "stocked_quantity": null
               },
@@ -2926,8 +2926,8 @@
                 "value": "1",
                 "precision": 20
               },
-              "created_at": "2026-11-21T15:52:29.431Z",
-              "updated_at": "2026-11-21T15:52:43.106Z",
+              "created_at": "2026-12-22T05:28:58.874Z",
+              "updated_at": "2026-12-22T05:29:12.553Z",
               "deleted_at": null,
               "available_quantity": 4,
               "stocked_quantity": 0,
@@ -2952,7 +2952,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZCYNAV8RE705M7H1QXBMBB",
+        "transactionId": "auto-01MAE3K8K3TJEARETAEZ413SDX",
         "workflowId": "update-inventory-levels-workflow",
         "hasFinished": true,
         "hasFailed": false
@@ -2974,228 +2974,228 @@
         {
           "event_type": "onBegin",
           "workflow_id": "delete-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYPTDDRZ2WXX0J752WBE0"
+          "transaction_id": "auto-01MAE3KA2BVRS87KFYT858VEZ9"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "delete-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYPTDDRZ2WXX0J752WBE0",
+          "transaction_id": "auto-01MAE3KA2BVRS87KFYT858VEZ9",
           "step": {
             "stepFailed": false,
             "id": "_root.use-remote-query",
-            "uuid": "01M7ZCXZCGB5AH2SCT24EWN73T",
+            "uuid": "01MAE3JH5RDZ1JENE6E40HMZ02",
             "depth": 1,
             "definition": {
               "action": "use-remote-query",
-              "uuid": "01M7ZCXZCGB5AH2SCT24EWN73T",
+              "uuid": "01MAE3JH5RDZ1JENE6E40HMZ02",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276364624,
+            "lastAttempt": 1797917354062,
             "next": [
               "_root.use-remote-query.validate-inventory-levels-delete"
             ],
             "_v": 0,
-            "startedAt": 1795276364624
+            "startedAt": 1797917354062
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "delete-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYPTDDRZ2WXX0J752WBE0",
+          "transaction_id": "auto-01MAE3KA2BVRS87KFYT858VEZ9",
           "step": {
             "stepFailed": false,
             "id": "_root.use-remote-query",
-            "uuid": "01M7ZCXZCGB5AH2SCT24EWN73T",
+            "uuid": "01MAE3JH5RDZ1JENE6E40HMZ02",
             "depth": 1,
             "definition": {
               "action": "use-remote-query",
-              "uuid": "01M7ZCXZCGB5AH2SCT24EWN73T",
+              "uuid": "01MAE3JH5RDZ1JENE6E40HMZ02",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276364624,
+            "lastAttempt": 1797917354062,
             "next": [
               "_root.use-remote-query.validate-inventory-levels-delete"
             ],
             "_v": 0,
-            "startedAt": 1795276364624
+            "startedAt": 1797917354062
           },
           "response": [
             {
-              "id": "ilev_01M7ZCY7ZQ3FQTPRCSJW9WC84F",
+              "id": "ilev_01MAE3JV7TJGJXDTDPFDSW167V",
               "stocked_quantity": 0,
               "reserved_quantity": 0,
-              "location_id": "sloc_01M7ZCY6GFX6K4EN3CYZVF2AK5"
+              "location_id": "sloc_01MAE3JSRHZ21KWSM4XRJT3H0K"
             }
           ]
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "delete-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYPTDDRZ2WXX0J752WBE0",
+          "transaction_id": "auto-01MAE3KA2BVRS87KFYT858VEZ9",
           "step": {
             "stepFailed": false,
             "id": "_root.use-remote-query.validate-inventory-levels-delete",
-            "uuid": "01M7ZCXZCG8N8NJJB5FHWGN8J7",
+            "uuid": "01MAE3JH5RWXQAS3WGQADHES6X",
             "depth": 2,
             "definition": {
               "action": "validate-inventory-levels-delete",
-              "uuid": "01M7ZCXZCG8N8NJJB5FHWGN8J7",
+              "uuid": "01MAE3JH5RWXQAS3WGQADHES6X",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276364627,
+            "lastAttempt": 1797917354064,
             "next": [
               "_root.use-remote-query.validate-inventory-levels-delete.delete-entities-step"
             ],
             "_v": 0,
-            "startedAt": 1795276364627
+            "startedAt": 1797917354064
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "delete-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYPTDDRZ2WXX0J752WBE0",
+          "transaction_id": "auto-01MAE3KA2BVRS87KFYT858VEZ9",
           "step": {
             "stepFailed": false,
             "id": "_root.use-remote-query.validate-inventory-levels-delete",
-            "uuid": "01M7ZCXZCG8N8NJJB5FHWGN8J7",
+            "uuid": "01MAE3JH5RWXQAS3WGQADHES6X",
             "depth": 2,
             "definition": {
               "action": "validate-inventory-levels-delete",
-              "uuid": "01M7ZCXZCG8N8NJJB5FHWGN8J7",
+              "uuid": "01MAE3JH5RWXQAS3WGQADHES6X",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276364627,
+            "lastAttempt": 1797917354064,
             "next": [
               "_root.use-remote-query.validate-inventory-levels-delete.delete-entities-step"
             ],
             "_v": 0,
-            "startedAt": 1795276364627
+            "startedAt": 1797917354064
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "delete-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYPTDDRZ2WXX0J752WBE0",
+          "transaction_id": "auto-01MAE3KA2BVRS87KFYT858VEZ9",
           "step": {
             "stepFailed": false,
             "id": "_root.use-remote-query.validate-inventory-levels-delete.delete-entities-step",
-            "uuid": "01M7ZCXZCGBE7JWSPRNY5KA2MC",
+            "uuid": "01MAE3JH5RA9J9FG63CEC9D96E",
             "depth": 3,
             "definition": {
               "action": "delete-entities-step",
-              "uuid": "01M7ZCXZCGBE7JWSPRNY5KA2MC",
+              "uuid": "01MAE3JH5RA9J9FG63CEC9D96E",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276364627,
+            "lastAttempt": 1797917354064,
             "next": [
               "_root.use-remote-query.validate-inventory-levels-delete.delete-entities-step.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276364627
+            "startedAt": 1797917354064
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "delete-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYPTDDRZ2WXX0J752WBE0",
+          "transaction_id": "auto-01MAE3KA2BVRS87KFYT858VEZ9",
           "step": {
             "stepFailed": false,
             "id": "_root.use-remote-query.validate-inventory-levels-delete.delete-entities-step",
-            "uuid": "01M7ZCXZCGBE7JWSPRNY5KA2MC",
+            "uuid": "01MAE3JH5RA9J9FG63CEC9D96E",
             "depth": 3,
             "definition": {
               "action": "delete-entities-step",
-              "uuid": "01M7ZCXZCGBE7JWSPRNY5KA2MC",
+              "uuid": "01MAE3JH5RA9J9FG63CEC9D96E",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276364627,
+            "lastAttempt": 1797917354064,
             "next": [
               "_root.use-remote-query.validate-inventory-levels-delete.delete-entities-step.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276364627
+            "startedAt": 1797917354064
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "delete-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYPTDDRZ2WXX0J752WBE0",
+          "transaction_id": "auto-01MAE3KA2BVRS87KFYT858VEZ9",
           "step": {
             "stepFailed": false,
             "id": "_root.use-remote-query.validate-inventory-levels-delete.delete-entities-step.emit-event-step",
-            "uuid": "01M7ZCXZCGCYEX9P8Q9RT7G0N8",
+            "uuid": "01MAE3JH5R5J6TA5456PN521TG",
             "depth": 4,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCXZCGCYEX9P8Q9RT7G0N8",
+              "uuid": "01MAE3JH5R5J6TA5456PN521TG",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276364839,
+            "lastAttempt": 1797917354067,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276364839
+            "startedAt": 1797917354067
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "delete-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYPTDDRZ2WXX0J752WBE0",
+          "transaction_id": "auto-01MAE3KA2BVRS87KFYT858VEZ9",
           "step": {
             "stepFailed": false,
             "id": "_root.use-remote-query.validate-inventory-levels-delete.delete-entities-step.emit-event-step",
-            "uuid": "01M7ZCXZCGCYEX9P8Q9RT7G0N8",
+            "uuid": "01MAE3JH5R5J6TA5456PN521TG",
             "depth": 4,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCXZCGCYEX9P8Q9RT7G0N8",
+              "uuid": "01MAE3JH5R5J6TA5456PN521TG",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276364839,
+            "lastAttempt": 1797917354067,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276364839
+            "startedAt": 1797917354067
           },
           "response": {
-            "eventGroupId": "01M7ZCYPTDRVQ7XKHH624CKBE1",
+            "eventGroupId": "01MAE3KA2B0VBYVBAV4JZ4WJ6Z",
             "eventName": "inventory-level.deleted"
           }
         },
         {
           "event_type": "onFinish",
           "workflow_id": "delete-inventory-levels-workflow",
-          "transaction_id": "auto-01M7ZCYPTDDRZ2WXX0J752WBE0",
+          "transaction_id": "auto-01MAE3KA2BVRS87KFYT858VEZ9",
           "errors": []
         }
       ]
@@ -3213,7 +3213,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZCYPTDDRZ2WXX0J752WBE0",
+        "transactionId": "auto-01MAE3KA2BVRS87KFYT858VEZ9",
         "workflowId": "delete-inventory-levels-workflow",
         "hasFinished": true,
         "hasFailed": false
@@ -3235,63 +3235,63 @@
         {
           "event_type": "onBegin",
           "workflow_id": "delete-inventory-item-workflow",
-          "transaction_id": "auto-01M7ZCYRGB6J8VK7XRE1XR80B4"
+          "transaction_id": "auto-01MAE3KBHMZEX5STMDFTDB44N5"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "delete-inventory-item-workflow",
-          "transaction_id": "auto-01M7ZCYRGB6J8VK7XRE1XR80B4",
+          "transaction_id": "auto-01MAE3KBHMZEX5STMDFTDB44N5",
           "step": {
             "stepFailed": false,
             "id": "_root.use-query-graph-step",
-            "uuid": "01M7ZCXZCJX48HV97MHZ2XFRKE",
+            "uuid": "01MAE3JH5TQB4C9DB1D4NB00MX",
             "depth": 1,
             "definition": {
               "action": "use-query-graph-step",
-              "uuid": "01M7ZCXZCJX48HV97MHZ2XFRKE",
+              "uuid": "01MAE3JH5TQB4C9DB1D4NB00MX",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276366349,
+            "lastAttempt": 1797917355575,
             "next": [
               "_root.use-query-graph-step.validate-inventory-item-delete"
             ],
             "_v": 0,
-            "startedAt": 1795276366349
+            "startedAt": 1797917355575
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "delete-inventory-item-workflow",
-          "transaction_id": "auto-01M7ZCYRGB6J8VK7XRE1XR80B4",
+          "transaction_id": "auto-01MAE3KBHMZEX5STMDFTDB44N5",
           "step": {
             "stepFailed": false,
             "id": "_root.use-query-graph-step",
-            "uuid": "01M7ZCXZCJX48HV97MHZ2XFRKE",
+            "uuid": "01MAE3JH5TQB4C9DB1D4NB00MX",
             "depth": 1,
             "definition": {
               "action": "use-query-graph-step",
-              "uuid": "01M7ZCXZCJX48HV97MHZ2XFRKE",
+              "uuid": "01MAE3JH5TQB4C9DB1D4NB00MX",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276366349,
+            "lastAttempt": 1797917355575,
             "next": [
               "_root.use-query-graph-step.validate-inventory-item-delete"
             ],
             "_v": 0,
-            "startedAt": 1795276366349
+            "startedAt": 1797917355575
           },
           "response": {
             "data": [
               {
-                "id": "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675",
+                "id": "iitem_01MAE3JPR8VNR5V2T94JHBWW9X",
                 "reserved_quantity": 0
               }
             ]
@@ -3300,162 +3300,162 @@
         {
           "event_type": "onStepBegin",
           "workflow_id": "delete-inventory-item-workflow",
-          "transaction_id": "auto-01M7ZCYRGB6J8VK7XRE1XR80B4",
+          "transaction_id": "auto-01MAE3KBHMZEX5STMDFTDB44N5",
           "step": {
             "stepFailed": false,
             "id": "_root.use-query-graph-step.validate-inventory-item-delete",
-            "uuid": "01M7ZCXZCJ40N3955T560VW2K0",
+            "uuid": "01MAE3JH5TVCYV5CKKXC6KEE8R",
             "depth": 2,
             "definition": {
               "action": "validate-inventory-item-delete",
-              "uuid": "01M7ZCXZCJ40N3955T560VW2K0",
+              "uuid": "01MAE3JH5TVCYV5CKKXC6KEE8R",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276366351,
+            "lastAttempt": 1797917355577,
             "next": [
               "_root.use-query-graph-step.validate-inventory-item-delete.delete-inventory-item-step"
             ],
             "_v": 0,
-            "startedAt": 1795276366351
+            "startedAt": 1797917355577
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "delete-inventory-item-workflow",
-          "transaction_id": "auto-01M7ZCYRGB6J8VK7XRE1XR80B4",
+          "transaction_id": "auto-01MAE3KBHMZEX5STMDFTDB44N5",
           "step": {
             "stepFailed": false,
             "id": "_root.use-query-graph-step.validate-inventory-item-delete",
-            "uuid": "01M7ZCXZCJ40N3955T560VW2K0",
+            "uuid": "01MAE3JH5TVCYV5CKKXC6KEE8R",
             "depth": 2,
             "definition": {
               "action": "validate-inventory-item-delete",
-              "uuid": "01M7ZCXZCJ40N3955T560VW2K0",
+              "uuid": "01MAE3JH5TVCYV5CKKXC6KEE8R",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276366351,
+            "lastAttempt": 1797917355577,
             "next": [
               "_root.use-query-graph-step.validate-inventory-item-delete.delete-inventory-item-step"
             ],
             "_v": 0,
-            "startedAt": 1795276366351
+            "startedAt": 1797917355577
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "delete-inventory-item-workflow",
-          "transaction_id": "auto-01M7ZCYRGB6J8VK7XRE1XR80B4",
+          "transaction_id": "auto-01MAE3KBHMZEX5STMDFTDB44N5",
           "step": {
             "stepFailed": false,
             "id": "_root.use-query-graph-step.validate-inventory-item-delete.delete-inventory-item-step",
-            "uuid": "01M7ZCXZCJJPQZAZS3W3A3F2HM",
+            "uuid": "01MAE3JH5TE9CWEP46T3PJETEC",
             "depth": 3,
             "definition": {
               "action": "delete-inventory-item-step",
-              "uuid": "01M7ZCXZCJJPQZAZS3W3A3F2HM",
+              "uuid": "01MAE3JH5TE9CWEP46T3PJETEC",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276366351,
+            "lastAttempt": 1797917355577,
             "next": [
               "_root.use-query-graph-step.validate-inventory-item-delete.delete-inventory-item-step.remove-remote-links"
             ],
             "_v": 0,
-            "startedAt": 1795276366351
+            "startedAt": 1797917355577
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "delete-inventory-item-workflow",
-          "transaction_id": "auto-01M7ZCYRGB6J8VK7XRE1XR80B4",
+          "transaction_id": "auto-01MAE3KBHMZEX5STMDFTDB44N5",
           "step": {
             "stepFailed": false,
             "id": "_root.use-query-graph-step.validate-inventory-item-delete.delete-inventory-item-step",
-            "uuid": "01M7ZCXZCJJPQZAZS3W3A3F2HM",
+            "uuid": "01MAE3JH5TE9CWEP46T3PJETEC",
             "depth": 3,
             "definition": {
               "action": "delete-inventory-item-step",
-              "uuid": "01M7ZCXZCJJPQZAZS3W3A3F2HM",
+              "uuid": "01MAE3JH5TE9CWEP46T3PJETEC",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276366351,
+            "lastAttempt": 1797917355577,
             "next": [
               "_root.use-query-graph-step.validate-inventory-item-delete.delete-inventory-item-step.remove-remote-links"
             ],
             "_v": 0,
-            "startedAt": 1795276366351
+            "startedAt": 1797917355577
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "delete-inventory-item-workflow",
-          "transaction_id": "auto-01M7ZCYRGB6J8VK7XRE1XR80B4",
+          "transaction_id": "auto-01MAE3KBHMZEX5STMDFTDB44N5",
           "step": {
             "stepFailed": false,
             "id": "_root.use-query-graph-step.validate-inventory-item-delete.delete-inventory-item-step.remove-remote-links",
-            "uuid": "01M7ZCXZCJ3108VHH9HR226FM8",
+            "uuid": "01MAE3JH5T30AXNX7PC7C73N88",
             "depth": 4,
             "definition": {
               "action": "remove-remote-links",
-              "uuid": "01M7ZCXZCJ3108VHH9HR226FM8",
+              "uuid": "01MAE3JH5T30AXNX7PC7C73N88",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276366366,
+            "lastAttempt": 1797917355613,
             "next": [
               "_root.use-query-graph-step.validate-inventory-item-delete.delete-inventory-item-step.remove-remote-links.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276366366
+            "startedAt": 1797917355613
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "delete-inventory-item-workflow",
-          "transaction_id": "auto-01M7ZCYRGB6J8VK7XRE1XR80B4",
+          "transaction_id": "auto-01MAE3KBHMZEX5STMDFTDB44N5",
           "step": {
             "stepFailed": false,
             "id": "_root.use-query-graph-step.validate-inventory-item-delete.delete-inventory-item-step.remove-remote-links",
-            "uuid": "01M7ZCXZCJ3108VHH9HR226FM8",
+            "uuid": "01MAE3JH5T30AXNX7PC7C73N88",
             "depth": 4,
             "definition": {
               "action": "remove-remote-links",
-              "uuid": "01M7ZCXZCJ3108VHH9HR226FM8",
+              "uuid": "01MAE3JH5T30AXNX7PC7C73N88",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276366366,
+            "lastAttempt": 1797917355613,
             "next": [
               "_root.use-query-graph-step.validate-inventory-item-delete.delete-inventory-item-step.remove-remote-links.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276366366
+            "startedAt": 1797917355613
           },
           "response": {
             "inventory": {
               "inventory_item_id": [
-                "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675"
+                "iitem_01MAE3JPR8VNR5V2T94JHBWW9X"
               ]
             }
           }
@@ -3463,61 +3463,61 @@
         {
           "event_type": "onStepBegin",
           "workflow_id": "delete-inventory-item-workflow",
-          "transaction_id": "auto-01M7ZCYRGB6J8VK7XRE1XR80B4",
+          "transaction_id": "auto-01MAE3KBHMZEX5STMDFTDB44N5",
           "step": {
             "stepFailed": false,
             "id": "_root.use-query-graph-step.validate-inventory-item-delete.delete-inventory-item-step.remove-remote-links.emit-event-step",
-            "uuid": "01M7ZCXZCJANT9EDGE16DRQ680",
+            "uuid": "01MAE3JH5TSQ3GFD9WC7NN121P",
             "depth": 5,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCXZCJANT9EDGE16DRQ680",
+              "uuid": "01MAE3JH5TSQ3GFD9WC7NN121P",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276366368,
+            "lastAttempt": 1797917355615,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276366368
+            "startedAt": 1797917355615
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "delete-inventory-item-workflow",
-          "transaction_id": "auto-01M7ZCYRGB6J8VK7XRE1XR80B4",
+          "transaction_id": "auto-01MAE3KBHMZEX5STMDFTDB44N5",
           "step": {
             "stepFailed": false,
             "id": "_root.use-query-graph-step.validate-inventory-item-delete.delete-inventory-item-step.remove-remote-links.emit-event-step",
-            "uuid": "01M7ZCXZCJANT9EDGE16DRQ680",
+            "uuid": "01MAE3JH5TSQ3GFD9WC7NN121P",
             "depth": 5,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCXZCJANT9EDGE16DRQ680",
+              "uuid": "01MAE3JH5TSQ3GFD9WC7NN121P",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276366368,
+            "lastAttempt": 1797917355615,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276366368
+            "startedAt": 1797917355615
           },
           "response": {
-            "eventGroupId": "01M7ZCYRGBZEX54MQCT7DHEK2G",
+            "eventGroupId": "01MAE3KBHME1254K9D2SPCPSZZ",
             "eventName": "inventory-item.deleted"
           }
         },
         {
           "event_type": "onFinish",
           "workflow_id": "delete-inventory-item-workflow",
-          "transaction_id": "auto-01M7ZCYRGB6J8VK7XRE1XR80B4",
+          "transaction_id": "auto-01MAE3KBHMZEX5STMDFTDB44N5",
           "result": [
-            "iitem_01M7ZCY3H0J6P3MA7ZZXSKX675"
+            "iitem_01MAE3JPR8VNR5V2T94JHBWW9X"
           ],
           "errors": []
         }
@@ -3536,7 +3536,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZCYRGB6J8VK7XRE1XR80B4",
+        "transactionId": "auto-01MAE3KBHMZEX5STMDFTDB44N5",
         "workflowId": "delete-inventory-item-workflow",
         "hasFinished": true,
         "hasFailed": false

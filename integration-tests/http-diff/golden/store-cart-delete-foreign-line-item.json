@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTYyODI0NDYsImV4cCI6MTc5NjM2ODg0Nn0.J3SrdWkl5BLjXWs_PUUuuOBRIDLWDscelJZlTDCxeyM"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcxMTIsImV4cCI6MTc5ODAwMzUxMn0._UwBvVnbVdQ_gP73HlZaCZJr6vEysbhL4N7HpeqKRA4"
     }
   },
   "pk": {
@@ -25,17 +25,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M8XCDWYV6X646SAH7DSS4PSM",
-        "token": "pk_d6f81000706e330074cff38ab88cd017b8280632d1b16eca60a059d0c3a8a647",
-        "redacted": "pk_d6f***647",
+        "id": "apk_01MAE3BYN6WT7D6AWGA8BT6TK2",
+        "token": "pk_d4faa5e2443c4b70db11385b9275722d92d1e51e83863c943d38b093e6766ff6",
+        "redacted": "pk_d4f***ff6",
         "title": "Store",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-12-03T07:20:46.811Z",
-        "updated_at": "2026-12-03T07:20:46.811Z",
+        "created_at": "2026-12-22T05:25:12.998Z",
+        "updated_at": "2026-12-22T05:25:12.998Z",
         "deleted_at": null
       }
     }
@@ -78,7 +78,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M8XCDWYV6X646SAH7DSS4PSM"
+        "id": "apk_01MAE3BYN6WT7D6AWGA8BT6TK2"
       }
     }
   },
@@ -166,10 +166,10 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M8XCDX1Z9CPXM38HHE4K0EJJ",
+        "id": "cart_01MAE3BYR8HH3H7KWVYSTPN1JX",
         "items": [
           {
-            "id": "cali_01M8XCDX20CJTD70NWPQXAT4TC",
+            "id": "cali_01MAE3BYR95JAK7DRWT8WW1THV",
             "variant_id": "variant_01M70Y000GD1GFQ2A5BCFM4S8Q",
             "quantity": 1
           }
@@ -189,10 +189,10 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M8XCDX5EES652NAVSCQP1C4B",
+        "id": "cart_01MAE3BYVHC24THPQ48KKX3TAB",
         "items": [
           {
-            "id": "cali_01M8XCDX5FAWPKZZ8PT6GYHY9P",
+            "id": "cali_01MAE3BYVHQ0EKNDWBRV3R3E3N",
             "variant_id": "variant_01M70Y000GVS02WWBRV8TTXVZ4",
             "quantity": 1
           }
@@ -212,7 +212,7 @@
     },
     "body": {
       "type": "not_found",
-      "message": "Line item with id: cali_01M8XCDX5FAWPKZZ8PT6GYHY9P was not found"
+      "message": "Line item with id: cali_01MAE3BYVHQ0EKNDWBRV3R3E3N was not found"
     }
   },
   "delete_missing": {
@@ -242,7 +242,7 @@
     },
     "body": {
       "type": "not_found",
-      "message": "Line item with id: cali_01M8XCDX20CJTD70NWPQXAT4TC was not found"
+      "message": "Line item with id: cali_01MAE3BYR95JAK7DRWT8WW1THV was not found"
     }
   },
   "cart_a_after": {
@@ -257,10 +257,10 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M8XCDX1Z9CPXM38HHE4K0EJJ",
+        "id": "cart_01MAE3BYR8HH3H7KWVYSTPN1JX",
         "items": [
           {
-            "id": "cali_01M8XCDX20CJTD70NWPQXAT4TC",
+            "id": "cali_01MAE3BYR95JAK7DRWT8WW1THV",
             "variant_id": "variant_01M70Y000GD1GFQ2A5BCFM4S8Q",
             "quantity": 1
           }
@@ -280,10 +280,10 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M8XCDX5EES652NAVSCQP1C4B",
+        "id": "cart_01MAE3BYVHC24THPQ48KKX3TAB",
         "items": [
           {
-            "id": "cali_01M8XCDX5FAWPKZZ8PT6GYHY9P",
+            "id": "cali_01MAE3BYVHQ0EKNDWBRV3R3E3N",
             "variant_id": "variant_01M70Y000GVS02WWBRV8TTXVZ4",
             "quantity": 1
           }
@@ -302,11 +302,11 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "cali_01M8XCDX20CJTD70NWPQXAT4TC",
+      "id": "cali_01MAE3BYR95JAK7DRWT8WW1THV",
       "object": "line-item",
       "deleted": true,
       "parent": {
-        "id": "cart_01M8XCDX1Z9CPXM38HHE4K0EJJ",
+        "id": "cart_01MAE3BYR8HH3H7KWVYSTPN1JX",
         "items": []
       }
     }

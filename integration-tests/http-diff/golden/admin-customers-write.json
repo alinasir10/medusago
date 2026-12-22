@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzQ3MzUsImV4cCI6MTc5NTM2MTEzNX0.lGhSdP-TkQkJCDLIJOvtLmlg6dcOpHiBswqxj_Sjetk"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY3ODAsImV4cCI6MTc5ODAwMzE4MH0.v5tdKBfkGPkEqqGjnT60cGlWi0NohdkReMe19KUFRV0"
     }
   },
   "groups": {
@@ -51,7 +51,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZBCZHVCM7KW5PY25BBJ829",
+        "id": "cus_01MAE31TAS2X4Q5XVSJYHCTN02",
         "company_name": "Test Ltd",
         "first_name": "Carol",
         "last_name": "Test",
@@ -62,8 +62,8 @@
         },
         "has_account": false,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-        "created_at": "2026-11-21T15:25:35.163Z",
-        "updated_at": "2026-11-21T15:25:35.163Z",
+        "created_at": "2026-12-22T05:19:40.889Z",
+        "updated_at": "2026-12-22T05:19:40.889Z",
         "deleted_at": null
       }
     }
@@ -125,7 +125,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZBCZHVCM7KW5PY25BBJ829",
+        "id": "cus_01MAE31TAS2X4Q5XVSJYHCTN02",
         "company_name": "Test Ltd",
         "first_name": "Caroline",
         "last_name": "Test",
@@ -137,8 +137,8 @@
         },
         "has_account": false,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-        "created_at": "2026-11-21T15:25:35.163Z",
-        "updated_at": "2026-11-21T15:25:35.251Z",
+        "created_at": "2026-12-22T05:19:40.889Z",
+        "updated_at": "2026-12-22T05:19:40.916Z",
         "deleted_at": null
       }
     }
@@ -170,10 +170,10 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZBCZHVCM7KW5PY25BBJ829",
+        "id": "cus_01MAE31TAS2X4Q5XVSJYHCTN02",
         "addresses": [
           {
-            "id": "cuaddr_01M7ZBCZNJMD259D70QQ0J0CBH",
+            "id": "cuaddr_01MAE31TC3KWD11H244QM5WNF4",
             "address_name": "Home",
             "is_default_shipping": true,
             "is_default_billing": true,
@@ -188,9 +188,9 @@
             "postal_code": null,
             "phone": null,
             "metadata": null,
-            "customer_id": "cus_01M7ZBCZHVCM7KW5PY25BBJ829",
-            "created_at": "2026-11-21T15:25:35.282Z",
-            "updated_at": "2026-11-21T15:25:35.282Z",
+            "customer_id": "cus_01MAE31TAS2X4Q5XVSJYHCTN02",
+            "created_at": "2026-12-22T05:19:40.931Z",
+            "updated_at": "2026-12-22T05:19:40.931Z",
             "deleted_at": null
           }
         ]
@@ -209,7 +209,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZBCZHVCM7KW5PY25BBJ829",
+        "id": "cus_01MAE31TAS2X4Q5XVSJYHCTN02",
         "addresses": [
           {
             "address_name": "Home",
@@ -238,10 +238,10 @@
     "body": {
       "addresses": [
         {
-          "id": "cuaddr_01M7ZBCZNJMD259D70QQ0J0CBH",
+          "id": "cuaddr_01MAE31TC3KWD11H244QM5WNF4",
           "address_name": "Home",
           "company": null,
-          "customer_id": "cus_01M7ZBCZHVCM7KW5PY25BBJ829",
+          "customer_id": "cus_01MAE31TAS2X4Q5XVSJYHCTN02",
           "first_name": "Carol",
           "last_name": null,
           "address_1": "1 Test Road",
@@ -252,14 +252,14 @@
           "country_code": "gb",
           "phone": null,
           "metadata": null,
-          "created_at": "2026-11-21T15:25:35.282Z",
-          "updated_at": "2026-11-21T15:25:35.309Z"
+          "created_at": "2026-12-22T05:19:40.931Z",
+          "updated_at": "2026-12-22T05:19:40.945Z"
         },
         {
-          "id": "cuaddr_01M7ZBCZPJ6NX0FRH30ZEHX2C9",
+          "id": "cuaddr_01MAE31TCK7J20JBC9AEDQ5Q5T",
           "address_name": "Work",
           "company": null,
-          "customer_id": "cus_01M7ZBCZHVCM7KW5PY25BBJ829",
+          "customer_id": "cus_01MAE31TAS2X4Q5XVSJYHCTN02",
           "first_name": null,
           "last_name": null,
           "address_1": "2 Test Road",
@@ -270,8 +270,8 @@
           "country_code": null,
           "phone": null,
           "metadata": null,
-          "created_at": "2026-11-21T15:25:35.314Z",
-          "updated_at": "2026-11-21T15:25:35.314Z"
+          "created_at": "2026-12-22T05:19:40.947Z",
+          "updated_at": "2026-12-22T05:19:40.947Z"
         }
       ],
       "count": 2,
@@ -291,10 +291,10 @@
     },
     "body": {
       "address": {
-        "id": "cuaddr_01M7ZBCZNJMD259D70QQ0J0CBH",
+        "id": "cuaddr_01MAE31TC3KWD11H244QM5WNF4",
         "address_name": "Home",
         "company": null,
-        "customer_id": "cus_01M7ZBCZHVCM7KW5PY25BBJ829",
+        "customer_id": "cus_01MAE31TAS2X4Q5XVSJYHCTN02",
         "first_name": "Carol",
         "last_name": null,
         "address_1": "1 Test Road",
@@ -305,8 +305,8 @@
         "country_code": "gb",
         "phone": null,
         "metadata": null,
-        "created_at": "2026-11-21T15:25:35.282Z",
-        "updated_at": "2026-11-21T15:25:35.309Z"
+        "created_at": "2026-12-22T05:19:40.931Z",
+        "updated_at": "2026-12-22T05:19:40.945Z"
       }
     }
   },
@@ -334,7 +334,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZBCZHVCM7KW5PY25BBJ829",
+        "id": "cus_01MAE31TAS2X4Q5XVSJYHCTN02",
         "addresses": [
           {
             "address_name": "Work",
@@ -363,11 +363,11 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "cuaddr_01M7ZBCZPJ6NX0FRH30ZEHX2C9",
+      "id": "cuaddr_01MAE31TCK7J20JBC9AEDQ5Q5T",
       "object": "customer_address",
       "deleted": true,
       "parent": {
-        "id": "cus_01M7ZBCZHVCM7KW5PY25BBJ829",
+        "id": "cus_01MAE31TAS2X4Q5XVSJYHCTN02",
         "addresses": [
           {
             "address_name": "Home"
@@ -388,13 +388,13 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZBCZHVCM7KW5PY25BBJ829",
+        "id": "cus_01MAE31TAS2X4Q5XVSJYHCTN02",
         "groups": [
           {
-            "name": "Wholesale"
+            "name": "VIP"
           },
           {
-            "name": "VIP"
+            "name": "Wholesale"
           }
         ]
       }
@@ -412,7 +412,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZBCZHVCM7KW5PY25BBJ829",
+        "id": "cus_01MAE31TAS2X4Q5XVSJYHCTN02",
         "groups": [
           {
             "name": "Wholesale"
@@ -433,11 +433,11 @@
     },
     "body": {
       "customer_group": {
-        "id": "cusgroup_01M7ZBCZT4DNCNCY3GEFVZFQSW",
+        "id": "cusgroup_01MAE31TEBANESK2DA4W2DCXNN",
         "name": "Newsletter",
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-        "created_at": "2026-11-21T15:25:35.428Z",
-        "updated_at": "2026-11-21T15:25:35.428Z",
+        "created_at": "2026-12-22T05:19:41.003Z",
+        "updated_at": "2026-12-22T05:19:41.003Z",
         "deleted_at": null,
         "metadata": {
           "a": 1
@@ -472,11 +472,11 @@
     },
     "body": {
       "customer_group": {
-        "id": "cusgroup_01M7ZBCZT4DNCNCY3GEFVZFQSW",
+        "id": "cusgroup_01MAE31TEBANESK2DA4W2DCXNN",
         "name": "Newsletter 2",
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-        "created_at": "2026-11-21T15:25:35.428Z",
-        "updated_at": "2026-11-21T15:25:35.453Z",
+        "created_at": "2026-12-22T05:19:41.003Z",
+        "updated_at": "2026-12-22T05:19:41.016Z",
         "deleted_at": null,
         "metadata": null
       }
@@ -509,11 +509,11 @@
     },
     "body": {
       "customer_group": {
-        "id": "cusgroup_01M7ZBCZT4DNCNCY3GEFVZFQSW",
+        "id": "cusgroup_01MAE31TEBANESK2DA4W2DCXNN",
         "customers": [
           {
             "email": "carol@example.test",
-            "id": "cus_01M7ZBCZHVCM7KW5PY25BBJ829"
+            "id": "cus_01MAE31TAS2X4Q5XVSJYHCTN02"
           }
         ]
       }
@@ -531,7 +531,7 @@
     },
     "body": {
       "customer_group": {
-        "id": "cusgroup_01M7ZBCZT4DNCNCY3GEFVZFQSW",
+        "id": "cusgroup_01MAE31TEBANESK2DA4W2DCXNN",
         "customers": []
       }
     }
@@ -547,7 +547,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "cusgroup_01M7ZBCZT4DNCNCY3GEFVZFQSW",
+      "id": "cusgroup_01MAE31TEBANESK2DA4W2DCXNN",
       "object": "customer_group",
       "deleted": true
     }
@@ -564,7 +564,7 @@
     },
     "body": {
       "type": "not_found",
-      "message": "Customer group with id: cusgroup_01M7ZBCZT4DNCNCY3GEFVZFQSW not found"
+      "message": "Customer group with id: cusgroup_01MAE31TEBANESK2DA4W2DCXNN not found"
     }
   },
   "delete": {
@@ -578,7 +578,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "cus_01M7ZBCZHVCM7KW5PY25BBJ829",
+      "id": "cus_01MAE31TAS2X4Q5XVSJYHCTN02",
       "object": "customer",
       "deleted": true
     }
@@ -595,7 +595,7 @@
     },
     "body": {
       "type": "not_found",
-      "message": "Customer with id: cus_01M7ZBCZHVCM7KW5PY25BBJ829 not found"
+      "message": "Customer with id: cus_01MAE31TAS2X4Q5XVSJYHCTN02 not found"
     }
   },
   "list": {

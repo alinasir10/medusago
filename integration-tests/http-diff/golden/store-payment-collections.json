@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc0ODY1NTIsImV4cCI6MTc5NzU3Mjk1Mn0.TIOEk7YrYBWf8er0MzCu2MLQtHZwjplFjWZsRWMk0KI"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcxNTksImV4cCI6MTc5ODAwMzU1OX0.LVIeWwvLDzgWptVSU48h8N-HiItz7hacF9kwARwWQR0"
     }
   },
   "pk": {
@@ -25,17 +25,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01MA18R952ZN1X64GBYP2HK83X",
-        "token": "pk_e10f6c9738cfb50d9e4577b0846ed65ea08782544e95f3739218455dca4362c8",
-        "redacted": "pk_e10***2c8",
+        "id": "apk_01MAE3DCAABWSPHHBC5JVAKGZS",
+        "token": "pk_018145ff9193eb174d7423a89f7a7c031d4dacc8dddfe70f2ba4eb76fe57ed46",
+        "redacted": "pk_018***d46",
         "title": "Store",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-12-17T05:49:12.226Z",
-        "updated_at": "2026-12-17T05:49:12.226Z",
+        "created_at": "2026-12-22T05:25:59.754Z",
+        "updated_at": "2026-12-22T05:25:59.754Z",
         "deleted_at": null
       }
     }
@@ -78,7 +78,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01MA18R952ZN1X64GBYP2HK83X"
+        "id": "apk_01MAE3DCAABWSPHHBC5JVAKGZS"
       }
     }
   },
@@ -162,7 +162,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01MA18R98Q34A30C54WM4XN8Q5",
+        "id": "cart_01MAE3DCGZTA0JNFC98F1F11VP",
         "total": 19
       }
     }
@@ -179,7 +179,7 @@
     },
     "body": {
       "payment_collection": {
-        "id": "pay_col_01MA18R9DJ1AEEVXMEC3PQ78ZD",
+        "id": "pay_col_01MAE3DCM8JFC7CA0HZ1S3HEMY",
         "currency_code": "eur",
         "amount": 19,
         "payment_sessions": []
@@ -198,7 +198,7 @@
     },
     "body": {
       "payment_collection": {
-        "id": "pay_col_01MA18R9DJ1AEEVXMEC3PQ78ZD",
+        "id": "pay_col_01MAE3DCM8JFC7CA0HZ1S3HEMY",
         "amount": 19,
         "status": "not_paid",
         "payment_providers": []
@@ -247,12 +247,12 @@
     },
     "body": {
       "payment_collection": {
-        "id": "pay_col_01MA18R9DJ1AEEVXMEC3PQ78ZD",
+        "id": "pay_col_01MAE3DCM8JFC7CA0HZ1S3HEMY",
         "currency_code": "eur",
         "amount": 19,
         "payment_sessions": [
           {
-            "id": "payses_01MA18R9FPVCDZC1X82APY0V8W",
+            "id": "payses_01MAE3DCPQD3PSA68FEY0BN8H6",
             "currency_code": "eur",
             "provider_id": "pp_system_default",
             "data": {
@@ -261,15 +261,15 @@
             "context": {},
             "status": "pending",
             "authorized_at": null,
-            "payment_collection_id": "pay_col_01MA18R9DJ1AEEVXMEC3PQ78ZD",
+            "payment_collection_id": "pay_col_01MAE3DCM8JFC7CA0HZ1S3HEMY",
             "payment": null,
             "metadata": {},
             "raw_amount": {
               "value": "19",
               "precision": 20
             },
-            "created_at": "2026-12-17T05:49:12.566Z",
-            "updated_at": "2026-12-17T05:49:12.566Z",
+            "created_at": "2026-12-22T05:26:00.151Z",
+            "updated_at": "2026-12-22T05:26:00.151Z",
             "deleted_at": null,
             "amount": 19
           }
@@ -304,13 +304,13 @@
     },
     "body": {
       "payment_collection": {
-        "id": "pay_col_01MA18R9DJ1AEEVXMEC3PQ78ZD",
+        "id": "pay_col_01MAE3DCM8JFC7CA0HZ1S3HEMY",
         "payment_sessions": [
           {
             "provider_id": "pp_system_default",
             "status": "pending",
             "data": {},
-            "id": "payses_01MA18R9H564XNF37Q29A0BMS7"
+            "id": "payses_01MAE3DCV40JKBT567H6H9S0JP"
           }
         ]
       }
@@ -328,16 +328,16 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01MA18R98Q34A30C54WM4XN8Q5",
+        "id": "cart_01MAE3DCGZTA0JNFC98F1F11VP",
         "total": 19,
         "payment_collection": {
-          "id": "pay_col_01MA18R9DJ1AEEVXMEC3PQ78ZD",
+          "id": "pay_col_01MAE3DCM8JFC7CA0HZ1S3HEMY",
           "amount": 19,
           "currency_code": "eur",
           "status": "not_paid",
           "payment_sessions": [
             {
-              "id": "payses_01MA18R9H564XNF37Q29A0BMS7",
+              "id": "payses_01MAE3DCV40JKBT567H6H9S0JP",
               "amount": 19,
               "provider_id": "pp_system_default",
               "status": "pending"
@@ -359,10 +359,10 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01MA18R98Q34A30C54WM4XN8Q5",
+        "id": "cart_01MAE3DCGZTA0JNFC98F1F11VP",
         "total": 49,
         "payment_collection": {
-          "id": "pay_col_01MA18R9DJ1AEEVXMEC3PQ78ZD",
+          "id": "pay_col_01MAE3DCM8JFC7CA0HZ1S3HEMY",
           "amount": 49,
           "currency_code": "eur",
           "status": "not_paid",
@@ -382,7 +382,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQTE4UjlSNVNKN0ZGVkM2UjVHUFFFM0YiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7fSwidXNlcl9tZXRhZGF0YSI6e30sImlhdCI6MTc5NzQ4NjU1MiwiZXhwIjoxNzk3NTcyOTUyfQ.o1MZkslTuEBY5FGsnZRIbb67hFp1MN9toqEBlD45Tsg"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQUUzREQyRzg4MlAwR01YRUQ3QVFLVFAiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7fSwidXNlcl9tZXRhZGF0YSI6e30sImlhdCI6MTc5NzkxNzE2MCwiZXhwIjoxNzk4MDAzNTYwfQ.bTdO0hMJvIA3zs0SE8-4LDBUOF-W-hyKVWQ-4FoXYns"
     }
   },
   "customer": {
@@ -397,7 +397,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01MA18R9RQPM4W19BZ67YEQM9P"
+        "id": "cus_01MAE3DD35HS8C0BMV18RVQDTA"
       }
     }
   },
@@ -412,7 +412,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMU1BMThSOVJRUE00VzE5Qlo2N1lFUU05UCIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQTE4UjlSNVNKN0ZGVkM2UjVHUFFFM0YiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxTUExOFI5UlFQTTRXMTlCWjY3WUVRTTlQIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc0ODY1NTIsImV4cCI6MTc5NzU3Mjk1Mn0.RsNPzlOliJgiBa-3ZeGlPegltzpLJU39EBvQQ-vCmxs"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMU1BRTNERDM1SFM4QzBCTVYxOFJWUURUQSIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQUUzREQyRzg4MlAwR01YRUQ3QVFLVFAiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxTUFFM0REMzVIUzhDMEJNVjE4UlZRRFRBIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcxNjAsImV4cCI6MTc5ODAwMzU2MH0.3J5-2TY9T-0KgPAMdnBSSEoVC2rpKeR00ZLx4Pex560"
     }
   },
   "cart2": {
@@ -427,7 +427,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01MA18R9VKCVY7Q7J5ZPQZ4924",
+        "id": "cart_01MAE3DD6VYT350PERFWNPST6R",
         "email": "payer@example.test"
       }
     }
@@ -444,7 +444,7 @@
     },
     "body": {
       "payment_collection": {
-        "id": "pay_col_01MA18R9YAMQE3S1TNB2CA8582"
+        "id": "pay_col_01MAE3DDEPGHJDMT3S4NE9AXQW"
       }
     }
   },
@@ -460,14 +460,14 @@
     },
     "body": {
       "payment_collection": {
-        "id": "pay_col_01MA18R9YAMQE3S1TNB2CA8582",
+        "id": "pay_col_01MAE3DDEPGHJDMT3S4NE9AXQW",
         "payment_sessions": [
           {
             "provider_id": "pp_system_default",
             "status": "pending",
             "data": {},
             "amount": 9.5,
-            "id": "payses_01MA18R9ZRET2ZX9XDP98MVNWR"
+            "id": "payses_01MAE3DDQMYYWYW4VS138AWAKQ"
           }
         ]
       }
@@ -485,7 +485,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01MA18R9RQPM4W19BZ67YEQM9P",
+        "id": "cus_01MAE3DD35HS8C0BMV18RVQDTA",
         "email": "payer@example.test"
       }
     }

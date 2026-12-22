@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzYyMDgsImV4cCI6MTc5NTM2MjYwOH0.6JWdxyK-XNvhfI1l0Cz57HB8a-X5rB2O5dtlTRttyoA"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcxNTksImV4cCI6MTc5ODAwMzU1OX0.LVIeWwvLDzgWptVSU48h8N-HiItz7hacF9kwARwWQR0"
     }
   },
   "pk": {
@@ -25,17 +25,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZCSYGS8S8NCWAMET05P459",
-        "token": "pk_e03166277fb377349a488956c051f993debd0d97cb16d9dd56d64cd12c30e5c1",
-        "redacted": "pk_e03***5c1",
+        "id": "apk_01MAE3DCAADW592SSNV6WST852",
+        "token": "pk_b9fc937469f63e32110dd941d14f19ded2318e3453442cec6cd56b21d065a63a",
+        "redacted": "pk_b9f***63a",
         "title": "Store",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-11-21T15:50:08.665Z",
-        "updated_at": "2026-11-21T15:50:08.665Z",
+        "created_at": "2026-12-22T05:25:59.754Z",
+        "updated_at": "2026-12-22T05:25:59.754Z",
         "deleted_at": null
       }
     }
@@ -78,7 +78,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZCSYGS8S8NCWAMET05P459"
+        "id": "apk_01MAE3DCAADW592SSNV6WST852"
       }
     }
   },
@@ -187,7 +187,7 @@
     },
     "body": {
       "tax_rate": {
-        "id": "txr_01M7ZCSYPQXKXX7ZTBAZMXPVGX"
+        "id": "txr_01MAE3DCFQZHNNBF808BBZAJ4M"
       }
     }
   },
@@ -203,7 +203,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCSYT0627E4SCK45WPF86R",
+        "id": "cart_01MAE3DCKKYJ4M4ABF1QP993T2",
         "email": null,
         "currency_code": "eur",
         "region_id": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9",
@@ -213,7 +213,7 @@
         "sales_channel_id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
         "items": [
           {
-            "id": "cali_01M7ZCSYT1Y24HRZ6FDXWMT54K",
+            "id": "cali_01MAE3DCKM050RP6DVCXV6SJJ9",
             "quantity": 2,
             "unit_price": 9.5,
             "tax_lines": []
@@ -234,7 +234,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCSYT0627E4SCK45WPF86R",
+        "id": "cart_01MAE3DCKKYJ4M4ABF1QP993T2",
         "email": "buyer@example.test",
         "currency_code": "eur",
         "region_id": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9",
@@ -246,7 +246,7 @@
         "sales_channel_id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
         "items": [
           {
-            "id": "cali_01M7ZCSYT1Y24HRZ6FDXWMT54K",
+            "id": "cali_01MAE3DCKM050RP6DVCXV6SJJ9",
             "quantity": 2,
             "unit_price": 9.5,
             "tax_lines": [
@@ -257,7 +257,7 @@
           }
         ],
         "shipping_address": {
-          "id": "caaddr_01M7ZCSZ005R086CANS5S87A5P",
+          "id": "caaddr_01MAE3DCPHC62HT40WV3WZYFCA",
           "customer_id": null,
           "company": null,
           "first_name": "Ann",
@@ -270,8 +270,8 @@
           "postal_code": "10115",
           "phone": null,
           "metadata": null,
-          "created_at": "2026-11-21T15:50:09.152Z",
-          "updated_at": "2026-11-21T15:50:09.152Z",
+          "created_at": "2026-12-22T05:26:00.145Z",
+          "updated_at": "2026-12-22T05:26:00.145Z",
           "deleted_at": null
         }
       }
@@ -289,7 +289,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCSYT0627E4SCK45WPF86R",
+        "id": "cart_01MAE3DCKKYJ4M4ABF1QP993T2",
         "email": "buyer@example.test",
         "currency_code": "eur",
         "region_id": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9",
@@ -301,7 +301,7 @@
         "sales_channel_id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
         "items": [
           {
-            "id": "cali_01M7ZCSYT1Y24HRZ6FDXWMT54K",
+            "id": "cali_01MAE3DCKM050RP6DVCXV6SJJ9",
             "quantity": 2,
             "unit_price": 9.5,
             "tax_lines": [
@@ -312,7 +312,7 @@
           }
         ],
         "shipping_address": {
-          "id": "caaddr_01M7ZCSZ005R086CANS5S87A5P",
+          "id": "caaddr_01MAE3DCPHC62HT40WV3WZYFCA",
           "customer_id": null,
           "company": null,
           "first_name": "Ann",
@@ -325,8 +325,8 @@
           "postal_code": "10115",
           "phone": null,
           "metadata": null,
-          "created_at": "2026-11-21T15:50:09.152Z",
-          "updated_at": "2026-11-21T15:50:09.152Z",
+          "created_at": "2026-12-22T05:26:00.145Z",
+          "updated_at": "2026-12-22T05:26:00.145Z",
           "deleted_at": null
         }
       }
@@ -344,7 +344,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCSYT0627E4SCK45WPF86R",
+        "id": "cart_01MAE3DCKKYJ4M4ABF1QP993T2",
         "email": "buyer@example.test",
         "currency_code": "eur",
         "region_id": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9",
@@ -356,7 +356,7 @@
         "sales_channel_id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
         "items": [
           {
-            "id": "cali_01M7ZCSYT1Y24HRZ6FDXWMT54K",
+            "id": "cali_01MAE3DCKM050RP6DVCXV6SJJ9",
             "quantity": 2,
             "unit_price": 9.5,
             "tax_lines": [
@@ -367,7 +367,7 @@
           }
         ],
         "shipping_address": {
-          "id": "caaddr_01M7ZCSZ005R086CANS5S87A5P",
+          "id": "caaddr_01MAE3DCPHC62HT40WV3WZYFCA",
           "customer_id": null,
           "company": null,
           "first_name": "Ann",
@@ -380,12 +380,12 @@
           "postal_code": "10115",
           "phone": null,
           "metadata": null,
-          "created_at": "2026-11-21T15:50:09.152Z",
-          "updated_at": "2026-11-21T15:50:09.152Z",
+          "created_at": "2026-12-22T05:26:00.145Z",
+          "updated_at": "2026-12-22T05:26:00.145Z",
           "deleted_at": null
         },
         "billing_address": {
-          "id": "caaddr_01M7ZCSZA5FTWVDMCGDG29NTAZ",
+          "id": "caaddr_01MAE3DCZ584PG5B2RMZ5XK4RV",
           "customer_id": null,
           "company": null,
           "first_name": "Ann",
@@ -398,8 +398,8 @@
           "postal_code": null,
           "phone": null,
           "metadata": null,
-          "created_at": "2026-11-21T15:50:09.477Z",
-          "updated_at": "2026-11-21T15:50:09.477Z",
+          "created_at": "2026-12-22T05:26:00.421Z",
+          "updated_at": "2026-12-22T05:26:00.421Z",
           "deleted_at": null
         }
       }
@@ -477,7 +477,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCSYT0627E4SCK45WPF86R",
+        "id": "cart_01MAE3DCKKYJ4M4ABF1QP993T2",
         "email": "buyer@example.test",
         "currency_code": "usd",
         "region_id": "reg_01M70XZZXEVGVSAJJZV0JE97QY",
@@ -489,14 +489,14 @@
         "sales_channel_id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
         "items": [
           {
-            "id": "cali_01M7ZCSYT1Y24HRZ6FDXWMT54K",
+            "id": "cali_01MAE3DCKM050RP6DVCXV6SJJ9",
             "quantity": 2,
             "unit_price": 15,
             "tax_lines": []
           }
         ],
         "shipping_address": {
-          "id": "caaddr_01M7ZCSZGCZGY1MWK7HA2NZ5TY",
+          "id": "caaddr_01MAE3DD1XM31433A00KTB4YWN",
           "customer_id": null,
           "company": null,
           "first_name": null,
@@ -509,12 +509,12 @@
           "postal_code": null,
           "phone": null,
           "metadata": null,
-          "created_at": "2026-11-21T15:50:09.676Z",
-          "updated_at": "2026-11-21T15:50:09.676Z",
+          "created_at": "2026-12-22T05:26:00.509Z",
+          "updated_at": "2026-12-22T05:26:00.509Z",
           "deleted_at": null
         },
         "billing_address": {
-          "id": "caaddr_01M7ZCSZA5FTWVDMCGDG29NTAZ",
+          "id": "caaddr_01MAE3DCZ584PG5B2RMZ5XK4RV",
           "customer_id": null,
           "company": null,
           "first_name": "Ann",
@@ -527,8 +527,8 @@
           "postal_code": null,
           "phone": null,
           "metadata": null,
-          "created_at": "2026-11-21T15:50:09.477Z",
-          "updated_at": "2026-11-21T15:50:09.477Z",
+          "created_at": "2026-12-22T05:26:00.421Z",
+          "updated_at": "2026-12-22T05:26:00.421Z",
           "deleted_at": null
         }
       }
@@ -561,7 +561,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCSYT0627E4SCK45WPF86R",
+        "id": "cart_01MAE3DCKKYJ4M4ABF1QP993T2",
         "email": "buyer@example.test",
         "currency_code": "eur",
         "region_id": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9",
@@ -573,14 +573,14 @@
         "sales_channel_id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
         "items": [
           {
-            "id": "cali_01M7ZCSYT1Y24HRZ6FDXWMT54K",
+            "id": "cali_01MAE3DCKM050RP6DVCXV6SJJ9",
             "quantity": 2,
             "unit_price": 9.5,
             "tax_lines": []
           }
         ],
         "shipping_address": {
-          "id": "caaddr_01M7ZCSZMJ84XHE9GC0EMSPRD8",
+          "id": "caaddr_01MAE3DD6CHG2JYY1SRFZTPE6N",
           "customer_id": null,
           "company": null,
           "first_name": null,
@@ -593,12 +593,12 @@
           "postal_code": null,
           "phone": null,
           "metadata": null,
-          "created_at": "2026-11-21T15:50:09.810Z",
-          "updated_at": "2026-11-21T15:50:09.810Z",
+          "created_at": "2026-12-22T05:26:00.652Z",
+          "updated_at": "2026-12-22T05:26:00.652Z",
           "deleted_at": null
         },
         "billing_address": {
-          "id": "caaddr_01M7ZCSZA5FTWVDMCGDG29NTAZ",
+          "id": "caaddr_01MAE3DCZ584PG5B2RMZ5XK4RV",
           "customer_id": null,
           "company": null,
           "first_name": "Ann",
@@ -611,8 +611,8 @@
           "postal_code": null,
           "phone": null,
           "metadata": null,
-          "created_at": "2026-11-21T15:50:09.477Z",
-          "updated_at": "2026-11-21T15:50:09.477Z",
+          "created_at": "2026-12-22T05:26:00.421Z",
+          "updated_at": "2026-12-22T05:26:00.421Z",
           "deleted_at": null
         }
       }
@@ -645,13 +645,13 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCSYT0627E4SCK45WPF86R",
+        "id": "cart_01MAE3DCKKYJ4M4ABF1QP993T2",
         "currency_code": "eur",
         "email": "buyer@example.test",
         "locale": null,
         "region_id": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9",
-        "created_at": "2026-11-21T15:50:08.961Z",
-        "updated_at": "2026-11-21T15:50:09.810Z",
+        "created_at": "2026-12-22T05:26:00.052Z",
+        "updated_at": "2026-12-22T05:26:00.652Z",
         "completed_at": null,
         "total": 19,
         "subtotal": 19,
@@ -682,12 +682,12 @@
           "note": "x"
         },
         "sales_channel_id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
-        "shipping_address_id": "caaddr_01M7ZCSZMJ84XHE9GC0EMSPRD8",
-        "billing_address_id": "caaddr_01M7ZCSZA5FTWVDMCGDG29NTAZ",
-        "customer_id": "cus_01M7ZCSYXXA9DCSAVB61BS0619",
+        "shipping_address_id": "caaddr_01MAE3DD6CHG2JYY1SRFZTPE6N",
+        "billing_address_id": "caaddr_01MAE3DCZ584PG5B2RMZ5XK4RV",
+        "customer_id": "cus_01MAE3DCP68CCJMB931N3RHRHM",
         "items": [
           {
-            "id": "cali_01M7ZCSYT1Y24HRZ6FDXWMT54K",
+            "id": "cali_01MAE3DCKM050RP6DVCXV6SJJ9",
             "thumbnail": "https://example.com/shirt-front.png",
             "variant_id": "variant_01M70Y000GD1GFQ2A5BCFM4S8Q",
             "product_id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
@@ -704,8 +704,8 @@
             "variant_title": "S / Black",
             "requires_shipping": true,
             "metadata": {},
-            "created_at": "2026-11-21T15:50:08.961Z",
-            "updated_at": "2026-11-21T15:50:10.057Z",
+            "created_at": "2026-12-22T05:26:00.052Z",
+            "updated_at": "2026-12-22T05:26:00.906Z",
             "title": "Medusa T-Shirt",
             "quantity": 2,
             "unit_price": 9.5,
@@ -735,7 +735,7 @@
         ],
         "shipping_methods": [],
         "shipping_address": {
-          "id": "caaddr_01M7ZCSZMJ84XHE9GC0EMSPRD8",
+          "id": "caaddr_01MAE3DD6CHG2JYY1SRFZTPE6N",
           "first_name": null,
           "last_name": null,
           "company": null,
@@ -748,7 +748,7 @@
           "phone": null
         },
         "billing_address": {
-          "id": "caaddr_01M7ZCSZA5FTWVDMCGDG29NTAZ",
+          "id": "caaddr_01MAE3DCZ584PG5B2RMZ5XK4RV",
           "first_name": "Ann",
           "last_name": null,
           "company": null,
@@ -762,7 +762,7 @@
         },
         "credit_lines": [],
         "customer": {
-          "id": "cus_01M7ZCSYXXA9DCSAVB61BS0619",
+          "id": "cus_01MAE3DCP68CCJMB931N3RHRHM",
           "email": "buyer@example.test",
           "groups": []
         },

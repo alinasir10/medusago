@@ -1,0 +1,184 @@
+[
+ {
+  "name": "login",
+  "method": "POST",
+  "path": "/auth/user/emailpass",
+  "body": {
+   "email": "admin@medusa-test.com",
+   "password": "supersecret"
+  }
+ },
+ {
+  "name": "enroll",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/auth/mfa/factors",
+  "body": {
+   "provider": "totp",
+   "label": "Admin device",
+   "metadata": {
+    "device": "phone"
+   }
+  }
+ },
+ {
+  "name": "verify",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/auth/mfa/factors/{{enroll.mfa_factor.id}}/verify",
+  "body": {
+   "code": "__TOTP__"
+  },
+  "totp": "enroll.secret",
+  "totp_step": -1
+ },
+ {
+  "name": "login_0",
+  "method": "POST",
+  "path": "/auth/user/emailpass",
+  "body": {
+   "email": "admin@medusa-test.com",
+   "password": "supersecret"
+  }
+ },
+ {
+  "name": "wrong_0_0",
+  "method": "POST",
+  "bearer": "login_0",
+  "path": "/auth/mfa/challenges/{{login_0.mfa_challenge.id}}/verify",
+  "body": {
+   "method": "totp",
+   "code": "000000"
+  }
+ },
+ {
+  "name": "wrong_0_1",
+  "method": "POST",
+  "bearer": "login_0",
+  "path": "/auth/mfa/challenges/{{login_0.mfa_challenge.id}}/verify",
+  "body": {
+   "method": "totp",
+   "code": "000001"
+  }
+ },
+ {
+  "name": "wrong_0_2",
+  "method": "POST",
+  "bearer": "login_0",
+  "path": "/auth/mfa/challenges/{{login_0.mfa_challenge.id}}/verify",
+  "body": {
+   "method": "totp",
+   "code": "000002"
+  }
+ },
+ {
+  "name": "wrong_0_3",
+  "method": "POST",
+  "bearer": "login_0",
+  "path": "/auth/mfa/challenges/{{login_0.mfa_challenge.id}}/verify",
+  "body": {
+   "method": "totp",
+   "code": "000003"
+  }
+ },
+ {
+  "name": "wrong_0_4",
+  "method": "POST",
+  "bearer": "login_0",
+  "path": "/auth/mfa/challenges/{{login_0.mfa_challenge.id}}/verify",
+  "body": {
+   "method": "totp",
+   "code": "000004"
+  }
+ },
+ {
+  "name": "login_1",
+  "method": "POST",
+  "path": "/auth/user/emailpass",
+  "body": {
+   "email": "admin@medusa-test.com",
+   "password": "supersecret"
+  }
+ },
+ {
+  "name": "wrong_1_0",
+  "method": "POST",
+  "bearer": "login_1",
+  "path": "/auth/mfa/challenges/{{login_1.mfa_challenge.id}}/verify",
+  "body": {
+   "method": "totp",
+   "code": "000000"
+  }
+ },
+ {
+  "name": "wrong_1_1",
+  "method": "POST",
+  "bearer": "login_1",
+  "path": "/auth/mfa/challenges/{{login_1.mfa_challenge.id}}/verify",
+  "body": {
+   "method": "totp",
+   "code": "000001"
+  }
+ },
+ {
+  "name": "wrong_1_2",
+  "method": "POST",
+  "bearer": "login_1",
+  "path": "/auth/mfa/challenges/{{login_1.mfa_challenge.id}}/verify",
+  "body": {
+   "method": "totp",
+   "code": "000002"
+  }
+ },
+ {
+  "name": "wrong_1_3",
+  "method": "POST",
+  "bearer": "login_1",
+  "path": "/auth/mfa/challenges/{{login_1.mfa_challenge.id}}/verify",
+  "body": {
+   "method": "totp",
+   "code": "000003"
+  }
+ },
+ {
+  "name": "wrong_1_4",
+  "method": "POST",
+  "bearer": "login_1",
+  "path": "/auth/mfa/challenges/{{login_1.mfa_challenge.id}}/verify",
+  "body": {
+   "method": "totp",
+   "code": "000004"
+  }
+ },
+ {
+  "name": "login_locked",
+  "method": "POST",
+  "path": "/auth/user/emailpass",
+  "body": {
+   "email": "admin@medusa-test.com",
+   "password": "supersecret"
+  }
+ },
+ {
+  "name": "locked",
+  "method": "POST",
+  "bearer": "login_locked",
+  "path": "/auth/mfa/challenges/{{login_locked.mfa_challenge.id}}/verify",
+  "body": {
+   "method": "totp",
+   "code": "__TOTP__"
+  },
+  "totp": "enroll.secret",
+  "totp_step": 1
+ },
+ {
+  "name": "locked_recovery",
+  "method": "POST",
+  "bearer": "login_locked",
+  "path": "/auth/mfa/challenges/{{login_locked.mfa_challenge.id}}/verify",
+  "body": {
+   "method": "recovery_code",
+   "code": "{{verify.recovery_codes.0}}"
+  }
+ }
+]

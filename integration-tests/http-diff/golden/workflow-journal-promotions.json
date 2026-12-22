@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzY0MTksImV4cCI6MTc5NTM2MjgxOX0.TUBwsnrq0V-18IEIrtJj9QLIhkU8a7crKdmkow_RMIw"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTczNjksImV4cCI6MTc5ODAwMzc2OX0.d-gm-hz2LznsWDhX03ohRwLJGVkPMgudn0YbQvuF5x8"
     }
   },
   "events_run_campaign_create": {
@@ -28,69 +28,69 @@
         {
           "event_type": "onBegin",
           "workflow_id": "create-campaigns",
-          "transaction_id": "auto-01M7ZD0E90WWYXMT3SV9A2TX24"
+          "transaction_id": "auto-01MAE3KTVYEYX1VR96BBZG1FN4"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-campaigns",
-          "transaction_id": "auto-01M7ZD0E90WWYXMT3SV9A2TX24",
+          "transaction_id": "auto-01MAE3KTVYEYX1VR96BBZG1FN4",
           "step": {
             "stepFailed": false,
             "id": "_root.create-campaigns",
-            "uuid": "01M7ZD0AAR153AZFP9GXW4AHWE",
+            "uuid": "01MAE3KBRCWZEE0ZGP1WV3S5W5",
             "depth": 1,
             "definition": {
               "action": "create-campaigns",
-              "uuid": "01M7ZD0AAR153AZFP9GXW4AHWE",
+              "uuid": "01MAE3KBRCWZEE0ZGP1WV3S5W5",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276421411,
+            "lastAttempt": 1797917371265,
             "next": [
               "_root.create-campaigns.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276421411
+            "startedAt": 1797917371265
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "create-campaigns",
-          "transaction_id": "auto-01M7ZD0E90WWYXMT3SV9A2TX24",
+          "transaction_id": "auto-01MAE3KTVYEYX1VR96BBZG1FN4",
           "step": {
             "stepFailed": false,
             "id": "_root.create-campaigns",
-            "uuid": "01M7ZD0AAR153AZFP9GXW4AHWE",
+            "uuid": "01MAE3KBRCWZEE0ZGP1WV3S5W5",
             "depth": 1,
             "definition": {
               "action": "create-campaigns",
-              "uuid": "01M7ZD0AAR153AZFP9GXW4AHWE",
+              "uuid": "01MAE3KBRCWZEE0ZGP1WV3S5W5",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276421411,
+            "lastAttempt": 1797917371265,
             "next": [
               "_root.create-campaigns.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276421411
+            "startedAt": 1797917371265
           },
           "response": [
             {
-              "id": "procamp_01M7ZD0E94YF49XNMGQCA0Y69E",
+              "id": "procamp_01MAE3KTW3M2YAT7ZZHRD3CVC0",
               "name": "WF Campaign",
               "description": "d",
               "campaign_identifier": "wf-camp",
               "starts_at": null,
               "ends_at": null,
               "budget": {
-                "id": "probudg_01M7ZD0E95KA91X5XYN705XSD9",
+                "id": "probudg_01MAE3KTW3QCZED8GGSNPDYFH7",
                 "type": "usage",
                 "currency_code": null,
                 "attribute": null,
@@ -102,15 +102,15 @@
                   "value": "0",
                   "precision": 20
                 },
-                "created_at": "2026-11-21T15:53:41.413Z",
-                "updated_at": "2026-11-21T15:53:41.413Z",
+                "created_at": "2026-12-22T05:29:31.267Z",
+                "updated_at": "2026-12-22T05:29:31.267Z",
                 "deleted_at": null,
-                "campaign_id": "procamp_01M7ZD0E94YF49XNMGQCA0Y69E",
+                "campaign_id": "procamp_01MAE3KTW3M2YAT7ZZHRD3CVC0",
                 "limit": 10,
                 "used": 0
               },
-              "created_at": "2026-11-21T15:53:41.413Z",
-              "updated_at": "2026-11-21T15:53:41.413Z",
+              "created_at": "2026-12-22T05:29:31.267Z",
+              "updated_at": "2026-12-22T05:29:31.267Z",
               "deleted_at": null,
               "promotions": []
             }
@@ -119,121 +119,121 @@
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-campaigns",
-          "transaction_id": "auto-01M7ZD0E90WWYXMT3SV9A2TX24",
+          "transaction_id": "auto-01MAE3KTVYEYX1VR96BBZG1FN4",
           "step": {
             "stepFailed": false,
             "id": "_root.create-campaigns.emit-event-step",
-            "uuid": "01M7ZD0AARYDW2MET3V7K2GAJP",
+            "uuid": "01MAE3KBRC8MZES8TNPARWFYCD",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZD0AARYDW2MET3V7K2GAJP",
+              "uuid": "01MAE3KBRC8MZES8TNPARWFYCD",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276421424,
+            "lastAttempt": 1797917371278,
             "next": [
               "_root.create-campaigns.emit-event-step.campaignsCreated"
             ],
             "_v": 0,
-            "startedAt": 1795276421424
+            "startedAt": 1797917371278
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "create-campaigns",
-          "transaction_id": "auto-01M7ZD0E90WWYXMT3SV9A2TX24",
+          "transaction_id": "auto-01MAE3KTVYEYX1VR96BBZG1FN4",
           "step": {
             "stepFailed": false,
             "id": "_root.create-campaigns.emit-event-step",
-            "uuid": "01M7ZD0AARYDW2MET3V7K2GAJP",
+            "uuid": "01MAE3KBRC8MZES8TNPARWFYCD",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZD0AARYDW2MET3V7K2GAJP",
+              "uuid": "01MAE3KBRC8MZES8TNPARWFYCD",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276421424,
+            "lastAttempt": 1797917371278,
             "next": [
               "_root.create-campaigns.emit-event-step.campaignsCreated"
             ],
             "_v": 0,
-            "startedAt": 1795276421424
+            "startedAt": 1797917371278
           },
           "response": {
-            "eventGroupId": "01M7ZD0E91R4CNQG3DHJZKSS5E",
+            "eventGroupId": "01MAE3KTVYWF7YC52FWEHT7YMH",
             "eventName": "campaign.created"
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-campaigns",
-          "transaction_id": "auto-01M7ZD0E90WWYXMT3SV9A2TX24",
+          "transaction_id": "auto-01MAE3KTVYEYX1VR96BBZG1FN4",
           "step": {
             "stepFailed": false,
             "id": "_root.create-campaigns.emit-event-step.campaignsCreated",
-            "uuid": "01M7ZD0AAR1S0SJRZQM9MMRGH7",
+            "uuid": "01MAE3KBRCCCKNRVMT60B9JV6T",
             "depth": 3,
             "definition": {
               "action": "campaignsCreated",
-              "uuid": "01M7ZD0AAR1S0SJRZQM9MMRGH7",
+              "uuid": "01MAE3KBRCCCKNRVMT60B9JV6T",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276421424,
+            "lastAttempt": 1797917371279,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276421424
+            "startedAt": 1797917371279
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "create-campaigns",
-          "transaction_id": "auto-01M7ZD0E90WWYXMT3SV9A2TX24",
+          "transaction_id": "auto-01MAE3KTVYEYX1VR96BBZG1FN4",
           "step": {
             "stepFailed": false,
             "id": "_root.create-campaigns.emit-event-step.campaignsCreated",
-            "uuid": "01M7ZD0AAR1S0SJRZQM9MMRGH7",
+            "uuid": "01MAE3KBRCCCKNRVMT60B9JV6T",
             "depth": 3,
             "definition": {
               "action": "campaignsCreated",
-              "uuid": "01M7ZD0AAR1S0SJRZQM9MMRGH7",
+              "uuid": "01MAE3KBRCCCKNRVMT60B9JV6T",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276421424,
+            "lastAttempt": 1797917371279,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276421424
+            "startedAt": 1797917371279
           }
         },
         {
           "event_type": "onFinish",
           "workflow_id": "create-campaigns",
-          "transaction_id": "auto-01M7ZD0E90WWYXMT3SV9A2TX24",
+          "transaction_id": "auto-01MAE3KTVYEYX1VR96BBZG1FN4",
           "result": [
             {
-              "id": "procamp_01M7ZD0E94YF49XNMGQCA0Y69E",
+              "id": "procamp_01MAE3KTW3M2YAT7ZZHRD3CVC0",
               "name": "WF Campaign",
               "description": "d",
               "campaign_identifier": "wf-camp",
               "starts_at": null,
               "ends_at": null,
               "budget": {
-                "id": "probudg_01M7ZD0E95KA91X5XYN705XSD9",
+                "id": "probudg_01MAE3KTW3QCZED8GGSNPDYFH7",
                 "type": "usage",
                 "currency_code": null,
                 "attribute": null,
@@ -245,15 +245,15 @@
                   "value": "0",
                   "precision": 20
                 },
-                "created_at": "2026-11-21T15:53:41.413Z",
-                "updated_at": "2026-11-21T15:53:41.413Z",
+                "created_at": "2026-12-22T05:29:31.267Z",
+                "updated_at": "2026-12-22T05:29:31.267Z",
                 "deleted_at": null,
-                "campaign_id": "procamp_01M7ZD0E94YF49XNMGQCA0Y69E",
+                "campaign_id": "procamp_01MAE3KTW3M2YAT7ZZHRD3CVC0",
                 "limit": 10,
                 "used": 0
               },
-              "created_at": "2026-11-21T15:53:41.413Z",
-              "updated_at": "2026-11-21T15:53:41.413Z",
+              "created_at": "2026-12-22T05:29:31.267Z",
+              "updated_at": "2026-12-22T05:29:31.267Z",
               "deleted_at": null,
               "promotions": []
             }
@@ -275,7 +275,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZD0E90WWYXMT3SV9A2TX24",
+        "transactionId": "auto-01MAE3KTVYEYX1VR96BBZG1FN4",
         "workflowId": "create-campaigns",
         "hasFinished": true,
         "hasFailed": false
@@ -295,7 +295,7 @@
     "body": {
       "campaigns": [
         {
-          "id": "procamp_01M7ZD0E94YF49XNMGQCA0Y69E",
+          "id": "procamp_01MAE3KTW3M2YAT7ZZHRD3CVC0",
           "name": "WF Campaign"
         }
       ],
@@ -319,56 +319,56 @@
         {
           "event_type": "onBegin",
           "workflow_id": "create-campaigns",
-          "transaction_id": "auto-01M7ZD0FRSF7SBQFWEWWRBYRWX"
+          "transaction_id": "auto-01MAE3KWBRWV2334P62M2W4FGS"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-campaigns",
-          "transaction_id": "auto-01M7ZD0FRSF7SBQFWEWWRBYRWX",
+          "transaction_id": "auto-01MAE3KWBRWV2334P62M2W4FGS",
           "step": {
             "id": "_root.create-campaigns",
-            "uuid": "01M7ZD0AAR153AZFP9GXW4AHWE",
+            "uuid": "01MAE3KBRCWZEE0ZGP1WV3S5W5",
             "depth": 1,
             "definition": {
               "action": "create-campaigns",
-              "uuid": "01M7ZD0AAR153AZFP9GXW4AHWE",
+              "uuid": "01MAE3KBRCWZEE0ZGP1WV3S5W5",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276422945,
+            "lastAttempt": 1797917372795,
             "next": [
               "_root.create-campaigns.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276422945
+            "startedAt": 1797917372795
           }
         },
         {
           "event_type": "onStepFailure",
           "workflow_id": "create-campaigns",
-          "transaction_id": "auto-01M7ZD0FRSF7SBQFWEWWRBYRWX",
+          "transaction_id": "auto-01MAE3KWBRWV2334P62M2W4FGS",
           "step": {
             "id": "_root.create-campaigns",
-            "uuid": "01M7ZD0AAR153AZFP9GXW4AHWE",
+            "uuid": "01MAE3KBRCWZEE0ZGP1WV3S5W5",
             "depth": 1,
             "definition": {
               "action": "create-campaigns",
-              "uuid": "01M7ZD0AAR153AZFP9GXW4AHWE",
+              "uuid": "01MAE3KBRCWZEE0ZGP1WV3S5W5",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276422959,
+            "lastAttempt": 1797917372810,
             "next": [
               "_root.create-campaigns.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276422945
+            "startedAt": 1797917372795
           },
           "errors": [
             {
@@ -379,7 +379,7 @@
                 "name": "Error",
                 "__isMedusaError": true,
                 "type": "invalid_data",
-                "date": "2026-11-21T15:53:42.955Z"
+                "date": "2026-12-22T05:29:32.801Z"
               }
             }
           ]
@@ -387,63 +387,63 @@
         {
           "event_type": "onCompensateBegin",
           "workflow_id": "create-campaigns",
-          "transaction_id": "auto-01M7ZD0FRSF7SBQFWEWWRBYRWX"
+          "transaction_id": "auto-01MAE3KWBRWV2334P62M2W4FGS"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-campaigns",
-          "transaction_id": "auto-01M7ZD0FRSF7SBQFWEWWRBYRWX",
+          "transaction_id": "auto-01MAE3KWBRWV2334P62M2W4FGS",
           "step": {
             "id": "_root.create-campaigns",
-            "uuid": "01M7ZD0AAR153AZFP9GXW4AHWE",
+            "uuid": "01MAE3KBRCWZEE0ZGP1WV3S5W5",
             "depth": 1,
             "definition": {
               "action": "create-campaigns",
-              "uuid": "01M7ZD0AAR153AZFP9GXW4AHWE",
+              "uuid": "01MAE3KBRCWZEE0ZGP1WV3S5W5",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276422959,
+            "lastAttempt": 1797917372810,
             "next": [
               "_root.create-campaigns.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276422945
+            "startedAt": 1797917372795
           }
         },
         {
           "event_type": "onCompensateStepSuccess",
           "workflow_id": "create-campaigns",
-          "transaction_id": "auto-01M7ZD0FRSF7SBQFWEWWRBYRWX",
+          "transaction_id": "auto-01MAE3KWBRWV2334P62M2W4FGS",
           "step": {
             "id": "_root.create-campaigns",
-            "uuid": "01M7ZD0AAR153AZFP9GXW4AHWE",
+            "uuid": "01MAE3KBRCWZEE0ZGP1WV3S5W5",
             "depth": 1,
             "definition": {
               "action": "create-campaigns",
-              "uuid": "01M7ZD0AAR153AZFP9GXW4AHWE",
+              "uuid": "01MAE3KBRCWZEE0ZGP1WV3S5W5",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276422959,
+            "lastAttempt": 1797917372810,
             "next": [
               "_root.create-campaigns.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276422945
+            "startedAt": 1797917372795
           },
           "response": {}
         },
         {
           "event_type": "onFinish",
           "workflow_id": "create-campaigns",
-          "transaction_id": "auto-01M7ZD0FRSF7SBQFWEWWRBYRWX",
+          "transaction_id": "auto-01MAE3KWBRWV2334P62M2W4FGS",
           "errors": [
             {
               "action": "create-campaigns",
@@ -453,7 +453,7 @@
                 "name": "Error",
                 "__isMedusaError": true,
                 "type": "invalid_data",
-                "date": "2026-11-21T15:53:42.955Z"
+                "date": "2026-12-22T05:29:32.801Z"
               }
             }
           ]
@@ -491,69 +491,69 @@
         {
           "event_type": "onBegin",
           "workflow_id": "update-campaigns",
-          "transaction_id": "auto-01M7ZD0H8KXPWP3B5JTE1X2199"
+          "transaction_id": "auto-01MAE3KXVBETTMP04F01EX003N"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-campaigns",
-          "transaction_id": "auto-01M7ZD0H8KXPWP3B5JTE1X2199",
+          "transaction_id": "auto-01MAE3KXVBETTMP04F01EX003N",
           "step": {
             "stepFailed": false,
             "id": "_root.update-campaigns",
-            "uuid": "01M7ZD0AASTC5THWTP2SHPTE3H",
+            "uuid": "01MAE3KBRD59PTP898EDGG9Q1J",
             "depth": 1,
             "definition": {
               "action": "update-campaigns",
-              "uuid": "01M7ZD0AASTC5THWTP2SHPTE3H",
+              "uuid": "01MAE3KBRD59PTP898EDGG9Q1J",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276424471,
+            "lastAttempt": 1797917374319,
             "next": [
               "_root.update-campaigns.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276424471
+            "startedAt": 1797917374319
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "update-campaigns",
-          "transaction_id": "auto-01M7ZD0H8KXPWP3B5JTE1X2199",
+          "transaction_id": "auto-01MAE3KXVBETTMP04F01EX003N",
           "step": {
             "stepFailed": false,
             "id": "_root.update-campaigns",
-            "uuid": "01M7ZD0AASTC5THWTP2SHPTE3H",
+            "uuid": "01MAE3KBRD59PTP898EDGG9Q1J",
             "depth": 1,
             "definition": {
               "action": "update-campaigns",
-              "uuid": "01M7ZD0AASTC5THWTP2SHPTE3H",
+              "uuid": "01MAE3KBRD59PTP898EDGG9Q1J",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276424471,
+            "lastAttempt": 1797917374319,
             "next": [
               "_root.update-campaigns.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276424471
+            "startedAt": 1797917374319
           },
           "response": [
             {
-              "id": "procamp_01M7ZD0E94YF49XNMGQCA0Y69E",
+              "id": "procamp_01MAE3KTW3M2YAT7ZZHRD3CVC0",
               "name": "WF Campaign",
               "description": "updated",
               "campaign_identifier": "wf-camp",
               "starts_at": null,
               "ends_at": null,
               "budget": {
-                "id": "probudg_01M7ZD0E95KA91X5XYN705XSD9",
+                "id": "probudg_01MAE3KTW3QCZED8GGSNPDYFH7",
                 "type": "usage",
                 "currency_code": null,
                 "attribute": null,
@@ -565,15 +565,15 @@
                   "value": "0",
                   "precision": 20
                 },
-                "created_at": "2026-11-21T15:53:41.413Z",
-                "updated_at": "2026-11-21T15:53:44.489Z",
+                "created_at": "2026-12-22T05:29:31.267Z",
+                "updated_at": "2026-12-22T05:29:34.327Z",
                 "deleted_at": null,
-                "campaign_id": "procamp_01M7ZD0E94YF49XNMGQCA0Y69E",
+                "campaign_id": "procamp_01MAE3KTW3M2YAT7ZZHRD3CVC0",
                 "limit": 20,
                 "used": 0
               },
-              "created_at": "2026-11-21T15:53:41.413Z",
-              "updated_at": "2026-11-21T15:53:44.489Z",
+              "created_at": "2026-12-22T05:29:31.267Z",
+              "updated_at": "2026-12-22T05:29:34.327Z",
               "deleted_at": null,
               "promotions": []
             }
@@ -582,121 +582,121 @@
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-campaigns",
-          "transaction_id": "auto-01M7ZD0H8KXPWP3B5JTE1X2199",
+          "transaction_id": "auto-01MAE3KXVBETTMP04F01EX003N",
           "step": {
             "stepFailed": false,
             "id": "_root.update-campaigns.emit-event-step",
-            "uuid": "01M7ZD0AASB12G5381MPMMHG2N",
+            "uuid": "01MAE3KBRDVB3MW2YWJMX0E2VW",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZD0AASB12G5381MPMMHG2N",
+              "uuid": "01MAE3KBRDVB3MW2YWJMX0E2VW",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276424509,
+            "lastAttempt": 1797917374334,
             "next": [
               "_root.update-campaigns.emit-event-step.campaignsUpdated"
             ],
             "_v": 0,
-            "startedAt": 1795276424509
+            "startedAt": 1797917374334
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "update-campaigns",
-          "transaction_id": "auto-01M7ZD0H8KXPWP3B5JTE1X2199",
+          "transaction_id": "auto-01MAE3KXVBETTMP04F01EX003N",
           "step": {
             "stepFailed": false,
             "id": "_root.update-campaigns.emit-event-step",
-            "uuid": "01M7ZD0AASB12G5381MPMMHG2N",
+            "uuid": "01MAE3KBRDVB3MW2YWJMX0E2VW",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZD0AASB12G5381MPMMHG2N",
+              "uuid": "01MAE3KBRDVB3MW2YWJMX0E2VW",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276424509,
+            "lastAttempt": 1797917374334,
             "next": [
               "_root.update-campaigns.emit-event-step.campaignsUpdated"
             ],
             "_v": 0,
-            "startedAt": 1795276424509
+            "startedAt": 1797917374334
           },
           "response": {
-            "eventGroupId": "01M7ZD0H8K32W44GW675Q8YPC7",
+            "eventGroupId": "01MAE3KXVBN0C4PPT3H5EKVQPY",
             "eventName": "campaign.updated"
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-campaigns",
-          "transaction_id": "auto-01M7ZD0H8KXPWP3B5JTE1X2199",
+          "transaction_id": "auto-01MAE3KXVBETTMP04F01EX003N",
           "step": {
             "stepFailed": false,
             "id": "_root.update-campaigns.emit-event-step.campaignsUpdated",
-            "uuid": "01M7ZD0AASH2PGG0DXG5NKXD96",
+            "uuid": "01MAE3KBRD1MMWBF13BKQG0BQ0",
             "depth": 3,
             "definition": {
               "action": "campaignsUpdated",
-              "uuid": "01M7ZD0AASH2PGG0DXG5NKXD96",
+              "uuid": "01MAE3KBRD1MMWBF13BKQG0BQ0",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276424509,
+            "lastAttempt": 1797917374334,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276424509
+            "startedAt": 1797917374334
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "update-campaigns",
-          "transaction_id": "auto-01M7ZD0H8KXPWP3B5JTE1X2199",
+          "transaction_id": "auto-01MAE3KXVBETTMP04F01EX003N",
           "step": {
             "stepFailed": false,
             "id": "_root.update-campaigns.emit-event-step.campaignsUpdated",
-            "uuid": "01M7ZD0AASH2PGG0DXG5NKXD96",
+            "uuid": "01MAE3KBRD1MMWBF13BKQG0BQ0",
             "depth": 3,
             "definition": {
               "action": "campaignsUpdated",
-              "uuid": "01M7ZD0AASH2PGG0DXG5NKXD96",
+              "uuid": "01MAE3KBRD1MMWBF13BKQG0BQ0",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276424509,
+            "lastAttempt": 1797917374334,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276424509
+            "startedAt": 1797917374334
           }
         },
         {
           "event_type": "onFinish",
           "workflow_id": "update-campaigns",
-          "transaction_id": "auto-01M7ZD0H8KXPWP3B5JTE1X2199",
+          "transaction_id": "auto-01MAE3KXVBETTMP04F01EX003N",
           "result": [
             {
-              "id": "procamp_01M7ZD0E94YF49XNMGQCA0Y69E",
+              "id": "procamp_01MAE3KTW3M2YAT7ZZHRD3CVC0",
               "name": "WF Campaign",
               "description": "updated",
               "campaign_identifier": "wf-camp",
               "starts_at": null,
               "ends_at": null,
               "budget": {
-                "id": "probudg_01M7ZD0E95KA91X5XYN705XSD9",
+                "id": "probudg_01MAE3KTW3QCZED8GGSNPDYFH7",
                 "type": "usage",
                 "currency_code": null,
                 "attribute": null,
@@ -708,15 +708,15 @@
                   "value": "0",
                   "precision": 20
                 },
-                "created_at": "2026-11-21T15:53:41.413Z",
-                "updated_at": "2026-11-21T15:53:44.489Z",
+                "created_at": "2026-12-22T05:29:31.267Z",
+                "updated_at": "2026-12-22T05:29:34.327Z",
                 "deleted_at": null,
-                "campaign_id": "procamp_01M7ZD0E94YF49XNMGQCA0Y69E",
+                "campaign_id": "procamp_01MAE3KTW3M2YAT7ZZHRD3CVC0",
                 "limit": 20,
                 "used": 0
               },
-              "created_at": "2026-11-21T15:53:41.413Z",
-              "updated_at": "2026-11-21T15:53:44.489Z",
+              "created_at": "2026-12-22T05:29:31.267Z",
+              "updated_at": "2026-12-22T05:29:34.327Z",
               "deleted_at": null,
               "promotions": []
             }
@@ -738,7 +738,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZD0H8KXPWP3B5JTE1X2199",
+        "transactionId": "auto-01MAE3KXVBETTMP04F01EX003N",
         "workflowId": "update-campaigns",
         "hasFinished": true,
         "hasFailed": false
@@ -760,62 +760,62 @@
         {
           "event_type": "onBegin",
           "workflow_id": "create-promotions",
-          "transaction_id": "auto-01M7ZD0JS0ZDYP6SFVZ51SC7QE"
+          "transaction_id": "auto-01MAE3KZAZ409R1XDHREN6JQ63"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-promotions",
-          "transaction_id": "auto-01M7ZD0JS0ZDYP6SFVZ51SC7QE",
+          "transaction_id": "auto-01MAE3KZAZ409R1XDHREN6JQ63",
           "step": {
             "stepFailed": false,
             "id": "_root.create-promotions",
-            "uuid": "01M7ZD0AARWHFTF4AS404YKBVP",
+            "uuid": "01MAE3KBRCYMEHV3YSKT7DCWDM",
             "depth": 1,
             "definition": {
               "action": "create-promotions",
-              "uuid": "01M7ZD0AARWHFTF4AS404YKBVP",
+              "uuid": "01MAE3KBRCYMEHV3YSKT7DCWDM",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276426019,
+            "lastAttempt": 1797917375840,
             "next": [
               "_root.create-promotions.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276426019
+            "startedAt": 1797917375840
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "create-promotions",
-          "transaction_id": "auto-01M7ZD0JS0ZDYP6SFVZ51SC7QE",
+          "transaction_id": "auto-01MAE3KZAZ409R1XDHREN6JQ63",
           "step": {
             "stepFailed": false,
             "id": "_root.create-promotions",
-            "uuid": "01M7ZD0AARWHFTF4AS404YKBVP",
+            "uuid": "01MAE3KBRCYMEHV3YSKT7DCWDM",
             "depth": 1,
             "definition": {
               "action": "create-promotions",
-              "uuid": "01M7ZD0AARWHFTF4AS404YKBVP",
+              "uuid": "01MAE3KBRCYMEHV3YSKT7DCWDM",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276426019,
+            "lastAttempt": 1797917375840,
             "next": [
               "_root.create-promotions.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276426019
+            "startedAt": 1797917375840
           },
           "response": [
             {
-              "id": "promo_01M7ZD0JS50CMWAV3GP1J460QB",
+              "id": "promo_01MAE3KZB2B9MCE1FC957WBGV4",
               "code": "WFPROMO",
               "is_automatic": false,
               "is_tax_inclusive": false,
@@ -826,9 +826,10 @@
               "campaign_id": null,
               "campaign": null,
               "application_method": {
-                "id": "proappmet_01M7ZD0JS8590FDKHQ56B4SYCT",
+                "id": "proappmet_01MAE3KZB3DYK48B7EXSNXSY00",
                 "currency_code": null,
                 "max_quantity": 2,
+                "line_item_min_quantity": null,
                 "apply_to_quantity": null,
                 "buy_rules_min_quantity": null,
                 "type": "percentage",
@@ -839,26 +840,26 @@
                   "value": "10",
                   "precision": 20
                 },
-                "created_at": "2026-11-21T15:53:46.024Z",
-                "updated_at": "2026-11-21T15:53:46.024Z",
+                "created_at": "2026-12-22T05:29:35.843Z",
+                "updated_at": "2026-12-22T05:29:35.843Z",
                 "deleted_at": null,
-                "promotion_id": "promo_01M7ZD0JS50CMWAV3GP1J460QB",
+                "promotion_id": "promo_01MAE3KZB2B9MCE1FC957WBGV4",
                 "target_rules": [
                   {
-                    "id": "prorul_01M7ZD0JS8MMHBZ33N56ZK22HX",
+                    "id": "prorul_01MAE3KZB3174CM0VY75F61DRJ",
                     "description": null,
                     "attribute": "items.product.id",
                     "operator": "in",
-                    "created_at": "2026-11-21T15:53:46.024Z",
-                    "updated_at": "2026-11-21T15:53:46.024Z",
+                    "created_at": "2026-12-22T05:29:35.843Z",
+                    "updated_at": "2026-12-22T05:29:35.843Z",
                     "deleted_at": null,
                     "values": [
                       {
-                        "id": "prorulval_01M7ZD0JS8A33GD0C997KNAPH5",
+                        "id": "prorulval_01MAE3KZB3C6Q524HK9Q32Y2D5",
                         "value": "prod_x",
-                        "promotion_rule_id": "prorul_01M7ZD0JS8MMHBZ33N56ZK22HX",
-                        "created_at": "2026-11-21T15:53:46.025Z",
-                        "updated_at": "2026-11-21T15:53:46.025Z",
+                        "promotion_rule_id": "prorul_01MAE3KZB3174CM0VY75F61DRJ",
+                        "created_at": "2026-12-22T05:29:35.844Z",
+                        "updated_at": "2026-12-22T05:29:35.844Z",
                         "deleted_at": null
                       }
                     ]
@@ -868,25 +869,25 @@
                 "value": 10
               },
               "metadata": null,
-              "created_at": "2026-11-21T15:53:46.024Z",
-              "updated_at": "2026-11-21T15:53:46.024Z",
+              "created_at": "2026-12-22T05:29:35.844Z",
+              "updated_at": "2026-12-22T05:29:35.844Z",
               "deleted_at": null,
               "rules": [
                 {
-                  "id": "prorul_01M7ZD0JS6Y8GKQ0BAADQMF77K",
+                  "id": "prorul_01MAE3KZB2XKJ5RY2PCJBF5C1R",
                   "description": null,
                   "attribute": "currency_code",
                   "operator": "in",
-                  "created_at": "2026-11-21T15:53:46.024Z",
-                  "updated_at": "2026-11-21T15:53:46.024Z",
+                  "created_at": "2026-12-22T05:29:35.844Z",
+                  "updated_at": "2026-12-22T05:29:35.844Z",
                   "deleted_at": null,
                   "values": [
                     {
-                      "id": "prorulval_01M7ZD0JS6AQGTSA3MAH9RQBQJ",
+                      "id": "prorulval_01MAE3KZB3JC4RFNYSMEZ8036E",
                       "value": "eur",
-                      "promotion_rule_id": "prorul_01M7ZD0JS6Y8GKQ0BAADQMF77K",
-                      "created_at": "2026-11-21T15:53:46.025Z",
-                      "updated_at": "2026-11-21T15:53:46.025Z",
+                      "promotion_rule_id": "prorul_01MAE3KZB2XKJ5RY2PCJBF5C1R",
+                      "created_at": "2026-12-22T05:29:35.844Z",
+                      "updated_at": "2026-12-22T05:29:35.844Z",
                       "deleted_at": null
                     }
                   ]
@@ -898,114 +899,114 @@
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-promotions",
-          "transaction_id": "auto-01M7ZD0JS0ZDYP6SFVZ51SC7QE",
+          "transaction_id": "auto-01MAE3KZAZ409R1XDHREN6JQ63",
           "step": {
             "stepFailed": false,
             "id": "_root.create-promotions.emit-event-step",
-            "uuid": "01M7ZD0AARWENR41WEHBEZ6Y8Q",
+            "uuid": "01MAE3KBRC82AKW0JZABY7XS5J",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZD0AARWENR41WEHBEZ6Y8Q",
+              "uuid": "01MAE3KBRC82AKW0JZABY7XS5J",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276426047,
+            "lastAttempt": 1797917375861,
             "next": [
               "_root.create-promotions.emit-event-step.promotionsCreated"
             ],
             "_v": 0,
-            "startedAt": 1795276426047
+            "startedAt": 1797917375861
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "create-promotions",
-          "transaction_id": "auto-01M7ZD0JS0ZDYP6SFVZ51SC7QE",
+          "transaction_id": "auto-01MAE3KZAZ409R1XDHREN6JQ63",
           "step": {
             "stepFailed": false,
             "id": "_root.create-promotions.emit-event-step",
-            "uuid": "01M7ZD0AARWENR41WEHBEZ6Y8Q",
+            "uuid": "01MAE3KBRC82AKW0JZABY7XS5J",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZD0AARWENR41WEHBEZ6Y8Q",
+              "uuid": "01MAE3KBRC82AKW0JZABY7XS5J",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276426047,
+            "lastAttempt": 1797917375861,
             "next": [
               "_root.create-promotions.emit-event-step.promotionsCreated"
             ],
             "_v": 0,
-            "startedAt": 1795276426047
+            "startedAt": 1797917375861
           },
           "response": {
-            "eventGroupId": "01M7ZD0JS02KPRNX0WCTJVVHG8",
+            "eventGroupId": "01MAE3KZAZEECC3Z1RG0HJSNXP",
             "eventName": "promotion.created"
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-promotions",
-          "transaction_id": "auto-01M7ZD0JS0ZDYP6SFVZ51SC7QE",
+          "transaction_id": "auto-01MAE3KZAZ409R1XDHREN6JQ63",
           "step": {
             "stepFailed": false,
             "id": "_root.create-promotions.emit-event-step.promotionsCreated",
-            "uuid": "01M7ZD0AARRSWV0JAV7T18312A",
+            "uuid": "01MAE3KBRCCPRBK9WFJ72Y3RE7",
             "depth": 3,
             "definition": {
               "action": "promotionsCreated",
-              "uuid": "01M7ZD0AARRSWV0JAV7T18312A",
+              "uuid": "01MAE3KBRCCPRBK9WFJ72Y3RE7",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276426047,
+            "lastAttempt": 1797917375861,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276426047
+            "startedAt": 1797917375861
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "create-promotions",
-          "transaction_id": "auto-01M7ZD0JS0ZDYP6SFVZ51SC7QE",
+          "transaction_id": "auto-01MAE3KZAZ409R1XDHREN6JQ63",
           "step": {
             "stepFailed": false,
             "id": "_root.create-promotions.emit-event-step.promotionsCreated",
-            "uuid": "01M7ZD0AARRSWV0JAV7T18312A",
+            "uuid": "01MAE3KBRCCPRBK9WFJ72Y3RE7",
             "depth": 3,
             "definition": {
               "action": "promotionsCreated",
-              "uuid": "01M7ZD0AARRSWV0JAV7T18312A",
+              "uuid": "01MAE3KBRCCPRBK9WFJ72Y3RE7",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276426047,
+            "lastAttempt": 1797917375861,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276426047
+            "startedAt": 1797917375861
           }
         },
         {
           "event_type": "onFinish",
           "workflow_id": "create-promotions",
-          "transaction_id": "auto-01M7ZD0JS0ZDYP6SFVZ51SC7QE",
+          "transaction_id": "auto-01MAE3KZAZ409R1XDHREN6JQ63",
           "result": [
             {
-              "id": "promo_01M7ZD0JS50CMWAV3GP1J460QB",
+              "id": "promo_01MAE3KZB2B9MCE1FC957WBGV4",
               "code": "WFPROMO",
               "is_automatic": false,
               "is_tax_inclusive": false,
@@ -1016,9 +1017,10 @@
               "campaign_id": null,
               "campaign": null,
               "application_method": {
-                "id": "proappmet_01M7ZD0JS8590FDKHQ56B4SYCT",
+                "id": "proappmet_01MAE3KZB3DYK48B7EXSNXSY00",
                 "currency_code": null,
                 "max_quantity": 2,
+                "line_item_min_quantity": null,
                 "apply_to_quantity": null,
                 "buy_rules_min_quantity": null,
                 "type": "percentage",
@@ -1029,26 +1031,26 @@
                   "value": "10",
                   "precision": 20
                 },
-                "created_at": "2026-11-21T15:53:46.024Z",
-                "updated_at": "2026-11-21T15:53:46.024Z",
+                "created_at": "2026-12-22T05:29:35.843Z",
+                "updated_at": "2026-12-22T05:29:35.843Z",
                 "deleted_at": null,
-                "promotion_id": "promo_01M7ZD0JS50CMWAV3GP1J460QB",
+                "promotion_id": "promo_01MAE3KZB2B9MCE1FC957WBGV4",
                 "target_rules": [
                   {
-                    "id": "prorul_01M7ZD0JS8MMHBZ33N56ZK22HX",
+                    "id": "prorul_01MAE3KZB3174CM0VY75F61DRJ",
                     "description": null,
                     "attribute": "items.product.id",
                     "operator": "in",
-                    "created_at": "2026-11-21T15:53:46.024Z",
-                    "updated_at": "2026-11-21T15:53:46.024Z",
+                    "created_at": "2026-12-22T05:29:35.843Z",
+                    "updated_at": "2026-12-22T05:29:35.843Z",
                     "deleted_at": null,
                     "values": [
                       {
-                        "id": "prorulval_01M7ZD0JS8A33GD0C997KNAPH5",
+                        "id": "prorulval_01MAE3KZB3C6Q524HK9Q32Y2D5",
                         "value": "prod_x",
-                        "promotion_rule_id": "prorul_01M7ZD0JS8MMHBZ33N56ZK22HX",
-                        "created_at": "2026-11-21T15:53:46.025Z",
-                        "updated_at": "2026-11-21T15:53:46.025Z",
+                        "promotion_rule_id": "prorul_01MAE3KZB3174CM0VY75F61DRJ",
+                        "created_at": "2026-12-22T05:29:35.844Z",
+                        "updated_at": "2026-12-22T05:29:35.844Z",
                         "deleted_at": null
                       }
                     ]
@@ -1058,25 +1060,25 @@
                 "value": 10
               },
               "metadata": null,
-              "created_at": "2026-11-21T15:53:46.024Z",
-              "updated_at": "2026-11-21T15:53:46.024Z",
+              "created_at": "2026-12-22T05:29:35.844Z",
+              "updated_at": "2026-12-22T05:29:35.844Z",
               "deleted_at": null,
               "rules": [
                 {
-                  "id": "prorul_01M7ZD0JS6Y8GKQ0BAADQMF77K",
+                  "id": "prorul_01MAE3KZB2XKJ5RY2PCJBF5C1R",
                   "description": null,
                   "attribute": "currency_code",
                   "operator": "in",
-                  "created_at": "2026-11-21T15:53:46.024Z",
-                  "updated_at": "2026-11-21T15:53:46.024Z",
+                  "created_at": "2026-12-22T05:29:35.844Z",
+                  "updated_at": "2026-12-22T05:29:35.844Z",
                   "deleted_at": null,
                   "values": [
                     {
-                      "id": "prorulval_01M7ZD0JS6AQGTSA3MAH9RQBQJ",
+                      "id": "prorulval_01MAE3KZB3JC4RFNYSMEZ8036E",
                       "value": "eur",
-                      "promotion_rule_id": "prorul_01M7ZD0JS6Y8GKQ0BAADQMF77K",
-                      "created_at": "2026-11-21T15:53:46.025Z",
-                      "updated_at": "2026-11-21T15:53:46.025Z",
+                      "promotion_rule_id": "prorul_01MAE3KZB2XKJ5RY2PCJBF5C1R",
+                      "created_at": "2026-12-22T05:29:35.844Z",
+                      "updated_at": "2026-12-22T05:29:35.844Z",
                       "deleted_at": null
                     }
                   ]
@@ -1101,7 +1103,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZD0JS0ZDYP6SFVZ51SC7QE",
+        "transactionId": "auto-01MAE3KZAZ409R1XDHREN6JQ63",
         "workflowId": "create-promotions",
         "hasFinished": true,
         "hasFailed": false
@@ -1121,11 +1123,11 @@
     "body": {
       "promotions": [
         {
-          "id": "promo_01M7ZD0JS50CMWAV3GP1J460QB",
+          "id": "promo_01MAE3KZB2B9MCE1FC957WBGV4",
           "code": "WFPROMO",
           "rules": [
             {
-              "id": "prorul_01M7ZD0JS6Y8GKQ0BAADQMF77K"
+              "id": "prorul_01MAE3KZB2XKJ5RY2PCJBF5C1R"
             }
           ]
         }
@@ -1150,56 +1152,56 @@
         {
           "event_type": "onBegin",
           "workflow_id": "create-promotions",
-          "transaction_id": "auto-01M7ZD0M977XVTWDKRYN2T8HVX"
+          "transaction_id": "auto-01MAE3M0TVFY3DEVGQRXDJX6Z3"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-promotions",
-          "transaction_id": "auto-01M7ZD0M977XVTWDKRYN2T8HVX",
+          "transaction_id": "auto-01MAE3M0TVFY3DEVGQRXDJX6Z3",
           "step": {
             "id": "_root.create-promotions",
-            "uuid": "01M7ZD0AARWHFTF4AS404YKBVP",
+            "uuid": "01MAE3KBRCYMEHV3YSKT7DCWDM",
             "depth": 1,
             "definition": {
               "action": "create-promotions",
-              "uuid": "01M7ZD0AARWHFTF4AS404YKBVP",
+              "uuid": "01MAE3KBRCYMEHV3YSKT7DCWDM",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276427564,
+            "lastAttempt": 1797917377373,
             "next": [
               "_root.create-promotions.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276427564
+            "startedAt": 1797917377373
           }
         },
         {
           "event_type": "onStepFailure",
           "workflow_id": "create-promotions",
-          "transaction_id": "auto-01M7ZD0M977XVTWDKRYN2T8HVX",
+          "transaction_id": "auto-01MAE3M0TVFY3DEVGQRXDJX6Z3",
           "step": {
             "id": "_root.create-promotions",
-            "uuid": "01M7ZD0AARWHFTF4AS404YKBVP",
+            "uuid": "01MAE3KBRCYMEHV3YSKT7DCWDM",
             "depth": 1,
             "definition": {
               "action": "create-promotions",
-              "uuid": "01M7ZD0AARWHFTF4AS404YKBVP",
+              "uuid": "01MAE3KBRCYMEHV3YSKT7DCWDM",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276427577,
+            "lastAttempt": 1797917377376,
             "next": [
               "_root.create-promotions.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276427564
+            "startedAt": 1797917377373
           },
           "errors": [
             {
@@ -1210,7 +1212,7 @@
                 "name": "Error",
                 "__isMedusaError": true,
                 "type": "invalid_data",
-                "date": "2026-11-21T15:53:47.575Z"
+                "date": "2026-12-22T05:29:37.375Z"
               }
             }
           ]
@@ -1218,63 +1220,63 @@
         {
           "event_type": "onCompensateBegin",
           "workflow_id": "create-promotions",
-          "transaction_id": "auto-01M7ZD0M977XVTWDKRYN2T8HVX"
+          "transaction_id": "auto-01MAE3M0TVFY3DEVGQRXDJX6Z3"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-promotions",
-          "transaction_id": "auto-01M7ZD0M977XVTWDKRYN2T8HVX",
+          "transaction_id": "auto-01MAE3M0TVFY3DEVGQRXDJX6Z3",
           "step": {
             "id": "_root.create-promotions",
-            "uuid": "01M7ZD0AARWHFTF4AS404YKBVP",
+            "uuid": "01MAE3KBRCYMEHV3YSKT7DCWDM",
             "depth": 1,
             "definition": {
               "action": "create-promotions",
-              "uuid": "01M7ZD0AARWHFTF4AS404YKBVP",
+              "uuid": "01MAE3KBRCYMEHV3YSKT7DCWDM",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276427577,
+            "lastAttempt": 1797917377376,
             "next": [
               "_root.create-promotions.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276427564
+            "startedAt": 1797917377373
           }
         },
         {
           "event_type": "onCompensateStepSuccess",
           "workflow_id": "create-promotions",
-          "transaction_id": "auto-01M7ZD0M977XVTWDKRYN2T8HVX",
+          "transaction_id": "auto-01MAE3M0TVFY3DEVGQRXDJX6Z3",
           "step": {
             "id": "_root.create-promotions",
-            "uuid": "01M7ZD0AARWHFTF4AS404YKBVP",
+            "uuid": "01MAE3KBRCYMEHV3YSKT7DCWDM",
             "depth": 1,
             "definition": {
               "action": "create-promotions",
-              "uuid": "01M7ZD0AARWHFTF4AS404YKBVP",
+              "uuid": "01MAE3KBRCYMEHV3YSKT7DCWDM",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276427577,
+            "lastAttempt": 1797917377376,
             "next": [
               "_root.create-promotions.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276427564
+            "startedAt": 1797917377373
           },
           "response": {}
         },
         {
           "event_type": "onFinish",
           "workflow_id": "create-promotions",
-          "transaction_id": "auto-01M7ZD0M977XVTWDKRYN2T8HVX",
+          "transaction_id": "auto-01MAE3M0TVFY3DEVGQRXDJX6Z3",
           "errors": [
             {
               "action": "create-promotions",
@@ -1284,7 +1286,7 @@
                 "name": "Error",
                 "__isMedusaError": true,
                 "type": "invalid_data",
-                "date": "2026-11-21T15:53:47.575Z"
+                "date": "2026-12-22T05:29:37.375Z"
               }
             }
           ]
@@ -1322,20 +1324,20 @@
         {
           "event_type": "onBegin",
           "workflow_id": "update-promotions",
-          "transaction_id": "auto-01M7ZD0NRX0SZ2JJ2582FZSEA9"
+          "transaction_id": "auto-01MAE3M2A0BX0XW9MXFSNTB4ZQ"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-promotions",
-          "transaction_id": "auto-01M7ZD0NRX0SZ2JJ2582FZSEA9",
+          "transaction_id": "auto-01MAE3M2A0BX0XW9MXFSNTB4ZQ",
           "step": {
             "stepFailed": false,
             "id": "_root.get-promotions",
-            "uuid": "01M7ZD0AATD2V6E7HBGT646VHK",
+            "uuid": "01MAE3KBRE3YZTASPA4HX0BM1K",
             "depth": 1,
             "definition": {
               "action": "get-promotions",
-              "uuid": "01M7ZD0AATD2V6E7HBGT646VHK",
+              "uuid": "01MAE3KBRE3YZTASPA4HX0BM1K",
               "noCompensation": true,
               "async": false,
               "compensateAsync": false,
@@ -1344,26 +1346,26 @@
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276429089,
+            "lastAttempt": 1797917378882,
             "next": [
               "_root.get-promotions.update-promotions"
             ],
             "_v": 0,
-            "startedAt": 1795276429089
+            "startedAt": 1797917378882
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "update-promotions",
-          "transaction_id": "auto-01M7ZD0NRX0SZ2JJ2582FZSEA9",
+          "transaction_id": "auto-01MAE3M2A0BX0XW9MXFSNTB4ZQ",
           "step": {
             "stepFailed": false,
             "id": "_root.get-promotions",
-            "uuid": "01M7ZD0AATD2V6E7HBGT646VHK",
+            "uuid": "01MAE3KBRE3YZTASPA4HX0BM1K",
             "depth": 1,
             "definition": {
               "action": "get-promotions",
-              "uuid": "01M7ZD0AATD2V6E7HBGT646VHK",
+              "uuid": "01MAE3KBRE3YZTASPA4HX0BM1K",
               "noCompensation": true,
               "async": false,
               "compensateAsync": false,
@@ -1372,16 +1374,16 @@
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276429089,
+            "lastAttempt": 1797917378882,
             "next": [
               "_root.get-promotions.update-promotions"
             ],
             "_v": 0,
-            "startedAt": 1795276429089
+            "startedAt": 1797917378882
           },
           "response": [
             {
-              "id": "promo_01M7ZD0JS50CMWAV3GP1J460QB",
+              "id": "promo_01MAE3KZB2B9MCE1FC957WBGV4",
               "status": "draft"
             }
           ]
@@ -1389,57 +1391,57 @@
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-promotions",
-          "transaction_id": "auto-01M7ZD0NRX0SZ2JJ2582FZSEA9",
+          "transaction_id": "auto-01MAE3M2A0BX0XW9MXFSNTB4ZQ",
           "step": {
             "stepFailed": false,
             "id": "_root.get-promotions.update-promotions",
-            "uuid": "01M7ZD0AAT2G8W2GGYJA4ZWQ57",
+            "uuid": "01MAE3KBREDGMFW8RFBRMSP4AX",
             "depth": 2,
             "definition": {
               "action": "update-promotions",
-              "uuid": "01M7ZD0AAT2G8W2GGYJA4ZWQ57",
+              "uuid": "01MAE3KBREDGMFW8RFBRMSP4AX",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276429094,
+            "lastAttempt": 1797917378884,
             "next": [
               "_root.get-promotions.update-promotions.update-promotions-status-as-step"
             ],
             "_v": 0,
-            "startedAt": 1795276429094
+            "startedAt": 1797917378884
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "update-promotions",
-          "transaction_id": "auto-01M7ZD0NRX0SZ2JJ2582FZSEA9",
+          "transaction_id": "auto-01MAE3M2A0BX0XW9MXFSNTB4ZQ",
           "step": {
             "stepFailed": false,
             "id": "_root.get-promotions.update-promotions",
-            "uuid": "01M7ZD0AAT2G8W2GGYJA4ZWQ57",
+            "uuid": "01MAE3KBREDGMFW8RFBRMSP4AX",
             "depth": 2,
             "definition": {
               "action": "update-promotions",
-              "uuid": "01M7ZD0AAT2G8W2GGYJA4ZWQ57",
+              "uuid": "01MAE3KBREDGMFW8RFBRMSP4AX",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276429094,
+            "lastAttempt": 1797917378884,
             "next": [
               "_root.get-promotions.update-promotions.update-promotions-status-as-step"
             ],
             "_v": 0,
-            "startedAt": 1795276429094
+            "startedAt": 1797917378884
           },
           "response": [
             {
-              "id": "promo_01M7ZD0JS50CMWAV3GP1J460QB",
+              "id": "promo_01MAE3KZB2B9MCE1FC957WBGV4",
               "code": "WFPROMO",
               "is_automatic": false,
               "is_tax_inclusive": false,
@@ -1447,16 +1449,16 @@
               "used": 0,
               "type": "standard",
               "status": "draft",
-              "campaign_id": "procamp_01M7ZD0E94YF49XNMGQCA0Y69E",
+              "campaign_id": "procamp_01MAE3KTW3M2YAT7ZZHRD3CVC0",
               "campaign": {
-                "id": "procamp_01M7ZD0E94YF49XNMGQCA0Y69E",
+                "id": "procamp_01MAE3KTW3M2YAT7ZZHRD3CVC0",
                 "name": "WF Campaign",
                 "description": "updated",
                 "campaign_identifier": "wf-camp",
                 "starts_at": null,
                 "ends_at": null,
                 "budget": {
-                  "id": "probudg_01M7ZD0E95KA91X5XYN705XSD9",
+                  "id": "probudg_01MAE3KTW3QCZED8GGSNPDYFH7",
                   "type": "usage",
                   "currency_code": null,
                   "attribute": null,
@@ -1468,21 +1470,22 @@
                     "value": "0",
                     "precision": 20
                   },
-                  "created_at": "2026-11-21T15:53:41.413Z",
-                  "updated_at": "2026-11-21T15:53:44.489Z",
+                  "created_at": "2026-12-22T05:29:31.267Z",
+                  "updated_at": "2026-12-22T05:29:34.327Z",
                   "deleted_at": null,
-                  "campaign_id": "procamp_01M7ZD0E94YF49XNMGQCA0Y69E",
+                  "campaign_id": "procamp_01MAE3KTW3M2YAT7ZZHRD3CVC0",
                   "limit": 20,
                   "used": 0
                 },
-                "created_at": "2026-11-21T15:53:41.413Z",
-                "updated_at": "2026-11-21T15:53:44.489Z",
+                "created_at": "2026-12-22T05:29:31.267Z",
+                "updated_at": "2026-12-22T05:29:34.327Z",
                 "deleted_at": null
               },
               "application_method": {
-                "id": "proappmet_01M7ZD0JS8590FDKHQ56B4SYCT",
+                "id": "proappmet_01MAE3KZB3DYK48B7EXSNXSY00",
                 "currency_code": null,
                 "max_quantity": 2,
+                "line_item_min_quantity": null,
                 "apply_to_quantity": null,
                 "buy_rules_min_quantity": null,
                 "type": "percentage",
@@ -1493,26 +1496,26 @@
                   "value": "10",
                   "precision": 20
                 },
-                "created_at": "2026-11-21T15:53:46.024Z",
-                "updated_at": "2026-11-21T15:53:46.024Z",
+                "created_at": "2026-12-22T05:29:35.843Z",
+                "updated_at": "2026-12-22T05:29:35.843Z",
                 "deleted_at": null,
-                "promotion_id": "promo_01M7ZD0JS50CMWAV3GP1J460QB",
+                "promotion_id": "promo_01MAE3KZB2B9MCE1FC957WBGV4",
                 "target_rules": [
                   {
-                    "id": "prorul_01M7ZD0JS8MMHBZ33N56ZK22HX",
+                    "id": "prorul_01MAE3KZB3174CM0VY75F61DRJ",
                     "description": null,
                     "attribute": "items.product.id",
                     "operator": "in",
-                    "created_at": "2026-11-21T15:53:46.024Z",
-                    "updated_at": "2026-11-21T15:53:46.024Z",
+                    "created_at": "2026-12-22T05:29:35.843Z",
+                    "updated_at": "2026-12-22T05:29:35.843Z",
                     "deleted_at": null,
                     "values": [
                       {
-                        "id": "prorulval_01M7ZD0JS8A33GD0C997KNAPH5",
+                        "id": "prorulval_01MAE3KZB3C6Q524HK9Q32Y2D5",
                         "value": "prod_x",
-                        "promotion_rule_id": "prorul_01M7ZD0JS8MMHBZ33N56ZK22HX",
-                        "created_at": "2026-11-21T15:53:46.025Z",
-                        "updated_at": "2026-11-21T15:53:46.025Z",
+                        "promotion_rule_id": "prorul_01MAE3KZB3174CM0VY75F61DRJ",
+                        "created_at": "2026-12-22T05:29:35.844Z",
+                        "updated_at": "2026-12-22T05:29:35.844Z",
                         "deleted_at": null
                       }
                     ]
@@ -1521,25 +1524,25 @@
                 "value": 10
               },
               "metadata": null,
-              "created_at": "2026-11-21T15:53:46.024Z",
-              "updated_at": "2026-11-21T15:53:49.112Z",
+              "created_at": "2026-12-22T05:29:35.844Z",
+              "updated_at": "2026-12-22T05:29:38.892Z",
               "deleted_at": null,
               "rules": [
                 {
-                  "id": "prorul_01M7ZD0JS6Y8GKQ0BAADQMF77K",
+                  "id": "prorul_01MAE3KZB2XKJ5RY2PCJBF5C1R",
                   "description": null,
                   "attribute": "currency_code",
                   "operator": "in",
-                  "created_at": "2026-11-21T15:53:46.024Z",
-                  "updated_at": "2026-11-21T15:53:46.024Z",
+                  "created_at": "2026-12-22T05:29:35.844Z",
+                  "updated_at": "2026-12-22T05:29:35.844Z",
                   "deleted_at": null,
                   "values": [
                     {
-                      "id": "prorulval_01M7ZD0JS6AQGTSA3MAH9RQBQJ",
+                      "id": "prorulval_01MAE3KZB3JC4RFNYSMEZ8036E",
                       "value": "eur",
-                      "promotion_rule_id": "prorul_01M7ZD0JS6Y8GKQ0BAADQMF77K",
-                      "created_at": "2026-11-21T15:53:46.025Z",
-                      "updated_at": "2026-11-21T15:53:46.025Z",
+                      "promotion_rule_id": "prorul_01MAE3KZB2XKJ5RY2PCJBF5C1R",
+                      "created_at": "2026-12-22T05:29:35.844Z",
+                      "updated_at": "2026-12-22T05:29:35.844Z",
                       "deleted_at": null
                     }
                   ]
@@ -1551,63 +1554,63 @@
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-promotions",
-          "transaction_id": "auto-01M7ZD0NRX0SZ2JJ2582FZSEA9",
+          "transaction_id": "auto-01MAE3M2A0BX0XW9MXFSNTB4ZQ",
           "step": {
             "stepFailed": false,
             "id": "_root.get-promotions.update-promotions.update-promotions-status-as-step",
-            "uuid": "01M7ZD0AATK2WH2ZWMKH053N4R",
+            "uuid": "01MAE3KBREAQ30ZPGQPM807ZW1",
             "depth": 3,
             "definition": {
               "action": "update-promotions-status-as-step",
               "name": "update-promotions-status-as-step",
               "async": false,
               "nested": false,
-              "uuid": "01M7ZD0AATK2WH2ZWMKH053N4R",
+              "uuid": "01MAE3KBREAQ30ZPGQPM807ZW1",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276429128,
+            "lastAttempt": 1797917378900,
             "next": [
               "_root.get-promotions.update-promotions.update-promotions-status-as-step.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276429128
+            "startedAt": 1797917378900
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "update-promotions",
-          "transaction_id": "auto-01M7ZD0NRX0SZ2JJ2582FZSEA9",
+          "transaction_id": "auto-01MAE3M2A0BX0XW9MXFSNTB4ZQ",
           "step": {
             "stepFailed": false,
             "id": "_root.get-promotions.update-promotions.update-promotions-status-as-step",
-            "uuid": "01M7ZD0AATK2WH2ZWMKH053N4R",
+            "uuid": "01MAE3KBREAQ30ZPGQPM807ZW1",
             "depth": 3,
             "definition": {
               "action": "update-promotions-status-as-step",
               "name": "update-promotions-status-as-step",
               "async": false,
               "nested": false,
-              "uuid": "01M7ZD0AATK2WH2ZWMKH053N4R",
+              "uuid": "01MAE3KBREAQ30ZPGQPM807ZW1",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276429128,
+            "lastAttempt": 1797917378900,
             "next": [
               "_root.get-promotions.update-promotions.update-promotions-status-as-step.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276429128
+            "startedAt": 1797917378900
           },
           "response": [
             {
-              "id": "promo_01M7ZD0JS50CMWAV3GP1J460QB",
+              "id": "promo_01MAE3KZB2B9MCE1FC957WBGV4",
               "code": "WFPROMO",
               "is_automatic": false,
               "is_tax_inclusive": false,
@@ -1615,16 +1618,16 @@
               "used": 0,
               "type": "standard",
               "status": "active",
-              "campaign_id": "procamp_01M7ZD0E94YF49XNMGQCA0Y69E",
+              "campaign_id": "procamp_01MAE3KTW3M2YAT7ZZHRD3CVC0",
               "campaign": {
-                "id": "procamp_01M7ZD0E94YF49XNMGQCA0Y69E",
+                "id": "procamp_01MAE3KTW3M2YAT7ZZHRD3CVC0",
                 "name": "WF Campaign",
                 "description": "updated",
                 "campaign_identifier": "wf-camp",
                 "starts_at": null,
                 "ends_at": null,
                 "budget": {
-                  "id": "probudg_01M7ZD0E95KA91X5XYN705XSD9",
+                  "id": "probudg_01MAE3KTW3QCZED8GGSNPDYFH7",
                   "type": "usage",
                   "currency_code": null,
                   "attribute": null,
@@ -1636,21 +1639,22 @@
                     "value": "0",
                     "precision": 20
                   },
-                  "created_at": "2026-11-21T15:53:41.413Z",
-                  "updated_at": "2026-11-21T15:53:44.489Z",
+                  "created_at": "2026-12-22T05:29:31.267Z",
+                  "updated_at": "2026-12-22T05:29:34.327Z",
                   "deleted_at": null,
-                  "campaign_id": "procamp_01M7ZD0E94YF49XNMGQCA0Y69E",
+                  "campaign_id": "procamp_01MAE3KTW3M2YAT7ZZHRD3CVC0",
                   "limit": 20,
                   "used": 0
                 },
-                "created_at": "2026-11-21T15:53:41.413Z",
-                "updated_at": "2026-11-21T15:53:44.489Z",
+                "created_at": "2026-12-22T05:29:31.267Z",
+                "updated_at": "2026-12-22T05:29:34.327Z",
                 "deleted_at": null
               },
               "application_method": {
-                "id": "proappmet_01M7ZD0JS8590FDKHQ56B4SYCT",
+                "id": "proappmet_01MAE3KZB3DYK48B7EXSNXSY00",
                 "currency_code": null,
                 "max_quantity": 2,
+                "line_item_min_quantity": null,
                 "apply_to_quantity": null,
                 "buy_rules_min_quantity": null,
                 "type": "percentage",
@@ -1661,26 +1665,26 @@
                   "value": "10",
                   "precision": 20
                 },
-                "created_at": "2026-11-21T15:53:46.024Z",
-                "updated_at": "2026-11-21T15:53:46.024Z",
+                "created_at": "2026-12-22T05:29:35.843Z",
+                "updated_at": "2026-12-22T05:29:35.843Z",
                 "deleted_at": null,
-                "promotion_id": "promo_01M7ZD0JS50CMWAV3GP1J460QB",
+                "promotion_id": "promo_01MAE3KZB2B9MCE1FC957WBGV4",
                 "target_rules": [
                   {
-                    "id": "prorul_01M7ZD0JS8MMHBZ33N56ZK22HX",
+                    "id": "prorul_01MAE3KZB3174CM0VY75F61DRJ",
                     "description": null,
                     "attribute": "items.product.id",
                     "operator": "in",
-                    "created_at": "2026-11-21T15:53:46.024Z",
-                    "updated_at": "2026-11-21T15:53:46.024Z",
+                    "created_at": "2026-12-22T05:29:35.843Z",
+                    "updated_at": "2026-12-22T05:29:35.843Z",
                     "deleted_at": null,
                     "values": [
                       {
-                        "id": "prorulval_01M7ZD0JS8A33GD0C997KNAPH5",
+                        "id": "prorulval_01MAE3KZB3C6Q524HK9Q32Y2D5",
                         "value": "prod_x",
-                        "promotion_rule_id": "prorul_01M7ZD0JS8MMHBZ33N56ZK22HX",
-                        "created_at": "2026-11-21T15:53:46.025Z",
-                        "updated_at": "2026-11-21T15:53:46.025Z",
+                        "promotion_rule_id": "prorul_01MAE3KZB3174CM0VY75F61DRJ",
+                        "created_at": "2026-12-22T05:29:35.844Z",
+                        "updated_at": "2026-12-22T05:29:35.844Z",
                         "deleted_at": null
                       }
                     ]
@@ -1689,25 +1693,25 @@
                 "value": 10
               },
               "metadata": null,
-              "created_at": "2026-11-21T15:53:46.024Z",
-              "updated_at": "2026-11-21T15:53:49.137Z",
+              "created_at": "2026-12-22T05:29:35.844Z",
+              "updated_at": "2026-12-22T05:29:38.906Z",
               "deleted_at": null,
               "rules": [
                 {
-                  "id": "prorul_01M7ZD0JS6Y8GKQ0BAADQMF77K",
+                  "id": "prorul_01MAE3KZB2XKJ5RY2PCJBF5C1R",
                   "description": null,
                   "attribute": "currency_code",
                   "operator": "in",
-                  "created_at": "2026-11-21T15:53:46.024Z",
-                  "updated_at": "2026-11-21T15:53:46.024Z",
+                  "created_at": "2026-12-22T05:29:35.844Z",
+                  "updated_at": "2026-12-22T05:29:35.844Z",
                   "deleted_at": null,
                   "values": [
                     {
-                      "id": "prorulval_01M7ZD0JS6AQGTSA3MAH9RQBQJ",
+                      "id": "prorulval_01MAE3KZB3JC4RFNYSMEZ8036E",
                       "value": "eur",
-                      "promotion_rule_id": "prorul_01M7ZD0JS6Y8GKQ0BAADQMF77K",
-                      "created_at": "2026-11-21T15:53:46.025Z",
-                      "updated_at": "2026-11-21T15:53:46.025Z",
+                      "promotion_rule_id": "prorul_01MAE3KZB2XKJ5RY2PCJBF5C1R",
+                      "created_at": "2026-12-22T05:29:35.844Z",
+                      "updated_at": "2026-12-22T05:29:35.844Z",
                       "deleted_at": null
                     }
                   ]
@@ -1719,114 +1723,114 @@
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-promotions",
-          "transaction_id": "auto-01M7ZD0NRX0SZ2JJ2582FZSEA9",
+          "transaction_id": "auto-01MAE3M2A0BX0XW9MXFSNTB4ZQ",
           "step": {
             "stepFailed": false,
             "id": "_root.get-promotions.update-promotions.update-promotions-status-as-step.emit-event-step",
-            "uuid": "01M7ZD0AAT24EF58B83RDN52CD",
+            "uuid": "01MAE3KBRE39X800PDMREYQ9PX",
             "depth": 4,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZD0AAT24EF58B83RDN52CD",
+              "uuid": "01MAE3KBRE39X800PDMREYQ9PX",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276429150,
+            "lastAttempt": 1797917378919,
             "next": [
               "_root.get-promotions.update-promotions.update-promotions-status-as-step.emit-event-step.promotionsUpdated"
             ],
             "_v": 0,
-            "startedAt": 1795276429150
+            "startedAt": 1797917378919
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "update-promotions",
-          "transaction_id": "auto-01M7ZD0NRX0SZ2JJ2582FZSEA9",
+          "transaction_id": "auto-01MAE3M2A0BX0XW9MXFSNTB4ZQ",
           "step": {
             "stepFailed": false,
             "id": "_root.get-promotions.update-promotions.update-promotions-status-as-step.emit-event-step",
-            "uuid": "01M7ZD0AAT24EF58B83RDN52CD",
+            "uuid": "01MAE3KBRE39X800PDMREYQ9PX",
             "depth": 4,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZD0AAT24EF58B83RDN52CD",
+              "uuid": "01MAE3KBRE39X800PDMREYQ9PX",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276429150,
+            "lastAttempt": 1797917378919,
             "next": [
               "_root.get-promotions.update-promotions.update-promotions-status-as-step.emit-event-step.promotionsUpdated"
             ],
             "_v": 0,
-            "startedAt": 1795276429150
+            "startedAt": 1797917378919
           },
           "response": {
-            "eventGroupId": "01M7ZD0NRXGTXJ5A1EPSNEQ4QX",
+            "eventGroupId": "01MAE3M2A1PNEZEX0A4YQ3P6VJ",
             "eventName": "promotion.updated"
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-promotions",
-          "transaction_id": "auto-01M7ZD0NRX0SZ2JJ2582FZSEA9",
+          "transaction_id": "auto-01MAE3M2A0BX0XW9MXFSNTB4ZQ",
           "step": {
             "stepFailed": false,
             "id": "_root.get-promotions.update-promotions.update-promotions-status-as-step.emit-event-step.promotionsUpdated",
-            "uuid": "01M7ZD0AATBRYHGH5FYSDY3353",
+            "uuid": "01MAE3KBRETKHANEDRVRMVACDJ",
             "depth": 5,
             "definition": {
               "action": "promotionsUpdated",
-              "uuid": "01M7ZD0AATBRYHGH5FYSDY3353",
+              "uuid": "01MAE3KBRETKHANEDRVRMVACDJ",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276429150,
+            "lastAttempt": 1797917378920,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276429150
+            "startedAt": 1797917378920
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "update-promotions",
-          "transaction_id": "auto-01M7ZD0NRX0SZ2JJ2582FZSEA9",
+          "transaction_id": "auto-01MAE3M2A0BX0XW9MXFSNTB4ZQ",
           "step": {
             "stepFailed": false,
             "id": "_root.get-promotions.update-promotions.update-promotions-status-as-step.emit-event-step.promotionsUpdated",
-            "uuid": "01M7ZD0AATBRYHGH5FYSDY3353",
+            "uuid": "01MAE3KBRETKHANEDRVRMVACDJ",
             "depth": 5,
             "definition": {
               "action": "promotionsUpdated",
-              "uuid": "01M7ZD0AATBRYHGH5FYSDY3353",
+              "uuid": "01MAE3KBRETKHANEDRVRMVACDJ",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276429150,
+            "lastAttempt": 1797917378920,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276429150
+            "startedAt": 1797917378920
           }
         },
         {
           "event_type": "onFinish",
           "workflow_id": "update-promotions",
-          "transaction_id": "auto-01M7ZD0NRX0SZ2JJ2582FZSEA9",
+          "transaction_id": "auto-01MAE3M2A0BX0XW9MXFSNTB4ZQ",
           "result": [
             {
-              "id": "promo_01M7ZD0JS50CMWAV3GP1J460QB",
+              "id": "promo_01MAE3KZB2B9MCE1FC957WBGV4",
               "code": "WFPROMO",
               "is_automatic": false,
               "is_tax_inclusive": false,
@@ -1834,16 +1838,16 @@
               "used": 0,
               "type": "standard",
               "status": "draft",
-              "campaign_id": "procamp_01M7ZD0E94YF49XNMGQCA0Y69E",
+              "campaign_id": "procamp_01MAE3KTW3M2YAT7ZZHRD3CVC0",
               "campaign": {
-                "id": "procamp_01M7ZD0E94YF49XNMGQCA0Y69E",
+                "id": "procamp_01MAE3KTW3M2YAT7ZZHRD3CVC0",
                 "name": "WF Campaign",
                 "description": "updated",
                 "campaign_identifier": "wf-camp",
                 "starts_at": null,
                 "ends_at": null,
                 "budget": {
-                  "id": "probudg_01M7ZD0E95KA91X5XYN705XSD9",
+                  "id": "probudg_01MAE3KTW3QCZED8GGSNPDYFH7",
                   "type": "usage",
                   "currency_code": null,
                   "attribute": null,
@@ -1855,21 +1859,22 @@
                     "value": "0",
                     "precision": 20
                   },
-                  "created_at": "2026-11-21T15:53:41.413Z",
-                  "updated_at": "2026-11-21T15:53:44.489Z",
+                  "created_at": "2026-12-22T05:29:31.267Z",
+                  "updated_at": "2026-12-22T05:29:34.327Z",
                   "deleted_at": null,
-                  "campaign_id": "procamp_01M7ZD0E94YF49XNMGQCA0Y69E",
+                  "campaign_id": "procamp_01MAE3KTW3M2YAT7ZZHRD3CVC0",
                   "limit": 20,
                   "used": 0
                 },
-                "created_at": "2026-11-21T15:53:41.413Z",
-                "updated_at": "2026-11-21T15:53:44.489Z",
+                "created_at": "2026-12-22T05:29:31.267Z",
+                "updated_at": "2026-12-22T05:29:34.327Z",
                 "deleted_at": null
               },
               "application_method": {
-                "id": "proappmet_01M7ZD0JS8590FDKHQ56B4SYCT",
+                "id": "proappmet_01MAE3KZB3DYK48B7EXSNXSY00",
                 "currency_code": null,
                 "max_quantity": 2,
+                "line_item_min_quantity": null,
                 "apply_to_quantity": null,
                 "buy_rules_min_quantity": null,
                 "type": "percentage",
@@ -1880,26 +1885,26 @@
                   "value": "10",
                   "precision": 20
                 },
-                "created_at": "2026-11-21T15:53:46.024Z",
-                "updated_at": "2026-11-21T15:53:46.024Z",
+                "created_at": "2026-12-22T05:29:35.843Z",
+                "updated_at": "2026-12-22T05:29:35.843Z",
                 "deleted_at": null,
-                "promotion_id": "promo_01M7ZD0JS50CMWAV3GP1J460QB",
+                "promotion_id": "promo_01MAE3KZB2B9MCE1FC957WBGV4",
                 "target_rules": [
                   {
-                    "id": "prorul_01M7ZD0JS8MMHBZ33N56ZK22HX",
+                    "id": "prorul_01MAE3KZB3174CM0VY75F61DRJ",
                     "description": null,
                     "attribute": "items.product.id",
                     "operator": "in",
-                    "created_at": "2026-11-21T15:53:46.024Z",
-                    "updated_at": "2026-11-21T15:53:46.024Z",
+                    "created_at": "2026-12-22T05:29:35.843Z",
+                    "updated_at": "2026-12-22T05:29:35.843Z",
                     "deleted_at": null,
                     "values": [
                       {
-                        "id": "prorulval_01M7ZD0JS8A33GD0C997KNAPH5",
+                        "id": "prorulval_01MAE3KZB3C6Q524HK9Q32Y2D5",
                         "value": "prod_x",
-                        "promotion_rule_id": "prorul_01M7ZD0JS8MMHBZ33N56ZK22HX",
-                        "created_at": "2026-11-21T15:53:46.025Z",
-                        "updated_at": "2026-11-21T15:53:46.025Z",
+                        "promotion_rule_id": "prorul_01MAE3KZB3174CM0VY75F61DRJ",
+                        "created_at": "2026-12-22T05:29:35.844Z",
+                        "updated_at": "2026-12-22T05:29:35.844Z",
                         "deleted_at": null
                       }
                     ]
@@ -1908,25 +1913,25 @@
                 "value": 10
               },
               "metadata": null,
-              "created_at": "2026-11-21T15:53:46.024Z",
-              "updated_at": "2026-11-21T15:53:49.112Z",
+              "created_at": "2026-12-22T05:29:35.844Z",
+              "updated_at": "2026-12-22T05:29:38.892Z",
               "deleted_at": null,
               "rules": [
                 {
-                  "id": "prorul_01M7ZD0JS6Y8GKQ0BAADQMF77K",
+                  "id": "prorul_01MAE3KZB2XKJ5RY2PCJBF5C1R",
                   "description": null,
                   "attribute": "currency_code",
                   "operator": "in",
-                  "created_at": "2026-11-21T15:53:46.024Z",
-                  "updated_at": "2026-11-21T15:53:46.024Z",
+                  "created_at": "2026-12-22T05:29:35.844Z",
+                  "updated_at": "2026-12-22T05:29:35.844Z",
                   "deleted_at": null,
                   "values": [
                     {
-                      "id": "prorulval_01M7ZD0JS6AQGTSA3MAH9RQBQJ",
+                      "id": "prorulval_01MAE3KZB3JC4RFNYSMEZ8036E",
                       "value": "eur",
-                      "promotion_rule_id": "prorul_01M7ZD0JS6Y8GKQ0BAADQMF77K",
-                      "created_at": "2026-11-21T15:53:46.025Z",
-                      "updated_at": "2026-11-21T15:53:46.025Z",
+                      "promotion_rule_id": "prorul_01MAE3KZB2XKJ5RY2PCJBF5C1R",
+                      "created_at": "2026-12-22T05:29:35.844Z",
+                      "updated_at": "2026-12-22T05:29:35.844Z",
                       "deleted_at": null
                     }
                   ]
@@ -1951,7 +1956,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZD0NRX0SZ2JJ2582FZSEA9",
+        "transactionId": "auto-01MAE3M2A0BX0XW9MXFSNTB4ZQ",
         "workflowId": "update-promotions",
         "hasFinished": true,
         "hasFailed": false
@@ -1973,114 +1978,114 @@
         {
           "event_type": "onBegin",
           "workflow_id": "update-promotions-status",
-          "transaction_id": "auto-01M7ZD0QA2K39DM4X64RGATYVG"
+          "transaction_id": "auto-01MAE3M3T7QE7MM776Y6RNVDAN"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-promotions-status",
-          "transaction_id": "auto-01M7ZD0QA2K39DM4X64RGATYVG",
+          "transaction_id": "auto-01MAE3M3T7QE7MM776Y6RNVDAN",
           "step": {
             "stepFailed": false,
             "id": "_root.update-promotions-validation",
-            "uuid": "01M7ZD0AATHC41T0527WNQTY1Q",
+            "uuid": "01MAE3KBREGABVZMZ1HVD6ZGGA",
             "depth": 1,
             "definition": {
               "action": "update-promotions-validation",
-              "uuid": "01M7ZD0AATHC41T0527WNQTY1Q",
+              "uuid": "01MAE3KBREGABVZMZ1HVD6ZGGA",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276430663,
+            "lastAttempt": 1797917380426,
             "next": [
               "_root.update-promotions-validation.update-promotions"
             ],
             "_v": 0,
-            "startedAt": 1795276430663
+            "startedAt": 1797917380426
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "update-promotions-status",
-          "transaction_id": "auto-01M7ZD0QA2K39DM4X64RGATYVG",
+          "transaction_id": "auto-01MAE3M3T7QE7MM776Y6RNVDAN",
           "step": {
             "stepFailed": false,
             "id": "_root.update-promotions-validation",
-            "uuid": "01M7ZD0AATHC41T0527WNQTY1Q",
+            "uuid": "01MAE3KBREGABVZMZ1HVD6ZGGA",
             "depth": 1,
             "definition": {
               "action": "update-promotions-validation",
-              "uuid": "01M7ZD0AATHC41T0527WNQTY1Q",
+              "uuid": "01MAE3KBREGABVZMZ1HVD6ZGGA",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276430663,
+            "lastAttempt": 1797917380426,
             "next": [
               "_root.update-promotions-validation.update-promotions"
             ],
             "_v": 0,
-            "startedAt": 1795276430663
+            "startedAt": 1797917380426
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-promotions-status",
-          "transaction_id": "auto-01M7ZD0QA2K39DM4X64RGATYVG",
+          "transaction_id": "auto-01MAE3M3T7QE7MM776Y6RNVDAN",
           "step": {
             "stepFailed": false,
             "id": "_root.update-promotions-validation.update-promotions",
-            "uuid": "01M7ZD0AAT5MVHMGJNFPFTNTVC",
+            "uuid": "01MAE3KBREABTCW853K5T3BW3F",
             "depth": 2,
             "definition": {
               "action": "update-promotions",
-              "uuid": "01M7ZD0AAT5MVHMGJNFPFTNTVC",
+              "uuid": "01MAE3KBREABTCW853K5T3BW3F",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276430663,
+            "lastAttempt": 1797917380426,
             "next": [
               "_root.update-promotions-validation.update-promotions.promotionStatusUpdated"
             ],
             "_v": 0,
-            "startedAt": 1795276430663
+            "startedAt": 1797917380426
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "update-promotions-status",
-          "transaction_id": "auto-01M7ZD0QA2K39DM4X64RGATYVG",
+          "transaction_id": "auto-01MAE3M3T7QE7MM776Y6RNVDAN",
           "step": {
             "stepFailed": false,
             "id": "_root.update-promotions-validation.update-promotions",
-            "uuid": "01M7ZD0AAT5MVHMGJNFPFTNTVC",
+            "uuid": "01MAE3KBREABTCW853K5T3BW3F",
             "depth": 2,
             "definition": {
               "action": "update-promotions",
-              "uuid": "01M7ZD0AAT5MVHMGJNFPFTNTVC",
+              "uuid": "01MAE3KBREABTCW853K5T3BW3F",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276430663,
+            "lastAttempt": 1797917380426,
             "next": [
               "_root.update-promotions-validation.update-promotions.promotionStatusUpdated"
             ],
             "_v": 0,
-            "startedAt": 1795276430663
+            "startedAt": 1797917380426
           },
           "response": [
             {
-              "id": "promo_01M7ZD0JS50CMWAV3GP1J460QB",
+              "id": "promo_01MAE3KZB2B9MCE1FC957WBGV4",
               "code": "WFPROMO",
               "is_automatic": false,
               "is_tax_inclusive": false,
@@ -2088,16 +2093,16 @@
               "used": 0,
               "type": "standard",
               "status": "inactive",
-              "campaign_id": "procamp_01M7ZD0E94YF49XNMGQCA0Y69E",
+              "campaign_id": "procamp_01MAE3KTW3M2YAT7ZZHRD3CVC0",
               "campaign": {
-                "id": "procamp_01M7ZD0E94YF49XNMGQCA0Y69E",
+                "id": "procamp_01MAE3KTW3M2YAT7ZZHRD3CVC0",
                 "name": "WF Campaign",
                 "description": "updated",
                 "campaign_identifier": "wf-camp",
                 "starts_at": null,
                 "ends_at": null,
                 "budget": {
-                  "id": "probudg_01M7ZD0E95KA91X5XYN705XSD9",
+                  "id": "probudg_01MAE3KTW3QCZED8GGSNPDYFH7",
                   "type": "usage",
                   "currency_code": null,
                   "attribute": null,
@@ -2109,21 +2114,22 @@
                     "value": "0",
                     "precision": 20
                   },
-                  "created_at": "2026-11-21T15:53:41.413Z",
-                  "updated_at": "2026-11-21T15:53:44.489Z",
+                  "created_at": "2026-12-22T05:29:31.267Z",
+                  "updated_at": "2026-12-22T05:29:34.327Z",
                   "deleted_at": null,
-                  "campaign_id": "procamp_01M7ZD0E94YF49XNMGQCA0Y69E",
+                  "campaign_id": "procamp_01MAE3KTW3M2YAT7ZZHRD3CVC0",
                   "limit": 20,
                   "used": 0
                 },
-                "created_at": "2026-11-21T15:53:41.413Z",
-                "updated_at": "2026-11-21T15:53:44.489Z",
+                "created_at": "2026-12-22T05:29:31.267Z",
+                "updated_at": "2026-12-22T05:29:34.327Z",
                 "deleted_at": null
               },
               "application_method": {
-                "id": "proappmet_01M7ZD0JS8590FDKHQ56B4SYCT",
+                "id": "proappmet_01MAE3KZB3DYK48B7EXSNXSY00",
                 "currency_code": null,
                 "max_quantity": 2,
+                "line_item_min_quantity": null,
                 "apply_to_quantity": null,
                 "buy_rules_min_quantity": null,
                 "type": "percentage",
@@ -2134,26 +2140,26 @@
                   "value": "10",
                   "precision": 20
                 },
-                "created_at": "2026-11-21T15:53:46.024Z",
-                "updated_at": "2026-11-21T15:53:46.024Z",
+                "created_at": "2026-12-22T05:29:35.843Z",
+                "updated_at": "2026-12-22T05:29:35.843Z",
                 "deleted_at": null,
-                "promotion_id": "promo_01M7ZD0JS50CMWAV3GP1J460QB",
+                "promotion_id": "promo_01MAE3KZB2B9MCE1FC957WBGV4",
                 "target_rules": [
                   {
-                    "id": "prorul_01M7ZD0JS8MMHBZ33N56ZK22HX",
+                    "id": "prorul_01MAE3KZB3174CM0VY75F61DRJ",
                     "description": null,
                     "attribute": "items.product.id",
                     "operator": "in",
-                    "created_at": "2026-11-21T15:53:46.024Z",
-                    "updated_at": "2026-11-21T15:53:46.024Z",
+                    "created_at": "2026-12-22T05:29:35.843Z",
+                    "updated_at": "2026-12-22T05:29:35.843Z",
                     "deleted_at": null,
                     "values": [
                       {
-                        "id": "prorulval_01M7ZD0JS8A33GD0C997KNAPH5",
+                        "id": "prorulval_01MAE3KZB3C6Q524HK9Q32Y2D5",
                         "value": "prod_x",
-                        "promotion_rule_id": "prorul_01M7ZD0JS8MMHBZ33N56ZK22HX",
-                        "created_at": "2026-11-21T15:53:46.025Z",
-                        "updated_at": "2026-11-21T15:53:46.025Z",
+                        "promotion_rule_id": "prorul_01MAE3KZB3174CM0VY75F61DRJ",
+                        "created_at": "2026-12-22T05:29:35.844Z",
+                        "updated_at": "2026-12-22T05:29:35.844Z",
                         "deleted_at": null
                       }
                     ]
@@ -2162,25 +2168,25 @@
                 "value": 10
               },
               "metadata": null,
-              "created_at": "2026-11-21T15:53:46.024Z",
-              "updated_at": "2026-11-21T15:53:50.678Z",
+              "created_at": "2026-12-22T05:29:35.844Z",
+              "updated_at": "2026-12-22T05:29:40.434Z",
               "deleted_at": null,
               "rules": [
                 {
-                  "id": "prorul_01M7ZD0JS6Y8GKQ0BAADQMF77K",
+                  "id": "prorul_01MAE3KZB2XKJ5RY2PCJBF5C1R",
                   "description": null,
                   "attribute": "currency_code",
                   "operator": "in",
-                  "created_at": "2026-11-21T15:53:46.024Z",
-                  "updated_at": "2026-11-21T15:53:46.024Z",
+                  "created_at": "2026-12-22T05:29:35.844Z",
+                  "updated_at": "2026-12-22T05:29:35.844Z",
                   "deleted_at": null,
                   "values": [
                     {
-                      "id": "prorulval_01M7ZD0JS6AQGTSA3MAH9RQBQJ",
+                      "id": "prorulval_01MAE3KZB3JC4RFNYSMEZ8036E",
                       "value": "eur",
-                      "promotion_rule_id": "prorul_01M7ZD0JS6Y8GKQ0BAADQMF77K",
-                      "created_at": "2026-11-21T15:53:46.025Z",
-                      "updated_at": "2026-11-21T15:53:46.025Z",
+                      "promotion_rule_id": "prorul_01MAE3KZB2XKJ5RY2PCJBF5C1R",
+                      "created_at": "2026-12-22T05:29:35.844Z",
+                      "updated_at": "2026-12-22T05:29:35.844Z",
                       "deleted_at": null
                     }
                   ]
@@ -2192,58 +2198,58 @@
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-promotions-status",
-          "transaction_id": "auto-01M7ZD0QA2K39DM4X64RGATYVG",
+          "transaction_id": "auto-01MAE3M3T7QE7MM776Y6RNVDAN",
           "step": {
             "stepFailed": false,
             "id": "_root.update-promotions-validation.update-promotions.promotionStatusUpdated",
-            "uuid": "01M7ZD0AATM8JETZZFD6ZM5V1C",
+            "uuid": "01MAE3KBRE94J26MPEASVFEDRD",
             "depth": 3,
             "definition": {
               "action": "promotionStatusUpdated",
-              "uuid": "01M7ZD0AATM8JETZZFD6ZM5V1C",
+              "uuid": "01MAE3KBRE94J26MPEASVFEDRD",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276430694,
+            "lastAttempt": 1797917380443,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276430694
+            "startedAt": 1797917380443
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "update-promotions-status",
-          "transaction_id": "auto-01M7ZD0QA2K39DM4X64RGATYVG",
+          "transaction_id": "auto-01MAE3M3T7QE7MM776Y6RNVDAN",
           "step": {
             "stepFailed": false,
             "id": "_root.update-promotions-validation.update-promotions.promotionStatusUpdated",
-            "uuid": "01M7ZD0AATM8JETZZFD6ZM5V1C",
+            "uuid": "01MAE3KBRE94J26MPEASVFEDRD",
             "depth": 3,
             "definition": {
               "action": "promotionStatusUpdated",
-              "uuid": "01M7ZD0AATM8JETZZFD6ZM5V1C",
+              "uuid": "01MAE3KBRE94J26MPEASVFEDRD",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276430694,
+            "lastAttempt": 1797917380443,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276430694
+            "startedAt": 1797917380443
           }
         },
         {
           "event_type": "onFinish",
           "workflow_id": "update-promotions-status",
-          "transaction_id": "auto-01M7ZD0QA2K39DM4X64RGATYVG",
+          "transaction_id": "auto-01MAE3M3T7QE7MM776Y6RNVDAN",
           "result": [
             {
-              "id": "promo_01M7ZD0JS50CMWAV3GP1J460QB",
+              "id": "promo_01MAE3KZB2B9MCE1FC957WBGV4",
               "code": "WFPROMO",
               "is_automatic": false,
               "is_tax_inclusive": false,
@@ -2251,16 +2257,16 @@
               "used": 0,
               "type": "standard",
               "status": "inactive",
-              "campaign_id": "procamp_01M7ZD0E94YF49XNMGQCA0Y69E",
+              "campaign_id": "procamp_01MAE3KTW3M2YAT7ZZHRD3CVC0",
               "campaign": {
-                "id": "procamp_01M7ZD0E94YF49XNMGQCA0Y69E",
+                "id": "procamp_01MAE3KTW3M2YAT7ZZHRD3CVC0",
                 "name": "WF Campaign",
                 "description": "updated",
                 "campaign_identifier": "wf-camp",
                 "starts_at": null,
                 "ends_at": null,
                 "budget": {
-                  "id": "probudg_01M7ZD0E95KA91X5XYN705XSD9",
+                  "id": "probudg_01MAE3KTW3QCZED8GGSNPDYFH7",
                   "type": "usage",
                   "currency_code": null,
                   "attribute": null,
@@ -2272,21 +2278,22 @@
                     "value": "0",
                     "precision": 20
                   },
-                  "created_at": "2026-11-21T15:53:41.413Z",
-                  "updated_at": "2026-11-21T15:53:44.489Z",
+                  "created_at": "2026-12-22T05:29:31.267Z",
+                  "updated_at": "2026-12-22T05:29:34.327Z",
                   "deleted_at": null,
-                  "campaign_id": "procamp_01M7ZD0E94YF49XNMGQCA0Y69E",
+                  "campaign_id": "procamp_01MAE3KTW3M2YAT7ZZHRD3CVC0",
                   "limit": 20,
                   "used": 0
                 },
-                "created_at": "2026-11-21T15:53:41.413Z",
-                "updated_at": "2026-11-21T15:53:44.489Z",
+                "created_at": "2026-12-22T05:29:31.267Z",
+                "updated_at": "2026-12-22T05:29:34.327Z",
                 "deleted_at": null
               },
               "application_method": {
-                "id": "proappmet_01M7ZD0JS8590FDKHQ56B4SYCT",
+                "id": "proappmet_01MAE3KZB3DYK48B7EXSNXSY00",
                 "currency_code": null,
                 "max_quantity": 2,
+                "line_item_min_quantity": null,
                 "apply_to_quantity": null,
                 "buy_rules_min_quantity": null,
                 "type": "percentage",
@@ -2297,26 +2304,26 @@
                   "value": "10",
                   "precision": 20
                 },
-                "created_at": "2026-11-21T15:53:46.024Z",
-                "updated_at": "2026-11-21T15:53:46.024Z",
+                "created_at": "2026-12-22T05:29:35.843Z",
+                "updated_at": "2026-12-22T05:29:35.843Z",
                 "deleted_at": null,
-                "promotion_id": "promo_01M7ZD0JS50CMWAV3GP1J460QB",
+                "promotion_id": "promo_01MAE3KZB2B9MCE1FC957WBGV4",
                 "target_rules": [
                   {
-                    "id": "prorul_01M7ZD0JS8MMHBZ33N56ZK22HX",
+                    "id": "prorul_01MAE3KZB3174CM0VY75F61DRJ",
                     "description": null,
                     "attribute": "items.product.id",
                     "operator": "in",
-                    "created_at": "2026-11-21T15:53:46.024Z",
-                    "updated_at": "2026-11-21T15:53:46.024Z",
+                    "created_at": "2026-12-22T05:29:35.843Z",
+                    "updated_at": "2026-12-22T05:29:35.843Z",
                     "deleted_at": null,
                     "values": [
                       {
-                        "id": "prorulval_01M7ZD0JS8A33GD0C997KNAPH5",
+                        "id": "prorulval_01MAE3KZB3C6Q524HK9Q32Y2D5",
                         "value": "prod_x",
-                        "promotion_rule_id": "prorul_01M7ZD0JS8MMHBZ33N56ZK22HX",
-                        "created_at": "2026-11-21T15:53:46.025Z",
-                        "updated_at": "2026-11-21T15:53:46.025Z",
+                        "promotion_rule_id": "prorul_01MAE3KZB3174CM0VY75F61DRJ",
+                        "created_at": "2026-12-22T05:29:35.844Z",
+                        "updated_at": "2026-12-22T05:29:35.844Z",
                         "deleted_at": null
                       }
                     ]
@@ -2325,25 +2332,25 @@
                 "value": 10
               },
               "metadata": null,
-              "created_at": "2026-11-21T15:53:46.024Z",
-              "updated_at": "2026-11-21T15:53:50.678Z",
+              "created_at": "2026-12-22T05:29:35.844Z",
+              "updated_at": "2026-12-22T05:29:40.434Z",
               "deleted_at": null,
               "rules": [
                 {
-                  "id": "prorul_01M7ZD0JS6Y8GKQ0BAADQMF77K",
+                  "id": "prorul_01MAE3KZB2XKJ5RY2PCJBF5C1R",
                   "description": null,
                   "attribute": "currency_code",
                   "operator": "in",
-                  "created_at": "2026-11-21T15:53:46.024Z",
-                  "updated_at": "2026-11-21T15:53:46.024Z",
+                  "created_at": "2026-12-22T05:29:35.844Z",
+                  "updated_at": "2026-12-22T05:29:35.844Z",
                   "deleted_at": null,
                   "values": [
                     {
-                      "id": "prorulval_01M7ZD0JS6AQGTSA3MAH9RQBQJ",
+                      "id": "prorulval_01MAE3KZB3JC4RFNYSMEZ8036E",
                       "value": "eur",
-                      "promotion_rule_id": "prorul_01M7ZD0JS6Y8GKQ0BAADQMF77K",
-                      "created_at": "2026-11-21T15:53:46.025Z",
-                      "updated_at": "2026-11-21T15:53:46.025Z",
+                      "promotion_rule_id": "prorul_01MAE3KZB2XKJ5RY2PCJBF5C1R",
+                      "created_at": "2026-12-22T05:29:35.844Z",
+                      "updated_at": "2026-12-22T05:29:35.844Z",
                       "deleted_at": null
                     }
                   ]
@@ -2368,7 +2375,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZD0QA2K39DM4X64RGATYVG",
+        "transactionId": "auto-01MAE3M3T7QE7MM776Y6RNVDAN",
         "workflowId": "update-promotions-status",
         "hasFinished": true,
         "hasFailed": false
@@ -2390,130 +2397,130 @@
         {
           "event_type": "onBegin",
           "workflow_id": "batch-promotion-rules",
-          "transaction_id": "auto-01M7ZD0RT9QQS7V6DSWYS92NS0"
+          "transaction_id": "auto-01MAE3M59WRD05KQNH8JBNGFVG"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "batch-promotion-rules",
-          "transaction_id": "auto-01M7ZD0RT9QQS7V6DSWYS92NS0",
+          "transaction_id": "auto-01MAE3M59WRD05KQNH8JBNGFVG",
           "step": {
             "stepFailed": false,
             "id": "_root.create-promotion-rules-workflow-as-step",
-            "uuid": "01M7ZD0AAQ52VCJJZFHBMJXDE9",
+            "uuid": "01MAE3KBRCE2HG5A2M1VT50MPK",
             "depth": 1,
             "definition": {
               "action": "create-promotion-rules-workflow-as-step",
               "name": "create-promotion-rules-workflow-as-step",
               "async": false,
               "nested": false,
-              "uuid": "01M7ZD0AAQ52VCJJZFHBMJXDE9",
+              "uuid": "01MAE3KBRCE2HG5A2M1VT50MPK",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276432204,
+            "lastAttempt": 1797917381951,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276432204
+            "startedAt": 1797917381951
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "batch-promotion-rules",
-          "transaction_id": "auto-01M7ZD0RT9QQS7V6DSWYS92NS0",
+          "transaction_id": "auto-01MAE3M59WRD05KQNH8JBNGFVG",
           "step": {
             "stepFailed": false,
             "id": "_root.update-promotion-rules-workflow-as-step",
-            "uuid": "01M7ZD0AAQR8SHZX97C083JN9Z",
+            "uuid": "01MAE3KBRC64GSV2M5QRZ7WEK3",
             "depth": 1,
             "definition": {
               "action": "update-promotion-rules-workflow-as-step",
               "name": "update-promotion-rules-workflow-as-step",
               "async": false,
               "nested": false,
-              "uuid": "01M7ZD0AAQR8SHZX97C083JN9Z",
+              "uuid": "01MAE3KBRC64GSV2M5QRZ7WEK3",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276432204,
+            "lastAttempt": 1797917381951,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276432204
+            "startedAt": 1797917381951
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "batch-promotion-rules",
-          "transaction_id": "auto-01M7ZD0RT9QQS7V6DSWYS92NS0",
+          "transaction_id": "auto-01MAE3M59WRD05KQNH8JBNGFVG",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-promotion-rules-workflow",
-            "uuid": "01M7ZD0AAQ5HF2S29CG82B8QR1",
+            "uuid": "01MAE3KBRCEF3RP4QV40Q846W5",
             "depth": 1,
             "definition": {
               "action": "delete-promotion-rules-workflow",
-              "uuid": "01M7ZD0AAQ5HF2S29CG82B8QR1",
+              "uuid": "01MAE3KBRCEF3RP4QV40Q846W5",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276432204,
+            "lastAttempt": 1797917381951,
             "next": [
               "_root.delete-promotion-rules-workflow.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276432204
+            "startedAt": 1797917381951
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "batch-promotion-rules",
-          "transaction_id": "auto-01M7ZD0RT9QQS7V6DSWYS92NS0",
+          "transaction_id": "auto-01MAE3M59WRD05KQNH8JBNGFVG",
           "step": {
             "stepFailed": false,
             "id": "_root.create-promotion-rules-workflow-as-step",
-            "uuid": "01M7ZD0AAQ52VCJJZFHBMJXDE9",
+            "uuid": "01MAE3KBRCE2HG5A2M1VT50MPK",
             "depth": 1,
             "definition": {
               "action": "create-promotion-rules-workflow-as-step",
               "name": "create-promotion-rules-workflow-as-step",
               "async": false,
               "nested": false,
-              "uuid": "01M7ZD0AAQ52VCJJZFHBMJXDE9",
+              "uuid": "01MAE3KBRCE2HG5A2M1VT50MPK",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276432204,
+            "lastAttempt": 1797917381951,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276432204
+            "startedAt": 1797917381951
           },
           "response": [
             {
-              "id": "prorul_01M7ZD0RTNFKWF4Q2V4KNYAS35",
+              "id": "prorul_01MAE3M5A4SD8CYDCPDP63BJCS",
               "description": null,
               "attribute": "customer.groups.id",
               "operator": "in",
-              "created_at": "2026-11-21T15:53:52.213Z",
-              "updated_at": "2026-11-21T15:53:52.213Z",
+              "created_at": "2026-12-22T05:29:41.956Z",
+              "updated_at": "2026-12-22T05:29:41.956Z",
               "deleted_at": null,
               "values": [
                 {
-                  "id": "prorulval_01M7ZD0RTNATKGJSSH18XTWBAN",
+                  "id": "prorulval_01MAE3M5A4TFQZ9Z62QMQRQZE6",
                   "value": "cusgroup_x",
-                  "promotion_rule_id": "prorul_01M7ZD0RTNFKWF4Q2V4KNYAS35",
-                  "created_at": "2026-11-21T15:53:52.213Z",
-                  "updated_at": "2026-11-21T15:53:52.213Z",
+                  "promotion_rule_id": "prorul_01MAE3M5A4SD8CYDCPDP63BJCS",
+                  "created_at": "2026-12-22T05:29:41.956Z",
+                  "updated_at": "2026-12-22T05:29:41.956Z",
                   "deleted_at": null
                 }
               ]
@@ -2523,159 +2530,159 @@
         {
           "event_type": "onStepSuccess",
           "workflow_id": "batch-promotion-rules",
-          "transaction_id": "auto-01M7ZD0RT9QQS7V6DSWYS92NS0",
+          "transaction_id": "auto-01MAE3M59WRD05KQNH8JBNGFVG",
           "step": {
             "stepFailed": false,
-            "id": "_root.delete-promotion-rules-workflow",
-            "uuid": "01M7ZD0AAQ5HF2S29CG82B8QR1",
+            "id": "_root.update-promotion-rules-workflow-as-step",
+            "uuid": "01MAE3KBRC64GSV2M5QRZ7WEK3",
             "depth": 1,
             "definition": {
-              "action": "delete-promotion-rules-workflow",
-              "uuid": "01M7ZD0AAQ5HF2S29CG82B8QR1",
+              "action": "update-promotion-rules-workflow-as-step",
+              "name": "update-promotion-rules-workflow-as-step",
+              "async": false,
+              "nested": false,
+              "uuid": "01MAE3KBRC64GSV2M5QRZ7WEK3",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276432204,
+            "lastAttempt": 1797917381951,
+            "next": [],
+            "_v": 0,
+            "startedAt": 1797917381951
+          },
+          "response": [
+            {
+              "id": "prorul_01MAE3KZB2XKJ5RY2PCJBF5C1R",
+              "description": null,
+              "attribute": "currency_code",
+              "operator": "in",
+              "created_at": "2026-12-22T05:29:35.844Z",
+              "updated_at": "2026-12-22T05:29:35.844Z",
+              "deleted_at": null,
+              "values": [
+                {
+                  "id": "prorulval_01MAE3M5ABVNZQSHQ9FGM95QEQ",
+                  "value": "eur",
+                  "promotion_rule_id": "prorul_01MAE3KZB2XKJ5RY2PCJBF5C1R",
+                  "created_at": "2026-12-22T05:29:41.965Z",
+                  "updated_at": "2026-12-22T05:29:41.965Z",
+                  "deleted_at": null
+                },
+                {
+                  "id": "prorulval_01MAE3M5ABYX44K4CGBN1H07KR",
+                  "value": "usd",
+                  "promotion_rule_id": "prorul_01MAE3KZB2XKJ5RY2PCJBF5C1R",
+                  "created_at": "2026-12-22T05:29:41.965Z",
+                  "updated_at": "2026-12-22T05:29:41.965Z",
+                  "deleted_at": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "event_type": "onStepSuccess",
+          "workflow_id": "batch-promotion-rules",
+          "transaction_id": "auto-01MAE3M59WRD05KQNH8JBNGFVG",
+          "step": {
+            "stepFailed": false,
+            "id": "_root.delete-promotion-rules-workflow",
+            "uuid": "01MAE3KBRCEF3RP4QV40Q846W5",
+            "depth": 1,
+            "definition": {
+              "action": "delete-promotion-rules-workflow",
+              "uuid": "01MAE3KBRCEF3RP4QV40Q846W5",
+              "noCompensation": false,
+              "store": false
+            },
+            "saveResponse": true,
+            "attempts": 1,
+            "failures": 0,
+            "lastAttempt": 1797917381951,
             "next": [
               "_root.delete-promotion-rules-workflow.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276432204
+            "startedAt": 1797917381951
           },
           "response": []
         },
         {
-          "event_type": "onStepSuccess",
-          "workflow_id": "batch-promotion-rules",
-          "transaction_id": "auto-01M7ZD0RT9QQS7V6DSWYS92NS0",
-          "step": {
-            "stepFailed": false,
-            "id": "_root.update-promotion-rules-workflow-as-step",
-            "uuid": "01M7ZD0AAQR8SHZX97C083JN9Z",
-            "depth": 1,
-            "definition": {
-              "action": "update-promotion-rules-workflow-as-step",
-              "name": "update-promotion-rules-workflow-as-step",
-              "async": false,
-              "nested": false,
-              "uuid": "01M7ZD0AAQR8SHZX97C083JN9Z",
-              "noCompensation": false,
-              "store": false
-            },
-            "saveResponse": true,
-            "attempts": 1,
-            "failures": 0,
-            "lastAttempt": 1795276432204,
-            "next": [],
-            "_v": 0,
-            "startedAt": 1795276432204
-          },
-          "response": [
-            {
-              "id": "prorul_01M7ZD0JS6Y8GKQ0BAADQMF77K",
-              "description": null,
-              "attribute": "currency_code",
-              "operator": "in",
-              "created_at": "2026-11-21T15:53:46.024Z",
-              "updated_at": "2026-11-21T15:53:46.024Z",
-              "deleted_at": null,
-              "values": [
-                {
-                  "id": "prorulval_01M7ZD0RTYC9D5B0G121M7ZWV2",
-                  "value": "eur",
-                  "promotion_rule_id": "prorul_01M7ZD0JS6Y8GKQ0BAADQMF77K",
-                  "created_at": "2026-11-21T15:53:52.226Z",
-                  "updated_at": "2026-11-21T15:53:52.226Z",
-                  "deleted_at": null
-                },
-                {
-                  "id": "prorulval_01M7ZD0RTYEESV7V6W99C4012C",
-                  "value": "usd",
-                  "promotion_rule_id": "prorul_01M7ZD0JS6Y8GKQ0BAADQMF77K",
-                  "created_at": "2026-11-21T15:53:52.226Z",
-                  "updated_at": "2026-11-21T15:53:52.226Z",
-                  "deleted_at": null
-                }
-              ]
-            }
-          ]
-        },
-        {
           "event_type": "onStepBegin",
           "workflow_id": "batch-promotion-rules",
-          "transaction_id": "auto-01M7ZD0RT9QQS7V6DSWYS92NS0",
+          "transaction_id": "auto-01MAE3M59WRD05KQNH8JBNGFVG",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-promotion-rules-workflow.emit-event-step",
-            "uuid": "01M7ZD0AARMSHBEAND5JH1SD6X",
+            "uuid": "01MAE3KBRCB25XPMS057TTZ9ZP",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZD0AARMSHBEAND5JH1SD6X",
+              "uuid": "01MAE3KBRCB25XPMS057TTZ9ZP",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276432231,
+            "lastAttempt": 1797917381972,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276432231
+            "startedAt": 1797917381972
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "batch-promotion-rules",
-          "transaction_id": "auto-01M7ZD0RT9QQS7V6DSWYS92NS0",
+          "transaction_id": "auto-01MAE3M59WRD05KQNH8JBNGFVG",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-promotion-rules-workflow.emit-event-step",
-            "uuid": "01M7ZD0AARMSHBEAND5JH1SD6X",
+            "uuid": "01MAE3KBRCB25XPMS057TTZ9ZP",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZD0AARMSHBEAND5JH1SD6X",
+              "uuid": "01MAE3KBRCB25XPMS057TTZ9ZP",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276432231,
+            "lastAttempt": 1797917381972,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276432231
+            "startedAt": 1797917381972
           },
           "response": {
-            "eventGroupId": "01M7ZD0RTAM64J8WC5WW7KYKPF",
+            "eventGroupId": "01MAE3M59WXEGR42JN2MEQC33P",
             "eventName": "promotion.rules_updated"
           }
         },
         {
           "event_type": "onFinish",
           "workflow_id": "batch-promotion-rules",
-          "transaction_id": "auto-01M7ZD0RT9QQS7V6DSWYS92NS0",
+          "transaction_id": "auto-01MAE3M59WRD05KQNH8JBNGFVG",
           "result": {
             "created": [
               {
-                "id": "prorul_01M7ZD0RTNFKWF4Q2V4KNYAS35",
+                "id": "prorul_01MAE3M5A4SD8CYDCPDP63BJCS",
                 "description": null,
                 "attribute": "customer.groups.id",
                 "operator": "in",
-                "created_at": "2026-11-21T15:53:52.213Z",
-                "updated_at": "2026-11-21T15:53:52.213Z",
+                "created_at": "2026-12-22T05:29:41.956Z",
+                "updated_at": "2026-12-22T05:29:41.956Z",
                 "deleted_at": null,
                 "values": [
                   {
-                    "id": "prorulval_01M7ZD0RTNATKGJSSH18XTWBAN",
+                    "id": "prorulval_01MAE3M5A4TFQZ9Z62QMQRQZE6",
                     "value": "cusgroup_x",
-                    "promotion_rule_id": "prorul_01M7ZD0RTNFKWF4Q2V4KNYAS35",
-                    "created_at": "2026-11-21T15:53:52.213Z",
-                    "updated_at": "2026-11-21T15:53:52.213Z",
+                    "promotion_rule_id": "prorul_01MAE3M5A4SD8CYDCPDP63BJCS",
+                    "created_at": "2026-12-22T05:29:41.956Z",
+                    "updated_at": "2026-12-22T05:29:41.956Z",
                     "deleted_at": null
                   }
                 ]
@@ -2683,28 +2690,28 @@
             ],
             "updated": [
               {
-                "id": "prorul_01M7ZD0JS6Y8GKQ0BAADQMF77K",
+                "id": "prorul_01MAE3KZB2XKJ5RY2PCJBF5C1R",
                 "description": null,
                 "attribute": "currency_code",
                 "operator": "in",
-                "created_at": "2026-11-21T15:53:46.024Z",
-                "updated_at": "2026-11-21T15:53:46.024Z",
+                "created_at": "2026-12-22T05:29:35.844Z",
+                "updated_at": "2026-12-22T05:29:35.844Z",
                 "deleted_at": null,
                 "values": [
                   {
-                    "id": "prorulval_01M7ZD0RTYC9D5B0G121M7ZWV2",
+                    "id": "prorulval_01MAE3M5ABVNZQSHQ9FGM95QEQ",
                     "value": "eur",
-                    "promotion_rule_id": "prorul_01M7ZD0JS6Y8GKQ0BAADQMF77K",
-                    "created_at": "2026-11-21T15:53:52.226Z",
-                    "updated_at": "2026-11-21T15:53:52.226Z",
+                    "promotion_rule_id": "prorul_01MAE3KZB2XKJ5RY2PCJBF5C1R",
+                    "created_at": "2026-12-22T05:29:41.965Z",
+                    "updated_at": "2026-12-22T05:29:41.965Z",
                     "deleted_at": null
                   },
                   {
-                    "id": "prorulval_01M7ZD0RTYEESV7V6W99C4012C",
+                    "id": "prorulval_01MAE3M5ABYX44K4CGBN1H07KR",
                     "value": "usd",
-                    "promotion_rule_id": "prorul_01M7ZD0JS6Y8GKQ0BAADQMF77K",
-                    "created_at": "2026-11-21T15:53:52.226Z",
-                    "updated_at": "2026-11-21T15:53:52.226Z",
+                    "promotion_rule_id": "prorul_01MAE3KZB2XKJ5RY2PCJBF5C1R",
+                    "created_at": "2026-12-22T05:29:41.965Z",
+                    "updated_at": "2026-12-22T05:29:41.965Z",
                     "deleted_at": null
                   }
                 ]
@@ -2729,7 +2736,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZD0RT9QQS7V6DSWYS92NS0",
+        "transactionId": "auto-01MAE3M59WRD05KQNH8JBNGFVG",
         "workflowId": "batch-promotion-rules",
         "hasFinished": true,
         "hasFailed": false
@@ -2751,105 +2758,131 @@
         {
           "event_type": "onBegin",
           "workflow_id": "batch-promotion-rules",
-          "transaction_id": "auto-01M7ZD0TA9DPSF84E39M8TTZRB"
+          "transaction_id": "auto-01MAE3M6SNDNBC3BCXPSNJ2H3E"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "batch-promotion-rules",
-          "transaction_id": "auto-01M7ZD0TA9DPSF84E39M8TTZRB",
+          "transaction_id": "auto-01MAE3M6SNDNBC3BCXPSNJ2H3E",
           "step": {
             "id": "_root.create-promotion-rules-workflow-as-step",
-            "uuid": "01M7ZD0AAQ52VCJJZFHBMJXDE9",
+            "uuid": "01MAE3KBRCE2HG5A2M1VT50MPK",
             "depth": 1,
             "definition": {
               "action": "create-promotion-rules-workflow-as-step",
               "name": "create-promotion-rules-workflow-as-step",
               "async": false,
               "nested": false,
-              "uuid": "01M7ZD0AAQ52VCJJZFHBMJXDE9",
+              "uuid": "01MAE3KBRCE2HG5A2M1VT50MPK",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
-            "lastAttempt": 1795276433738,
+            "lastAttempt": 1797917383480,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276433738
+            "startedAt": 1797917383480
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "batch-promotion-rules",
-          "transaction_id": "auto-01M7ZD0TA9DPSF84E39M8TTZRB",
+          "transaction_id": "auto-01MAE3M6SNDNBC3BCXPSNJ2H3E",
           "step": {
             "id": "_root.update-promotion-rules-workflow-as-step",
-            "uuid": "01M7ZD0AAQR8SHZX97C083JN9Z",
+            "uuid": "01MAE3KBRC64GSV2M5QRZ7WEK3",
             "depth": 1,
             "definition": {
               "action": "update-promotion-rules-workflow-as-step",
               "name": "update-promotion-rules-workflow-as-step",
               "async": false,
               "nested": false,
-              "uuid": "01M7ZD0AAQR8SHZX97C083JN9Z",
+              "uuid": "01MAE3KBRC64GSV2M5QRZ7WEK3",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
-            "lastAttempt": 1795276433738,
+            "lastAttempt": 1797917383480,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276433738
+            "startedAt": 1797917383480
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "batch-promotion-rules",
-          "transaction_id": "auto-01M7ZD0TA9DPSF84E39M8TTZRB",
+          "transaction_id": "auto-01MAE3M6SNDNBC3BCXPSNJ2H3E",
           "step": {
             "id": "_root.delete-promotion-rules-workflow",
-            "uuid": "01M7ZD0AAQ5HF2S29CG82B8QR1",
+            "uuid": "01MAE3KBRCEF3RP4QV40Q846W5",
             "depth": 1,
             "definition": {
               "action": "delete-promotion-rules-workflow",
-              "uuid": "01M7ZD0AAQ5HF2S29CG82B8QR1",
+              "uuid": "01MAE3KBRCEF3RP4QV40Q846W5",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
-            "lastAttempt": 1795276433738,
+            "lastAttempt": 1797917383480,
             "next": [
               "_root.delete-promotion-rules-workflow.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276433738
+            "startedAt": 1797917383480
           }
+        },
+        {
+          "event_type": "onStepSuccess",
+          "workflow_id": "batch-promotion-rules",
+          "transaction_id": "auto-01MAE3M6SNDNBC3BCXPSNJ2H3E",
+          "step": {
+            "id": "_root.create-promotion-rules-workflow-as-step",
+            "uuid": "01MAE3KBRCE2HG5A2M1VT50MPK",
+            "depth": 1,
+            "definition": {
+              "action": "create-promotion-rules-workflow-as-step",
+              "name": "create-promotion-rules-workflow-as-step",
+              "async": false,
+              "nested": false,
+              "uuid": "01MAE3KBRCE2HG5A2M1VT50MPK",
+              "noCompensation": false,
+              "store": false
+            },
+            "saveResponse": true,
+            "attempts": 1,
+            "lastAttempt": 1797917383480,
+            "next": [],
+            "_v": 0,
+            "startedAt": 1797917383480
+          },
+          "response": []
         },
         {
           "event_type": "onStepFailure",
           "workflow_id": "batch-promotion-rules",
-          "transaction_id": "auto-01M7ZD0TA9DPSF84E39M8TTZRB",
+          "transaction_id": "auto-01MAE3M6SNDNBC3BCXPSNJ2H3E",
           "step": {
             "id": "_root.update-promotion-rules-workflow-as-step",
-            "uuid": "01M7ZD0AAQR8SHZX97C083JN9Z",
+            "uuid": "01MAE3KBRC64GSV2M5QRZ7WEK3",
             "depth": 1,
             "definition": {
               "action": "update-promotion-rules-workflow-as-step",
               "name": "update-promotion-rules-workflow-as-step",
               "async": false,
               "nested": false,
-              "uuid": "01M7ZD0AAQR8SHZX97C083JN9Z",
+              "uuid": "01MAE3KBRC64GSV2M5QRZ7WEK3",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
-            "lastAttempt": 1795276433738,
+            "lastAttempt": 1797917383480,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276433738
+            "startedAt": 1797917383480
           },
           "errors": [
             {
@@ -2860,7 +2893,7 @@
                 "name": "Error",
                 "__isMedusaError": true,
                 "type": "invalid_data",
-                "date": "2026-11-21T15:53:53.749Z"
+                "date": "2026-12-22T05:29:43.489Z"
               }
             }
           ]
@@ -2868,214 +2901,188 @@
         {
           "event_type": "onStepSuccess",
           "workflow_id": "batch-promotion-rules",
-          "transaction_id": "auto-01M7ZD0TA9DPSF84E39M8TTZRB",
-          "step": {
-            "id": "_root.create-promotion-rules-workflow-as-step",
-            "uuid": "01M7ZD0AAQ52VCJJZFHBMJXDE9",
-            "depth": 1,
-            "definition": {
-              "action": "create-promotion-rules-workflow-as-step",
-              "name": "create-promotion-rules-workflow-as-step",
-              "async": false,
-              "nested": false,
-              "uuid": "01M7ZD0AAQ52VCJJZFHBMJXDE9",
-              "noCompensation": false,
-              "store": false
-            },
-            "saveResponse": true,
-            "attempts": 1,
-            "lastAttempt": 1795276433738,
-            "next": [],
-            "_v": 0,
-            "startedAt": 1795276433738
-          },
-          "response": []
-        },
-        {
-          "event_type": "onStepSuccess",
-          "workflow_id": "batch-promotion-rules",
-          "transaction_id": "auto-01M7ZD0TA9DPSF84E39M8TTZRB",
+          "transaction_id": "auto-01MAE3M6SNDNBC3BCXPSNJ2H3E",
           "step": {
             "id": "_root.delete-promotion-rules-workflow",
-            "uuid": "01M7ZD0AAQ5HF2S29CG82B8QR1",
+            "uuid": "01MAE3KBRCEF3RP4QV40Q846W5",
             "depth": 1,
             "definition": {
               "action": "delete-promotion-rules-workflow",
-              "uuid": "01M7ZD0AAQ5HF2S29CG82B8QR1",
+              "uuid": "01MAE3KBRCEF3RP4QV40Q846W5",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
-            "lastAttempt": 1795276433768,
+            "lastAttempt": 1797917383500,
             "next": [
               "_root.delete-promotion-rules-workflow.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276433738
+            "startedAt": 1797917383480
           },
           "response": []
         },
         {
           "event_type": "onCompensateBegin",
           "workflow_id": "batch-promotion-rules",
-          "transaction_id": "auto-01M7ZD0TA9DPSF84E39M8TTZRB"
+          "transaction_id": "auto-01MAE3M6SNDNBC3BCXPSNJ2H3E"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "batch-promotion-rules",
-          "transaction_id": "auto-01M7ZD0TA9DPSF84E39M8TTZRB",
+          "transaction_id": "auto-01MAE3M6SNDNBC3BCXPSNJ2H3E",
           "step": {
             "id": "_root.create-promotion-rules-workflow-as-step",
-            "uuid": "01M7ZD0AAQ52VCJJZFHBMJXDE9",
+            "uuid": "01MAE3KBRCE2HG5A2M1VT50MPK",
             "depth": 1,
             "definition": {
               "action": "create-promotion-rules-workflow-as-step",
               "name": "create-promotion-rules-workflow-as-step",
               "async": false,
               "nested": false,
-              "uuid": "01M7ZD0AAQ52VCJJZFHBMJXDE9",
+              "uuid": "01MAE3KBRCE2HG5A2M1VT50MPK",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
-            "lastAttempt": 1795276433768,
+            "lastAttempt": 1797917383500,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276433738
+            "startedAt": 1797917383480
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "batch-promotion-rules",
-          "transaction_id": "auto-01M7ZD0TA9DPSF84E39M8TTZRB",
+          "transaction_id": "auto-01MAE3M6SNDNBC3BCXPSNJ2H3E",
           "step": {
             "id": "_root.update-promotion-rules-workflow-as-step",
-            "uuid": "01M7ZD0AAQR8SHZX97C083JN9Z",
+            "uuid": "01MAE3KBRC64GSV2M5QRZ7WEK3",
             "depth": 1,
             "definition": {
               "action": "update-promotion-rules-workflow-as-step",
               "name": "update-promotion-rules-workflow-as-step",
               "async": false,
               "nested": false,
-              "uuid": "01M7ZD0AAQR8SHZX97C083JN9Z",
+              "uuid": "01MAE3KBRC64GSV2M5QRZ7WEK3",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
-            "lastAttempt": 1795276433768,
+            "lastAttempt": 1797917383500,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276433738
+            "startedAt": 1797917383480
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "batch-promotion-rules",
-          "transaction_id": "auto-01M7ZD0TA9DPSF84E39M8TTZRB",
+          "transaction_id": "auto-01MAE3M6SNDNBC3BCXPSNJ2H3E",
           "step": {
             "id": "_root.delete-promotion-rules-workflow",
-            "uuid": "01M7ZD0AAQ5HF2S29CG82B8QR1",
+            "uuid": "01MAE3KBRCEF3RP4QV40Q846W5",
             "depth": 1,
             "definition": {
               "action": "delete-promotion-rules-workflow",
-              "uuid": "01M7ZD0AAQ5HF2S29CG82B8QR1",
+              "uuid": "01MAE3KBRCEF3RP4QV40Q846W5",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
-            "lastAttempt": 1795276433768,
+            "lastAttempt": 1797917383500,
             "next": [
               "_root.delete-promotion-rules-workflow.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276433738
+            "startedAt": 1797917383480
           }
         },
         {
           "event_type": "onCompensateStepSuccess",
           "workflow_id": "batch-promotion-rules",
-          "transaction_id": "auto-01M7ZD0TA9DPSF84E39M8TTZRB",
+          "transaction_id": "auto-01MAE3M6SNDNBC3BCXPSNJ2H3E",
           "step": {
             "id": "_root.update-promotion-rules-workflow-as-step",
-            "uuid": "01M7ZD0AAQR8SHZX97C083JN9Z",
+            "uuid": "01MAE3KBRC64GSV2M5QRZ7WEK3",
             "depth": 1,
             "definition": {
               "action": "update-promotion-rules-workflow-as-step",
               "name": "update-promotion-rules-workflow-as-step",
               "async": false,
               "nested": false,
-              "uuid": "01M7ZD0AAQR8SHZX97C083JN9Z",
+              "uuid": "01MAE3KBRC64GSV2M5QRZ7WEK3",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
-            "lastAttempt": 1795276433768,
+            "lastAttempt": 1797917383500,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276433738
+            "startedAt": 1797917383480
           },
           "response": {}
         },
         {
           "event_type": "onCompensateStepSuccess",
           "workflow_id": "batch-promotion-rules",
-          "transaction_id": "auto-01M7ZD0TA9DPSF84E39M8TTZRB",
+          "transaction_id": "auto-01MAE3M6SNDNBC3BCXPSNJ2H3E",
           "step": {
             "id": "_root.create-promotion-rules-workflow-as-step",
-            "uuid": "01M7ZD0AAQ52VCJJZFHBMJXDE9",
+            "uuid": "01MAE3KBRCE2HG5A2M1VT50MPK",
             "depth": 1,
             "definition": {
               "action": "create-promotion-rules-workflow-as-step",
               "name": "create-promotion-rules-workflow-as-step",
               "async": false,
               "nested": false,
-              "uuid": "01M7ZD0AAQ52VCJJZFHBMJXDE9",
+              "uuid": "01MAE3KBRCE2HG5A2M1VT50MPK",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
-            "lastAttempt": 1795276433768,
+            "lastAttempt": 1797917383500,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276433738
+            "startedAt": 1797917383480
           },
           "response": {}
         },
         {
           "event_type": "onCompensateStepSuccess",
           "workflow_id": "batch-promotion-rules",
-          "transaction_id": "auto-01M7ZD0TA9DPSF84E39M8TTZRB",
+          "transaction_id": "auto-01MAE3M6SNDNBC3BCXPSNJ2H3E",
           "step": {
             "id": "_root.delete-promotion-rules-workflow",
-            "uuid": "01M7ZD0AAQ5HF2S29CG82B8QR1",
+            "uuid": "01MAE3KBRCEF3RP4QV40Q846W5",
             "depth": 1,
             "definition": {
               "action": "delete-promotion-rules-workflow",
-              "uuid": "01M7ZD0AAQ5HF2S29CG82B8QR1",
+              "uuid": "01MAE3KBRCEF3RP4QV40Q846W5",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
-            "lastAttempt": 1795276433768,
+            "lastAttempt": 1797917383500,
             "next": [
               "_root.delete-promotion-rules-workflow.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276433738
+            "startedAt": 1797917383480
           },
           "response": {}
         },
         {
           "event_type": "onFinish",
           "workflow_id": "batch-promotion-rules",
-          "transaction_id": "auto-01M7ZD0TA9DPSF84E39M8TTZRB",
+          "transaction_id": "auto-01MAE3M6SNDNBC3BCXPSNJ2H3E",
           "result": {
             "created": [],
             "deleted": []
@@ -3089,7 +3096,7 @@
                 "name": "Error",
                 "__isMedusaError": true,
                 "type": "invalid_data",
-                "date": "2026-11-21T15:53:53.749Z"
+                "date": "2026-12-22T05:29:43.489Z"
               }
             }
           ]
@@ -3127,168 +3134,168 @@
         {
           "event_type": "onBegin",
           "workflow_id": "add-or-remove-campaign-promotions",
-          "transaction_id": "auto-01M7ZD0VTRVX4M4EYCC1H1BNDV"
+          "transaction_id": "auto-01MAE3M8HZT3RH87Z9XSBQ3DJG"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "add-or-remove-campaign-promotions",
-          "transaction_id": "auto-01M7ZD0VTRVX4M4EYCC1H1BNDV",
+          "transaction_id": "auto-01MAE3M8HZT3RH87Z9XSBQ3DJG",
           "step": {
             "stepFailed": false,
             "id": "_root.add-campaign-promotions",
-            "uuid": "01M7ZD0AAPVDRYME7TZYW1FFQS",
+            "uuid": "01MAE3KBRBRMWZQ5F4R1F7MNEM",
             "depth": 1,
             "definition": {
               "action": "add-campaign-promotions",
-              "uuid": "01M7ZD0AAPVDRYME7TZYW1FFQS",
+              "uuid": "01MAE3KBRBRMWZQ5F4R1F7MNEM",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276435292,
+            "lastAttempt": 1797917385285,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276435292
+            "startedAt": 1797917385285
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "add-or-remove-campaign-promotions",
-          "transaction_id": "auto-01M7ZD0VTRVX4M4EYCC1H1BNDV",
+          "transaction_id": "auto-01MAE3M8HZT3RH87Z9XSBQ3DJG",
           "step": {
             "stepFailed": false,
             "id": "_root.remove-campaign-promotions",
-            "uuid": "01M7ZD0AAPYDWBK5Q3C4RTMTQC",
+            "uuid": "01MAE3KBRBMFKP8PR07NGF9FBE",
             "depth": 1,
             "definition": {
               "action": "remove-campaign-promotions",
-              "uuid": "01M7ZD0AAPYDWBK5Q3C4RTMTQC",
+              "uuid": "01MAE3KBRBMFKP8PR07NGF9FBE",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276435292,
+            "lastAttempt": 1797917385285,
             "next": [
               "_root.remove-campaign-promotions.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276435292
+            "startedAt": 1797917385285
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "add-or-remove-campaign-promotions",
-          "transaction_id": "auto-01M7ZD0VTRVX4M4EYCC1H1BNDV",
+          "transaction_id": "auto-01MAE3M8HZT3RH87Z9XSBQ3DJG",
           "step": {
             "stepFailed": false,
             "id": "_root.add-campaign-promotions",
-            "uuid": "01M7ZD0AAPVDRYME7TZYW1FFQS",
+            "uuid": "01MAE3KBRBRMWZQ5F4R1F7MNEM",
             "depth": 1,
             "definition": {
               "action": "add-campaign-promotions",
-              "uuid": "01M7ZD0AAPVDRYME7TZYW1FFQS",
+              "uuid": "01MAE3KBRBRMWZQ5F4R1F7MNEM",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276435292,
+            "lastAttempt": 1797917385285,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276435292
+            "startedAt": 1797917385285
           },
           "response": []
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "add-or-remove-campaign-promotions",
-          "transaction_id": "auto-01M7ZD0VTRVX4M4EYCC1H1BNDV",
+          "transaction_id": "auto-01MAE3M8HZT3RH87Z9XSBQ3DJG",
           "step": {
             "stepFailed": false,
             "id": "_root.remove-campaign-promotions",
-            "uuid": "01M7ZD0AAPYDWBK5Q3C4RTMTQC",
+            "uuid": "01MAE3KBRBMFKP8PR07NGF9FBE",
             "depth": 1,
             "definition": {
               "action": "remove-campaign-promotions",
-              "uuid": "01M7ZD0AAPYDWBK5Q3C4RTMTQC",
+              "uuid": "01MAE3KBRBMFKP8PR07NGF9FBE",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276435292,
+            "lastAttempt": 1797917385285,
             "next": [
               "_root.remove-campaign-promotions.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276435292
+            "startedAt": 1797917385285
           },
           "response": [
-            "promo_01M7ZD0JS50CMWAV3GP1J460QB"
+            "promo_01MAE3KZB2B9MCE1FC957WBGV4"
           ]
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "add-or-remove-campaign-promotions",
-          "transaction_id": "auto-01M7ZD0VTRVX4M4EYCC1H1BNDV",
+          "transaction_id": "auto-01MAE3M8HZT3RH87Z9XSBQ3DJG",
           "step": {
             "stepFailed": false,
             "id": "_root.remove-campaign-promotions.emit-event-step",
-            "uuid": "01M7ZD0AAP9V5PFFW12XNP4787",
+            "uuid": "01MAE3KBRB74KJ9K20AJ0CRJYZ",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZD0AAP9V5PFFW12XNP4787",
+              "uuid": "01MAE3KBRB74KJ9K20AJ0CRJYZ",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276435312,
+            "lastAttempt": 1797917385315,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276435312
+            "startedAt": 1797917385315
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "add-or-remove-campaign-promotions",
-          "transaction_id": "auto-01M7ZD0VTRVX4M4EYCC1H1BNDV",
+          "transaction_id": "auto-01MAE3M8HZT3RH87Z9XSBQ3DJG",
           "step": {
             "stepFailed": false,
             "id": "_root.remove-campaign-promotions.emit-event-step",
-            "uuid": "01M7ZD0AAP9V5PFFW12XNP4787",
+            "uuid": "01MAE3KBRB74KJ9K20AJ0CRJYZ",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZD0AAP9V5PFFW12XNP4787",
+              "uuid": "01MAE3KBRB74KJ9K20AJ0CRJYZ",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276435312,
+            "lastAttempt": 1797917385315,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276435312
+            "startedAt": 1797917385315
           },
           "response": {
-            "eventGroupId": "01M7ZD0VTR3JGBZV6ZJ7KN76MH",
+            "eventGroupId": "01MAE3M8HZVZA80TQBXHTSP50W",
             "eventName": "campaign.promotions_updated"
           }
         },
         {
           "event_type": "onFinish",
           "workflow_id": "add-or-remove-campaign-promotions",
-          "transaction_id": "auto-01M7ZD0VTRVX4M4EYCC1H1BNDV",
+          "transaction_id": "auto-01MAE3M8HZT3RH87Z9XSBQ3DJG",
           "errors": []
         }
       ]
@@ -3306,7 +3313,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZD0VTRVX4M4EYCC1H1BNDV",
+        "transactionId": "auto-01MAE3M8HZT3RH87Z9XSBQ3DJG",
         "workflowId": "add-or-remove-campaign-promotions",
         "hasFinished": true,
         "hasFailed": false
@@ -3328,168 +3335,168 @@
         {
           "event_type": "onBegin",
           "workflow_id": "delete-promotions",
-          "transaction_id": "auto-01M7ZD0XAH2E95BA47JNM8CNRT"
+          "transaction_id": "auto-01MAE3MA2559P9CEQSWVJ8PYHP"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "delete-promotions",
-          "transaction_id": "auto-01M7ZD0XAH2E95BA47JNM8CNRT",
+          "transaction_id": "auto-01MAE3MA2559P9CEQSWVJ8PYHP",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-promotions",
-            "uuid": "01M7ZD0AASD0228ATCPXMF83V7",
+            "uuid": "01MAE3KBRDCBG240D799MDZD6V",
             "depth": 1,
             "definition": {
               "action": "delete-promotions",
-              "uuid": "01M7ZD0AASD0228ATCPXMF83V7",
+              "uuid": "01MAE3KBRDCBG240D799MDZD6V",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276436819,
+            "lastAttempt": 1797917386827,
             "next": [
               "_root.delete-promotions.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276436819
+            "startedAt": 1797917386827
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "delete-promotions",
-          "transaction_id": "auto-01M7ZD0XAH2E95BA47JNM8CNRT",
+          "transaction_id": "auto-01MAE3MA2559P9CEQSWVJ8PYHP",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-promotions",
-            "uuid": "01M7ZD0AASD0228ATCPXMF83V7",
+            "uuid": "01MAE3KBRDCBG240D799MDZD6V",
             "depth": 1,
             "definition": {
               "action": "delete-promotions",
-              "uuid": "01M7ZD0AASD0228ATCPXMF83V7",
+              "uuid": "01MAE3KBRDCBG240D799MDZD6V",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276436819,
+            "lastAttempt": 1797917386827,
             "next": [
               "_root.delete-promotions.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276436819
+            "startedAt": 1797917386827
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "delete-promotions",
-          "transaction_id": "auto-01M7ZD0XAH2E95BA47JNM8CNRT",
+          "transaction_id": "auto-01MAE3MA2559P9CEQSWVJ8PYHP",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-promotions.emit-event-step",
-            "uuid": "01M7ZD0AASJHF9Z3D71TG2EEG3",
+            "uuid": "01MAE3KBRDT4SANPK1HF6WJ9GD",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZD0AASJHF9Z3D71TG2EEG3",
+              "uuid": "01MAE3KBRDT4SANPK1HF6WJ9GD",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276436824,
+            "lastAttempt": 1797917386835,
             "next": [
               "_root.delete-promotions.emit-event-step.promotionsDeleted"
             ],
             "_v": 0,
-            "startedAt": 1795276436824
+            "startedAt": 1797917386835
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "delete-promotions",
-          "transaction_id": "auto-01M7ZD0XAH2E95BA47JNM8CNRT",
+          "transaction_id": "auto-01MAE3MA2559P9CEQSWVJ8PYHP",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-promotions.emit-event-step",
-            "uuid": "01M7ZD0AASJHF9Z3D71TG2EEG3",
+            "uuid": "01MAE3KBRDT4SANPK1HF6WJ9GD",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZD0AASJHF9Z3D71TG2EEG3",
+              "uuid": "01MAE3KBRDT4SANPK1HF6WJ9GD",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276436824,
+            "lastAttempt": 1797917386835,
             "next": [
               "_root.delete-promotions.emit-event-step.promotionsDeleted"
             ],
             "_v": 0,
-            "startedAt": 1795276436824
+            "startedAt": 1797917386835
           },
           "response": {
-            "eventGroupId": "01M7ZD0XAHRFAJMX72QMDVWGVZ",
+            "eventGroupId": "01MAE3MA26GA8FE2QXF7E4TJ65",
             "eventName": "promotion.deleted"
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "delete-promotions",
-          "transaction_id": "auto-01M7ZD0XAH2E95BA47JNM8CNRT",
+          "transaction_id": "auto-01MAE3MA2559P9CEQSWVJ8PYHP",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-promotions.emit-event-step.promotionsDeleted",
-            "uuid": "01M7ZD0AASM82J6N6BBRKM176D",
+            "uuid": "01MAE3KBRDEVT2HY9D8T6SF7VR",
             "depth": 3,
             "definition": {
               "action": "promotionsDeleted",
-              "uuid": "01M7ZD0AASM82J6N6BBRKM176D",
+              "uuid": "01MAE3KBRDEVT2HY9D8T6SF7VR",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276436824,
+            "lastAttempt": 1797917386836,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276436824
+            "startedAt": 1797917386836
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "delete-promotions",
-          "transaction_id": "auto-01M7ZD0XAH2E95BA47JNM8CNRT",
+          "transaction_id": "auto-01MAE3MA2559P9CEQSWVJ8PYHP",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-promotions.emit-event-step.promotionsDeleted",
-            "uuid": "01M7ZD0AASM82J6N6BBRKM176D",
+            "uuid": "01MAE3KBRDEVT2HY9D8T6SF7VR",
             "depth": 3,
             "definition": {
               "action": "promotionsDeleted",
-              "uuid": "01M7ZD0AASM82J6N6BBRKM176D",
+              "uuid": "01MAE3KBRDEVT2HY9D8T6SF7VR",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276436824,
+            "lastAttempt": 1797917386836,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276436824
+            "startedAt": 1797917386836
           }
         },
         {
           "event_type": "onFinish",
           "workflow_id": "delete-promotions",
-          "transaction_id": "auto-01M7ZD0XAH2E95BA47JNM8CNRT",
+          "transaction_id": "auto-01MAE3MA2559P9CEQSWVJ8PYHP",
           "errors": []
         }
       ]
@@ -3507,7 +3514,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZD0XAH2E95BA47JNM8CNRT",
+        "transactionId": "auto-01MAE3MA2559P9CEQSWVJ8PYHP",
         "workflowId": "delete-promotions",
         "hasFinished": true,
         "hasFailed": false
@@ -3529,168 +3536,168 @@
         {
           "event_type": "onBegin",
           "workflow_id": "delete-campaigns",
-          "transaction_id": "auto-01M7ZD0YSRCRB1RPA4CM1VRQVD"
+          "transaction_id": "auto-01MAE3MBHMBFG2B7503D2YWFN8"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "delete-campaigns",
-          "transaction_id": "auto-01M7ZD0YSRCRB1RPA4CM1VRQVD",
+          "transaction_id": "auto-01MAE3MBHMBFG2B7503D2YWFN8",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-campaigns",
-            "uuid": "01M7ZD0AASX6GGXZA9YA7S6MZJ",
+            "uuid": "01MAE3KBRD2J7TD2301NBWH72A",
             "depth": 1,
             "definition": {
               "action": "delete-campaigns",
-              "uuid": "01M7ZD0AASX6GGXZA9YA7S6MZJ",
+              "uuid": "01MAE3KBRD2J7TD2301NBWH72A",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276438331,
+            "lastAttempt": 1797917388343,
             "next": [
               "_root.delete-campaigns.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276438331
+            "startedAt": 1797917388343
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "delete-campaigns",
-          "transaction_id": "auto-01M7ZD0YSRCRB1RPA4CM1VRQVD",
+          "transaction_id": "auto-01MAE3MBHMBFG2B7503D2YWFN8",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-campaigns",
-            "uuid": "01M7ZD0AASX6GGXZA9YA7S6MZJ",
+            "uuid": "01MAE3KBRD2J7TD2301NBWH72A",
             "depth": 1,
             "definition": {
               "action": "delete-campaigns",
-              "uuid": "01M7ZD0AASX6GGXZA9YA7S6MZJ",
+              "uuid": "01MAE3KBRD2J7TD2301NBWH72A",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276438331,
+            "lastAttempt": 1797917388343,
             "next": [
               "_root.delete-campaigns.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276438331
+            "startedAt": 1797917388343
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "delete-campaigns",
-          "transaction_id": "auto-01M7ZD0YSRCRB1RPA4CM1VRQVD",
+          "transaction_id": "auto-01MAE3MBHMBFG2B7503D2YWFN8",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-campaigns.emit-event-step",
-            "uuid": "01M7ZD0AASCF9N9Z43HGE7BA67",
+            "uuid": "01MAE3KBRD71HVXTHSSFSGNAJ0",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZD0AASCF9N9Z43HGE7BA67",
+              "uuid": "01MAE3KBRD71HVXTHSSFSGNAJ0",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276438337,
+            "lastAttempt": 1797917388362,
             "next": [
               "_root.delete-campaigns.emit-event-step.campaignsDeleted"
             ],
             "_v": 0,
-            "startedAt": 1795276438337
+            "startedAt": 1797917388362
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "delete-campaigns",
-          "transaction_id": "auto-01M7ZD0YSRCRB1RPA4CM1VRQVD",
+          "transaction_id": "auto-01MAE3MBHMBFG2B7503D2YWFN8",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-campaigns.emit-event-step",
-            "uuid": "01M7ZD0AASCF9N9Z43HGE7BA67",
+            "uuid": "01MAE3KBRD71HVXTHSSFSGNAJ0",
             "depth": 2,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZD0AASCF9N9Z43HGE7BA67",
+              "uuid": "01MAE3KBRD71HVXTHSSFSGNAJ0",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276438337,
+            "lastAttempt": 1797917388362,
             "next": [
               "_root.delete-campaigns.emit-event-step.campaignsDeleted"
             ],
             "_v": 0,
-            "startedAt": 1795276438337
+            "startedAt": 1797917388362
           },
           "response": {
-            "eventGroupId": "01M7ZD0YSRSBV7JAQPR090Z9HX",
+            "eventGroupId": "01MAE3MBHMX76XAB9SM34A9FTB",
             "eventName": "campaign.deleted"
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "delete-campaigns",
-          "transaction_id": "auto-01M7ZD0YSRCRB1RPA4CM1VRQVD",
+          "transaction_id": "auto-01MAE3MBHMBFG2B7503D2YWFN8",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-campaigns.emit-event-step.campaignsDeleted",
-            "uuid": "01M7ZD0AASRXT7DKXGT8WS5KA4",
+            "uuid": "01MAE3KBRD918G6NF2JZYTQW6W",
             "depth": 3,
             "definition": {
               "action": "campaignsDeleted",
-              "uuid": "01M7ZD0AASRXT7DKXGT8WS5KA4",
+              "uuid": "01MAE3KBRD918G6NF2JZYTQW6W",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276438337,
+            "lastAttempt": 1797917388362,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276438337
+            "startedAt": 1797917388362
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "delete-campaigns",
-          "transaction_id": "auto-01M7ZD0YSRCRB1RPA4CM1VRQVD",
+          "transaction_id": "auto-01MAE3MBHMBFG2B7503D2YWFN8",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-campaigns.emit-event-step.campaignsDeleted",
-            "uuid": "01M7ZD0AASRXT7DKXGT8WS5KA4",
+            "uuid": "01MAE3KBRD918G6NF2JZYTQW6W",
             "depth": 3,
             "definition": {
               "action": "campaignsDeleted",
-              "uuid": "01M7ZD0AASRXT7DKXGT8WS5KA4",
+              "uuid": "01MAE3KBRD918G6NF2JZYTQW6W",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276438337,
+            "lastAttempt": 1797917388362,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276438337
+            "startedAt": 1797917388362
           }
         },
         {
           "event_type": "onFinish",
           "workflow_id": "delete-campaigns",
-          "transaction_id": "auto-01M7ZD0YSRCRB1RPA4CM1VRQVD",
+          "transaction_id": "auto-01MAE3MBHMBFG2B7503D2YWFN8",
           "errors": []
         }
       ]
@@ -3708,7 +3715,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZD0YSRCRB1RPA4CM1VRQVD",
+        "transactionId": "auto-01MAE3MBHMBFG2B7503D2YWFN8",
         "workflowId": "delete-campaigns",
         "hasFinished": true,
         "hasFailed": false

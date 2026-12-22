@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzYyOTIsImV4cCI6MTc5NTM2MjY5Mn0._HKIZeCezKUb9k-T3I8eVjArP7f2D_7fvN6ziTYKYXg"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcyMzQsImV4cCI6MTc5ODAwMzYzNH0.Dl7ysctHAvX7Q-8JGk8Jn_XO0ksJKSGuWE-hhrybacc"
     }
   },
   "pk": {
@@ -25,17 +25,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZCWGMSCZCQWH6BFZ42HQ9C",
-        "token": "pk_f9ed331c32cda177056c9d92588ef0e3708995aab7eb7e4e653e8dfebd56f797",
-        "redacted": "pk_f9e***797",
+        "id": "apk_01MAE3FN1SWXKX6M0TX1N44161",
+        "token": "pk_2c37f40b5d7cc992086de0041702ec2a04badcee712283119c3413eec641372f",
+        "redacted": "pk_2c3***72f",
         "title": "Store",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-11-21T15:51:32.761Z",
-        "updated_at": "2026-11-21T15:51:32.761Z",
+        "created_at": "2026-12-22T05:27:14.234Z",
+        "updated_at": "2026-12-22T05:27:14.234Z",
         "deleted_at": null
       }
     }
@@ -78,7 +78,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZCWGMSCZCQWH6BFZ42HQ9C"
+        "id": "apk_01MAE3FN1SWXKX6M0TX1N44161"
       }
     }
   },
@@ -139,7 +139,7 @@
         "id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
         "fulfillment_sets": [
           {
-            "id": "fuset_01M7ZCWGQ6PPEZSZJKKBDP18N3"
+            "id": "fuset_01MAE3FN35VVPSBS2FJ5H5V2CY"
           }
         ]
       }
@@ -157,10 +157,10 @@
     },
     "body": {
       "fulfillment_set": {
-        "id": "fuset_01M7ZCWGQ6PPEZSZJKKBDP18N3",
+        "id": "fuset_01MAE3FN35VVPSBS2FJ5H5V2CY",
         "service_zones": [
           {
-            "id": "serzo_01M7ZCWGQVC43XQDMTGANYMZE2"
+            "id": "serzo_01MAE3FN3SGK4NB6J6NZ39PD62"
           }
         ]
       }
@@ -220,7 +220,7 @@
     },
     "body": {
       "shipping_option": {
-        "id": "so_01M7ZCWGSEPV55H5RXMD39CRZ1"
+        "id": "so_01MAE3FN53E25MW4RV7ZK05BJG"
       }
     }
   },
@@ -278,10 +278,10 @@
     },
     "body": {
       "shipping_option": {
-        "id": "so_01M7ZCWGSEPV55H5RXMD39CRZ1",
+        "id": "so_01MAE3FN53E25MW4RV7ZK05BJG",
         "name": "Standard",
         "type": {
-          "id": "sotype_01M7ZCWGSE9AP395BT5BRQ8QFR",
+          "id": "sotype_01MAE3FN538ABD9QSWVB70X133",
           "label": "Standard"
         }
       }
@@ -300,8 +300,8 @@
     "body": {
       "created": [
         {
-          "id": "trans_01M7ZCWGV8HJP2D64J3EQ7JA4F",
-          "reference_id": "so_01M7ZCWGSEPV55H5RXMD39CRZ1",
+          "id": "trans_01MAE3FN6RA7XENKZFHANSW13D",
+          "reference_id": "so_01MAE3FN53E25MW4RV7ZK05BJG",
           "reference": "shipping_option",
           "locale_code": "fr-FR",
           "translations": {
@@ -330,8 +330,8 @@
     "body": {
       "created": [
         {
-          "id": "trans_01M7ZCWGVRHJBD6N52087AR802",
-          "reference_id": "sotype_01M7ZCWGSE9AP395BT5BRQ8QFR",
+          "id": "trans_01MAE3FN75RCDD5DH962Y264VC",
+          "reference_id": "sotype_01MAE3FN538ABD9QSWVB70X133",
           "reference": "shipping_option_type",
           "locale_code": "fr-FR",
           "translations": {
@@ -360,7 +360,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCWGXPB7TTSZKAK8SHNC6R",
+        "id": "cart_01MAE3FN8TW0RVQNN5PG8EF3VZ",
         "locale": "fr-FR"
       }
     }
@@ -377,7 +377,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCWH28MC1AJM4940Y4BCMF",
+        "id": "cart_01MAE3FNCP79GFC6RFHCKDFKDB",
         "locale": null
       }
     }
@@ -395,19 +395,19 @@
     "body": {
       "shipping_options": [
         {
-          "id": "so_01M7ZCWGSEPV55H5RXMD39CRZ1",
+          "id": "so_01MAE3FN53E25MW4RV7ZK05BJG",
           "name": "Livraison standard",
           "price_type": "flat",
-          "service_zone_id": "serzo_01M7ZCWGQVC43XQDMTGANYMZE2",
+          "service_zone_id": "serzo_01MAE3FN3SGK4NB6J6NZ39PD62",
           "shipping_profile_id": "sp_01M70EKFVXJQ9SQF567TDFDJPE",
           "provider_id": "manual_manual",
           "data": null,
           "service_zone": {
-            "fulfillment_set_id": "fuset_01M7ZCWGQ6PPEZSZJKKBDP18N3",
-            "id": "serzo_01M7ZCWGQVC43XQDMTGANYMZE2",
+            "fulfillment_set_id": "fuset_01MAE3FN35VVPSBS2FJ5H5V2CY",
+            "id": "serzo_01MAE3FN3SGK4NB6J6NZ39PD62",
             "fulfillment_set": {
               "type": "shipping",
-              "id": "fuset_01M7ZCWGQ6PPEZSZJKKBDP18N3",
+              "id": "fuset_01MAE3FN35VVPSBS2FJ5H5V2CY",
               "location": {
                 "id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
                 "address": {
@@ -429,7 +429,7 @@
             }
           },
           "type": {
-            "id": "sotype_01M7ZCWGSE9AP395BT5BRQ8QFR",
+            "id": "sotype_01MAE3FN538ABD9QSWVB70X133",
             "label": "Standard FR",
             "description": "3-5 jours",
             "code": "standard"
@@ -451,7 +451,7 @@
             }
           ],
           "calculated_price": {
-            "id": "pset_01M7ZCWGSR83A950NB1A6WM43K",
+            "id": "pset_01MAE3FN5BSWPZRG7376HJZ05A",
             "is_calculated_price_price_list": false,
             "is_calculated_price_tax_inclusive": false,
             "calculated_amount": 4.5,
@@ -468,14 +468,14 @@
             },
             "currency_code": "eur",
             "calculated_price": {
-              "id": "price_01M7ZCWGSR06ANCYYVNWNQN02K",
+              "id": "price_01MAE3FN5BPFWXMK2E33EW3CX7",
               "price_list_id": null,
               "price_list_type": null,
               "min_quantity": null,
               "max_quantity": null
             },
             "original_price": {
-              "id": "price_01M7ZCWGSR06ANCYYVNWNQN02K",
+              "id": "price_01MAE3FN5BPFWXMK2E33EW3CX7",
               "price_list_id": null,
               "price_list_type": null,
               "min_quantity": null,
@@ -484,11 +484,11 @@
           },
           "prices": [
             {
-              "id": "price_01M7ZCWGSQ39F5K78EPR7NSBT8",
+              "id": "price_01MAE3FN5B7GPVYCKJAKT96VX4",
               "title": null,
               "currency_code": "eur",
               "rules_count": 0,
-              "price_set_id": "pset_01M7ZCWGSR83A950NB1A6WM43K",
+              "price_set_id": "pset_01MAE3FN5BSWPZRG7376HJZ05A",
               "price_list_id": null,
               "price_list": null,
               "raw_amount": {
@@ -497,8 +497,8 @@
               },
               "raw_min_quantity": null,
               "raw_max_quantity": null,
-              "created_at": "2026-11-21T15:51:32.920Z",
-              "updated_at": "2026-11-21T15:51:32.920Z",
+              "created_at": "2026-12-22T05:27:14.348Z",
+              "updated_at": "2026-12-22T05:27:14.348Z",
               "deleted_at": null,
               "price_rules": [],
               "amount": 5,
@@ -506,11 +506,11 @@
               "max_quantity": null
             },
             {
-              "id": "price_01M7ZCWGSR06ANCYYVNWNQN02K",
+              "id": "price_01MAE3FN5BPFWXMK2E33EW3CX7",
               "title": null,
               "currency_code": "eur",
               "rules_count": 1,
-              "price_set_id": "pset_01M7ZCWGSR83A950NB1A6WM43K",
+              "price_set_id": "pset_01MAE3FN5BSWPZRG7376HJZ05A",
               "price_list_id": null,
               "price_list": null,
               "raw_amount": {
@@ -519,19 +519,19 @@
               },
               "raw_min_quantity": null,
               "raw_max_quantity": null,
-              "created_at": "2026-11-21T15:51:32.920Z",
-              "updated_at": "2026-11-21T15:51:32.920Z",
+              "created_at": "2026-12-22T05:27:14.348Z",
+              "updated_at": "2026-12-22T05:27:14.348Z",
               "deleted_at": null,
               "price_rules": [
                 {
-                  "id": "prule_01M7ZCWGSQ56DSA4PFPHHS0XG7",
+                  "id": "prule_01MAE3FN5BEGZDJ3WN8S68A14D",
                   "attribute": "region_id",
                   "value": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9",
                   "operator": "eq",
                   "priority": 0,
-                  "price_id": "price_01M7ZCWGSR06ANCYYVNWNQN02K",
-                  "created_at": "2026-11-21T15:51:32.920Z",
-                  "updated_at": "2026-11-21T15:51:32.920Z",
+                  "price_id": "price_01MAE3FN5BPFWXMK2E33EW3CX7",
+                  "created_at": "2026-12-22T05:27:14.348Z",
+                  "updated_at": "2026-12-22T05:27:14.348Z",
                   "deleted_at": null
                 }
               ],
@@ -560,25 +560,25 @@
     "body": {
       "shipping_options": [
         {
-          "id": "so_01M7ZCWGSEPV55H5RXMD39CRZ1",
+          "id": "so_01MAE3FN53E25MW4RV7ZK05BJG",
           "name": "Livraison standard",
           "price_type": "flat",
-          "service_zone_id": "serzo_01M7ZCWGQVC43XQDMTGANYMZE2",
+          "service_zone_id": "serzo_01MAE3FN3SGK4NB6J6NZ39PD62",
           "shipping_profile_id": "sp_01M70EKFVXJQ9SQF567TDFDJPE",
           "provider_id": "manual_manual",
           "data": null,
           "type": {
             "label": "Standard FR",
             "description": "3-5 jours",
-            "id": "sotype_01M7ZCWGSE9AP395BT5BRQ8QFR",
+            "id": "sotype_01MAE3FN538ABD9QSWVB70X133",
             "code": "standard"
           },
           "service_zone": {
-            "fulfillment_set_id": "fuset_01M7ZCWGQ6PPEZSZJKKBDP18N3",
-            "id": "serzo_01M7ZCWGQVC43XQDMTGANYMZE2",
+            "fulfillment_set_id": "fuset_01MAE3FN35VVPSBS2FJ5H5V2CY",
+            "id": "serzo_01MAE3FN3SGK4NB6J6NZ39PD62",
             "fulfillment_set": {
               "type": "shipping",
-              "id": "fuset_01M7ZCWGQ6PPEZSZJKKBDP18N3",
+              "id": "fuset_01MAE3FN35VVPSBS2FJ5H5V2CY",
               "location": {
                 "id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
                 "address": {
@@ -616,7 +616,7 @@
             }
           ],
           "calculated_price": {
-            "id": "pset_01M7ZCWGSR83A950NB1A6WM43K",
+            "id": "pset_01MAE3FN5BSWPZRG7376HJZ05A",
             "is_calculated_price_price_list": false,
             "is_calculated_price_tax_inclusive": false,
             "calculated_amount": 4.5,
@@ -633,14 +633,14 @@
             },
             "currency_code": "eur",
             "calculated_price": {
-              "id": "price_01M7ZCWGSR06ANCYYVNWNQN02K",
+              "id": "price_01MAE3FN5BPFWXMK2E33EW3CX7",
               "price_list_id": null,
               "price_list_type": null,
               "min_quantity": null,
               "max_quantity": null
             },
             "original_price": {
-              "id": "price_01M7ZCWGSR06ANCYYVNWNQN02K",
+              "id": "price_01MAE3FN5BPFWXMK2E33EW3CX7",
               "price_list_id": null,
               "price_list_type": null,
               "min_quantity": null,
@@ -649,11 +649,11 @@
           },
           "prices": [
             {
-              "id": "price_01M7ZCWGSQ39F5K78EPR7NSBT8",
+              "id": "price_01MAE3FN5B7GPVYCKJAKT96VX4",
               "title": null,
               "currency_code": "eur",
               "rules_count": 0,
-              "price_set_id": "pset_01M7ZCWGSR83A950NB1A6WM43K",
+              "price_set_id": "pset_01MAE3FN5BSWPZRG7376HJZ05A",
               "price_list_id": null,
               "price_list": null,
               "raw_amount": {
@@ -662,8 +662,8 @@
               },
               "raw_min_quantity": null,
               "raw_max_quantity": null,
-              "created_at": "2026-11-21T15:51:32.920Z",
-              "updated_at": "2026-11-21T15:51:32.920Z",
+              "created_at": "2026-12-22T05:27:14.348Z",
+              "updated_at": "2026-12-22T05:27:14.348Z",
               "deleted_at": null,
               "price_rules": [],
               "amount": 5,
@@ -671,11 +671,11 @@
               "max_quantity": null
             },
             {
-              "id": "price_01M7ZCWGSR06ANCYYVNWNQN02K",
+              "id": "price_01MAE3FN5BPFWXMK2E33EW3CX7",
               "title": null,
               "currency_code": "eur",
               "rules_count": 1,
-              "price_set_id": "pset_01M7ZCWGSR83A950NB1A6WM43K",
+              "price_set_id": "pset_01MAE3FN5BSWPZRG7376HJZ05A",
               "price_list_id": null,
               "price_list": null,
               "raw_amount": {
@@ -684,19 +684,19 @@
               },
               "raw_min_quantity": null,
               "raw_max_quantity": null,
-              "created_at": "2026-11-21T15:51:32.920Z",
-              "updated_at": "2026-11-21T15:51:32.920Z",
+              "created_at": "2026-12-22T05:27:14.348Z",
+              "updated_at": "2026-12-22T05:27:14.348Z",
               "deleted_at": null,
               "price_rules": [
                 {
-                  "id": "prule_01M7ZCWGSQ56DSA4PFPHHS0XG7",
+                  "id": "prule_01MAE3FN5BEGZDJ3WN8S68A14D",
                   "attribute": "region_id",
                   "value": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9",
                   "operator": "eq",
                   "priority": 0,
-                  "price_id": "price_01M7ZCWGSR06ANCYYVNWNQN02K",
-                  "created_at": "2026-11-21T15:51:32.920Z",
-                  "updated_at": "2026-11-21T15:51:32.920Z",
+                  "price_id": "price_01MAE3FN5BPFWXMK2E33EW3CX7",
+                  "created_at": "2026-12-22T05:27:14.348Z",
+                  "updated_at": "2026-12-22T05:27:14.348Z",
                   "deleted_at": null
                 }
               ],
@@ -725,25 +725,25 @@
     "body": {
       "shipping_options": [
         {
-          "id": "so_01M7ZCWGSEPV55H5RXMD39CRZ1",
+          "id": "so_01MAE3FN53E25MW4RV7ZK05BJG",
           "name": "Standard",
           "price_type": "flat",
-          "service_zone_id": "serzo_01M7ZCWGQVC43XQDMTGANYMZE2",
+          "service_zone_id": "serzo_01MAE3FN3SGK4NB6J6NZ39PD62",
           "shipping_profile_id": "sp_01M70EKFVXJQ9SQF567TDFDJPE",
           "provider_id": "manual_manual",
           "data": null,
           "type": {
             "label": "Standard",
-            "id": "sotype_01M7ZCWGSE9AP395BT5BRQ8QFR",
+            "id": "sotype_01MAE3FN538ABD9QSWVB70X133",
             "description": "3-5 days",
             "code": "standard"
           },
           "service_zone": {
-            "fulfillment_set_id": "fuset_01M7ZCWGQ6PPEZSZJKKBDP18N3",
-            "id": "serzo_01M7ZCWGQVC43XQDMTGANYMZE2",
+            "fulfillment_set_id": "fuset_01MAE3FN35VVPSBS2FJ5H5V2CY",
+            "id": "serzo_01MAE3FN3SGK4NB6J6NZ39PD62",
             "fulfillment_set": {
               "type": "shipping",
-              "id": "fuset_01M7ZCWGQ6PPEZSZJKKBDP18N3",
+              "id": "fuset_01MAE3FN35VVPSBS2FJ5H5V2CY",
               "location": {
                 "id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
                 "address": {
@@ -781,7 +781,7 @@
             }
           ],
           "calculated_price": {
-            "id": "pset_01M7ZCWGSR83A950NB1A6WM43K",
+            "id": "pset_01MAE3FN5BSWPZRG7376HJZ05A",
             "is_calculated_price_price_list": false,
             "is_calculated_price_tax_inclusive": false,
             "calculated_amount": 4.5,
@@ -798,14 +798,14 @@
             },
             "currency_code": "eur",
             "calculated_price": {
-              "id": "price_01M7ZCWGSR06ANCYYVNWNQN02K",
+              "id": "price_01MAE3FN5BPFWXMK2E33EW3CX7",
               "price_list_id": null,
               "price_list_type": null,
               "min_quantity": null,
               "max_quantity": null
             },
             "original_price": {
-              "id": "price_01M7ZCWGSR06ANCYYVNWNQN02K",
+              "id": "price_01MAE3FN5BPFWXMK2E33EW3CX7",
               "price_list_id": null,
               "price_list_type": null,
               "min_quantity": null,
@@ -814,11 +814,11 @@
           },
           "prices": [
             {
-              "id": "price_01M7ZCWGSQ39F5K78EPR7NSBT8",
+              "id": "price_01MAE3FN5B7GPVYCKJAKT96VX4",
               "title": null,
               "currency_code": "eur",
               "rules_count": 0,
-              "price_set_id": "pset_01M7ZCWGSR83A950NB1A6WM43K",
+              "price_set_id": "pset_01MAE3FN5BSWPZRG7376HJZ05A",
               "price_list_id": null,
               "price_list": null,
               "raw_amount": {
@@ -827,8 +827,8 @@
               },
               "raw_min_quantity": null,
               "raw_max_quantity": null,
-              "created_at": "2026-11-21T15:51:32.920Z",
-              "updated_at": "2026-11-21T15:51:32.920Z",
+              "created_at": "2026-12-22T05:27:14.348Z",
+              "updated_at": "2026-12-22T05:27:14.348Z",
               "deleted_at": null,
               "price_rules": [],
               "amount": 5,
@@ -836,11 +836,11 @@
               "max_quantity": null
             },
             {
-              "id": "price_01M7ZCWGSR06ANCYYVNWNQN02K",
+              "id": "price_01MAE3FN5BPFWXMK2E33EW3CX7",
               "title": null,
               "currency_code": "eur",
               "rules_count": 1,
-              "price_set_id": "pset_01M7ZCWGSR83A950NB1A6WM43K",
+              "price_set_id": "pset_01MAE3FN5BSWPZRG7376HJZ05A",
               "price_list_id": null,
               "price_list": null,
               "raw_amount": {
@@ -849,19 +849,19 @@
               },
               "raw_min_quantity": null,
               "raw_max_quantity": null,
-              "created_at": "2026-11-21T15:51:32.920Z",
-              "updated_at": "2026-11-21T15:51:32.920Z",
+              "created_at": "2026-12-22T05:27:14.348Z",
+              "updated_at": "2026-12-22T05:27:14.348Z",
               "deleted_at": null,
               "price_rules": [
                 {
-                  "id": "prule_01M7ZCWGSQ56DSA4PFPHHS0XG7",
+                  "id": "prule_01MAE3FN5BEGZDJ3WN8S68A14D",
                   "attribute": "region_id",
                   "value": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9",
                   "operator": "eq",
                   "priority": 0,
-                  "price_id": "price_01M7ZCWGSR06ANCYYVNWNQN02K",
-                  "created_at": "2026-11-21T15:51:32.920Z",
-                  "updated_at": "2026-11-21T15:51:32.920Z",
+                  "price_id": "price_01MAE3FN5BPFWXMK2E33EW3CX7",
+                  "created_at": "2026-12-22T05:27:14.348Z",
+                  "updated_at": "2026-12-22T05:27:14.348Z",
                   "deleted_at": null
                 }
               ],
@@ -890,19 +890,19 @@
     "body": {
       "shipping_options": [
         {
-          "id": "so_01M7ZCWGSEPV55H5RXMD39CRZ1",
+          "id": "so_01MAE3FN53E25MW4RV7ZK05BJG",
           "name": "Standard",
           "price_type": "flat",
-          "service_zone_id": "serzo_01M7ZCWGQVC43XQDMTGANYMZE2",
+          "service_zone_id": "serzo_01MAE3FN3SGK4NB6J6NZ39PD62",
           "shipping_profile_id": "sp_01M70EKFVXJQ9SQF567TDFDJPE",
           "provider_id": "manual_manual",
           "data": null,
           "service_zone": {
-            "fulfillment_set_id": "fuset_01M7ZCWGQ6PPEZSZJKKBDP18N3",
-            "id": "serzo_01M7ZCWGQVC43XQDMTGANYMZE2",
+            "fulfillment_set_id": "fuset_01MAE3FN35VVPSBS2FJ5H5V2CY",
+            "id": "serzo_01MAE3FN3SGK4NB6J6NZ39PD62",
             "fulfillment_set": {
               "type": "shipping",
-              "id": "fuset_01M7ZCWGQ6PPEZSZJKKBDP18N3",
+              "id": "fuset_01MAE3FN35VVPSBS2FJ5H5V2CY",
               "location": {
                 "id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
                 "address": {
@@ -924,7 +924,7 @@
             }
           },
           "type": {
-            "id": "sotype_01M7ZCWGSE9AP395BT5BRQ8QFR",
+            "id": "sotype_01MAE3FN538ABD9QSWVB70X133",
             "label": "Standard",
             "description": "3-5 days",
             "code": "standard"
@@ -946,7 +946,7 @@
             }
           ],
           "calculated_price": {
-            "id": "pset_01M7ZCWGSR83A950NB1A6WM43K",
+            "id": "pset_01MAE3FN5BSWPZRG7376HJZ05A",
             "is_calculated_price_price_list": false,
             "is_calculated_price_tax_inclusive": false,
             "calculated_amount": 4.5,
@@ -963,14 +963,14 @@
             },
             "currency_code": "eur",
             "calculated_price": {
-              "id": "price_01M7ZCWGSR06ANCYYVNWNQN02K",
+              "id": "price_01MAE3FN5BPFWXMK2E33EW3CX7",
               "price_list_id": null,
               "price_list_type": null,
               "min_quantity": null,
               "max_quantity": null
             },
             "original_price": {
-              "id": "price_01M7ZCWGSR06ANCYYVNWNQN02K",
+              "id": "price_01MAE3FN5BPFWXMK2E33EW3CX7",
               "price_list_id": null,
               "price_list_type": null,
               "min_quantity": null,
@@ -979,11 +979,11 @@
           },
           "prices": [
             {
-              "id": "price_01M7ZCWGSQ39F5K78EPR7NSBT8",
+              "id": "price_01MAE3FN5B7GPVYCKJAKT96VX4",
               "title": null,
               "currency_code": "eur",
               "rules_count": 0,
-              "price_set_id": "pset_01M7ZCWGSR83A950NB1A6WM43K",
+              "price_set_id": "pset_01MAE3FN5BSWPZRG7376HJZ05A",
               "price_list_id": null,
               "price_list": null,
               "raw_amount": {
@@ -992,8 +992,8 @@
               },
               "raw_min_quantity": null,
               "raw_max_quantity": null,
-              "created_at": "2026-11-21T15:51:32.920Z",
-              "updated_at": "2026-11-21T15:51:32.920Z",
+              "created_at": "2026-12-22T05:27:14.348Z",
+              "updated_at": "2026-12-22T05:27:14.348Z",
               "deleted_at": null,
               "price_rules": [],
               "amount": 5,
@@ -1001,11 +1001,11 @@
               "max_quantity": null
             },
             {
-              "id": "price_01M7ZCWGSR06ANCYYVNWNQN02K",
+              "id": "price_01MAE3FN5BPFWXMK2E33EW3CX7",
               "title": null,
               "currency_code": "eur",
               "rules_count": 1,
-              "price_set_id": "pset_01M7ZCWGSR83A950NB1A6WM43K",
+              "price_set_id": "pset_01MAE3FN5BSWPZRG7376HJZ05A",
               "price_list_id": null,
               "price_list": null,
               "raw_amount": {
@@ -1014,19 +1014,19 @@
               },
               "raw_min_quantity": null,
               "raw_max_quantity": null,
-              "created_at": "2026-11-21T15:51:32.920Z",
-              "updated_at": "2026-11-21T15:51:32.920Z",
+              "created_at": "2026-12-22T05:27:14.348Z",
+              "updated_at": "2026-12-22T05:27:14.348Z",
               "deleted_at": null,
               "price_rules": [
                 {
-                  "id": "prule_01M7ZCWGSQ56DSA4PFPHHS0XG7",
+                  "id": "prule_01MAE3FN5BEGZDJ3WN8S68A14D",
                   "attribute": "region_id",
                   "value": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9",
                   "operator": "eq",
                   "priority": 0,
-                  "price_id": "price_01M7ZCWGSR06ANCYYVNWNQN02K",
-                  "created_at": "2026-11-21T15:51:32.920Z",
-                  "updated_at": "2026-11-21T15:51:32.920Z",
+                  "price_id": "price_01MAE3FN5BPFWXMK2E33EW3CX7",
+                  "created_at": "2026-12-22T05:27:14.348Z",
+                  "updated_at": "2026-12-22T05:27:14.348Z",
                   "deleted_at": null
                 }
               ],
@@ -1054,12 +1054,12 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCWGXPB7TTSZKAK8SHNC6R",
+        "id": "cart_01MAE3FN8TW0RVQNN5PG8EF3VZ",
         "shipping_methods": [
           {
             "name": "Livraison standard",
             "description": null,
-            "id": "casm_01M7ZCWHCHVDKBSGBWJD98DYQW"
+            "id": "casm_01MAE3FNPR1J67WS8JA2QQR138"
           }
         ]
       }

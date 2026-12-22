@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzQ5MjAsImV4cCI6MTc5NTM2MTMyMH0.MtJqNABnO9De40P2x-VzAEXHgwVRjJON6YEZMd4fDP8"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY3OTgsImV4cCI6MTc5ODAwMzE5OH0.gI_jLiSIwyMvqAp62JqoFsY2ES_FU01EvPlLff-AlCg"
     }
   },
   "items": {
@@ -58,7 +58,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "transaction_id": "auto-01M7ZBJMSCWV0JZWBYY3DG0ZC1"
+      "transaction_id": "auto-01MAE32BJWM1K8HMK5Y9FCTYRH"
     }
   },
   "n1": {
@@ -74,14 +74,14 @@
     "body": {
       "notifications": [
         {
-          "id": "noti_01M7ZBJMWC5H7ET5N859XB8F8B",
+          "id": "noti_01MAE32BM6SZ4KRWB5TMF9H7SK",
           "to": "user_01M70Y01SPRY6AWYTJKZK9YEES",
           "channel": "feed",
           "template": "admin-ui",
           "data": {
             "file": {
-              "url": "http://localhost:9000/static/private-1795274920817-1795274920817-inventory-item-exports.csv",
-              "filename": "1795274920817-inventory-item-exports.csv",
+              "url": "http://localhost:9000/static/private-1797916798575-1797916798575-inventory-item-exports.csv",
+              "filename": "1797916798575-inventory-item-exports.csv",
               "mimeType": "text/csv"
             },
             "title": "Inventory export",
@@ -102,7 +102,7 @@
       "Content-Type": "text/csv; charset=utf-8",
       "X-Content-Type-Options": "nosniff",
       "X-Frame-Options": "SAMEORIGIN",
-      "Content-Security-Policy": "frame-ancestors 'self'"
+      "Content-Security-Policy": "frame-ancestors 'self', default-src 'none'; style-src 'unsafe-inline'; sandbox"
     },
     "body": "Item Id,Item Sku,Item Title,Item Description,Item Thumbnail,Item Origin Country,Item Hs Code,Item Requires Shipping,Item Mid Code,Item Material,Item Unit Of Measure,Item Weight,Item Length,Item Height,Item Width,Item Reserved Quantity,Item Stocked Quantity,Item Created At,Item Updated At,Variant Id,Variant Title,Variant Barcode,Variant Ean,Variant Upc,Location [European Warehouse] Stocked Quantity,Location [European Warehouse] Reserved Quantity,Location [European Warehouse] Available Quantity\niitem_01M70Y000R2AMXZA0THMKM80BA,,Default,Default,,,,true,,,,,,,,0,10,Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),variant_01M70Y000G904MD1KJ0SDSRS44,Default,,,,10,0,10\niitem_01M70Y000R77AV02RWX3KTV1ZY,SHIRT-S-BLACK,S / Black,S / Black,,,,true,,,,,,,,0,20,Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),variant_01M70Y000GD1GFQ2A5BCFM4S8Q,S / Black,,,,20,0,20\niitem_01M70Y000RWHQWDA346PAVDVTB,PANTS-L,L,L,,,,true,,,,,,,,0,30,Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),variant_01M70Y000GM1QZKX7G9P8G7G1S,L,,,,30,0,30\niitem_01M70Y000RZ502C3BB7AG00VH9,SHIRT-M-WHITE,M / White,M / White,,,,true,,,,,,,,0,40,Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),Tue Nov 10 2026 00:54:05 GMT+0500 (Tajikistan Time),variant_01M70Y000GR2HDG6AHJXMDD8MS,M / White,,,,40,0,40"
   },
@@ -117,7 +117,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "transaction_id": "auto-01M7ZBJN25RHKRQTTZKZGKNZRJ"
+      "transaction_id": "auto-01MAE32BT2TNJRE3X4Z7GM69KD"
     }
   },
   "n2": {
@@ -133,11 +133,11 @@
     "body": {
       "notifications": [
         {
-          "id": "noti_01M7ZBJMWC5H7ET5N859XB8F8B",
+          "id": "noti_01MAE32BM6SZ4KRWB5TMF9H7SK",
           "data": {
             "file": {
-              "url": "http://localhost:9000/static/private-1795274920817-1795274920817-inventory-item-exports.csv",
-              "filename": "1795274920817-inventory-item-exports.csv",
+              "url": "http://localhost:9000/static/private-1797916798575-1797916798575-inventory-item-exports.csv",
+              "filename": "1797916798575-inventory-item-exports.csv",
               "mimeType": "text/csv"
             },
             "title": "Inventory export",
@@ -145,11 +145,11 @@
           }
         },
         {
-          "id": "noti_01M7ZBJN4K5KVFYCNF94KQWMYC",
+          "id": "noti_01MAE32BTYYJJSZBJARTQP5BRZ",
           "data": {
             "file": {
-              "url": "http://localhost:9000/static/private-1795274921080-1795274921080-inventory-item-exports.csv",
-              "filename": "1795274921080-inventory-item-exports.csv",
+              "url": "http://localhost:9000/static/private-1797916798802-1797916798802-inventory-item-exports.csv",
+              "filename": "1797916798802-inventory-item-exports.csv",
               "mimeType": "text/csv"
             },
             "title": "Inventory export",
@@ -168,8 +168,8 @@
       "Content-Type": "text/csv; charset=utf-8",
       "X-Content-Type-Options": "nosniff",
       "X-Frame-Options": "SAMEORIGIN",
-      "Content-Security-Policy": "frame-ancestors 'self'"
+      "Content-Security-Policy": "frame-ancestors 'self', default-src 'none'; style-src 'unsafe-inline'; sandbox"
     },
-    "body": "Item Id,Item Sku,Item Title,Variant Id,Variant Title,Variant Barcode,Variant Ean,Variant Upc,Location [European Warehouse] Stocked Quantity,Location [European Warehouse] Reserved Quantity,Location [European Warehouse] Available Quantity\niitem_01M70Y000RWHQWDA346PAVDVTB,PANTS-L,L,variant_01M70Y000GM1QZKX7G9P8G7G1S,L,,,,30,,"
+    "body": "Item Id,Item Sku,Item Title,Variant Id,Variant Title,Variant Barcode,Variant Ean,Variant Upc,Location [European Warehouse] Stocked Quantity,Location [European Warehouse] Reserved Quantity,Location [European Warehouse] Available Quantity\niitem_01M70Y000RWHQWDA346PAVDVTB,PANTS-L,L,,,,,,30,,"
   }
 }

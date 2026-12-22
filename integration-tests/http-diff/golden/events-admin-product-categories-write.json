@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzU3NjksImV4cCI6MTc5NTM2MjE2OX0.XtkbvfnQ2m_9i1eqATQYjHe4Sybab0ntoi38lFhpSWc"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcwMjcsImV4cCI6MTc5ODAwMzQyN30.eps-_fpkxc3dF7uIu5yiHFdSxZGxGWXRF3HRknTjOUg"
     }
   },
   "cats": {
@@ -99,11 +99,11 @@
     },
     "body": {
       "product_category": {
-        "id": "pcat_01M7ZCCH6BCAD62J7G5PF7840N",
+        "id": "pcat_01MAE39B7WQP7S8APJW83Y6516",
         "name": "Outdoor Gear",
         "handle": "outdoor-gear",
         "rank": 1,
-        "mpath": "pcat_01M7ZCCH6BCAD62J7G5PF7840N",
+        "mpath": "pcat_01MAE39B7WQP7S8APJW83Y6516",
         "parent_category_id": null
       }
     }
@@ -121,13 +121,13 @@
         {
           "name": "product.product-category.created",
           "data": {
-            "id": "pcat_01M7ZCCH6BCAD62J7G5PF7840N"
+            "id": "pcat_01MAE39B7WQP7S8APJW83Y6516"
           },
           "metadata": {
             "source": "product",
             "object": "product_category",
             "action": "created",
-            "eventGroupId": "01M7ZCCH661PEYNB88QRDDN6R6"
+            "eventGroupId": "01MAE39B7MG14B43P6HWJJFEC0"
           },
           "options": {
             "internal": true
@@ -136,10 +136,10 @@
         {
           "name": "product-category.created",
           "data": {
-            "id": "pcat_01M7ZCCH6BCAD62J7G5PF7840N"
+            "id": "pcat_01MAE39B7WQP7S8APJW83Y6516"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCCH661PEYNB88QRDDN6R6"
+            "eventGroupId": "01MAE39B7MG14B43P6HWJJFEC0"
           },
           "options": {}
         }
@@ -170,11 +170,11 @@
     },
     "body": {
       "product_category": {
-        "id": "pcat_01M7ZCCH6S80V9VCCKSPS2T2SF",
+        "id": "pcat_01MAE39B8B3NY1PX7HCE3HYXPK",
         "name": "Accessories",
         "handle": "accessories",
         "rank": 0,
-        "mpath": "pcat_01M7ZCCH6S80V9VCCKSPS2T2SF"
+        "mpath": "pcat_01MAE39B8B3NY1PX7HCE3HYXPK"
       }
     }
   },
@@ -191,13 +191,13 @@
         {
           "name": "product.product-category.created",
           "data": {
-            "id": "pcat_01M7ZCCH6S80V9VCCKSPS2T2SF"
+            "id": "pcat_01MAE39B8B3NY1PX7HCE3HYXPK"
           },
           "metadata": {
             "source": "product",
             "object": "product_category",
             "action": "created",
-            "eventGroupId": "01M7ZCCH6M9Z9DHC1FQS21492E"
+            "eventGroupId": "01MAE39B86ANPC0VRZ94PY5X7G"
           },
           "options": {
             "internal": true
@@ -206,10 +206,10 @@
         {
           "name": "product-category.created",
           "data": {
-            "id": "pcat_01M7ZCCH6S80V9VCCKSPS2T2SF"
+            "id": "pcat_01MAE39B8B3NY1PX7HCE3HYXPK"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCCH6M9Z9DHC1FQS21492E"
+            "eventGroupId": "01MAE39B86ANPC0VRZ94PY5X7G"
           },
           "options": {}
         }
@@ -240,25 +240,25 @@
     },
     "body": {
       "product_category": {
-        "id": "pcat_01M7ZCCH78Z6BK17T5WXZGW1Y1",
+        "id": "pcat_01MAE39B8RXQB4EBQ6XD4Z041Q",
         "name": "Tents",
         "rank": 0,
-        "mpath": "pcat_01M7ZCCH6BCAD62J7G5PF7840N.pcat_01M7ZCCH78Z6BK17T5WXZGW1Y1",
-        "parent_category_id": "pcat_01M7ZCCH6BCAD62J7G5PF7840N",
+        "mpath": "pcat_01MAE39B7WQP7S8APJW83Y6516.pcat_01MAE39B8RXQB4EBQ6XD4Z041Q",
+        "parent_category_id": "pcat_01MAE39B7WQP7S8APJW83Y6516",
         "parent_category": {
-          "id": "pcat_01M7ZCCH6BCAD62J7G5PF7840N",
+          "id": "pcat_01MAE39B7WQP7S8APJW83Y6516",
           "name": "Outdoor Gear",
           "description": "",
           "handle": "outdoor-gear",
-          "mpath": "pcat_01M7ZCCH6BCAD62J7G5PF7840N",
+          "mpath": "pcat_01MAE39B7WQP7S8APJW83Y6516",
           "is_active": false,
           "is_internal": false,
           "rank": 2,
           "external_id": null,
           "metadata": null,
           "parent_category_id": null,
-          "created_at": "2026-11-21T15:42:49.035Z",
-          "updated_at": "2026-11-21T15:42:49.050Z",
+          "created_at": "2026-12-22T05:23:47.580Z",
+          "updated_at": "2026-12-22T05:23:47.595Z",
           "deleted_at": null
         }
       }
@@ -277,13 +277,13 @@
         {
           "name": "product.product-category.created",
           "data": {
-            "id": "pcat_01M7ZCCH78Z6BK17T5WXZGW1Y1"
+            "id": "pcat_01MAE39B8RXQB4EBQ6XD4Z041Q"
           },
           "metadata": {
             "source": "product",
             "object": "product_category",
             "action": "created",
-            "eventGroupId": "01M7ZCCH74BFN2YN28G90FMKV8"
+            "eventGroupId": "01MAE39B8N27MZMJCE5EWHE966"
           },
           "options": {
             "internal": true
@@ -292,10 +292,10 @@
         {
           "name": "product-category.created",
           "data": {
-            "id": "pcat_01M7ZCCH78Z6BK17T5WXZGW1Y1"
+            "id": "pcat_01MAE39B8RXQB4EBQ6XD4Z041Q"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCCH74BFN2YN28G90FMKV8"
+            "eventGroupId": "01MAE39B8N27MZMJCE5EWHE966"
           },
           "options": {}
         }
@@ -326,10 +326,10 @@
     },
     "body": {
       "product_category": {
-        "id": "pcat_01M7ZCCH7MTBD257Y9D71DSHEB",
+        "id": "pcat_01MAE39B965VSP50Q5CXK5SQFA",
         "name": "Backpacks",
         "rank": 1,
-        "mpath": "pcat_01M7ZCCH6BCAD62J7G5PF7840N.pcat_01M7ZCCH7MTBD257Y9D71DSHEB"
+        "mpath": "pcat_01MAE39B7WQP7S8APJW83Y6516.pcat_01MAE39B965VSP50Q5CXK5SQFA"
       }
     }
   },
@@ -346,13 +346,13 @@
         {
           "name": "product.product-category.created",
           "data": {
-            "id": "pcat_01M7ZCCH7MTBD257Y9D71DSHEB"
+            "id": "pcat_01MAE39B965VSP50Q5CXK5SQFA"
           },
           "metadata": {
             "source": "product",
             "object": "product_category",
             "action": "created",
-            "eventGroupId": "01M7ZCCH7HGCC9BH3CYC92TH5V"
+            "eventGroupId": "01MAE39B92CT3W6EPNKNRJV5J6"
           },
           "options": {
             "internal": true
@@ -361,10 +361,10 @@
         {
           "name": "product-category.created",
           "data": {
-            "id": "pcat_01M7ZCCH7MTBD257Y9D71DSHEB"
+            "id": "pcat_01MAE39B965VSP50Q5CXK5SQFA"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCCH7HGCC9BH3CYC92TH5V"
+            "eventGroupId": "01MAE39B92CT3W6EPNKNRJV5J6"
           },
           "options": {}
         }
@@ -395,10 +395,10 @@
     },
     "body": {
       "product_category": {
-        "id": "pcat_01M7ZCCH7YNWB8B268YAQ8ZASK",
+        "id": "pcat_01MAE39B9MKR6TF0M6J0PHM76R",
         "name": "Dome tents",
         "rank": 0,
-        "mpath": "pcat_01M7ZCCH6BCAD62J7G5PF7840N.pcat_01M7ZCCH78Z6BK17T5WXZGW1Y1.pcat_01M7ZCCH7YNWB8B268YAQ8ZASK"
+        "mpath": "pcat_01MAE39B7WQP7S8APJW83Y6516.pcat_01MAE39B8RXQB4EBQ6XD4Z041Q.pcat_01MAE39B9MKR6TF0M6J0PHM76R"
       }
     }
   },
@@ -415,13 +415,13 @@
         {
           "name": "product.product-category.created",
           "data": {
-            "id": "pcat_01M7ZCCH7YNWB8B268YAQ8ZASK"
+            "id": "pcat_01MAE39B9MKR6TF0M6J0PHM76R"
           },
           "metadata": {
             "source": "product",
             "object": "product_category",
             "action": "created",
-            "eventGroupId": "01M7ZCCH7VXE12TJAGP02YPSTM"
+            "eventGroupId": "01MAE39B9EDR458RWBJZYJPPYB"
           },
           "options": {
             "internal": true
@@ -430,10 +430,10 @@
         {
           "name": "product-category.created",
           "data": {
-            "id": "pcat_01M7ZCCH7YNWB8B268YAQ8ZASK"
+            "id": "pcat_01MAE39B9MKR6TF0M6J0PHM76R"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCCH7VXE12TJAGP02YPSTM"
+            "eventGroupId": "01MAE39B9EDR458RWBJZYJPPYB"
           },
           "options": {}
         }
@@ -582,7 +582,7 @@
     "body": {
       "product_categories": [
         {
-          "id": "pcat_01M7ZCCH6S80V9VCCKSPS2T2SF",
+          "id": "pcat_01MAE39B8B3NY1PX7HCE3HYXPK",
           "name": "Accessories",
           "rank": 0
         },
@@ -592,7 +592,7 @@
           "rank": 1
         },
         {
-          "id": "pcat_01M7ZCCH6BCAD62J7G5PF7840N",
+          "id": "pcat_01MAE39B7WQP7S8APJW83Y6516",
           "name": "Outdoor Gear",
           "rank": 2
         }
@@ -614,7 +614,7 @@
     },
     "body": {
       "product_category": {
-        "id": "pcat_01M7ZCCH78Z6BK17T5WXZGW1Y1",
+        "id": "pcat_01MAE39B8RXQB4EBQ6XD4Z041Q",
         "name": "Tents",
         "description": "",
         "handle": "tents",
@@ -622,41 +622,41 @@
         "is_internal": false,
         "rank": 0,
         "external_id": null,
-        "parent_category_id": "pcat_01M7ZCCH6BCAD62J7G5PF7840N",
-        "created_at": "2026-11-21T15:42:49.064Z",
-        "updated_at": "2026-11-21T15:42:49.064Z",
+        "parent_category_id": "pcat_01MAE39B7WQP7S8APJW83Y6516",
+        "created_at": "2026-12-22T05:23:47.608Z",
+        "updated_at": "2026-12-22T05:23:47.608Z",
         "metadata": null,
         "parent_category": {
-          "id": "pcat_01M7ZCCH6BCAD62J7G5PF7840N",
+          "id": "pcat_01MAE39B7WQP7S8APJW83Y6516",
           "name": "Outdoor Gear",
           "description": "",
           "handle": "outdoor-gear",
-          "mpath": "pcat_01M7ZCCH6BCAD62J7G5PF7840N",
+          "mpath": "pcat_01MAE39B7WQP7S8APJW83Y6516",
           "is_active": false,
           "is_internal": false,
           "rank": 2,
           "external_id": null,
           "metadata": null,
           "parent_category_id": null,
-          "created_at": "2026-11-21T15:42:49.035Z",
-          "updated_at": "2026-11-21T15:42:49.050Z",
+          "created_at": "2026-12-22T05:23:47.580Z",
+          "updated_at": "2026-12-22T05:23:47.595Z",
           "deleted_at": null
         },
         "category_children": [
           {
-            "id": "pcat_01M7ZCCH7YNWB8B268YAQ8ZASK",
+            "id": "pcat_01MAE39B9MKR6TF0M6J0PHM76R",
             "name": "Dome tents",
             "description": "",
             "handle": "dome-tents",
-            "mpath": "pcat_01M7ZCCH6BCAD62J7G5PF7840N.pcat_01M7ZCCH78Z6BK17T5WXZGW1Y1.pcat_01M7ZCCH7YNWB8B268YAQ8ZASK",
+            "mpath": "pcat_01MAE39B7WQP7S8APJW83Y6516.pcat_01MAE39B8RXQB4EBQ6XD4Z041Q.pcat_01MAE39B9MKR6TF0M6J0PHM76R",
             "is_active": false,
             "is_internal": false,
             "rank": 0,
             "external_id": null,
             "metadata": null,
-            "parent_category_id": "pcat_01M7ZCCH78Z6BK17T5WXZGW1Y1",
-            "created_at": "2026-11-21T15:42:49.086Z",
-            "updated_at": "2026-11-21T15:42:49.086Z",
+            "parent_category_id": "pcat_01MAE39B8RXQB4EBQ6XD4Z041Q",
+            "created_at": "2026-12-22T05:23:47.636Z",
+            "updated_at": "2026-12-22T05:23:47.636Z",
             "deleted_at": null
           }
         ]
@@ -690,7 +690,7 @@
     },
     "body": {
       "product_category": {
-        "id": "pcat_01M7ZCCH7MTBD257Y9D71DSHEB",
+        "id": "pcat_01MAE39B965VSP50Q5CXK5SQFA",
         "rank": 0
       }
     }
@@ -708,13 +708,13 @@
         {
           "name": "product.product-category.updated",
           "data": {
-            "id": "pcat_01M7ZCCH7MTBD257Y9D71DSHEB"
+            "id": "pcat_01MAE39B965VSP50Q5CXK5SQFA"
           },
           "metadata": {
             "source": "product",
             "object": "product_category",
             "action": "updated",
-            "eventGroupId": "01M7ZCCHA50Q6DGTHF783DN5G3"
+            "eventGroupId": "01MAE39BB2Z710E7TEBRGNPXA5"
           },
           "options": {
             "internal": true
@@ -723,10 +723,10 @@
         {
           "name": "product-category.updated",
           "data": {
-            "id": "pcat_01M7ZCCH7MTBD257Y9D71DSHEB"
+            "id": "pcat_01MAE39B965VSP50Q5CXK5SQFA"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCCHA50Q6DGTHF783DN5G3"
+            "eventGroupId": "01MAE39BB2Z710E7TEBRGNPXA5"
           },
           "options": {}
         }
@@ -758,12 +758,12 @@
     "body": {
       "product_categories": [
         {
-          "id": "pcat_01M7ZCCH7MTBD257Y9D71DSHEB",
+          "id": "pcat_01MAE39B965VSP50Q5CXK5SQFA",
           "name": "Backpacks",
           "rank": 0
         },
         {
-          "id": "pcat_01M7ZCCH78Z6BK17T5WXZGW1Y1",
+          "id": "pcat_01MAE39B8RXQB4EBQ6XD4Z041Q",
           "name": "Tents",
           "rank": 1
         }
@@ -785,10 +785,10 @@
     },
     "body": {
       "product_category": {
-        "id": "pcat_01M7ZCCH78Z6BK17T5WXZGW1Y1",
+        "id": "pcat_01MAE39B8RXQB4EBQ6XD4Z041Q",
         "rank": 0,
-        "mpath": "pcat_01M7ZCCH6S80V9VCCKSPS2T2SF.pcat_01M7ZCCH78Z6BK17T5WXZGW1Y1",
-        "parent_category_id": "pcat_01M7ZCCH6S80V9VCCKSPS2T2SF"
+        "mpath": "pcat_01MAE39B8B3NY1PX7HCE3HYXPK.pcat_01MAE39B8RXQB4EBQ6XD4Z041Q",
+        "parent_category_id": "pcat_01MAE39B8B3NY1PX7HCE3HYXPK"
       }
     }
   },
@@ -805,13 +805,13 @@
         {
           "name": "product.product-category.updated",
           "data": {
-            "id": "pcat_01M7ZCCH78Z6BK17T5WXZGW1Y1"
+            "id": "pcat_01MAE39B8RXQB4EBQ6XD4Z041Q"
           },
           "metadata": {
             "source": "product",
             "object": "product_category",
             "action": "updated",
-            "eventGroupId": "01M7ZCCHAP229QJ65HNXQMYYZD"
+            "eventGroupId": "01MAE39BBK4K2EK2W8W2TKE3QV"
           },
           "options": {
             "internal": true
@@ -820,10 +820,10 @@
         {
           "name": "product-category.updated",
           "data": {
-            "id": "pcat_01M7ZCCH78Z6BK17T5WXZGW1Y1"
+            "id": "pcat_01MAE39B8RXQB4EBQ6XD4Z041Q"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCCHAP229QJ65HNXQMYYZD"
+            "eventGroupId": "01MAE39BBK4K2EK2W8W2TKE3QV"
           },
           "options": {}
         }
@@ -854,8 +854,8 @@
     },
     "body": {
       "product_category": {
-        "id": "pcat_01M7ZCCH7YNWB8B268YAQ8ZASK",
-        "mpath": "pcat_01M7ZCCH6S80V9VCCKSPS2T2SF.pcat_01M7ZCCH78Z6BK17T5WXZGW1Y1.pcat_01M7ZCCH7YNWB8B268YAQ8ZASK",
+        "id": "pcat_01MAE39B9MKR6TF0M6J0PHM76R",
+        "mpath": "pcat_01MAE39B8B3NY1PX7HCE3HYXPK.pcat_01MAE39B8RXQB4EBQ6XD4Z041Q.pcat_01MAE39B9MKR6TF0M6J0PHM76R",
         "rank": 0
       }
     }
@@ -873,7 +873,7 @@
     "body": {
       "product_categories": [
         {
-          "id": "pcat_01M7ZCCH7MTBD257Y9D71DSHEB",
+          "id": "pcat_01MAE39B965VSP50Q5CXK5SQFA",
           "name": "Backpacks",
           "rank": 0
         }
@@ -931,7 +931,7 @@
     },
     "body": {
       "product_category": {
-        "id": "pcat_01M7ZCCH6S80V9VCCKSPS2T2SF",
+        "id": "pcat_01MAE39B8B3NY1PX7HCE3HYXPK",
         "products": [
           {
             "id": "prod_01M70XZZZ49MK9W0NV0YSF74CE",
@@ -1011,7 +1011,7 @@
             "id": "prod_01M70XZZZ49MK9W0NV0YSF74CE"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCCHBVTZK6P2VCX0J1WX6X"
+            "eventGroupId": "01MAE39BCK3MMS28GBDX1QS49Y"
           },
           "options": {}
         },
@@ -1021,7 +1021,7 @@
             "id": "prod_01M70XZZZ4QCEP179PD336GCSV"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCCHBVTZK6P2VCX0J1WX6X"
+            "eventGroupId": "01MAE39BCK3MMS28GBDX1QS49Y"
           },
           "options": {}
         }
@@ -1052,7 +1052,7 @@
     },
     "body": {
       "product_category": {
-        "id": "pcat_01M7ZCCH6S80V9VCCKSPS2T2SF",
+        "id": "pcat_01MAE39B8B3NY1PX7HCE3HYXPK",
         "products": [
           {
             "id": "prod_01M70XZZZ4QCEP179PD336GCSV"
@@ -1077,7 +1077,7 @@
             "id": "prod_01M70XZZZ49MK9W0NV0YSF74CE"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCCHCW2Y3VPWHYJ1R59QYA"
+            "eventGroupId": "01MAE39BDPSRQ9V6EK2BXJGE4S"
           },
           "options": {}
         }
@@ -1108,7 +1108,7 @@
     },
     "body": {
       "type": "not_allowed",
-      "message": "Deleting ProductCategory (pcat_01M7ZCCH6S80V9VCCKSPS2T2SF) with category children is not allowed"
+      "message": "Deleting ProductCategory (pcat_01MAE39B8B3NY1PX7HCE3HYXPK) with category children is not allowed"
     }
   },
   "events__delete_with_children": {
@@ -1146,7 +1146,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "pcat_01M7ZCCH7MTBD257Y9D71DSHEB",
+      "id": "pcat_01MAE39B965VSP50Q5CXK5SQFA",
       "object": "product_category",
       "deleted": true
     }
@@ -1164,13 +1164,13 @@
         {
           "name": "product.product-category.deleted",
           "data": {
-            "id": "pcat_01M7ZCCH7MTBD257Y9D71DSHEB"
+            "id": "pcat_01MAE39B965VSP50Q5CXK5SQFA"
           },
           "metadata": {
             "source": "product",
             "object": "product_category",
             "action": "deleted",
-            "eventGroupId": "01M7ZCCHDPTRBAC4NQVGYJNBAC"
+            "eventGroupId": "01MAE39BETZCND7ZP00Q4BA31Y"
           },
           "options": {
             "internal": true
@@ -1179,10 +1179,10 @@
         {
           "name": "product-category.deleted",
           "data": {
-            "id": "pcat_01M7ZCCH7MTBD257Y9D71DSHEB"
+            "id": "pcat_01MAE39B965VSP50Q5CXK5SQFA"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCCHDPTRBAC4NQVGYJNBAC"
+            "eventGroupId": "01MAE39BETZCND7ZP00Q4BA31Y"
           },
           "options": {}
         }
@@ -1310,7 +1310,7 @@
             "source": "product",
             "object": "product",
             "action": "updated",
-            "eventGroupId": "01M7ZCCHE8DC57T21SD81PQCQE"
+            "eventGroupId": "01MAE39BFDT8NTA4SMFN09SBTB"
           },
           "options": {
             "internal": true
@@ -1322,7 +1322,7 @@
             "id": "prod_01M70XZZZ49MK9W0NV0YSF74CE"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCCHE8DC57T21SD81PQCQE"
+            "eventGroupId": "01MAE39BFDT8NTA4SMFN09SBTB"
           },
           "options": {}
         }
@@ -1384,7 +1384,7 @@
             "source": "product",
             "object": "product",
             "action": "updated",
-            "eventGroupId": "01M7ZCCHEVHT3FA47QXJCQYAT1"
+            "eventGroupId": "01MAE39BG1KFDB7ZN3RSSX3GPH"
           },
           "options": {
             "internal": true
@@ -1396,7 +1396,7 @@
             "id": "prod_01M70XZZZ49MK9W0NV0YSF74CE"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCCHEVHT3FA47QXJCQYAT1"
+            "eventGroupId": "01MAE39BG1KFDB7ZN3RSSX3GPH"
           },
           "options": {}
         }
@@ -1467,10 +1467,10 @@
     "body": {
       "product_categories": [
         {
-          "id": "pcat_01M7ZCCH6S80V9VCCKSPS2T2SF",
+          "id": "pcat_01MAE39B8B3NY1PX7HCE3HYXPK",
           "name": "Accessories",
           "rank": 0,
-          "mpath": "pcat_01M7ZCCH6S80V9VCCKSPS2T2SF",
+          "mpath": "pcat_01MAE39B8B3NY1PX7HCE3HYXPK",
           "parent_category_id": null,
           "deleted_at": null,
           "products": [
@@ -1493,19 +1493,19 @@
           ]
         },
         {
-          "id": "pcat_01M7ZCCH7YNWB8B268YAQ8ZASK",
+          "id": "pcat_01MAE39B9MKR6TF0M6J0PHM76R",
           "name": "Dome tents",
           "rank": 0,
-          "mpath": "pcat_01M7ZCCH6S80V9VCCKSPS2T2SF.pcat_01M7ZCCH78Z6BK17T5WXZGW1Y1.pcat_01M7ZCCH7YNWB8B268YAQ8ZASK",
-          "parent_category_id": "pcat_01M7ZCCH78Z6BK17T5WXZGW1Y1",
+          "mpath": "pcat_01MAE39B8B3NY1PX7HCE3HYXPK.pcat_01MAE39B8RXQB4EBQ6XD4Z041Q.pcat_01MAE39B9MKR6TF0M6J0PHM76R",
+          "parent_category_id": "pcat_01MAE39B8RXQB4EBQ6XD4Z041Q",
           "deleted_at": null,
           "products": []
         },
         {
-          "id": "pcat_01M7ZCCH6BCAD62J7G5PF7840N",
+          "id": "pcat_01MAE39B7WQP7S8APJW83Y6516",
           "name": "Outdoor Gear",
           "rank": 2,
-          "mpath": "pcat_01M7ZCCH6BCAD62J7G5PF7840N",
+          "mpath": "pcat_01MAE39B7WQP7S8APJW83Y6516",
           "parent_category_id": null,
           "deleted_at": null,
           "products": []
@@ -1524,11 +1524,11 @@
           ]
         },
         {
-          "id": "pcat_01M7ZCCH78Z6BK17T5WXZGW1Y1",
+          "id": "pcat_01MAE39B8RXQB4EBQ6XD4Z041Q",
           "name": "Tents & shelters",
           "rank": 0,
-          "mpath": "pcat_01M7ZCCH6S80V9VCCKSPS2T2SF.pcat_01M7ZCCH78Z6BK17T5WXZGW1Y1",
-          "parent_category_id": "pcat_01M7ZCCH6S80V9VCCKSPS2T2SF",
+          "mpath": "pcat_01MAE39B8B3NY1PX7HCE3HYXPK.pcat_01MAE39B8RXQB4EBQ6XD4Z041Q",
+          "parent_category_id": "pcat_01MAE39B8B3NY1PX7HCE3HYXPK",
           "deleted_at": null,
           "products": []
         }

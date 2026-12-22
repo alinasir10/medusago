@@ -1,0 +1,349 @@
+{
+  "login": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTczNjYsImV4cCI6MTc5ODAwMzc2Nn0.JMDXvOVbQZPBiionYmXEI6o7rBfaqpjMB_qIJ3NLH6M"
+    }
+  },
+  "enroll": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "mfa_factor": {
+        "id": "authmfa_01MAE3KNVFYAPX5ZWGHE4YAR2K",
+        "auth_identity_id": "authid_01M70Y01VANH9W8XESKQM685FJ",
+        "provider": "totp",
+        "status": "pending",
+        "metadata": {
+          "device": "phone",
+          "label": "Admin device"
+        }
+      },
+      "secret": "N3LMVESPCP2IWKKBXOP7JEVPJFQ6O67A",
+      "otpauth_url": "otpauth://totp/Medusa:Admin%20device?secret=N3LMVESPCP2IWKKBXOP7JEVPJFQ6O67A&issuer=Medusa"
+    }
+  },
+  "verify": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "mfa_factor": {
+        "id": "authmfa_01MAE3KNVFYAPX5ZWGHE4YAR2K",
+        "auth_identity_id": "authid_01M70Y01VANH9W8XESKQM685FJ",
+        "auth_identity": {
+          "id": "authid_01M70Y01VANH9W8XESKQM685FJ"
+        },
+        "provider": "totp",
+        "status": "enabled",
+        "metadata": {
+          "label": "Admin device",
+          "device": "phone"
+        },
+        "created_at": "2026-12-22T05:29:26.128Z",
+        "updated_at": "2026-12-22T05:29:26.138Z",
+        "deleted_at": null
+      },
+      "recovery_codes": [
+        "970a-4e44-ce41-0be3-a250-db01-0fb2-f169",
+        "ad93-9064-b72a-5032-ea76-5c1e-e5e3-8000",
+        "4c1a-8732-2bf0-f77d-d94b-ea51-85b0-cb20",
+        "c4df-e009-091a-ce55-bf40-ba28-aa14-55bb",
+        "7bd8-5e29-764e-5937-e2e3-fdf2-df77-0088",
+        "b624-133d-0a7b-f69b-7752-9898-cfe0-95d5",
+        "dfb4-5a8d-b793-ed92-cc1d-511e-5896-ea75",
+        "f57b-14c0-75d5-1d88-c655-1020-fe90-e7b7",
+        "66e0-9665-01bd-2579-63b4-6ec0-4144-7a12",
+        "5340-0449-c733-f539-3c78-8d11-ccad-e2b6"
+      ]
+    }
+  },
+  "login_0": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "mfa_required": true,
+      "mfa_challenge": {
+        "id": "authmfachal_01MAE3KP23J4P5ZQ9JW5JGCFHW",
+        "auth_identity_id": "authid_01M70Y01VANH9W8XESKQM685FJ",
+        "auth_provider": "emailpass",
+        "methods": [
+          "totp",
+          "recovery_code"
+        ],
+        "expires_at": "2026-12-22T05:34:26.339Z",
+        "attempts": 0,
+        "max_attempts": 5,
+        "completed_at": null,
+        "metadata": null
+      },
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJ1c2VyIiwiYXV0aF9pZGVudGl0eV9pZCI6ImF1dGhpZF8wMU03MFkwMVZBTkg5VzhYRVNLUU02ODVGSiIsImF1dGhfcHJvdmlkZXIiOiJlbWFpbHBhc3MiLCJtZmFfZW5hYmxlZCI6dHJ1ZSwibWZhX2NoYWxsZW5nZV9jb21wbGV0ZWRfYXQiOm51bGwsIm1mYV9jaGFsbGVuZ2VfaWQiOiJhdXRobWZhY2hhbF8wMU1BRTNLUDIzSjRQNVpROUpXNUpHQ0ZIVyIsImFwcF9tZXRhZGF0YSI6e30sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTczNjYsImV4cCI6MTc5ODAwMzc2Nn0.FAgCXCzNGFdJxn63XLT5RqxFaji6uMHgh5RKg0I31l0"
+    }
+  },
+  "wrong_0_0": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "not_allowed",
+      "message": "Invalid MFA challenge code"
+    }
+  },
+  "wrong_0_1": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "not_allowed",
+      "message": "Invalid MFA challenge code"
+    }
+  },
+  "wrong_0_2": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "not_allowed",
+      "message": "Invalid MFA challenge code"
+    }
+  },
+  "wrong_0_3": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "not_allowed",
+      "message": "Invalid MFA challenge code"
+    }
+  },
+  "wrong_0_4": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "not_allowed",
+      "message": "MFA challenge has too many failed attempts"
+    }
+  },
+  "login_1": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "mfa_required": true,
+      "mfa_challenge": {
+        "id": "authmfachal_01MAE3KP4QCYQ6GMKTTKTSWFHJ",
+        "auth_identity_id": "authid_01M70Y01VANH9W8XESKQM685FJ",
+        "auth_provider": "emailpass",
+        "methods": [
+          "totp",
+          "recovery_code"
+        ],
+        "expires_at": "2026-12-22T05:34:26.423Z",
+        "attempts": 0,
+        "max_attempts": 5,
+        "completed_at": null,
+        "metadata": null
+      },
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJ1c2VyIiwiYXV0aF9pZGVudGl0eV9pZCI6ImF1dGhpZF8wMU03MFkwMVZBTkg5VzhYRVNLUU02ODVGSiIsImF1dGhfcHJvdmlkZXIiOiJlbWFpbHBhc3MiLCJtZmFfZW5hYmxlZCI6dHJ1ZSwibWZhX2NoYWxsZW5nZV9jb21wbGV0ZWRfYXQiOm51bGwsIm1mYV9jaGFsbGVuZ2VfaWQiOiJhdXRobWZhY2hhbF8wMU1BRTNLUDRRQ1lRNkdNS1RUS1RTV0ZISiIsImFwcF9tZXRhZGF0YSI6e30sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTczNjYsImV4cCI6MTc5ODAwMzc2Nn0.k-EI7jck8UqnbL3hmH5kSd7mOI8eEoZ9xCsK6EgTEws"
+    }
+  },
+  "wrong_1_0": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "not_allowed",
+      "message": "Invalid MFA challenge code"
+    }
+  },
+  "wrong_1_1": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "not_allowed",
+      "message": "Invalid MFA challenge code"
+    }
+  },
+  "wrong_1_2": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "not_allowed",
+      "message": "Invalid MFA challenge code"
+    }
+  },
+  "wrong_1_3": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "not_allowed",
+      "message": "Invalid MFA challenge code"
+    }
+  },
+  "wrong_1_4": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "not_allowed",
+      "message": "MFA challenge has too many failed attempts"
+    }
+  },
+  "login_locked": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "mfa_required": true,
+      "mfa_challenge": {
+        "id": "authmfachal_01MAE3KP6Z5DTACE811H669TAE",
+        "auth_identity_id": "authid_01M70Y01VANH9W8XESKQM685FJ",
+        "auth_provider": "emailpass",
+        "methods": [
+          "totp",
+          "recovery_code"
+        ],
+        "expires_at": "2026-12-22T05:34:26.495Z",
+        "attempts": 0,
+        "max_attempts": 5,
+        "completed_at": null,
+        "metadata": null
+      },
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJ1c2VyIiwiYXV0aF9pZGVudGl0eV9pZCI6ImF1dGhpZF8wMU03MFkwMVZBTkg5VzhYRVNLUU02ODVGSiIsImF1dGhfcHJvdmlkZXIiOiJlbWFpbHBhc3MiLCJtZmFfZW5hYmxlZCI6dHJ1ZSwibWZhX2NoYWxsZW5nZV9jb21wbGV0ZWRfYXQiOm51bGwsIm1mYV9jaGFsbGVuZ2VfaWQiOiJhdXRobWZhY2hhbF8wMU1BRTNLUDZaNURUQUNFODExSDY2OVRBRSIsImFwcF9tZXRhZGF0YSI6e30sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTczNjYsImV4cCI6MTc5ODAwMzc2Nn0.WzUUeL3igL9RrTl2cHuaCQik_bA32JLgDuGkJJIUI0g"
+    }
+  },
+  "locked": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "not_allowed",
+      "message": "Too many failed MFA attempts. Try again later."
+    }
+  },
+  "locked_recovery": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "not_allowed",
+      "message": "Too many failed MFA attempts. Try again later."
+    }
+  }
+}

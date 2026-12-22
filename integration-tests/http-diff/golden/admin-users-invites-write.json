@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUzOTQsImV4cCI6MTc5NTM2MTc5NH0.Xog-D7lb-DtvQjmhogo3Gi-VeUgAYeqpA0t2HfOW6FI"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY5NDEsImV4cCI6MTc5ODAwMzM0MX0.2KXAoKUDIw_G-zq8Bd1YOMl15JRt9cieUyWE1bFBl78"
     }
   },
   "me": {
@@ -42,16 +42,16 @@
     },
     "body": {
       "invite": {
-        "id": "invite_01M7ZC13TTEZN1H7EYGZJM9HY2",
+        "id": "invite_01MAE36QG98FQCMRCY5BTTPJTK",
         "email": "new.admin@example.test",
         "accepted": false,
-        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Imludml0ZV8wMU03WkMxM1RURVpOMUg3RVlHWkpNOUhZMiIsImVtYWlsIjoibmV3LmFkbWluQGV4YW1wbGUudGVzdCIsImlhdCI6MTc5NTI3NTM5NCwiZXhwIjoxNzk1MzYxNzk0LCJqdGkiOiJjMzBmOWNkNC01Yjk0LTQwODMtOTUyNi01NWJiMTExNmU3ODkifQ.c3kBTeqCSAUL96CZKOg0mV0swrj280QoO464e8MDIqk",
-        "expires_at": "2026-11-22T15:36:34.906Z",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Imludml0ZV8wMU1BRTM2UUc5OEZRQ01SQ1k1QlRUUEpUSyIsImVtYWlsIjoibmV3LmFkbWluQGV4YW1wbGUudGVzdCIsImlhdCI6MTc5NzkxNjk0MSwiZXhwIjoxNzk4MDAzMzQxLCJqdGkiOiIwNzE2YWEzZC04Y2IxLTQyYWEtYTg4NC02NmY1YWY5OWI3MTAifQ.GZeMbxr_spP0vlhWXAZjYGJINe5gxklnElYIptvHp6k",
+        "expires_at": "2026-12-23T05:22:21.833Z",
         "metadata": {
           "team": "ops"
         },
-        "created_at": "2026-11-21T15:36:34.906Z",
-        "updated_at": "2026-11-21T15:36:34.906Z",
+        "created_at": "2026-12-22T05:22:21.833Z",
+        "updated_at": "2026-12-22T05:22:21.833Z",
         "deleted_at": null
       }
     }
@@ -98,7 +98,7 @@
     },
     "body": {
       "invite": {
-        "id": "invite_01M7ZC13VQQGXMRRCA32SYHBVJ",
+        "id": "invite_01MAE36QGWMDSAWXTZE4RR6EZD",
         "email": "second@example.test"
       }
     }
@@ -121,13 +121,13 @@
           "metadata": {
             "team": "ops"
           },
-          "id": "invite_01M7ZC13TTEZN1H7EYGZJM9HY2"
+          "id": "invite_01MAE36QG98FQCMRCY5BTTPJTK"
         },
         {
           "email": "second@example.test",
           "accepted": false,
           "metadata": null,
-          "id": "invite_01M7ZC13VQQGXMRRCA32SYHBVJ"
+          "id": "invite_01MAE36QGWMDSAWXTZE4RR6EZD"
         }
       ],
       "count": 2,
@@ -149,7 +149,7 @@
       "invites": [
         {
           "email": "second@example.test",
-          "id": "invite_01M7ZC13VQQGXMRRCA32SYHBVJ"
+          "id": "invite_01MAE36QGWMDSAWXTZE4RR6EZD"
         }
       ],
       "count": 1,
@@ -169,16 +169,16 @@
     },
     "body": {
       "invite": {
-        "id": "invite_01M7ZC13TTEZN1H7EYGZJM9HY2",
+        "id": "invite_01MAE36QG98FQCMRCY5BTTPJTK",
         "email": "new.admin@example.test",
         "accepted": false,
-        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Imludml0ZV8wMU03WkMxM1RURVpOMUg3RVlHWkpNOUhZMiIsImVtYWlsIjoibmV3LmFkbWluQGV4YW1wbGUudGVzdCIsImlhdCI6MTc5NTI3NTM5NCwiZXhwIjoxNzk1MzYxNzk0LCJqdGkiOiJjMzBmOWNkNC01Yjk0LTQwODMtOTUyNi01NWJiMTExNmU3ODkifQ.c3kBTeqCSAUL96CZKOg0mV0swrj280QoO464e8MDIqk",
-        "expires_at": "2026-11-22T15:36:34.906Z",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Imludml0ZV8wMU1BRTM2UUc5OEZRQ01SQ1k1QlRUUEpUSyIsImVtYWlsIjoibmV3LmFkbWluQGV4YW1wbGUudGVzdCIsImlhdCI6MTc5NzkxNjk0MSwiZXhwIjoxNzk4MDAzMzQxLCJqdGkiOiIwNzE2YWEzZC04Y2IxLTQyYWEtYTg4NC02NmY1YWY5OWI3MTAifQ.GZeMbxr_spP0vlhWXAZjYGJINe5gxklnElYIptvHp6k",
+        "expires_at": "2026-12-23T05:22:21.833Z",
         "metadata": {
           "team": "ops"
         },
-        "created_at": "2026-11-21T15:36:34.906Z",
-        "updated_at": "2026-11-21T15:36:34.906Z",
+        "created_at": "2026-12-22T05:22:21.833Z",
+        "updated_at": "2026-12-22T05:22:21.833Z",
         "deleted_at": null
       }
     }
@@ -210,16 +210,16 @@
     },
     "body": {
       "invite": {
-        "id": "invite_01M7ZC13TTEZN1H7EYGZJM9HY2",
+        "id": "invite_01MAE36QG98FQCMRCY5BTTPJTK",
         "email": "new.admin@example.test",
         "accepted": false,
-        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Imludml0ZV8wMU03WkMxM1RURVpOMUg3RVlHWkpNOUhZMiIsImVtYWlsIjoibmV3LmFkbWluQGV4YW1wbGUudGVzdCIsImlhdCI6MTc5NTI3NTM5NCwiZXhwIjoxNzk1MzYxNzk0LCJqdGkiOiJlOGMyYzM1OC02MTFkLTRkZTItYjdhNC0zNDU0ZGVkMDI2MGEifQ.t8UridWSekYCOVjTA1m0EBloGfEIMPaoRBJzt9E3jjc",
-        "expires_at": "2026-11-22T15:36:34.962Z",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Imludml0ZV8wMU1BRTM2UUc5OEZRQ01SQ1k1QlRUUEpUSyIsImVtYWlsIjoibmV3LmFkbWluQGV4YW1wbGUudGVzdCIsImlhdCI6MTc5NzkxNjk0MSwiZXhwIjoxNzk4MDAzMzQxLCJqdGkiOiI1ZWVkZGU1My0xYjBjLTRlZmQtYjM3My05MjY2Y2E3YTI5MDQifQ.GPvicjku2m5Tk2HHtFHYKH66mfz4voSo1L2bG7o5nhs",
+        "expires_at": "2026-12-23T05:22:21.874Z",
         "metadata": {
           "team": "ops"
         },
-        "created_at": "2026-11-21T15:36:34.906Z",
-        "updated_at": "2026-11-21T15:36:34.964Z",
+        "created_at": "2026-12-22T05:22:21.833Z",
+        "updated_at": "2026-12-22T05:22:21.875Z",
         "deleted_at": null
       }
     }
@@ -250,7 +250,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJ1c2VyIiwiYXV0aF9pZGVudGl0eV9pZCI6ImF1dGhpZF8wMU03WkMxM1lGUFBCR0VLNlM3RTY3M1c5TiIsImF1dGhfcHJvdmlkZXIiOiJlbWFpbHBhc3MiLCJtZmFfZW5hYmxlZCI6ZmFsc2UsIm1mYV9jaGFsbGVuZ2VfY29tcGxldGVkX2F0IjpudWxsLCJhcHBfbWV0YWRhdGEiOnt9LCJ1c2VyX21ldGFkYXRhIjp7fSwiaWF0IjoxNzk1Mjc1Mzk1LCJleHAiOjE3OTUzNjE3OTV9.S2G0KWoAcvNSpyjsZulcAODKu8QgAq4oxL4AW-3Orac"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJ1c2VyIiwiYXV0aF9pZGVudGl0eV9pZCI6ImF1dGhpZF8wMU1BRTM2UUtGODM3VDI3RzYzTkoxODhLUCIsImF1dGhfcHJvdmlkZXIiOiJlbWFpbHBhc3MiLCJtZmFfZW5hYmxlZCI6ZmFsc2UsIm1mYV9jaGFsbGVuZ2VfY29tcGxldGVkX2F0IjpudWxsLCJhcHBfbWV0YWRhdGEiOnt9LCJ1c2VyX21ldGFkYXRhIjp7fSwiaWF0IjoxNzk3OTE2OTQxLCJleHAiOjE3OTgwMDMzNDF9.lSB3e3huGL4E-frVLr22-SCzxnX3K2ZtQwGkcIwVjNw"
     }
   },
   "accept_authenticated": {
@@ -324,14 +324,14 @@
     },
     "body": {
       "user": {
-        "id": "user_01M7ZC13ZW9V4N99V62FKM1BHJ",
+        "id": "user_01MAE36QM14QH3J61F652FYQRT",
         "first_name": "New",
         "last_name": "Admin",
         "email": "new.admin@example.test",
         "avatar_url": null,
         "metadata": null,
-        "created_at": "2026-11-21T15:36:35.068Z",
-        "updated_at": "2026-11-21T15:36:35.068Z",
+        "created_at": "2026-12-22T05:22:21.953Z",
+        "updated_at": "2026-12-22T05:22:21.953Z",
         "deleted_at": null
       }
     }
@@ -364,7 +364,7 @@
       "invites": [
         {
           "email": "second@example.test",
-          "id": "invite_01M7ZC13VQQGXMRRCA32SYHBVJ"
+          "id": "invite_01MAE36QGWMDSAWXTZE4RR6EZD"
         }
       ],
       "count": 1,
@@ -383,7 +383,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNN1pDMTNaVzlWNE45OVY2MkZLTTFCSEoiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNN1pDMTNZRlBQQkdFSzZTN0U2NzNXOU4iLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTdaQzEzWlc5VjROOTlWNjJGS00xQkhKIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUzOTUsImV4cCI6MTc5NTM2MTc5NX0.xJ_2N8pkFKWVWBkWzzpfQCnAFX7FVQAukMWW4DJXIgo"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNQUUzNlFNMTRRSDNKNjFGNjUyRllRUlQiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQUUzNlFLRjgzN1QyN0c2M05KMTg4S1AiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTUFFMzZRTTE0UUgzSjYxRjY1MkZZUVJUIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY5NDIsImV4cCI6MTc5ODAwMzM0Mn0.W9ewg0uI5rxUTevjjjtXNFfPX6HDfNIfSKwNs7gP0Yc"
     }
   },
   "new_me": {
@@ -398,14 +398,14 @@
     },
     "body": {
       "user": {
-        "id": "user_01M7ZC13ZW9V4N99V62FKM1BHJ",
+        "id": "user_01MAE36QM14QH3J61F652FYQRT",
         "first_name": "New",
         "last_name": "Admin",
         "email": "new.admin@example.test",
         "avatar_url": null,
         "metadata": null,
-        "created_at": "2026-11-21T15:36:35.068Z",
-        "updated_at": "2026-11-21T15:36:35.068Z",
+        "created_at": "2026-12-22T05:22:21.953Z",
+        "updated_at": "2026-12-22T05:22:21.953Z",
         "deleted_at": null
       }
     }
@@ -432,7 +432,7 @@
           "email": "new.admin@example.test",
           "first_name": "New",
           "last_name": "Admin",
-          "id": "user_01M7ZC13ZW9V4N99V62FKM1BHJ"
+          "id": "user_01MAE36QM14QH3J61F652FYQRT"
         }
       ],
       "count": 2,
@@ -468,7 +468,7 @@
     },
     "body": {
       "user": {
-        "id": "user_01M7ZC13ZW9V4N99V62FKM1BHJ",
+        "id": "user_01MAE36QM14QH3J61F652FYQRT",
         "first_name": "Renamed",
         "last_name": "Admin",
         "email": "new.admin@example.test",
@@ -476,8 +476,8 @@
         "metadata": {
           "a": 1
         },
-        "created_at": "2026-11-21T15:36:35.068Z",
-        "updated_at": "2026-11-21T15:36:35.159Z",
+        "created_at": "2026-12-22T05:22:21.953Z",
+        "updated_at": "2026-12-22T05:22:22.032Z",
         "deleted_at": null
       }
     }
@@ -523,7 +523,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "user_01M7ZC13ZW9V4N99V62FKM1BHJ",
+      "id": "user_01MAE36QM14QH3J61F652FYQRT",
       "object": "user",
       "deleted": true
     }
@@ -540,7 +540,7 @@
     },
     "body": {
       "type": "not_found",
-      "message": "User with id: user_01M7ZC13ZW9V4N99V62FKM1BHJ was not found"
+      "message": "User with id: user_01MAE36QM14QH3J61F652FYQRT was not found"
     }
   },
   "providers_after": {
@@ -583,7 +583,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "invite_01M7ZC13VQQGXMRRCA32SYHBVJ",
+      "id": "invite_01MAE36QGWMDSAWXTZE4RR6EZD",
       "object": "invite",
       "deleted": true
     }
@@ -600,7 +600,7 @@
     },
     "body": {
       "type": "not_found",
-      "message": "Invite with id: invite_01M7ZC13VQQGXMRRCA32SYHBVJ was not found"
+      "message": "Invite with id: invite_01MAE36QGWMDSAWXTZE4RR6EZD was not found"
     }
   },
   "list_final": {

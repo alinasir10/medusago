@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUzMjIsImV4cCI6MTc5NTM2MTcyMn0.62pUS6nESd6p9cSYMrAjd03aqmvje8TUHjmUQKyfHfA"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY5MTEsImV4cCI6MTc5ODAwMzMxMX0.Uvcb-rI_5uJa_hApa8fL53pKNpJrGqoXi3Ub9Pz75Oo"
     }
   },
   "products": {
@@ -52,12 +52,12 @@
     },
     "body": {
       "sales_channel": {
-        "id": "sc_01M7ZBYXGHFN8QFXSTT1PDZN4Z",
+        "id": "sc_01MAE35SEGP8XG0WXFTA8MYA79",
         "name": "Marketplace",
         "description": "Third party",
         "is_disabled": true,
-        "created_at": "2026-11-21T15:35:22.897Z",
-        "updated_at": "2026-11-21T15:35:22.897Z",
+        "created_at": "2026-12-22T05:21:51.056Z",
+        "updated_at": "2026-12-22T05:21:51.056Z",
         "deleted_at": null,
         "metadata": {
           "a": 1
@@ -80,7 +80,7 @@
         "name": "POS",
         "is_disabled": false,
         "description": null,
-        "id": "sc_01M7ZBYXGVM5Q03EPA7H603W8F"
+        "id": "sc_01MAE35SEQ74T0MY3DZDSZQZRS"
       }
     }
   },
@@ -126,12 +126,12 @@
     },
     "body": {
       "sales_channel": {
-        "id": "sc_01M7ZBYXGHFN8QFXSTT1PDZN4Z",
+        "id": "sc_01MAE35SEGP8XG0WXFTA8MYA79",
         "name": "Marketplace",
         "description": "Third party",
         "is_disabled": true,
-        "created_at": "2026-11-21T15:35:22.897Z",
-        "updated_at": "2026-11-21T15:35:22.897Z",
+        "created_at": "2026-12-22T05:21:51.056Z",
+        "updated_at": "2026-12-22T05:21:51.056Z",
         "deleted_at": null,
         "metadata": {
           "a": 1
@@ -151,12 +151,12 @@
     },
     "body": {
       "sales_channel": {
-        "id": "sc_01M7ZBYXGHFN8QFXSTT1PDZN4Z",
+        "id": "sc_01MAE35SEGP8XG0WXFTA8MYA79",
         "name": "Market",
         "description": null,
         "is_disabled": false,
-        "created_at": "2026-11-21T15:35:22.897Z",
-        "updated_at": "2026-11-21T15:35:22.928Z",
+        "created_at": "2026-12-22T05:21:51.056Z",
+        "updated_at": "2026-12-22T05:21:51.082Z",
         "deleted_at": null,
         "metadata": {
           "a": 1,
@@ -192,7 +192,7 @@
     },
     "body": {
       "sales_channel": {
-        "id": "sc_01M7ZBYXGHFN8QFXSTT1PDZN4Z",
+        "id": "sc_01MAE35SEGP8XG0WXFTA8MYA79",
         "name": "Market"
       }
     }
@@ -213,7 +213,7 @@
         "sales_channels": [
           {
             "name": "Market",
-            "id": "sc_01M7ZBYXGHFN8QFXSTT1PDZN4Z"
+            "id": "sc_01MAE35SEGP8XG0WXFTA8MYA79"
           }
         ]
       }
@@ -257,7 +257,7 @@
     },
     "body": {
       "sales_channel": {
-        "id": "sc_01M7ZBYXGHFN8QFXSTT1PDZN4Z"
+        "id": "sc_01MAE35SEGP8XG0WXFTA8MYA79"
       }
     }
   },
@@ -324,7 +324,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "sc_01M7ZBYXGHFN8QFXSTT1PDZN4Z",
+      "id": "sc_01MAE35SEGP8XG0WXFTA8MYA79",
       "object": "sales-channel",
       "deleted": true
     }
@@ -341,7 +341,7 @@
     },
     "body": {
       "type": "not_found",
-      "message": "Sales channel with id: sc_01M7ZBYXGHFN8QFXSTT1PDZN4Z not found"
+      "message": "Sales channel with id: sc_01MAE35SEGP8XG0WXFTA8MYA79 not found"
     }
   },
   "product_channels_after": {
@@ -386,7 +386,7 @@
         {
           "name": "POS",
           "is_disabled": false,
-          "id": "sc_01M7ZBYXGVM5Q03EPA7H603W8F"
+          "id": "sc_01MAE35SEQ74T0MY3DZDSZQZRS"
         },
         {
           "name": "Webshop",

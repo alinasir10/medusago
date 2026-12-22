@@ -1,0 +1,260 @@
+[
+ {
+  "name": "login",
+  "method": "POST",
+  "path": "/auth/user/emailpass",
+  "body": {
+   "email": "admin@medusa-test.com",
+   "password": "supersecret"
+  }
+ },
+ {
+  "name": "pk",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/api-keys",
+  "body": {
+   "title": "Store",
+   "type": "publishable"
+  }
+ },
+ {
+  "name": "channels",
+  "method": "GET",
+  "bearer": "login",
+  "path": "/admin/sales-channels?order=name&fields=id,name"
+ },
+ {
+  "name": "link",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/api-keys/{{pk.api_key.id}}/sales-channels?fields=id",
+  "body": {
+   "add": [
+    "{{channels.sales_channels.0.id}}"
+   ]
+  }
+ },
+ {
+  "name": "regions",
+  "method": "GET",
+  "path": "/store/regions?order=name&fields=id,name",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "collection",
+  "method": "GET",
+  "bearer": "login",
+  "path": "/admin/collections?handle=summer&fields=id"
+ },
+ {
+  "name": "category",
+  "method": "GET",
+  "bearer": "login",
+  "path": "/admin/product-categories?handle=shirts&fields=id"
+ },
+ {
+  "name": "tag",
+  "method": "GET",
+  "bearer": "login",
+  "path": "/admin/product-tags?value=sale&fields=id"
+ },
+ {
+  "name": "type",
+  "method": "GET",
+  "bearer": "login",
+  "path": "/admin/product-types?value=Apparel&fields=id"
+ },
+ {
+  "name": "p_draft",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/products?fields=id",
+  "body": {
+   "title": "Draft",
+   "status": "draft",
+   "collection_id": "{{collection.collections.0.id}}",
+   "type_id": "{{type.product_types.0.id}}",
+   "tags": [
+    {
+     "id": "{{tag.product_tags.0.id}}"
+    }
+   ],
+   "categories": [
+    {
+     "id": "{{category.product_categories.0.id}}"
+    }
+   ],
+   "options": [
+    {
+     "title": "Size",
+     "values": [
+      "S"
+     ]
+    }
+   ],
+   "sales_channels": [
+    {
+     "id": "{{channels.sales_channels.0.id}}"
+    }
+   ]
+  }
+ },
+ {
+  "name": "p_other",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/products?fields=id",
+  "body": {
+   "title": "Other channel",
+   "status": "published",
+   "collection_id": "{{collection.collections.0.id}}",
+   "type_id": "{{type.product_types.0.id}}",
+   "tags": [
+    {
+     "id": "{{tag.product_tags.0.id}}"
+    }
+   ],
+   "categories": [
+    {
+     "id": "{{category.product_categories.0.id}}"
+    }
+   ],
+   "options": [
+    {
+     "title": "Size",
+     "values": [
+      "S"
+     ]
+    }
+   ],
+   "sales_channels": [
+    {
+     "id": "{{channels.sales_channels.1.id}}"
+    }
+   ]
+  }
+ },
+ {
+  "name": "p_none",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/products?fields=id",
+  "body": {
+   "title": "No channel",
+   "status": "published",
+   "collection_id": "{{collection.collections.0.id}}",
+   "type_id": "{{type.product_types.0.id}}",
+   "tags": [
+    {
+     "id": "{{tag.product_tags.0.id}}"
+    }
+   ],
+   "categories": [
+    {
+     "id": "{{category.product_categories.0.id}}"
+    }
+   ],
+   "options": [
+    {
+     "title": "Size",
+     "values": [
+      "S"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "name": "collections",
+  "method": "GET",
+  "path": "/store/collections?handle=summer&fields=id,products.id,products.title,products.status",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "collections_one",
+  "method": "GET",
+  "path": "/store/collections/{{collections.collections.0.id}}?fields=id,products.id,products.title,products.status",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "product_categories",
+  "method": "GET",
+  "path": "/store/product-categories?handle=shirts&fields=id,products.id,products.title,products.status",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "product_categories_one",
+  "method": "GET",
+  "path": "/store/product-categories/{{product_categories.product_categories.0.id}}?fields=id,products.id,products.title,products.status",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "product_tags",
+  "method": "GET",
+  "path": "/store/product-tags?value=sale&fields=id,products.id,products.title,products.status",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "product_tags_one",
+  "method": "GET",
+  "path": "/store/product-tags/{{product_tags.product_tags.0.id}}?fields=id,products.id,products.title,products.status",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "product_types",
+  "method": "GET",
+  "path": "/store/product-types?value=Apparel&fields=id,products.id,products.title,products.status",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "product_types_one",
+  "method": "GET",
+  "path": "/store/product-types/{{product_types.product_types.0.id}}?fields=id,products.id,products.title,products.status",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "pk2",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/api-keys",
+  "body": {
+   "title": "Empty",
+   "type": "publishable"
+  }
+ },
+ {
+  "name": "no_channels",
+  "method": "GET",
+  "path": "/store/collections?handle=summer&fields=id,products.id",
+  "headers": {
+   "x-publishable-api-key": "{{pk2.api_key.token}}"
+  }
+ },
+ {
+  "name": "options",
+  "method": "GET",
+  "path": "/store/product-options?fields=id,title,products.id&order=title",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ }
+]

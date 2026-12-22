@@ -1,0 +1,298 @@
+[
+ {
+  "name": "login",
+  "method": "POST",
+  "path": "/auth/user/emailpass",
+  "body": {
+   "email": "admin@medusa-test.com",
+   "password": "supersecret"
+  }
+ },
+ {
+  "name": "pk",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/api-keys",
+  "body": {
+   "title": "Store",
+   "type": "publishable"
+  }
+ },
+ {
+  "name": "channels",
+  "method": "GET",
+  "bearer": "login",
+  "path": "/admin/sales-channels?order=name&fields=id,name"
+ },
+ {
+  "name": "link",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/api-keys/{{pk.api_key.id}}/sales-channels?fields=id",
+  "body": {
+   "add": [
+    "{{channels.sales_channels.0.id}}"
+   ]
+  }
+ },
+ {
+  "name": "regions",
+  "method": "GET",
+  "path": "/store/regions?order=name&fields=id,name",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "products",
+  "method": "GET",
+  "path": "/store/products?fields=id,title,variants.id,variants.sku&order=title",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "create",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/promotions?fields=id,code,*application_method",
+  "body": {
+   "code": "MIN3",
+   "type": "standard",
+   "status": "active",
+   "application_method": {
+    "type": "percentage",
+    "target_type": "items",
+    "allocation": "across",
+    "value": 10,
+    "line_item_min_quantity": 3
+   }
+  }
+ },
+ {
+  "name": "zero",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/promotions?fields=id,code,*application_method",
+  "body": {
+   "code": "BAD1",
+   "type": "standard",
+   "status": "active",
+   "application_method": {
+    "type": "percentage",
+    "target_type": "items",
+    "allocation": "across",
+    "value": 10,
+    "line_item_min_quantity": 0
+   }
+  }
+ },
+ {
+  "name": "decimal",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/promotions?fields=id,code,*application_method",
+  "body": {
+   "code": "BAD2",
+   "type": "standard",
+   "status": "active",
+   "application_method": {
+    "type": "percentage",
+    "target_type": "items",
+    "allocation": "across",
+    "value": 10,
+    "line_item_min_quantity": 1.5
+   }
+  }
+ },
+ {
+  "name": "order_target",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/promotions?fields=id,code,*application_method",
+  "body": {
+   "code": "BAD3",
+   "type": "standard",
+   "status": "active",
+   "application_method": {
+    "type": "percentage",
+    "target_type": "order",
+    "allocation": "across",
+    "value": 5,
+    "line_item_min_quantity": 3
+   }
+  }
+ },
+ {
+  "name": "buyget",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/promotions?fields=id,code,*application_method",
+  "body": {
+   "code": "BAD4",
+   "type": "buyget",
+   "application_method": {
+    "type": "percentage",
+    "target_type": "items",
+    "allocation": "each",
+    "value": 100,
+    "max_quantity": 1,
+    "apply_to_quantity": 1,
+    "buy_rules_min_quantity": 2,
+    "line_item_min_quantity": 2,
+    "buy_rules": [
+     {
+      "attribute": "items.product.id",
+      "operator": "in",
+      "values": [
+       "{{products.products.1.id}}"
+      ]
+     }
+    ],
+    "target_rules": [
+     {
+      "attribute": "items.product.id",
+      "operator": "in",
+      "values": [
+       "{{products.products.1.id}}"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "cart",
+  "method": "POST",
+  "path": "/store/carts?fields=id,total,discount_total,promotions.code,items.id,items.quantity,items.adjustments.code,items.adjustments.amount",
+  "body": {
+   "region_id": "{{regions.regions.0.id}}",
+   "shipping_address": {
+    "country_code": "de"
+   },
+   "items": [
+    {
+     "variant_id": "{{products.products.1.variants.0.id}}",
+     "quantity": 2
+    },
+    {
+     "variant_id": "{{products.products.1.variants.1.id}}",
+     "quantity": 3
+    }
+   ]
+  },
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "apply",
+  "method": "POST",
+  "path": "/store/carts/{{cart.cart.id}}/promotions?fields=id,total,discount_total,promotions.code,items.id,items.quantity,items.adjustments.code,items.adjustments.amount",
+  "body": {
+   "promo_codes": [
+    "MIN3"
+   ]
+  },
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "unset",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/promotions/{{create.promotion.id}}?fields=id,code,*application_method",
+  "body": {
+   "application_method": {
+    "line_item_min_quantity": null
+   }
+  }
+ },
+ {
+  "name": "apply_unset",
+  "method": "POST",
+  "path": "/store/carts/{{cart.cart.id}}/promotions?fields=id,total,discount_total,promotions.code,items.id,items.quantity,items.adjustments.code,items.adjustments.amount",
+  "body": {
+   "promo_codes": [
+    "MIN3"
+   ]
+  },
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "set_again",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/promotions/{{create.promotion.id}}?fields=id,code,*application_method",
+  "body": {
+   "application_method": {
+    "line_item_min_quantity": 2
+   }
+  }
+ },
+ {
+  "name": "retarget",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/promotions/{{create.promotion.id}}?fields=id,code,*application_method",
+  "body": {
+   "application_method": {
+    "target_type": "shipping_methods",
+    "allocation": "across"
+   }
+  }
+ },
+ {
+  "name": "each",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/promotions?fields=id,code,*application_method",
+  "body": {
+   "code": "EACH2",
+   "type": "standard",
+   "status": "active",
+   "application_method": {
+    "type": "fixed",
+    "currency_code": "eur",
+    "target_type": "items",
+    "allocation": "each",
+    "value": 1,
+    "max_quantity": 2
+   }
+  }
+ },
+ {
+  "name": "each_same_variant",
+  "method": "POST",
+  "path": "/store/carts/{{cart.cart.id}}/line-items?fields=id,total,discount_total,promotions.code,items.id,items.quantity,items.adjustments.code,items.adjustments.amount",
+  "body": {
+   "variant_id": "{{products.products.1.variants.0.id}}",
+   "quantity": 2,
+   "metadata": {
+    "gift": true
+   }
+  },
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "apply_each",
+  "method": "POST",
+  "path": "/store/carts/{{cart.cart.id}}/promotions?fields=id,total,discount_total,promotions.code,items.id,items.quantity,items.adjustments.code,items.adjustments.amount",
+  "body": {
+   "promo_codes": [
+    "EACH2"
+   ]
+  },
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  },
+  "unordered": [
+   "cart.items"
+  ]
+ }
+]

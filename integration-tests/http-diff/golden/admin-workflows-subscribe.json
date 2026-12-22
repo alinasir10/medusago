@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzU0OTIsImV4cCI6MTc5NTM2MTg5Mn0.rYfbgTeiJJLbgbdV0oivFojBbFm_dZiDWSaiqbhrZ74"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY5NTksImV4cCI6MTc5ODAwMzM1OX0.kK9uStDswGbVoph0MlXvxA1GwiIiWbnviT9aon9gm1g"
     }
   },
   "events_types": {
@@ -37,23 +37,23 @@
           "step": {
             "stepFailed": false,
             "id": "_root.create-product-types",
-            "uuid": "01M7ZC3Z2P0B8Z0MQJ6NJCTYN2",
+            "uuid": "01MAE3762YV7AAQAFYZKZF3QR7",
             "depth": 1,
             "definition": {
               "action": "create-product-types",
-              "uuid": "01M7ZC3Z2P0B8Z0MQJ6NJCTYN2",
+              "uuid": "01MAE3762YV7AAQAFYZKZF3QR7",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795275493558,
+            "lastAttempt": 1797916960872,
             "next": [
               "_root.create-product-types.productTypesCreated"
             ],
             "_v": 0,
-            "startedAt": 1795275493558
+            "startedAt": 1797916960872
           }
         },
         {
@@ -63,32 +63,32 @@
           "step": {
             "stepFailed": false,
             "id": "_root.create-product-types",
-            "uuid": "01M7ZC3Z2P0B8Z0MQJ6NJCTYN2",
+            "uuid": "01MAE3762YV7AAQAFYZKZF3QR7",
             "depth": 1,
             "definition": {
               "action": "create-product-types",
-              "uuid": "01M7ZC3Z2P0B8Z0MQJ6NJCTYN2",
+              "uuid": "01MAE3762YV7AAQAFYZKZF3QR7",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795275493558,
+            "lastAttempt": 1797916960872,
             "next": [
               "_root.create-product-types.productTypesCreated"
             ],
             "_v": 0,
-            "startedAt": 1795275493558
+            "startedAt": 1797916960872
           },
           "response": [
             {
-              "id": "ptyp_01M7ZC445RGK00KJJP7TD8789F",
+              "id": "ptyp_01MAE37A3988DEJC4X8N3AC5CK",
               "value": "sse-type-a",
               "external_id": null,
               "metadata": null,
-              "created_at": "2026-11-21T15:38:13.560Z",
-              "updated_at": "2026-11-21T15:38:13.560Z",
+              "created_at": "2026-12-22T05:22:40.873Z",
+              "updated_at": "2026-12-22T05:22:40.873Z",
               "deleted_at": null,
               "products": []
             }
@@ -101,23 +101,23 @@
           "step": {
             "stepFailed": false,
             "id": "_root.create-product-types.productTypesCreated",
-            "uuid": "01M7ZC3Z2PRZ6Y7J8BFFTRVNEM",
+            "uuid": "01MAE3762YHR479MCSEZQ38Z56",
             "depth": 2,
             "definition": {
               "action": "productTypesCreated",
-              "uuid": "01M7ZC3Z2PRZ6Y7J8BFFTRVNEM",
+              "uuid": "01MAE3762YHR479MCSEZQ38Z56",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795275493567,
+            "lastAttempt": 1797916960875,
             "next": [
               "_root.create-product-types.productTypesCreated.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795275493567
+            "startedAt": 1797916960875
           }
         },
         {
@@ -127,23 +127,23 @@
           "step": {
             "stepFailed": false,
             "id": "_root.create-product-types.productTypesCreated",
-            "uuid": "01M7ZC3Z2PRZ6Y7J8BFFTRVNEM",
+            "uuid": "01MAE3762YHR479MCSEZQ38Z56",
             "depth": 2,
             "definition": {
               "action": "productTypesCreated",
-              "uuid": "01M7ZC3Z2PRZ6Y7J8BFFTRVNEM",
+              "uuid": "01MAE3762YHR479MCSEZQ38Z56",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795275493567,
+            "lastAttempt": 1797916960875,
             "next": [
               "_root.create-product-types.productTypesCreated.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795275493567
+            "startedAt": 1797916960875
           }
         },
         {
@@ -153,21 +153,21 @@
           "step": {
             "stepFailed": false,
             "id": "_root.create-product-types.productTypesCreated.emit-event-step",
-            "uuid": "01M7ZC3Z2PPHJ4GFBW5QSHMP8V",
+            "uuid": "01MAE3762Y03GQQERGR6VMW96N",
             "depth": 3,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZC3Z2PPHJ4GFBW5QSHMP8V",
+              "uuid": "01MAE3762Y03GQQERGR6VMW96N",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795275493567,
+            "lastAttempt": 1797916960876,
             "next": [],
             "_v": 0,
-            "startedAt": 1795275493567
+            "startedAt": 1797916960876
           }
         },
         {
@@ -177,24 +177,24 @@
           "step": {
             "stepFailed": false,
             "id": "_root.create-product-types.productTypesCreated.emit-event-step",
-            "uuid": "01M7ZC3Z2PPHJ4GFBW5QSHMP8V",
+            "uuid": "01MAE3762Y03GQQERGR6VMW96N",
             "depth": 3,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZC3Z2PPHJ4GFBW5QSHMP8V",
+              "uuid": "01MAE3762Y03GQQERGR6VMW96N",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795275493567,
+            "lastAttempt": 1797916960876,
             "next": [],
             "_v": 0,
-            "startedAt": 1795275493567
+            "startedAt": 1797916960876
           },
           "response": {
-            "eventGroupId": "01M7ZC445N4B1VCB0JCFRHQHJP",
+            "eventGroupId": "01MAE37A35Q28M8ZER8HK7T3ED",
             "eventName": "product-type.created"
           }
         },
@@ -204,12 +204,12 @@
           "transaction_id": "sse-types-1",
           "result": [
             {
-              "id": "ptyp_01M7ZC445RGK00KJJP7TD8789F",
+              "id": "ptyp_01MAE37A3988DEJC4X8N3AC5CK",
               "value": "sse-type-a",
               "external_id": null,
               "metadata": null,
-              "created_at": "2026-11-21T15:38:13.560Z",
-              "updated_at": "2026-11-21T15:38:13.560Z",
+              "created_at": "2026-12-22T05:22:40.873Z",
+              "updated_at": "2026-12-22T05:22:40.873Z",
               "deleted_at": null,
               "products": []
             }
@@ -262,23 +262,23 @@
           "step": {
             "stepFailed": false,
             "id": "_root.create-product-types",
-            "uuid": "01M7ZC3Z2P0B8Z0MQJ6NJCTYN2",
+            "uuid": "01MAE3762YV7AAQAFYZKZF3QR7",
             "depth": 1,
             "definition": {
               "action": "create-product-types",
-              "uuid": "01M7ZC3Z2P0B8Z0MQJ6NJCTYN2",
+              "uuid": "01MAE3762YV7AAQAFYZKZF3QR7",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795275495079,
+            "lastAttempt": 1797916962386,
             "next": [
               "_root.create-product-types.productTypesCreated"
             ],
             "_v": 0,
-            "startedAt": 1795275495079
+            "startedAt": 1797916962386
           }
         },
         {
@@ -288,23 +288,23 @@
           "step": {
             "stepFailed": true,
             "id": "_root.create-product-types",
-            "uuid": "01M7ZC3Z2P0B8Z0MQJ6NJCTYN2",
+            "uuid": "01MAE3762YV7AAQAFYZKZF3QR7",
             "depth": 1,
             "definition": {
               "action": "create-product-types",
-              "uuid": "01M7ZC3Z2P0B8Z0MQJ6NJCTYN2",
+              "uuid": "01MAE3762YV7AAQAFYZKZF3QR7",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795275495096,
+            "lastAttempt": 1797916962392,
             "next": [
               "_root.create-product-types.productTypesCreated"
             ],
             "_v": 0,
-            "startedAt": 1795275495079,
+            "startedAt": 1797916962386,
             "retryRescheduledAt": null
           },
           "errors": [
@@ -316,7 +316,7 @@
                 "name": "Error",
                 "__isMedusaError": true,
                 "type": "invalid_data",
-                "date": "2026-11-21T15:38:15.088Z"
+                "date": "2026-12-22T05:22:42.390Z"
               }
             }
           ]
@@ -333,23 +333,23 @@
           "step": {
             "stepFailed": true,
             "id": "_root.create-product-types",
-            "uuid": "01M7ZC3Z2P0B8Z0MQJ6NJCTYN2",
+            "uuid": "01MAE3762YV7AAQAFYZKZF3QR7",
             "depth": 1,
             "definition": {
               "action": "create-product-types",
-              "uuid": "01M7ZC3Z2P0B8Z0MQJ6NJCTYN2",
+              "uuid": "01MAE3762YV7AAQAFYZKZF3QR7",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795275495096,
+            "lastAttempt": 1797916962392,
             "next": [
               "_root.create-product-types.productTypesCreated"
             ],
             "_v": 0,
-            "startedAt": 1795275495079,
+            "startedAt": 1797916962386,
             "retryRescheduledAt": null
           }
         },
@@ -360,23 +360,23 @@
           "step": {
             "stepFailed": true,
             "id": "_root.create-product-types",
-            "uuid": "01M7ZC3Z2P0B8Z0MQJ6NJCTYN2",
+            "uuid": "01MAE3762YV7AAQAFYZKZF3QR7",
             "depth": 1,
             "definition": {
               "action": "create-product-types",
-              "uuid": "01M7ZC3Z2P0B8Z0MQJ6NJCTYN2",
+              "uuid": "01MAE3762YV7AAQAFYZKZF3QR7",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795275495096,
+            "lastAttempt": 1797916962392,
             "next": [
               "_root.create-product-types.productTypesCreated"
             ],
             "_v": 0,
-            "startedAt": 1795275495079,
+            "startedAt": 1797916962386,
             "retryRescheduledAt": null
           },
           "response": {}
@@ -394,7 +394,7 @@
                 "name": "Error",
                 "__isMedusaError": true,
                 "type": "invalid_data",
-                "date": "2026-11-21T15:38:15.088Z"
+                "date": "2026-12-22T05:22:42.390Z"
               }
             }
           ]
@@ -441,23 +441,23 @@
           "step": {
             "stepFailed": false,
             "id": "_root.validate-product-input",
-            "uuid": "01M7ZC3Z2C463S9888AM7JTS3W",
+            "uuid": "01MAE3762NW9EP75MR98K4KEWB",
             "depth": 1,
             "definition": {
               "action": "validate-product-input",
-              "uuid": "01M7ZC3Z2C463S9888AM7JTS3W",
+              "uuid": "01MAE3762NW9EP75MR98K4KEWB",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795275496613,
+            "lastAttempt": 1797916963899,
             "next": [
               "_root.validate-product-input.create-products"
             ],
             "_v": 0,
-            "startedAt": 1795275496613
+            "startedAt": 1797916963899
           }
         },
         {
@@ -467,23 +467,23 @@
           "step": {
             "stepFailed": false,
             "id": "_root.validate-product-input",
-            "uuid": "01M7ZC3Z2C463S9888AM7JTS3W",
+            "uuid": "01MAE3762NW9EP75MR98K4KEWB",
             "depth": 1,
             "definition": {
               "action": "validate-product-input",
-              "uuid": "01M7ZC3Z2C463S9888AM7JTS3W",
+              "uuid": "01MAE3762NW9EP75MR98K4KEWB",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795275496613,
+            "lastAttempt": 1797916963899,
             "next": [
               "_root.validate-product-input.create-products"
             ],
             "_v": 0,
-            "startedAt": 1795275496613
+            "startedAt": 1797916963899
           }
         },
         {
@@ -493,23 +493,23 @@
           "step": {
             "stepFailed": false,
             "id": "_root.validate-product-input.create-products",
-            "uuid": "01M7ZC3Z2CGTJRTFVMYJEZWQ2V",
+            "uuid": "01MAE3762NTSANFXN3TPJ4MF9X",
             "depth": 2,
             "definition": {
               "action": "create-products",
-              "uuid": "01M7ZC3Z2CGTJRTFVMYJEZWQ2V",
+              "uuid": "01MAE3762NTSANFXN3TPJ4MF9X",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795275496613,
+            "lastAttempt": 1797916963899,
             "next": [
               "_root.validate-product-input.create-products.associate-products-with-channels"
             ],
             "_v": 0,
-            "startedAt": 1795275496613
+            "startedAt": 1797916963899
           }
         },
         {
@@ -519,27 +519,27 @@
           "step": {
             "stepFailed": false,
             "id": "_root.validate-product-input.create-products",
-            "uuid": "01M7ZC3Z2CGTJRTFVMYJEZWQ2V",
+            "uuid": "01MAE3762NTSANFXN3TPJ4MF9X",
             "depth": 2,
             "definition": {
               "action": "create-products",
-              "uuid": "01M7ZC3Z2CGTJRTFVMYJEZWQ2V",
+              "uuid": "01MAE3762NTSANFXN3TPJ4MF9X",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795275496613,
+            "lastAttempt": 1797916963899,
             "next": [
               "_root.validate-product-input.create-products.associate-products-with-channels"
             ],
             "_v": 0,
-            "startedAt": 1795275496613
+            "startedAt": 1797916963899
           },
           "response": [
             {
-              "id": "prod_01M7ZC475A3D9W75C1TRWYFDA1",
+              "id": "prod_01MAE37D1Y29YNWPHZJ2W2X1WW",
               "title": "SSE Hoodie",
               "handle": "sse-hoodie",
               "subtitle": null,
@@ -562,29 +562,29 @@
               "type": null,
               "collection_id": null,
               "collection": null,
-              "created_at": "2026-11-21T15:38:16.620Z",
-              "updated_at": "2026-11-21T15:38:16.620Z",
+              "created_at": "2026-12-22T05:22:43.903Z",
+              "updated_at": "2026-12-22T05:22:43.903Z",
               "deleted_at": null,
               "variants": [],
               "tags": [],
               "options": [
                 {
-                  "id": "opt_01M7ZC475AD3RSB8C4Z07EPV6M",
+                  "id": "opt_01MAE37D1YZME8S2MXAFFK9QWS",
                   "title": "Size",
                   "is_exclusive": true,
                   "metadata": null,
-                  "created_at": "2026-11-21T15:38:16.620Z",
-                  "updated_at": "2026-11-21T15:38:16.620Z",
+                  "created_at": "2026-12-22T05:22:43.903Z",
+                  "updated_at": "2026-12-22T05:22:43.903Z",
                   "deleted_at": null,
                   "values": [
                     {
-                      "id": "optval_01M7ZC475C4JK4QK7D8KRZD00S",
+                      "id": "optval_01MAE37D1ZEJNW14EEZ26GXB1Q",
                       "value": "S",
-                      "rank": null,
+                      "rank": 0,
                       "metadata": null,
-                      "option_id": "opt_01M7ZC475AD3RSB8C4Z07EPV6M",
-                      "created_at": "2026-11-21T15:38:16.620Z",
-                      "updated_at": "2026-11-21T15:38:16.620Z",
+                      "option_id": "opt_01MAE37D1YZME8S2MXAFFK9QWS",
+                      "created_at": "2026-12-22T05:22:43.903Z",
+                      "updated_at": "2026-12-22T05:22:43.903Z",
                       "deleted_at": null,
                       "variants": [],
                       "product_options": []
@@ -605,23 +605,23 @@
           "step": {
             "stepFailed": false,
             "id": "_root.validate-product-input.create-products.associate-products-with-channels",
-            "uuid": "01M7ZC3Z2C4J1RDT4HYBFPSS7B",
+            "uuid": "01MAE3762NF48C38E4262W3XM5",
             "depth": 3,
             "definition": {
               "action": "associate-products-with-channels",
-              "uuid": "01M7ZC3Z2C4J1RDT4HYBFPSS7B",
+              "uuid": "01MAE3762NF48C38E4262W3XM5",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795275496655,
+            "lastAttempt": 1797916963934,
             "next": [
               "_root.validate-product-input.create-products.associate-products-with-channels.create-remote-links"
             ],
             "_v": 0,
-            "startedAt": 1795275496655
+            "startedAt": 1797916963934
           }
         },
         {
@@ -631,23 +631,23 @@
           "step": {
             "stepFailed": false,
             "id": "_root.validate-product-input.create-products.associate-products-with-channels",
-            "uuid": "01M7ZC3Z2C4J1RDT4HYBFPSS7B",
+            "uuid": "01MAE3762NF48C38E4262W3XM5",
             "depth": 3,
             "definition": {
               "action": "associate-products-with-channels",
-              "uuid": "01M7ZC3Z2C4J1RDT4HYBFPSS7B",
+              "uuid": "01MAE3762NF48C38E4262W3XM5",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795275496655,
+            "lastAttempt": 1797916963934,
             "next": [
               "_root.validate-product-input.create-products.associate-products-with-channels.create-remote-links"
             ],
             "_v": 0,
-            "startedAt": 1795275496655
+            "startedAt": 1797916963934
           },
           "response": []
         },
@@ -658,23 +658,23 @@
           "step": {
             "stepFailed": false,
             "id": "_root.validate-product-input.create-products.associate-products-with-channels.create-remote-links",
-            "uuid": "01M7ZC3Z2CXW6R22Q89NEYXB3S",
+            "uuid": "01MAE3762N39KEN7CR0H9KH58S",
             "depth": 4,
             "definition": {
               "action": "create-remote-links",
-              "uuid": "01M7ZC3Z2CXW6R22Q89NEYXB3S",
+              "uuid": "01MAE3762N39KEN7CR0H9KH58S",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795275496655,
+            "lastAttempt": 1797916963935,
             "next": [
               "_root.validate-product-input.create-products.associate-products-with-channels.create-remote-links.create-product-variants-as-step"
             ],
             "_v": 0,
-            "startedAt": 1795275496655
+            "startedAt": 1797916963935
           }
         },
         {
@@ -684,23 +684,23 @@
           "step": {
             "stepFailed": false,
             "id": "_root.validate-product-input.create-products.associate-products-with-channels.create-remote-links",
-            "uuid": "01M7ZC3Z2CXW6R22Q89NEYXB3S",
+            "uuid": "01MAE3762N39KEN7CR0H9KH58S",
             "depth": 4,
             "definition": {
               "action": "create-remote-links",
-              "uuid": "01M7ZC3Z2CXW6R22Q89NEYXB3S",
+              "uuid": "01MAE3762N39KEN7CR0H9KH58S",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795275496655,
+            "lastAttempt": 1797916963935,
             "next": [
               "_root.validate-product-input.create-products.associate-products-with-channels.create-remote-links.create-product-variants-as-step"
             ],
             "_v": 0,
-            "startedAt": 1795275496655
+            "startedAt": 1797916963935
           },
           "response": []
         },
@@ -711,26 +711,26 @@
           "step": {
             "stepFailed": false,
             "id": "_root.validate-product-input.create-products.associate-products-with-channels.create-remote-links.create-product-variants-as-step",
-            "uuid": "01M7ZC3Z2CVBYSABCDBSRBABBK",
+            "uuid": "01MAE3762NNQJYAK5M9S9P0RP8",
             "depth": 5,
             "definition": {
               "action": "create-product-variants-as-step",
               "name": "create-product-variants-as-step",
               "async": false,
               "nested": false,
-              "uuid": "01M7ZC3Z2CVBYSABCDBSRBABBK",
+              "uuid": "01MAE3762NNQJYAK5M9S9P0RP8",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795275496655,
+            "lastAttempt": 1797916963935,
             "next": [
               "_root.validate-product-input.create-products.associate-products-with-channels.create-remote-links.create-product-variants-as-step.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795275496655
+            "startedAt": 1797916963935
           }
         },
         {
@@ -740,30 +740,30 @@
           "step": {
             "stepFailed": false,
             "id": "_root.validate-product-input.create-products.associate-products-with-channels.create-remote-links.create-product-variants-as-step",
-            "uuid": "01M7ZC3Z2CVBYSABCDBSRBABBK",
+            "uuid": "01MAE3762NNQJYAK5M9S9P0RP8",
             "depth": 5,
             "definition": {
               "action": "create-product-variants-as-step",
               "name": "create-product-variants-as-step",
               "async": false,
               "nested": false,
-              "uuid": "01M7ZC3Z2CVBYSABCDBSRBABBK",
+              "uuid": "01MAE3762NNQJYAK5M9S9P0RP8",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795275496655,
+            "lastAttempt": 1797916963935,
             "next": [
               "_root.validate-product-input.create-products.associate-products-with-channels.create-remote-links.create-product-variants-as-step.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795275496655
+            "startedAt": 1797916963935
           },
           "response": [
             {
-              "id": "variant_01M7ZC476PWG8NQ3Q9MNT5Z0W9",
+              "id": "variant_01MAE37D38RF8M5A3PE1KEXTSC",
               "title": "S",
               "sku": null,
               "barcode": null,
@@ -782,29 +782,29 @@
               "metadata": null,
               "variant_rank": 0,
               "thumbnail": null,
-              "product_id": "prod_01M7ZC475A3D9W75C1TRWYFDA1",
-              "created_at": "2026-11-21T15:38:16.662Z",
-              "updated_at": "2026-11-21T15:38:16.662Z",
+              "product_id": "prod_01MAE37D1Y29YNWPHZJ2W2X1WW",
+              "created_at": "2026-12-22T05:22:43.945Z",
+              "updated_at": "2026-12-22T05:22:43.945Z",
               "deleted_at": null,
               "images": [],
               "options": [
                 {
-                  "id": "optval_01M7ZC475C4JK4QK7D8KRZD00S",
+                  "id": "optval_01MAE37D1ZEJNW14EEZ26GXB1Q",
                   "value": "S",
-                  "rank": null,
+                  "rank": 0,
                   "metadata": null,
-                  "option_id": "opt_01M7ZC475AD3RSB8C4Z07EPV6M",
+                  "option_id": "opt_01MAE37D1YZME8S2MXAFFK9QWS",
                   "option": {
-                    "id": "opt_01M7ZC475AD3RSB8C4Z07EPV6M",
+                    "id": "opt_01MAE37D1YZME8S2MXAFFK9QWS",
                     "title": "Size",
                     "is_exclusive": true,
                     "metadata": null,
-                    "created_at": "2026-11-21T15:38:16.620Z",
-                    "updated_at": "2026-11-21T15:38:16.620Z",
+                    "created_at": "2026-12-22T05:22:43.903Z",
+                    "updated_at": "2026-12-22T05:22:43.903Z",
                     "deleted_at": null
                   },
-                  "created_at": "2026-11-21T15:38:16.620Z",
-                  "updated_at": "2026-11-21T15:38:16.620Z",
+                  "created_at": "2026-12-22T05:22:43.903Z",
+                  "updated_at": "2026-12-22T05:22:43.903Z",
                   "deleted_at": null
                 }
               ],
@@ -819,23 +819,23 @@
           "step": {
             "stepFailed": false,
             "id": "_root.validate-product-input.create-products.associate-products-with-channels.create-remote-links.create-product-variants-as-step.emit-event-step",
-            "uuid": "01M7ZC3Z2C8AH01HN31AMWJSJM",
+            "uuid": "01MAE3762N344QPTK3A919BAYT",
             "depth": 6,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZC3Z2C8AH01HN31AMWJSJM",
+              "uuid": "01MAE3762N344QPTK3A919BAYT",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795275496716,
+            "lastAttempt": 1797916963977,
             "next": [
               "_root.validate-product-input.create-products.associate-products-with-channels.create-remote-links.create-product-variants-as-step.emit-event-step.productsCreated"
             ],
             "_v": 0,
-            "startedAt": 1795275496716
+            "startedAt": 1797916963977
           }
         },
         {
@@ -845,26 +845,26 @@
           "step": {
             "stepFailed": false,
             "id": "_root.validate-product-input.create-products.associate-products-with-channels.create-remote-links.create-product-variants-as-step.emit-event-step",
-            "uuid": "01M7ZC3Z2C8AH01HN31AMWJSJM",
+            "uuid": "01MAE3762N344QPTK3A919BAYT",
             "depth": 6,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZC3Z2C8AH01HN31AMWJSJM",
+              "uuid": "01MAE3762N344QPTK3A919BAYT",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795275496716,
+            "lastAttempt": 1797916963977,
             "next": [
               "_root.validate-product-input.create-products.associate-products-with-channels.create-remote-links.create-product-variants-as-step.emit-event-step.productsCreated"
             ],
             "_v": 0,
-            "startedAt": 1795275496716
+            "startedAt": 1797916963977
           },
           "response": {
-            "eventGroupId": "01M7ZC4750TXBHAJBC84EBDD0F",
+            "eventGroupId": "01MAE37D1S7VFGZYB6Q43DV85G",
             "eventName": "product.created"
           }
         },
@@ -875,21 +875,21 @@
           "step": {
             "stepFailed": false,
             "id": "_root.validate-product-input.create-products.associate-products-with-channels.create-remote-links.create-product-variants-as-step.emit-event-step.productsCreated",
-            "uuid": "01M7ZC3Z2C22Y8X4KDA3MXGMJ5",
+            "uuid": "01MAE3762N97SQQAXTJGBG27T2",
             "depth": 7,
             "definition": {
               "action": "productsCreated",
-              "uuid": "01M7ZC3Z2C22Y8X4KDA3MXGMJ5",
+              "uuid": "01MAE3762N97SQQAXTJGBG27T2",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795275496716,
+            "lastAttempt": 1797916963977,
             "next": [],
             "_v": 0,
-            "startedAt": 1795275496716
+            "startedAt": 1797916963977
           }
         },
         {
@@ -899,21 +899,21 @@
           "step": {
             "stepFailed": false,
             "id": "_root.validate-product-input.create-products.associate-products-with-channels.create-remote-links.create-product-variants-as-step.emit-event-step.productsCreated",
-            "uuid": "01M7ZC3Z2C22Y8X4KDA3MXGMJ5",
+            "uuid": "01MAE3762N97SQQAXTJGBG27T2",
             "depth": 7,
             "definition": {
               "action": "productsCreated",
-              "uuid": "01M7ZC3Z2C22Y8X4KDA3MXGMJ5",
+              "uuid": "01MAE3762N97SQQAXTJGBG27T2",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795275496716,
+            "lastAttempt": 1797916963977,
             "next": [],
             "_v": 0,
-            "startedAt": 1795275496716
+            "startedAt": 1797916963977
           }
         },
         {
@@ -922,7 +922,7 @@
           "transaction_id": "sse-products-1",
           "result": [
             {
-              "id": "prod_01M7ZC475A3D9W75C1TRWYFDA1",
+              "id": "prod_01MAE37D1Y29YNWPHZJ2W2X1WW",
               "title": "SSE Hoodie",
               "handle": "sse-hoodie",
               "subtitle": null,
@@ -945,12 +945,12 @@
               "type": null,
               "collection_id": null,
               "collection": null,
-              "created_at": "2026-11-21T15:38:16.620Z",
-              "updated_at": "2026-11-21T15:38:16.620Z",
+              "created_at": "2026-12-22T05:22:43.903Z",
+              "updated_at": "2026-12-22T05:22:43.903Z",
               "deleted_at": null,
               "variants": [
                 {
-                  "id": "variant_01M7ZC476PWG8NQ3Q9MNT5Z0W9",
+                  "id": "variant_01MAE37D38RF8M5A3PE1KEXTSC",
                   "title": "S",
                   "sku": null,
                   "barcode": null,
@@ -969,29 +969,29 @@
                   "metadata": null,
                   "variant_rank": 0,
                   "thumbnail": null,
-                  "product_id": "prod_01M7ZC475A3D9W75C1TRWYFDA1",
-                  "created_at": "2026-11-21T15:38:16.662Z",
-                  "updated_at": "2026-11-21T15:38:16.662Z",
+                  "product_id": "prod_01MAE37D1Y29YNWPHZJ2W2X1WW",
+                  "created_at": "2026-12-22T05:22:43.945Z",
+                  "updated_at": "2026-12-22T05:22:43.945Z",
                   "deleted_at": null,
                   "images": [],
                   "options": [
                     {
-                      "id": "optval_01M7ZC475C4JK4QK7D8KRZD00S",
+                      "id": "optval_01MAE37D1ZEJNW14EEZ26GXB1Q",
                       "value": "S",
-                      "rank": null,
+                      "rank": 0,
                       "metadata": null,
-                      "option_id": "opt_01M7ZC475AD3RSB8C4Z07EPV6M",
+                      "option_id": "opt_01MAE37D1YZME8S2MXAFFK9QWS",
                       "option": {
-                        "id": "opt_01M7ZC475AD3RSB8C4Z07EPV6M",
+                        "id": "opt_01MAE37D1YZME8S2MXAFFK9QWS",
                         "title": "Size",
                         "is_exclusive": true,
                         "metadata": null,
-                        "created_at": "2026-11-21T15:38:16.620Z",
-                        "updated_at": "2026-11-21T15:38:16.620Z",
+                        "created_at": "2026-12-22T05:22:43.903Z",
+                        "updated_at": "2026-12-22T05:22:43.903Z",
                         "deleted_at": null
                       },
-                      "created_at": "2026-11-21T15:38:16.620Z",
-                      "updated_at": "2026-11-21T15:38:16.620Z",
+                      "created_at": "2026-12-22T05:22:43.903Z",
+                      "updated_at": "2026-12-22T05:22:43.903Z",
                       "deleted_at": null
                     }
                   ],
@@ -1001,22 +1001,22 @@
               "tags": [],
               "options": [
                 {
-                  "id": "opt_01M7ZC475AD3RSB8C4Z07EPV6M",
+                  "id": "opt_01MAE37D1YZME8S2MXAFFK9QWS",
                   "title": "Size",
                   "is_exclusive": true,
                   "metadata": null,
-                  "created_at": "2026-11-21T15:38:16.620Z",
-                  "updated_at": "2026-11-21T15:38:16.620Z",
+                  "created_at": "2026-12-22T05:22:43.903Z",
+                  "updated_at": "2026-12-22T05:22:43.903Z",
                   "deleted_at": null,
                   "values": [
                     {
-                      "id": "optval_01M7ZC475C4JK4QK7D8KRZD00S",
+                      "id": "optval_01MAE37D1ZEJNW14EEZ26GXB1Q",
                       "value": "S",
-                      "rank": null,
+                      "rank": 0,
                       "metadata": null,
-                      "option_id": "opt_01M7ZC475AD3RSB8C4Z07EPV6M",
-                      "created_at": "2026-11-21T15:38:16.620Z",
-                      "updated_at": "2026-11-21T15:38:16.620Z",
+                      "option_id": "opt_01MAE37D1YZME8S2MXAFFK9QWS",
+                      "created_at": "2026-12-22T05:22:43.903Z",
+                      "updated_at": "2026-12-22T05:22:43.903Z",
                       "deleted_at": null,
                       "variants": [],
                       "product_options": []
@@ -1067,7 +1067,7 @@
       "product_types": [
         {
           "value": "sse-type-a",
-          "id": "ptyp_01M7ZC445RGK00KJJP7TD8789F"
+          "id": "ptyp_01MAE37A3988DEJC4X8N3AC5CK"
         }
       ],
       "count": 1,

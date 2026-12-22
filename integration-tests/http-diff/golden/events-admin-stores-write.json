@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzU4NjUsImV4cCI6MTc5NTM2MjI2NX0.SSms2EpA6E5LjcXuiiQfhgm8RM7ntiWrBe1bks8DPtk"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcwNTYsImV4cCI6MTc5ODAwMzQ1Nn0.GQx8rndgC5bOM0xkTDOE3dZeDrREUExbHzpfz8OCGi0"
     }
   },
   "list": {
@@ -235,7 +235,7 @@
           "a": 1
         },
         "created_at": "2026-11-09T19:54:05.054Z",
-        "updated_at": "2026-11-21T15:44:25.635Z",
+        "updated_at": "2026-12-22T05:24:16.085Z",
         "supported_currencies": [
           {
             "id": "stocur_01M70XZZX0GYPBFZT50SNMMW4E",
@@ -309,7 +309,7 @@
             "source": "store",
             "object": "store",
             "action": "updated",
-            "eventGroupId": "01M7ZCFFGWN6WJ35VQ3BE2BAJN"
+            "eventGroupId": "01MAE3A72DWNSA3H9WQ57F412H"
           },
           "options": {
             "internal": true
@@ -351,15 +351,15 @@
           "a": 1
         },
         "created_at": "2026-11-09T19:54:05.054Z",
-        "updated_at": "2026-11-21T15:44:25.691Z",
+        "updated_at": "2026-12-22T05:24:16.107Z",
         "supported_currencies": [
           {
-            "id": "stocur_01M7ZCFFJVTY59Q7S0A72FH5HS",
+            "id": "stocur_01MAE3A73CCZ1927NDJK4CGJPF",
             "currency_code": "usd",
             "is_default": true,
             "store_id": "store_01M70XZZVZGMCRNBFVVWA8Q8A3",
-            "created_at": "2026-11-21T15:44:25.689Z",
-            "updated_at": "2026-11-21T15:44:25.689Z",
+            "created_at": "2026-12-22T05:24:16.118Z",
+            "updated_at": "2026-12-22T05:24:16.118Z",
             "deleted_at": null,
             "currency": {
               "code": "usd",
@@ -378,12 +378,12 @@
             }
           },
           {
-            "id": "stocur_01M7ZCFFJW01D7MVA7F43SG5Y9",
+            "id": "stocur_01MAE3A73CYPEH25GES4G7CMDM",
             "currency_code": "eur",
             "is_default": false,
             "store_id": "store_01M70XZZVZGMCRNBFVVWA8Q8A3",
-            "created_at": "2026-11-21T15:44:25.689Z",
-            "updated_at": "2026-11-21T15:44:25.689Z",
+            "created_at": "2026-12-22T05:24:16.118Z",
+            "updated_at": "2026-12-22T05:24:16.118Z",
             "deleted_at": null,
             "currency": {
               "code": "eur",
@@ -402,12 +402,12 @@
             }
           },
           {
-            "id": "stocur_01M7ZCFFJW40QD22TEC3RPG411",
+            "id": "stocur_01MAE3A73CEAXMGV5PBBEQEX1Z",
             "currency_code": "gbp",
             "is_default": false,
             "store_id": "store_01M70XZZVZGMCRNBFVVWA8Q8A3",
-            "created_at": "2026-11-21T15:44:25.689Z",
-            "updated_at": "2026-11-21T15:44:25.689Z",
+            "created_at": "2026-12-22T05:24:16.118Z",
+            "updated_at": "2026-12-22T05:24:16.118Z",
             "deleted_at": null,
             "currency": {
               "code": "gbp",
@@ -443,13 +443,13 @@
         {
           "name": "store.store-currency.created",
           "data": {
-            "id": "stocur_01M7ZCFFJVTY59Q7S0A72FH5HS"
+            "id": "stocur_01MAE3A73CCZ1927NDJK4CGJPF"
           },
           "metadata": {
             "source": "store",
             "object": "store_currency",
             "action": "created",
-            "eventGroupId": "01M7ZCFFJNJ90WC49D9VHMZ3PY"
+            "eventGroupId": "01MAE3A734VEAWJ650HPCN46YD"
           },
           "options": {
             "internal": true
@@ -458,13 +458,13 @@
         {
           "name": "store.store-currency.created",
           "data": {
-            "id": "stocur_01M7ZCFFJW01D7MVA7F43SG5Y9"
+            "id": "stocur_01MAE3A73CYPEH25GES4G7CMDM"
           },
           "metadata": {
             "source": "store",
             "object": "store_currency",
             "action": "created",
-            "eventGroupId": "01M7ZCFFJNJ90WC49D9VHMZ3PY"
+            "eventGroupId": "01MAE3A734VEAWJ650HPCN46YD"
           },
           "options": {
             "internal": true
@@ -473,13 +473,13 @@
         {
           "name": "store.store-currency.created",
           "data": {
-            "id": "stocur_01M7ZCFFJW40QD22TEC3RPG411"
+            "id": "stocur_01MAE3A73CEAXMGV5PBBEQEX1Z"
           },
           "metadata": {
             "source": "store",
             "object": "store_currency",
             "action": "created",
-            "eventGroupId": "01M7ZCFFJNJ90WC49D9VHMZ3PY"
+            "eventGroupId": "01MAE3A734VEAWJ650HPCN46YD"
           },
           "options": {
             "internal": true
@@ -494,7 +494,7 @@
             "source": "store",
             "object": "store",
             "action": "updated",
-            "eventGroupId": "01M7ZCFFJNJ90WC49D9VHMZ3PY"
+            "eventGroupId": "01MAE3A734VEAWJ650HPCN46YD"
           },
           "options": {
             "internal": true
@@ -509,7 +509,7 @@
             "source": "store",
             "object": "store_currency",
             "action": "deleted",
-            "eventGroupId": "01M7ZCFFJNJ90WC49D9VHMZ3PY"
+            "eventGroupId": "01MAE3A734VEAWJ650HPCN46YD"
           },
           "options": {
             "internal": true
@@ -524,7 +524,7 @@
             "source": "store",
             "object": "store_currency",
             "action": "deleted",
-            "eventGroupId": "01M7ZCFFJNJ90WC49D9VHMZ3PY"
+            "eventGroupId": "01MAE3A734VEAWJ650HPCN46YD"
           },
           "options": {
             "internal": true
@@ -533,13 +533,13 @@
         {
           "name": "pricing.price-preference.created",
           "data": {
-            "id": "prpref_01M7ZCFFK6C5ASG44Z9WHT03R0"
+            "id": "prpref_01MAE3A73N465V6Z11VCBDJ81W"
           },
           "metadata": {
             "source": "pricing",
             "object": "price_preference",
             "action": "created",
-            "eventGroupId": "01M7ZCFFJNJ90WC49D9VHMZ3PY"
+            "eventGroupId": "01MAE3A734VEAWJ650HPCN46YD"
           },
           "options": {
             "internal": true
@@ -548,13 +548,13 @@
         {
           "name": "pricing.price-preference.created",
           "data": {
-            "id": "prpref_01M7ZCFFK634VKDKHHCDMBB470"
+            "id": "prpref_01MAE3A73NFFXA75PDKM0QEG0G"
           },
           "metadata": {
             "source": "pricing",
             "object": "price_preference",
             "action": "created",
-            "eventGroupId": "01M7ZCFFJNJ90WC49D9VHMZ3PY"
+            "eventGroupId": "01MAE3A734VEAWJ650HPCN46YD"
           },
           "options": {
             "internal": true
@@ -590,7 +590,7 @@
         {
           "value": "USD",
           "is_tax_inclusive": true,
-          "id": "prpref_01M7ZCFFK6C5ASG44Z9WHT03R0"
+          "id": "prpref_01MAE3A73N465V6Z11VCBDJ81W"
         },
         {
           "value": "eur",
@@ -600,7 +600,7 @@
         {
           "value": "gbp",
           "is_tax_inclusive": false,
-          "id": "prpref_01M7ZCFFK634VKDKHHCDMBB470"
+          "id": "prpref_01MAE3A73NFFXA75PDKM0QEG0G"
         },
         {
           "value": "usd",
@@ -751,15 +751,15 @@
           "a": 1
         },
         "created_at": "2026-11-09T19:54:05.054Z",
-        "updated_at": "2026-11-21T15:44:25.761Z",
+        "updated_at": "2026-12-22T05:24:16.175Z",
         "supported_currencies": [
           {
-            "id": "stocur_01M7ZCFFN1ZQJ1R8CKMAQE9M6E",
+            "id": "stocur_01MAE3A75GQXYMFGGE812FNYJZ",
             "currency_code": "zzz",
             "is_default": true,
             "store_id": "store_01M70XZZVZGMCRNBFVVWA8Q8A3",
-            "created_at": "2026-11-21T15:44:25.759Z",
-            "updated_at": "2026-11-21T15:44:25.759Z",
+            "created_at": "2026-12-22T05:24:16.187Z",
+            "updated_at": "2026-12-22T05:24:16.187Z",
             "deleted_at": null
           }
         ],
@@ -780,13 +780,13 @@
         {
           "name": "store.store-currency.created",
           "data": {
-            "id": "stocur_01M7ZCFFN1ZQJ1R8CKMAQE9M6E"
+            "id": "stocur_01MAE3A75GQXYMFGGE812FNYJZ"
           },
           "metadata": {
             "source": "store",
             "object": "store_currency",
             "action": "created",
-            "eventGroupId": "01M7ZCFFMWFG62AGE1AKJJB4TA"
+            "eventGroupId": "01MAE3A75AKY4G85TSNJEPY5B0"
           },
           "options": {
             "internal": true
@@ -801,7 +801,7 @@
             "source": "store",
             "object": "store",
             "action": "updated",
-            "eventGroupId": "01M7ZCFFMWFG62AGE1AKJJB4TA"
+            "eventGroupId": "01MAE3A75AKY4G85TSNJEPY5B0"
           },
           "options": {
             "internal": true
@@ -810,13 +810,13 @@
         {
           "name": "store.store-currency.deleted",
           "data": {
-            "id": "stocur_01M7ZCFFJVTY59Q7S0A72FH5HS"
+            "id": "stocur_01MAE3A73CCZ1927NDJK4CGJPF"
           },
           "metadata": {
             "source": "store",
             "object": "store_currency",
             "action": "deleted",
-            "eventGroupId": "01M7ZCFFMWFG62AGE1AKJJB4TA"
+            "eventGroupId": "01MAE3A75AKY4G85TSNJEPY5B0"
           },
           "options": {
             "internal": true
@@ -825,13 +825,13 @@
         {
           "name": "store.store-currency.deleted",
           "data": {
-            "id": "stocur_01M7ZCFFJW01D7MVA7F43SG5Y9"
+            "id": "stocur_01MAE3A73CYPEH25GES4G7CMDM"
           },
           "metadata": {
             "source": "store",
             "object": "store_currency",
             "action": "deleted",
-            "eventGroupId": "01M7ZCFFMWFG62AGE1AKJJB4TA"
+            "eventGroupId": "01MAE3A75AKY4G85TSNJEPY5B0"
           },
           "options": {
             "internal": true
@@ -840,13 +840,13 @@
         {
           "name": "store.store-currency.deleted",
           "data": {
-            "id": "stocur_01M7ZCFFJW40QD22TEC3RPG411"
+            "id": "stocur_01MAE3A73CEAXMGV5PBBEQEX1Z"
           },
           "metadata": {
             "source": "store",
             "object": "store_currency",
             "action": "deleted",
-            "eventGroupId": "01M7ZCFFMWFG62AGE1AKJJB4TA"
+            "eventGroupId": "01MAE3A75AKY4G85TSNJEPY5B0"
           },
           "options": {
             "internal": true
@@ -855,13 +855,13 @@
         {
           "name": "pricing.price-preference.created",
           "data": {
-            "id": "prpref_01M7ZCFFNCX3BVT5HDQ6K99DSJ"
+            "id": "prpref_01MAE3A75N7P0N2BX2SFXX8X5N"
           },
           "metadata": {
             "source": "pricing",
             "object": "price_preference",
             "action": "created",
-            "eventGroupId": "01M7ZCFFMWFG62AGE1AKJJB4TA"
+            "eventGroupId": "01MAE3A75AKY4G85TSNJEPY5B0"
           },
           "options": {
             "internal": true
@@ -960,7 +960,7 @@
             "source": "store",
             "object": "store",
             "action": "updated",
-            "eventGroupId": "01M7ZCFFNWXDZNQVJTSENFSWC3"
+            "eventGroupId": "01MAE3A763T6NBTKYVY2SMABNM"
           },
           "options": {
             "internal": true
@@ -998,12 +998,12 @@
         "metadata": null,
         "supported_currencies": [
           {
-            "id": "stocur_01M7ZCFFN1ZQJ1R8CKMAQE9M6E",
+            "id": "stocur_01MAE3A75GQXYMFGGE812FNYJZ",
             "currency_code": "zzz",
             "is_default": true,
             "store_id": "store_01M70XZZVZGMCRNBFVVWA8Q8A3",
-            "created_at": "2026-11-21T15:44:25.759Z",
-            "updated_at": "2026-11-21T15:44:25.759Z",
+            "created_at": "2026-12-22T05:24:16.187Z",
+            "updated_at": "2026-12-22T05:24:16.187Z",
             "deleted_at": null
           }
         ]
@@ -1029,7 +1029,7 @@
             "source": "store",
             "object": "store",
             "action": "updated",
-            "eventGroupId": "01M7ZCFFPA7K7MYRECTMAXJ9M0"
+            "eventGroupId": "01MAE3A76EA6NED30D2HDCEAKZ"
           },
           "options": {
             "internal": true
@@ -1106,12 +1106,12 @@
           "id": "store_01M70XZZVZGMCRNBFVVWA8Q8A3",
           "supported_currencies": [
             {
-              "id": "stocur_01M7ZCFFN1ZQJ1R8CKMAQE9M6E",
+              "id": "stocur_01MAE3A75GQXYMFGGE812FNYJZ",
               "currency_code": "zzz",
               "is_default": true,
               "store_id": "store_01M70XZZVZGMCRNBFVVWA8Q8A3",
-              "created_at": "2026-11-21T15:44:25.759Z",
-              "updated_at": "2026-11-21T15:44:25.759Z",
+              "created_at": "2026-12-22T05:24:16.187Z",
+              "updated_at": "2026-12-22T05:24:16.187Z",
               "deleted_at": null
             }
           ]

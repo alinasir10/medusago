@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzU0NjYsImV4cCI6MTc5NTM2MTg2Nn0.fk5jEKmp8D8X1yGteeD3QYjhuczbn6Z5vfczIRfLqaY"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY5NTMsImV4cCI6MTc5ODAwMzM1M30._mdSussXirKwE55iysyoE2boqsZdQhJBi59IJ5BzTLU"
     }
   },
   "up_a": {
@@ -26,8 +26,8 @@
     "body": {
       "files": [
         {
-          "id": "1795275466966-detail_a.csv",
-          "url": "http://localhost:9000/static/1795275466966-detail_a.csv"
+          "id": "1797916953799-detail_a.csv",
+          "url": "http://localhost:9000/static/1797916953799-detail_a.csv"
         }
       ]
     }
@@ -43,7 +43,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "transaction_id": "auto-01M7ZC3A6RM0Y6G18RRS6TSRNM",
+      "transaction_id": "auto-01MAE37369D6T9MS45MK0000F6",
       "summary": {
         "toCreate": 1,
         "toUpdate": 0
@@ -63,8 +63,8 @@
     "body": {
       "files": [
         {
-          "id": "1795275467020-detail_b.csv",
-          "url": "http://localhost:9000/static/1795275467020-detail_b.csv"
+          "id": "1797916953837-detail_b.csv",
+          "url": "http://localhost:9000/static/1797916953837-detail_b.csv"
         }
       ]
     }
@@ -80,7 +80,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "transaction_id": "auto-01M7ZC3A8EWCP2S5HHQF4ASD7T",
+      "transaction_id": "auto-01MAE3737FCA24V7DGDYPBVN6T",
       "summary": {
         "toCreate": 1,
         "toUpdate": 0
@@ -101,15 +101,15 @@
       "workflow_executions": [
         {
           "workflow_id": "import-products-as-chunks",
-          "transaction_id": "auto-01M7ZC3A6RM0Y6G18RRS6TSRNM",
+          "transaction_id": "auto-01MAE37369D6T9MS45MK0000F6",
           "state": "invoking",
-          "id": "wf_exec_01M7ZC3A6X2GWRK45MNVHDYSV4"
+          "id": "wf_exec_01MAE3736FKVK6N3Q2M8YV26N2"
         },
         {
           "workflow_id": "import-products-as-chunks",
-          "transaction_id": "auto-01M7ZC3A8EWCP2S5HHQF4ASD7T",
+          "transaction_id": "auto-01MAE3737FCA24V7DGDYPBVN6T",
           "state": "invoking",
-          "id": "wf_exec_01M7ZC3A8HM3HE30HQMNC9T5NA"
+          "id": "wf_exec_01MAE3737JJ02MB5A0QAR2NDM1"
         }
       ],
       "count": 2,
@@ -130,9 +130,9 @@
     "body": {
       "workflow_execution": {
         "workflow_id": "import-products-as-chunks",
-        "transaction_id": "auto-01M7ZC3A6RM0Y6G18RRS6TSRNM",
+        "transaction_id": "auto-01MAE37369D6T9MS45MK0000F6",
         "state": "invoking",
-        "id": "wf_exec_01M7ZC3A6X2GWRK45MNVHDYSV4"
+        "id": "wf_exec_01MAE3736FKVK6N3Q2M8YV26N2"
       }
     }
   },
@@ -149,9 +149,9 @@
     "body": {
       "workflow_execution": {
         "workflow_id": "import-products-as-chunks",
-        "transaction_id": "auto-01M7ZC3A6RM0Y6G18RRS6TSRNM",
+        "transaction_id": "auto-01MAE37369D6T9MS45MK0000F6",
         "state": "invoking",
-        "id": "wf_exec_01M7ZC3A6X2GWRK45MNVHDYSV4"
+        "id": "wf_exec_01MAE3736FKVK6N3Q2M8YV26N2"
       }
     }
   },
@@ -168,9 +168,9 @@
     "body": {
       "workflow_execution": {
         "workflow_id": "import-products-as-chunks",
-        "transaction_id": "auto-01M7ZC3A6RM0Y6G18RRS6TSRNM",
+        "transaction_id": "auto-01MAE37369D6T9MS45MK0000F6",
         "state": "invoking",
-        "id": "wf_exec_01M7ZC3A6X2GWRK45MNVHDYSV4"
+        "id": "wf_exec_01MAE3736FKVK6N3Q2M8YV26N2"
       }
     }
   },

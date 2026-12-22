@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzYyMzYsImV4cCI6MTc5NTM2MjYzNn0.jFJHZEyD-zX-vEc48HF1B6wxM6NHnACBNv18A1WBTEc"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcxNTQsImV4cCI6MTc5ODAwMzU1NH0.wqajBppPjQyp1pmeTpq-91jfuZFsZ4nfp94xCq4O1z8"
     }
   },
   "pk": {
@@ -25,17 +25,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZCTSTCF699ZA2WM3QWVYJK",
-        "token": "pk_441df019e2fe6b4193d1e3e4d8fafead9aec834217694b384f55d9a4fcf2e47c",
-        "redacted": "pk_441***47c",
+        "id": "apk_01MAE3D6XYVWNBXPJAEZ1P8ZXH",
+        "token": "pk_d52d46af47851ba0cc66ee45819e65f60f28bdbb866c1d1b2138b4ba21759439",
+        "redacted": "pk_d52***439",
         "title": "Store",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-11-21T15:50:36.620Z",
-        "updated_at": "2026-11-21T15:50:36.620Z",
+        "created_at": "2026-12-22T05:25:54.238Z",
+        "updated_at": "2026-12-22T05:25:54.238Z",
         "deleted_at": null
       }
     }
@@ -78,7 +78,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZCTSTCF699ZA2WM3QWVYJK"
+        "id": "apk_01MAE3D6XYVWNBXPJAEZ1P8ZXH"
       }
     }
   },
@@ -139,7 +139,7 @@
         "id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
         "fulfillment_sets": [
           {
-            "id": "fuset_01M7ZCTSX39HJCMN2TB38VQEVK"
+            "id": "fuset_01MAE3D6Z36XVR50A9CRM5N95H"
           }
         ]
       }
@@ -157,10 +157,10 @@
     },
     "body": {
       "fulfillment_set": {
-        "id": "fuset_01M7ZCTSX39HJCMN2TB38VQEVK",
+        "id": "fuset_01MAE3D6Z36XVR50A9CRM5N95H",
         "service_zones": [
           {
-            "id": "serzo_01M7ZCTSXT60KE3JZVTMQWZY5E"
+            "id": "serzo_01MAE3D6ZNXX1BYCSKSVVP0K7P"
           }
         ]
       }
@@ -220,7 +220,7 @@
     },
     "body": {
       "shipping_option": {
-        "id": "so_01M7ZCTSZ6FB44D0VJ4F3R1H7D"
+        "id": "so_01MAE3D713R74C8K7DYKCEK54N"
       }
     }
   },
@@ -299,7 +299,7 @@
     },
     "body": {
       "tax_rate": {
-        "id": "txr_01M7ZCTT0S1NGFY78FCD2EEMG8"
+        "id": "txr_01MAE3D72CK2HCHZSBXDEAH812"
       }
     }
   },
@@ -315,10 +315,10 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCTT2PK5HV9AFH7NQTVHMF",
+        "id": "cart_01MAE3D74T3G7WSCJ6X58SQGV2",
         "items": [
           {
-            "id": "cali_01M7ZCTT2Q6ZKH8YHNEA5FW3K7"
+            "id": "cali_01MAE3D74VBSBVH13N1MQJ4GRY"
           }
         ]
       }
@@ -336,7 +336,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCTT2PK5HV9AFH7NQTVHMF"
+        "id": "cart_01MAE3D74T3G7WSCJ6X58SQGV2"
       }
     }
   },
@@ -352,7 +352,7 @@
     },
     "body": {
       "payment_collection": {
-        "id": "pay_col_01M7ZCTTCFQS699TDS5JJC9TD2"
+        "id": "pay_col_01MAE3D7D3F3TDYXV6T5TA7AM8"
       }
     }
   },
@@ -368,7 +368,7 @@
     },
     "body": {
       "payment_collection": {
-        "id": "pay_col_01M7ZCTTCFQS699TDS5JJC9TD2",
+        "id": "pay_col_01MAE3D7D3F3TDYXV6T5TA7AM8",
         "amount": 27.965
       }
     }
@@ -385,17 +385,17 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCTT2PK5HV9AFH7NQTVHMF",
+        "id": "cart_01MAE3D74T3G7WSCJ6X58SQGV2",
         "total": 27.965,
         "tax_total": 4.465,
         "item_tax_total": 3.61,
         "shipping_tax_total": 0.855,
         "payment_collection": {
-          "id": "pay_col_01M7ZCTTCFQS699TDS5JJC9TD2",
+          "id": "pay_col_01MAE3D7D3F3TDYXV6T5TA7AM8",
           "amount": 27.965,
           "payment_sessions": [
             {
-              "id": "payses_01M7ZCTTDHNJ6B8KT6B52BNP7N",
+              "id": "payses_01MAE3D7DV8N70DGRD1ERY1WA0",
               "amount": 27.965
             }
           ]
@@ -415,7 +415,7 @@
     },
     "body": {
       "tax_rate": {
-        "id": "txr_01M7ZCTT0S1NGFY78FCD2EEMG8",
+        "id": "txr_01MAE3D72CK2HCHZSBXDEAH812",
         "rate": 7
       }
     }
@@ -432,17 +432,17 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCTT2PK5HV9AFH7NQTVHMF",
+        "id": "cart_01MAE3D74T3G7WSCJ6X58SQGV2",
         "total": 27.965,
         "tax_total": 4.465,
         "item_tax_total": 3.61,
         "shipping_tax_total": 0.855,
         "payment_collection": {
-          "id": "pay_col_01M7ZCTTCFQS699TDS5JJC9TD2",
+          "id": "pay_col_01MAE3D7D3F3TDYXV6T5TA7AM8",
           "amount": 27.965,
           "payment_sessions": [
             {
-              "id": "payses_01M7ZCTTDHNJ6B8KT6B52BNP7N",
+              "id": "payses_01MAE3D7DV8N70DGRD1ERY1WA0",
               "amount": 27.965
             }
           ]
@@ -462,13 +462,13 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCTT2PK5HV9AFH7NQTVHMF",
+        "id": "cart_01MAE3D74T3G7WSCJ6X58SQGV2",
         "total": 25.145,
         "tax_total": 1.645,
         "item_tax_total": 1.33,
         "shipping_tax_total": 0.315,
         "payment_collection": {
-          "id": "pay_col_01M7ZCTTCFQS699TDS5JJC9TD2",
+          "id": "pay_col_01MAE3D7D3F3TDYXV6T5TA7AM8",
           "amount": 25.145,
           "payment_sessions": []
         }
@@ -487,13 +487,13 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZCTT2PK5HV9AFH7NQTVHMF",
+        "id": "cart_01MAE3D74T3G7WSCJ6X58SQGV2",
         "total": 25.145,
         "tax_total": 1.645,
         "item_tax_total": 1.33,
         "shipping_tax_total": 0.315,
         "payment_collection": {
-          "id": "pay_col_01M7ZCTTCFQS699TDS5JJC9TD2",
+          "id": "pay_col_01MAE3D7D3F3TDYXV6T5TA7AM8",
           "amount": 25.145,
           "payment_sessions": []
         }
@@ -512,7 +512,7 @@
     },
     "body": {
       "payment_collection": {
-        "id": "pay_col_01M7ZCTTCFQS699TDS5JJC9TD2",
+        "id": "pay_col_01MAE3D7D3F3TDYXV6T5TA7AM8",
         "amount": 25.145
       }
     }
@@ -530,7 +530,7 @@
     "body": {
       "type": "order",
       "order": {
-        "id": "order_01M7ZCTTM4EW34BDDFN3G1BYZR",
+        "id": "order_01MAE3D7K4N3G3J09GF8TPF3YG",
         "total": 25.145,
         "tax_total": 1.645
       }
@@ -548,7 +548,7 @@
     },
     "body": {
       "type": "invalid_data",
-      "message": "Cart cart_01M7ZCTT2PK5HV9AFH7NQTVHMF is already completed."
+      "message": "Cart cart_01MAE3D74T3G7WSCJ6X58SQGV2 is already completed."
     }
   },
   "taxes_missing": {

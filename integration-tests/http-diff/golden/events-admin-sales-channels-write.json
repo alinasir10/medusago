@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzU4NDQsImV4cCI6MTc5NTM2MjI0NH0.0zJmvbFw9oCX1jzeIA_HDFwCH3zwdCpJ0aYEiFNzlQA"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcwNDgsImV4cCI6MTc5ODAwMzQ0OH0.rrn0XEXrFIeNgjUE9x7mBpr5R2TNc7bqZRDRL6wuK5U"
     }
   },
   "products": {
@@ -64,12 +64,12 @@
     },
     "body": {
       "sales_channel": {
-        "id": "sc_01M7ZCEVC2WG6T84HNYX1JAN3J",
+        "id": "sc_01MAE39ZMFNP44BM67T9TE0Z1Q",
         "name": "Marketplace",
         "description": "Third party",
         "is_disabled": true,
-        "created_at": "2026-11-21T15:44:04.994Z",
-        "updated_at": "2026-11-21T15:44:04.994Z",
+        "created_at": "2026-12-22T05:24:08.463Z",
+        "updated_at": "2026-12-22T05:24:08.463Z",
         "deleted_at": null,
         "metadata": {
           "a": 1
@@ -90,13 +90,13 @@
         {
           "name": "sales_channel.sales-channel.created",
           "data": {
-            "id": "sc_01M7ZCEVC2WG6T84HNYX1JAN3J"
+            "id": "sc_01MAE39ZMFNP44BM67T9TE0Z1Q"
           },
           "metadata": {
             "source": "sales_channel",
             "object": "sales_channel",
             "action": "created",
-            "eventGroupId": "01M7ZCEVBYP6D8M8DEX9PTPE61"
+            "eventGroupId": "01MAE39ZMBHK63CDVX2JT7YYV4"
           },
           "options": {
             "internal": true
@@ -105,10 +105,10 @@
         {
           "name": "sales-channel.created",
           "data": {
-            "id": "sc_01M7ZCEVC2WG6T84HNYX1JAN3J"
+            "id": "sc_01MAE39ZMFNP44BM67T9TE0Z1Q"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCEVBYP6D8M8DEX9PTPE61"
+            "eventGroupId": "01MAE39ZMBHK63CDVX2JT7YYV4"
           },
           "options": {}
         }
@@ -142,7 +142,7 @@
         "name": "POS",
         "is_disabled": false,
         "description": null,
-        "id": "sc_01M7ZCEVEX9ET7D7R1ACBSZ0RK"
+        "id": "sc_01MAE39ZMSQNPHT40374Q6MWC4"
       }
     }
   },
@@ -159,13 +159,13 @@
         {
           "name": "sales_channel.sales-channel.created",
           "data": {
-            "id": "sc_01M7ZCEVEX9ET7D7R1ACBSZ0RK"
+            "id": "sc_01MAE39ZMSQNPHT40374Q6MWC4"
           },
           "metadata": {
             "source": "sales_channel",
             "object": "sales_channel",
             "action": "created",
-            "eventGroupId": "01M7ZCEVEVQ32EZZC0KFA6PQSA"
+            "eventGroupId": "01MAE39ZMQYAWF1MKA6K5GSB0C"
           },
           "options": {
             "internal": true
@@ -174,10 +174,10 @@
         {
           "name": "sales-channel.created",
           "data": {
-            "id": "sc_01M7ZCEVEX9ET7D7R1ACBSZ0RK"
+            "id": "sc_01MAE39ZMSQNPHT40374Q6MWC4"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCEVEVQ32EZZC0KFA6PQSA"
+            "eventGroupId": "01MAE39ZMQYAWF1MKA6K5GSB0C"
           },
           "options": {}
         }
@@ -286,12 +286,12 @@
     },
     "body": {
       "sales_channel": {
-        "id": "sc_01M7ZCEVC2WG6T84HNYX1JAN3J",
+        "id": "sc_01MAE39ZMFNP44BM67T9TE0Z1Q",
         "name": "Marketplace",
         "description": "Third party",
         "is_disabled": true,
-        "created_at": "2026-11-21T15:44:04.994Z",
-        "updated_at": "2026-11-21T15:44:04.994Z",
+        "created_at": "2026-12-22T05:24:08.463Z",
+        "updated_at": "2026-12-22T05:24:08.463Z",
         "deleted_at": null,
         "metadata": {
           "a": 1
@@ -311,12 +311,12 @@
     },
     "body": {
       "sales_channel": {
-        "id": "sc_01M7ZCEVC2WG6T84HNYX1JAN3J",
+        "id": "sc_01MAE39ZMFNP44BM67T9TE0Z1Q",
         "name": "Market",
         "description": null,
         "is_disabled": false,
-        "created_at": "2026-11-21T15:44:04.994Z",
-        "updated_at": "2026-11-21T15:44:05.110Z",
+        "created_at": "2026-12-22T05:24:08.463Z",
+        "updated_at": "2026-12-22T05:24:08.495Z",
         "deleted_at": null,
         "metadata": {
           "a": 1,
@@ -338,13 +338,13 @@
         {
           "name": "sales_channel.sales-channel.updated",
           "data": {
-            "id": "sc_01M7ZCEVC2WG6T84HNYX1JAN3J"
+            "id": "sc_01MAE39ZMFNP44BM67T9TE0Z1Q"
           },
           "metadata": {
             "source": "sales_channel",
             "object": "sales_channel",
             "action": "updated",
-            "eventGroupId": "01M7ZCEVFGB9HV732TYSDZEY4H"
+            "eventGroupId": "01MAE39ZNAT8V8VXA9YJ8ZXBKV"
           },
           "options": {
             "internal": true
@@ -353,10 +353,10 @@
         {
           "name": "sales-channel.updated",
           "data": {
-            "id": "sc_01M7ZCEVC2WG6T84HNYX1JAN3J"
+            "id": "sc_01MAE39ZMFNP44BM67T9TE0Z1Q"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCEVFGB9HV732TYSDZEY4H"
+            "eventGroupId": "01MAE39ZNAT8V8VXA9YJ8ZXBKV"
           },
           "options": {}
         }
@@ -426,7 +426,7 @@
     },
     "body": {
       "sales_channel": {
-        "id": "sc_01M7ZCEVC2WG6T84HNYX1JAN3J",
+        "id": "sc_01MAE39ZMFNP44BM67T9TE0Z1Q",
         "name": "Market"
       }
     }
@@ -445,15 +445,15 @@
           "name": "LinkProductSalesChannel.attached",
           "data": {
             "id": [
-              "prodsc_01M7ZCEVG4Q3RJ848MPMJEPZE9",
-              "prodsc_01M7ZCEVG47VJGC4AXECDCQ6JW"
+              "prodsc_01MAE39ZNWGE0AFPC3888GJBYH",
+              "prodsc_01MAE39ZNWAQ79D6XETZB5K3E8"
             ]
           },
           "metadata": {
             "source": "ProductProductSalesChannelSalesChannelLink",
             "object": "LinkProductSalesChannel",
             "action": "attached",
-            "eventGroupId": "01M7ZCEVG19QNGWH7S1MKQQY3D"
+            "eventGroupId": "01MAE39ZNSZSS0DCVXZN1J9ZX1"
           },
           "options": {
             "internal": true
@@ -465,7 +465,7 @@
             "id": "prod_01M70XZZZ49MK9W0NV0YSF74CE"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCEVG19QNGWH7S1MKQQY3D"
+            "eventGroupId": "01MAE39ZNSZSS0DCVXZN1J9ZX1"
           },
           "options": {}
         },
@@ -475,7 +475,7 @@
             "id": "prod_01M70XZZZ4QCEP179PD336GCSV"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCEVG19QNGWH7S1MKQQY3D"
+            "eventGroupId": "01MAE39ZNSZSS0DCVXZN1J9ZX1"
           },
           "options": {}
         }
@@ -510,7 +510,7 @@
         "sales_channels": [
           {
             "name": "Market",
-            "id": "sc_01M7ZCEVC2WG6T84HNYX1JAN3J"
+            "id": "sc_01MAE39ZMFNP44BM67T9TE0Z1Q"
           }
         ]
       }
@@ -554,7 +554,7 @@
     },
     "body": {
       "sales_channel": {
-        "id": "sc_01M7ZCEVC2WG6T84HNYX1JAN3J"
+        "id": "sc_01MAE39ZMFNP44BM67T9TE0Z1Q"
       }
     }
   },
@@ -571,13 +571,13 @@
         {
           "name": "LinkProductSalesChannel.detached",
           "data": {
-            "id": "prodsc_01M7ZCEVG4Q3RJ848MPMJEPZE9"
+            "id": "prodsc_01MAE39ZNWGE0AFPC3888GJBYH"
           },
           "metadata": {
             "source": "ProductProductSalesChannelSalesChannelLink",
             "object": "LinkProductSalesChannel",
             "action": "detached",
-            "eventGroupId": "01M7ZCEVGS3J7WGC66VK6JDWJQ"
+            "eventGroupId": "01MAE39ZPFR1D05GEE5C7741J5"
           },
           "options": {
             "internal": true
@@ -589,7 +589,7 @@
             "id": "prod_01M70XZZZ49MK9W0NV0YSF74CE"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCEVGS3J7WGC66VK6JDWJQ"
+            "eventGroupId": "01MAE39ZPFR1D05GEE5C7741J5"
           },
           "options": {}
         }
@@ -719,7 +719,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "sc_01M7ZCEVC2WG6T84HNYX1JAN3J",
+      "id": "sc_01MAE39ZMFNP44BM67T9TE0Z1Q",
       "object": "sales-channel",
       "deleted": true
     }
@@ -737,13 +737,13 @@
         {
           "name": "sales_channel.sales-channel.deleted",
           "data": {
-            "id": "sc_01M7ZCEVC2WG6T84HNYX1JAN3J"
+            "id": "sc_01MAE39ZMFNP44BM67T9TE0Z1Q"
           },
           "metadata": {
             "source": "sales_channel",
             "object": "sales_channel",
             "action": "deleted",
-            "eventGroupId": "01M7ZCEVHH0XGZ7K4N7Z8D62BN"
+            "eventGroupId": "01MAE39ZQ4GK0NS66NZ3EWHF4T"
           },
           "options": {
             "internal": true
@@ -752,13 +752,13 @@
         {
           "name": "LinkProductSalesChannel.detached",
           "data": {
-            "id": "prodsc_01M7ZCEVG47VJGC4AXECDCQ6JW"
+            "id": "prodsc_01MAE39ZNWAQ79D6XETZB5K3E8"
           },
           "metadata": {
             "source": "ProductProductSalesChannelSalesChannelLink",
             "object": "LinkProductSalesChannel",
             "action": "detached",
-            "eventGroupId": "01M7ZCEVHH0XGZ7K4N7Z8D62BN"
+            "eventGroupId": "01MAE39ZQ4GK0NS66NZ3EWHF4T"
           },
           "options": {
             "internal": true
@@ -767,10 +767,10 @@
         {
           "name": "sales-channel.deleted",
           "data": {
-            "id": "sc_01M7ZCEVC2WG6T84HNYX1JAN3J"
+            "id": "sc_01MAE39ZMFNP44BM67T9TE0Z1Q"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCEVHH0XGZ7K4N7Z8D62BN"
+            "eventGroupId": "01MAE39ZQ4GK0NS66NZ3EWHF4T"
           },
           "options": {}
         }
@@ -801,7 +801,7 @@
     },
     "body": {
       "type": "not_found",
-      "message": "Sales channel with id: sc_01M7ZCEVC2WG6T84HNYX1JAN3J not found"
+      "message": "Sales channel with id: sc_01MAE39ZMFNP44BM67T9TE0Z1Q not found"
     }
   },
   "product_channels_after": {
@@ -846,7 +846,7 @@
         {
           "name": "POS",
           "is_disabled": false,
-          "id": "sc_01M7ZCEVEX9ET7D7R1ACBSZ0RK"
+          "id": "sc_01MAE39ZMSQNPHT40374Q6MWC4"
         },
         {
           "name": "Webshop",

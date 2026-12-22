@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzU5OTAsImV4cCI6MTc5NTM2MjM5MH0.mqgdhGYLr36ZJJxNEpft26jcZ_dViTFUB9TFRSSYRh4"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTc1NjksImV4cCI6MTc5ODAwMzk2OX0.Kv4wus4hiBvERS-57Qo28JI435drcAaZApeX9jqwj8o"
     }
   },
   "create": {
@@ -25,7 +25,7 @@
     },
     "body": {
       "gift_card": {
-        "id": "gcard_01M7ZCK9HNY1RC5F7NHABGQRV0",
+        "id": "gcard_01MAE3SWDXTDY1J08C640DDHHV",
         "status": "redeemed",
         "code": "TEST1",
         "value": 1000,
@@ -35,8 +35,8 @@
         "reference": null,
         "expires_at": null,
         "note": null,
-        "updated_at": "2026-11-21T15:46:30.630Z",
-        "created_at": "2026-11-21T15:46:30.581Z",
+        "updated_at": "2026-12-22T05:32:49.497Z",
+        "created_at": "2026-12-22T05:32:49.469Z",
         "metadata": null
       }
     }
@@ -54,7 +54,7 @@
     "body": {
       "gift_cards": [
         {
-          "id": "gcard_01M7ZCK9HNY1RC5F7NHABGQRV0",
+          "id": "gcard_01MAE3SWDXTDY1J08C640DDHHV",
           "status": "redeemed",
           "code": "TEST1",
           "value": 1000,
@@ -64,8 +64,8 @@
           "reference": null,
           "expires_at": null,
           "note": null,
-          "updated_at": "2026-11-21T15:46:30.630Z",
-          "created_at": "2026-11-21T15:46:30.581Z",
+          "updated_at": "2026-12-22T05:32:49.497Z",
+          "created_at": "2026-12-22T05:32:49.469Z",
           "metadata": null
         }
       ],
@@ -86,7 +86,7 @@
     },
     "body": {
       "gift_card": {
-        "id": "gcard_01M7ZCK9HNY1RC5F7NHABGQRV0",
+        "id": "gcard_01MAE3SWDXTDY1J08C640DDHHV",
         "status": "redeemed",
         "code": "TEST1",
         "value": 1000,
@@ -96,8 +96,8 @@
         "reference": null,
         "expires_at": null,
         "note": null,
-        "updated_at": "2026-11-21T15:46:30.630Z",
-        "created_at": "2026-11-21T15:46:30.581Z",
+        "updated_at": "2026-12-22T05:32:49.497Z",
+        "created_at": "2026-12-22T05:32:49.469Z",
         "metadata": null
       }
     }
@@ -129,7 +129,7 @@
     },
     "body": {
       "gift_card": {
-        "id": "gcard_01M7ZCK9KZDJ74M4KKV8HGPPYA",
+        "id": "gcard_01MAE3SWFH3HEC2CZB28SEJ0S9",
         "status": "redeemed",
         "code": "TEST2",
         "value": 250.5,
@@ -139,35 +139,35 @@
         "reference": null,
         "expires_at": "2099-01-01T00:00:00.000Z",
         "note": "A note",
-        "updated_at": "2026-11-21T15:46:30.676Z",
-        "created_at": "2026-11-21T15:46:30.655Z",
+        "updated_at": "2026-12-22T05:32:49.541Z",
+        "created_at": "2026-12-22T05:32:49.521Z",
         "metadata": {
           "source": "test"
         },
         "store_credit_account": {
-          "id": "sc_acc_01M7ZCK9M2G8Q6X4YFCNC9M6FS",
-          "code": "SC-63XG-E8XS-FQMK-FBDL",
+          "id": "sc_acc_01MAE3SWFMQDJ4RQNWWFB4HX3E",
+          "code": "SC-FA63-XPZM-V5UB-FLVU",
           "currency_code": "USD",
           "customer_id": null,
           "metadata": null,
-          "created_at": "2026-11-21T15:46:30.658Z",
-          "updated_at": "2026-11-21T15:46:30.658Z",
+          "created_at": "2026-12-22T05:32:49.524Z",
+          "updated_at": "2026-12-22T05:32:49.524Z",
           "deleted_at": null,
           "transactions": [
             {
-              "id": "sc_trx_01M7ZCK9MD9PXTHPEYS2DGN1R6",
+              "id": "sc_trx_01MAE3SWFZH1J2PCHNARWAREN8",
               "type": "credit",
               "reference": "gift_card",
-              "reference_id": "gcard_01M7ZCK9KZDJ74M4KKV8HGPPYA",
+              "reference_id": "gcard_01MAE3SWFH3HEC2CZB28SEJ0S9",
               "note": "Gift card redemption",
-              "account_id": "sc_acc_01M7ZCK9M2G8Q6X4YFCNC9M6FS",
+              "account_id": "sc_acc_01MAE3SWFMQDJ4RQNWWFB4HX3E",
               "metadata": null,
               "raw_amount": {
                 "value": "250.5",
                 "precision": 20
               },
-              "created_at": "2026-11-21T15:46:30.670Z",
-              "updated_at": "2026-11-21T15:46:30.670Z",
+              "created_at": "2026-12-22T05:32:49.535Z",
+              "updated_at": "2026-12-22T05:32:49.535Z",
               "deleted_at": null,
               "amount": 250.5
             }
@@ -266,8 +266,8 @@
     },
     "body": {
       "gift_card": {
-        "id": "gcard_01M7ZCK9PD4BZ62G3VC1GYFETX",
-        "code": "GIFT-9FXR-F2ZF-5Q8D-SES7",
+        "id": "gcard_01MAE3SWH1A3VHC9S30NT7TD64",
+        "code": "GIFT-MB88-EAR4-WFK7-NGPY",
         "status": "redeemed",
         "value": 500
       }
@@ -285,7 +285,7 @@
     },
     "body": {
       "gift_card": {
-        "id": "gcard_01M7ZCK9HNY1RC5F7NHABGQRV0",
+        "id": "gcard_01MAE3SWDXTDY1J08C640DDHHV",
         "status": "pending",
         "code": "TEST1",
         "value": 1000,
@@ -295,8 +295,8 @@
         "reference": null,
         "expires_at": null,
         "note": "This is a test note",
-        "updated_at": "2026-11-21T15:46:30.770Z",
-        "created_at": "2026-11-21T15:46:30.581Z",
+        "updated_at": "2026-12-22T05:32:49.598Z",
+        "created_at": "2026-12-22T05:32:49.469Z",
         "metadata": {
           "a": 1
         }
@@ -315,7 +315,7 @@
     },
     "body": {
       "gift_card": {
-        "id": "gcard_01M7ZCK9HNY1RC5F7NHABGQRV0",
+        "id": "gcard_01MAE3SWDXTDY1J08C640DDHHV",
         "expires_at": "2030-05-01T10:00:00.000Z",
         "note": null
       }
@@ -364,7 +364,7 @@
     "body": {
       "gift_cards": [
         {
-          "id": "gcard_01M7ZCK9HNY1RC5F7NHABGQRV0",
+          "id": "gcard_01MAE3SWDXTDY1J08C640DDHHV",
           "code": "TEST1"
         }
       ],
@@ -386,7 +386,7 @@
     "body": {
       "gift_cards": [
         {
-          "id": "gcard_01M7ZCK9KZDJ74M4KKV8HGPPYA",
+          "id": "gcard_01MAE3SWFH3HEC2CZB28SEJ0S9",
           "code": "TEST2"
         }
       ],
@@ -408,12 +408,12 @@
     "body": {
       "gift_cards": [
         {
-          "id": "gcard_01M7ZCK9PD4BZ62G3VC1GYFETX",
-          "code": "GIFT-9FXR-F2ZF-5Q8D-SES7",
+          "id": "gcard_01MAE3SWH1A3VHC9S30NT7TD64",
+          "code": "GIFT-MB88-EAR4-WFK7-NGPY",
           "status": "redeemed"
         },
         {
-          "id": "gcard_01M7ZCK9KZDJ74M4KKV8HGPPYA",
+          "id": "gcard_01MAE3SWFH3HEC2CZB28SEJ0S9",
           "code": "TEST2",
           "status": "redeemed"
         }
@@ -436,7 +436,7 @@
     "body": {
       "gift_cards": [
         {
-          "id": "gcard_01M7ZCK9HNY1RC5F7NHABGQRV0",
+          "id": "gcard_01MAE3SWDXTDY1J08C640DDHHV",
           "code": "TEST1"
         }
       ],
@@ -473,39 +473,39 @@
     "body": {
       "gift_cards": [
         {
-          "code": "GIFT-9FXR-F2ZF-5Q8D-SES7",
-          "id": "gcard_01M7ZCK9PD4BZ62G3VC1GYFETX",
+          "code": "GIFT-MB88-EAR4-WFK7-NGPY",
+          "id": "gcard_01MAE3SWH1A3VHC9S30NT7TD64",
           "line_item_id": null,
           "store_credit_account": {
             "currency_code": "eur",
             "balance": 500,
             "credits": 500,
             "debits": 0,
-            "id": "sc_acc_01M7ZCK9PGM0W9GKHA6N68XAKK"
+            "id": "sc_acc_01MAE3SWH3QCNJXRN7MJ1ZN6JF"
           }
         },
         {
           "code": "TEST1",
-          "id": "gcard_01M7ZCK9HNY1RC5F7NHABGQRV0",
+          "id": "gcard_01MAE3SWDXTDY1J08C640DDHHV",
           "line_item_id": "lin_123",
           "store_credit_account": {
             "currency_code": "USD",
             "balance": 1000,
             "credits": 1000,
             "debits": 0,
-            "id": "sc_acc_01M7ZCK9JEFRD609XM2K2SSCEF"
+            "id": "sc_acc_01MAE3SWE1RRG3CP2D5Q7AEXQH"
           }
         },
         {
           "code": "TEST2",
-          "id": "gcard_01M7ZCK9KZDJ74M4KKV8HGPPYA",
+          "id": "gcard_01MAE3SWFH3HEC2CZB28SEJ0S9",
           "line_item_id": "lin_123",
           "store_credit_account": {
             "currency_code": "USD",
             "balance": 250.5,
             "credits": 250.5,
             "debits": 0,
-            "id": "sc_acc_01M7ZCK9M2G8Q6X4YFCNC9M6FS"
+            "id": "sc_acc_01MAE3SWFMQDJ4RQNWWFB4HX3E"
           }
         }
       ],
@@ -555,7 +555,7 @@
     "body": {
       "store_credit_accounts": [
         {
-          "id": "sc_acc_01M7ZCK9JEFRD609XM2K2SSCEF",
+          "id": "sc_acc_01MAE3SWE1RRG3CP2D5Q7AEXQH",
           "currency_code": "USD",
           "customer_id": null,
           "balance": 1000,
@@ -563,7 +563,7 @@
           "credits": 1000
         },
         {
-          "id": "sc_acc_01M7ZCK9M2G8Q6X4YFCNC9M6FS",
+          "id": "sc_acc_01MAE3SWFMQDJ4RQNWWFB4HX3E",
           "currency_code": "USD",
           "customer_id": null,
           "balance": 250.5,
@@ -571,7 +571,7 @@
           "credits": 250.5
         },
         {
-          "id": "sc_acc_01M7ZCK9PGM0W9GKHA6N68XAKK",
+          "id": "sc_acc_01MAE3SWH3QCNJXRN7MJ1ZN6JF",
           "currency_code": "eur",
           "customer_id": null,
           "balance": 500,

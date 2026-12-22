@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzQ5MjAsImV4cCI6MTc5NTM2MTMyMH0.MtJqNABnO9De40P2x-VzAEXHgwVRjJON6YEZMd4fDP8"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY4MDYsImV4cCI6MTc5ODAwMzIwNn0.poyXSIqwYccTbY1setcM4mkewPUvKWgWlcKd1stnb6I"
     }
   },
   "locations": {
@@ -46,7 +46,7 @@
     },
     "body": {
       "stock_location": {
-        "id": "sloc_01M7ZBJMSF7PZHDG09XFZ1M3W3"
+        "id": "sloc_01MAE32K545B0DP4EAEE542798"
       }
     }
   },
@@ -62,7 +62,7 @@
     },
     "body": {
       "inventory_item": {
-        "id": "iitem_01M7ZBJMTGGKNRHKGXH6J4M6ZK",
+        "id": "iitem_01MAE32K5D6HPT35AP2DRY7JRR",
         "sku": "INV-1",
         "title": "Widget",
         "description": null,
@@ -82,14 +82,14 @@
         },
         "reserved_quantity": 0,
         "stocked_quantity": 5,
-        "created_at": "2026-11-21T15:28:40.784Z",
-        "updated_at": "2026-11-21T15:28:40.784Z",
+        "created_at": "2026-12-22T05:20:06.318Z",
+        "updated_at": "2026-12-22T05:20:06.318Z",
         "location_levels": [
           {
-            "id": "ilev_01M7ZBJMV27C2T200A7FC85J2N",
+            "id": "ilev_01MAE32K5JZTV90ZWC2PDSRGCM",
             "location_id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
             "metadata": null,
-            "inventory_item_id": "iitem_01M7ZBJMTGGKNRHKGXH6J4M6ZK",
+            "inventory_item_id": "iitem_01MAE32K5D6HPT35AP2DRY7JRR",
             "raw_stocked_quantity": {
               "value": "5",
               "precision": 20
@@ -102,8 +102,8 @@
               "value": "2",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:28:40.802Z",
-            "updated_at": "2026-11-21T15:28:40.802Z",
+            "created_at": "2026-12-22T05:20:06.323Z",
+            "updated_at": "2026-12-22T05:20:06.323Z",
             "deleted_at": null,
             "available_quantity": 5,
             "stocked_quantity": 5,
@@ -171,7 +171,7 @@
     },
     "body": {
       "inventory_item": {
-        "id": "iitem_01M7ZBJMTGGKNRHKGXH6J4M6ZK",
+        "id": "iitem_01MAE32K5D6HPT35AP2DRY7JRR",
         "sku": "INV-1",
         "title": "Widget",
         "description": null,
@@ -191,14 +191,14 @@
         },
         "reserved_quantity": 0,
         "stocked_quantity": 5,
-        "created_at": "2026-11-21T15:28:40.784Z",
-        "updated_at": "2026-11-21T15:28:40.784Z",
+        "created_at": "2026-12-22T05:20:06.318Z",
+        "updated_at": "2026-12-22T05:20:06.318Z",
         "location_levels": [
           {
-            "id": "ilev_01M7ZBJMV27C2T200A7FC85J2N",
+            "id": "ilev_01MAE32K5JZTV90ZWC2PDSRGCM",
             "location_id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
             "metadata": null,
-            "inventory_item_id": "iitem_01M7ZBJMTGGKNRHKGXH6J4M6ZK",
+            "inventory_item_id": "iitem_01MAE32K5D6HPT35AP2DRY7JRR",
             "raw_stocked_quantity": {
               "value": "5",
               "precision": 20
@@ -211,8 +211,8 @@
               "value": "2",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:28:40.802Z",
-            "updated_at": "2026-11-21T15:28:40.802Z",
+            "created_at": "2026-12-22T05:20:06.323Z",
+            "updated_at": "2026-12-22T05:20:06.323Z",
             "deleted_at": null,
             "available_quantity": 5,
             "stocked_quantity": 5,
@@ -235,7 +235,7 @@
     },
     "body": {
       "inventory_item": {
-        "id": "iitem_01M7ZBJMTGGKNRHKGXH6J4M6ZK",
+        "id": "iitem_01MAE32K5D6HPT35AP2DRY7JRR",
         "sku": "INV-1",
         "title": "Widget 2",
         "description": null,
@@ -256,14 +256,14 @@
         },
         "reserved_quantity": 0,
         "stocked_quantity": 5,
-        "created_at": "2026-11-21T15:28:40.784Z",
-        "updated_at": "2026-11-21T15:28:40.864Z",
+        "created_at": "2026-12-22T05:20:06.318Z",
+        "updated_at": "2026-12-22T05:20:06.368Z",
         "location_levels": [
           {
-            "id": "ilev_01M7ZBJMV27C2T200A7FC85J2N",
+            "id": "ilev_01MAE32K5JZTV90ZWC2PDSRGCM",
             "location_id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
             "metadata": null,
-            "inventory_item_id": "iitem_01M7ZBJMTGGKNRHKGXH6J4M6ZK",
+            "inventory_item_id": "iitem_01MAE32K5D6HPT35AP2DRY7JRR",
             "raw_stocked_quantity": {
               "value": "5",
               "precision": 20
@@ -276,8 +276,8 @@
               "value": "2",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:28:40.802Z",
-            "updated_at": "2026-11-21T15:28:40.802Z",
+            "created_at": "2026-12-22T05:20:06.323Z",
+            "updated_at": "2026-12-22T05:20:06.323Z",
             "deleted_at": null,
             "available_quantity": 5,
             "stocked_quantity": 5,
@@ -300,14 +300,14 @@
     },
     "body": {
       "inventory_item": {
-        "id": "iitem_01M7ZBJMTGGKNRHKGXH6J4M6ZK",
+        "id": "iitem_01MAE32K5D6HPT35AP2DRY7JRR",
         "location_levels": [
           {
             "location_id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
             "stocked_quantity": 5
           },
           {
-            "location_id": "sloc_01M7ZBJMSF7PZHDG09XFZ1M3W3",
+            "location_id": "sloc_01MAE32K545B0DP4EAEE542798",
             "stocked_quantity": 3
           }
         ]
@@ -326,7 +326,7 @@
     },
     "body": {
       "type": "invalid_data",
-      "message": "Inventory level with inventory_item_id: iitem_01M7ZBJMTGGKNRHKGXH6J4M6ZK, location_id: sloc_01M7ZBJMSF7PZHDG09XFZ1M3W3, already exists."
+      "message": "Inventory level with inventory_item_id: iitem_01MAE32K5D6HPT35AP2DRY7JRR, location_id: sloc_01MAE32K545B0DP4EAEE542798, already exists."
     }
   },
   "level_update": {
@@ -341,7 +341,7 @@
     },
     "body": {
       "inventory_item": {
-        "id": "iitem_01M7ZBJMTGGKNRHKGXH6J4M6ZK",
+        "id": "iitem_01MAE32K5D6HPT35AP2DRY7JRR",
         "stocked_quantity": 12,
         "location_levels": [
           {
@@ -368,7 +368,7 @@
     },
     "body": {
       "type": "not_found",
-      "message": "Item iitem_01M7ZBJMTGGKNRHKGXH6J4M6ZK is not stocked at location sloc_missing"
+      "message": "Item iitem_01MAE32K5D6HPT35AP2DRY7JRR is not stocked at location sloc_missing"
     }
   },
   "levels_list": {
@@ -386,12 +386,12 @@
         {
           "location_id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
           "stocked_quantity": 5,
-          "id": "ilev_01M7ZBJMV27C2T200A7FC85J2N"
+          "id": "ilev_01MAE32K5JZTV90ZWC2PDSRGCM"
         },
         {
-          "location_id": "sloc_01M7ZBJMSF7PZHDG09XFZ1M3W3",
+          "location_id": "sloc_01MAE32K545B0DP4EAEE542798",
           "stocked_quantity": 7,
-          "id": "ilev_01M7ZBJMXX2S9K28SQX6G9BEF1"
+          "id": "ilev_01MAE32K7A7NFRFYM9878Y1JE3"
         }
       ],
       "count": 2,
@@ -428,12 +428,12 @@
       "created": [],
       "updated": [
         {
-          "id": "ilev_01M7ZBJMV27C2T200A7FC85J2N",
+          "id": "ilev_01MAE32K5JZTV90ZWC2PDSRGCM",
           "location_id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
           "metadata": null,
-          "inventory_item_id": "iitem_01M7ZBJMTGGKNRHKGXH6J4M6ZK",
+          "inventory_item_id": "iitem_01MAE32K5D6HPT35AP2DRY7JRR",
           "inventory_item": {
-            "id": "iitem_01M7ZBJMTGGKNRHKGXH6J4M6ZK",
+            "id": "iitem_01MAE32K5D6HPT35AP2DRY7JRR",
             "reserved_quantity": null,
             "stocked_quantity": null
           },
@@ -449,8 +449,8 @@
             "value": "2",
             "precision": 20
           },
-          "created_at": "2026-11-21T15:28:40.802Z",
-          "updated_at": "2026-11-21T15:28:40.954Z",
+          "created_at": "2026-12-22T05:20:06.323Z",
+          "updated_at": "2026-12-22T05:20:06.424Z",
           "deleted_at": null,
           "available_quantity": 5,
           "stocked_quantity": 9,
@@ -459,7 +459,7 @@
         }
       ],
       "deleted": [
-        "ilev_01M7ZBJMXX2S9K28SQX6G9BEF1"
+        "ilev_01MAE32K7A7NFRFYM9878Y1JE3"
       ]
     }
   },
@@ -505,7 +505,7 @@
     },
     "body": {
       "type": "invalid_data",
-      "message": "Inventory level with inventory_item_id: iitem_01M7ZBJMTGGKNRHKGXH6J4M6ZK, location_id: sloc_01M70XZZY3P5TA8QCJV5KPJCKX, already exists."
+      "message": "Inventory level with inventory_item_id: iitem_01MAE32K5D6HPT35AP2DRY7JRR, location_id: sloc_01M70XZZY3P5TA8QCJV5KPJCKX, already exists."
     }
   },
   "delete": {
@@ -519,7 +519,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "iitem_01M7ZBJMTGGKNRHKGXH6J4M6ZK",
+      "id": "iitem_01MAE32K5D6HPT35AP2DRY7JRR",
       "object": "inventory_item",
       "deleted": true
     }
@@ -536,7 +536,7 @@
     },
     "body": {
       "type": "not_found",
-      "message": "Inventory item with id: iitem_01M7ZBJMTGGKNRHKGXH6J4M6ZK was not found"
+      "message": "Inventory item with id: iitem_01MAE32K5D6HPT35AP2DRY7JRR was not found"
     }
   },
   "list": {

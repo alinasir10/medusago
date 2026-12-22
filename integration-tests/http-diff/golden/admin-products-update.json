@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUyMjgsImV4cCI6MTc5NTM2MTYyOH0.Md0apqIUkBmtHztWvyk5DJrRHCI3tv1seOMlW0YuD3E"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY4OTAsImV4cCI6MTc5ODAwMzI5MH0.f1-X8N2igvUKkccmfQY6BYwJpPOYLqWtCbLmPG6VWIM"
     }
   },
   "refs": {
@@ -384,7 +384,7 @@
         "mid_code": null,
         "material": null,
         "created_at": "2026-11-09T19:54:05.158Z",
-        "updated_at": "2026-11-21T15:33:48.459Z",
+        "updated_at": "2026-12-22T05:21:30.233Z",
         "deleted_at": null,
         "metadata": {
           "x": "1",
@@ -451,8 +451,8 @@
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M70XZZZ5FRYNZQFJET8FF6S7",
-                "value": "Black",
+                "id": "optval_01M70XZZZ57SGF5PDPJ2JG6EJN",
+                "value": "White",
                 "rank": null,
                 "metadata": null,
                 "option_id": "opt_01M70XZZZ4S5Y9QDKWGS85RWED",
@@ -461,8 +461,8 @@
                 "deleted_at": null
               },
               {
-                "id": "optval_01M70XZZZ57SGF5PDPJ2JG6EJN",
-                "value": "White",
+                "id": "optval_01M70XZZZ5FRYNZQFJET8FF6S7",
+                "value": "Black",
                 "rank": null,
                 "metadata": null,
                 "option_id": "opt_01M70XZZZ4S5Y9QDKWGS85RWED",
@@ -793,7 +793,7 @@
           "y": 2,
           "featured": true
         },
-        "updated_at": "2026-11-21T15:33:48.522Z",
+        "updated_at": "2026-12-22T05:21:30.314Z",
         "id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR"
       }
     }
@@ -813,7 +813,7 @@
         "id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
         "type_id": "ptyp_01M70XZZYC1YA9MY5K0S9BK6T7",
         "collection_id": "pcol_01M70XZZYG2EDQEDPZXZAWBP3Q",
-        "updated_at": "2026-11-21T15:33:48.522Z",
+        "updated_at": "2026-12-22T05:21:30.314Z",
         "tags": [
           {
             "id": "ptag_01M70XZZYM8JZDXACHKVXS262X",
@@ -861,7 +861,7 @@
     "body": {
       "product": {
         "id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
-        "updated_at": "2026-11-21T15:33:48.522Z",
+        "updated_at": "2026-12-22T05:21:30.314Z",
         "tags": [
           {
             "id": "ptag_01M70XZZYM8JZDXACHKVXS262X",
@@ -892,13 +892,13 @@
         "thumbnail": "https://example.com/shirt-front.png",
         "images": [
           {
-            "id": "img_01M7ZBW1EAQ70447XH6FQNWS1T",
+            "id": "img_01MAE355AGQTWARTCGFTFSA2Y3",
             "url": "https://example.com/new.png",
             "metadata": null,
             "rank": 0,
             "product_id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
-            "created_at": "2026-11-21T15:33:48.618Z",
-            "updated_at": "2026-11-21T15:33:48.618Z",
+            "created_at": "2026-12-22T05:21:30.448Z",
+            "updated_at": "2026-12-22T05:21:30.448Z",
             "deleted_at": null
           },
           {
@@ -908,7 +908,7 @@
             "rank": 1,
             "product_id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
             "created_at": "2026-11-09T19:54:05.158Z",
-            "updated_at": "2026-11-21T15:33:48.618Z",
+            "updated_at": "2026-12-22T05:21:30.448Z",
             "deleted_at": null
           }
         ]
@@ -1077,7 +1077,7 @@
         "mid_code": null,
         "material": null,
         "created_at": "2026-11-09T19:54:05.158Z",
-        "updated_at": "2026-11-21T15:33:48.522Z",
+        "updated_at": "2026-12-22T05:21:30.314Z",
         "deleted_at": null,
         "metadata": {
           "y": 2,
@@ -1144,8 +1144,8 @@
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M70XZZZ5FRYNZQFJET8FF6S7",
-                "value": "Black",
+                "id": "optval_01M70XZZZ57SGF5PDPJ2JG6EJN",
+                "value": "White",
                 "rank": null,
                 "metadata": null,
                 "option_id": "opt_01M70XZZZ4S5Y9QDKWGS85RWED",
@@ -1154,8 +1154,8 @@
                 "deleted_at": null
               },
               {
-                "id": "optval_01M70XZZZ57SGF5PDPJ2JG6EJN",
-                "value": "White",
+                "id": "optval_01M70XZZZ5FRYNZQFJET8FF6S7",
+                "value": "Black",
                 "rank": null,
                 "metadata": null,
                 "option_id": "opt_01M70XZZZ4S5Y9QDKWGS85RWED",
@@ -1179,13 +1179,13 @@
         ],
         "images": [
           {
-            "id": "img_01M7ZBW1EAQ70447XH6FQNWS1T",
+            "id": "img_01MAE355AGQTWARTCGFTFSA2Y3",
             "url": "https://example.com/new.png",
             "metadata": null,
             "rank": 0,
             "product_id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
-            "created_at": "2026-11-21T15:33:48.618Z",
-            "updated_at": "2026-11-21T15:33:48.618Z",
+            "created_at": "2026-12-22T05:21:30.448Z",
+            "updated_at": "2026-12-22T05:21:30.448Z",
             "deleted_at": null
           },
           {
@@ -1195,7 +1195,7 @@
             "rank": 1,
             "product_id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
             "created_at": "2026-11-09T19:54:05.158Z",
-            "updated_at": "2026-11-21T15:33:48.618Z",
+            "updated_at": "2026-12-22T05:21:30.448Z",
             "deleted_at": null
           }
         ],
@@ -1226,13 +1226,13 @@
             "deleted_at": null,
             "images": [
               {
-                "id": "img_01M7ZBW1EAQ70447XH6FQNWS1T",
+                "id": "img_01MAE355AGQTWARTCGFTFSA2Y3",
                 "url": "https://example.com/new.png",
                 "metadata": null,
                 "rank": 0,
                 "product_id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
-                "created_at": "2026-11-21T15:33:48.618Z",
-                "updated_at": "2026-11-21T15:33:48.618Z",
+                "created_at": "2026-12-22T05:21:30.448Z",
+                "updated_at": "2026-12-22T05:21:30.448Z",
                 "deleted_at": null
               },
               {
@@ -1242,7 +1242,7 @@
                 "rank": 1,
                 "product_id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
                 "created_at": "2026-11-09T19:54:05.158Z",
-                "updated_at": "2026-11-21T15:33:48.618Z",
+                "updated_at": "2026-12-22T05:21:30.448Z",
                 "deleted_at": null
               }
             ],
@@ -1350,13 +1350,13 @@
             "deleted_at": null,
             "images": [
               {
-                "id": "img_01M7ZBW1EAQ70447XH6FQNWS1T",
+                "id": "img_01MAE355AGQTWARTCGFTFSA2Y3",
                 "url": "https://example.com/new.png",
                 "metadata": null,
                 "rank": 0,
                 "product_id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
-                "created_at": "2026-11-21T15:33:48.618Z",
-                "updated_at": "2026-11-21T15:33:48.618Z",
+                "created_at": "2026-12-22T05:21:30.448Z",
+                "updated_at": "2026-12-22T05:21:30.448Z",
                 "deleted_at": null
               },
               {
@@ -1366,7 +1366,7 @@
                 "rank": 1,
                 "product_id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
                 "created_at": "2026-11-09T19:54:05.158Z",
-                "updated_at": "2026-11-21T15:33:48.618Z",
+                "updated_at": "2026-12-22T05:21:30.448Z",
                 "deleted_at": null
               }
             ],
@@ -1649,7 +1649,7 @@
         {
           "id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
           "title": "Medusa T-Shirt v2",
-          "deleted_at": "2026-11-21T15:33:48.859Z",
+          "deleted_at": "2026-12-22T05:21:30.672Z",
           "variants": [
             {
               "id": "variant_01M70Y000GD1GFQ2A5BCFM4S8Q",
@@ -1673,8 +1673,8 @@
               "thumbnail": null,
               "product_id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
               "created_at": "2026-11-09T19:54:05.200Z",
-              "updated_at": "2026-11-21T15:33:48.864Z",
-              "deleted_at": "2026-11-21T15:33:48.859Z"
+              "updated_at": "2026-12-22T05:21:30.680Z",
+              "deleted_at": "2026-12-22T05:21:30.672Z"
             },
             {
               "id": "variant_01M70Y000GR2HDG6AHJXMDD8MS",
@@ -1698,8 +1698,8 @@
               "thumbnail": null,
               "product_id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
               "created_at": "2026-11-09T19:54:05.200Z",
-              "updated_at": "2026-11-21T15:33:48.864Z",
-              "deleted_at": "2026-11-21T15:33:48.859Z"
+              "updated_at": "2026-12-22T05:21:30.680Z",
+              "deleted_at": "2026-12-22T05:21:30.672Z"
             }
           ]
         }

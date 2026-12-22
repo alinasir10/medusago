@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzYzODgsImV4cCI6MTc5NTM2Mjc4OH0.7zcBPf8lF8EzJ3zAEFvPeAm4GWUrlcIJNOTTK3J4e6U"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTczNjksImV4cCI6MTc5ODAwMzc2OX0.d-gm-hz2LznsWDhX03ohRwLJGVkPMgudn0YbQvuF5x8"
     }
   },
   "variants": {
@@ -50,58 +50,58 @@
         {
           "event_type": "onBegin",
           "workflow_id": "create-price-lists",
-          "transaction_id": "auto-01M7ZCZFM458QY3MHGM25A7WE8"
+          "transaction_id": "auto-01MAE3KTW45V683965HVE2MPVT"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-price-lists",
-          "transaction_id": "auto-01M7ZCZFM458QY3MHGM25A7WE8",
+          "transaction_id": "auto-01MAE3KTW45V683965HVE2MPVT",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-variant-price-links",
-            "uuid": "01M7ZCZC68R1027DBQR1F22MFY",
+            "uuid": "01MAE3KKVE9GY8QA9HH1FBQET0",
             "depth": 1,
             "definition": {
               "action": "validate-variant-price-links",
-              "uuid": "01M7ZCZC68R1027DBQR1F22MFY",
+              "uuid": "01MAE3KKVE9GY8QA9HH1FBQET0",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276390024,
+            "lastAttempt": 1797917371272,
             "next": [
               "_root.validate-variant-price-links.create-price-lists"
             ],
             "_v": 0,
-            "startedAt": 1795276390024
+            "startedAt": 1797917371272
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "create-price-lists",
-          "transaction_id": "auto-01M7ZCZFM458QY3MHGM25A7WE8",
+          "transaction_id": "auto-01MAE3KTW45V683965HVE2MPVT",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-variant-price-links",
-            "uuid": "01M7ZCZC68R1027DBQR1F22MFY",
+            "uuid": "01MAE3KKVE9GY8QA9HH1FBQET0",
             "depth": 1,
             "definition": {
               "action": "validate-variant-price-links",
-              "uuid": "01M7ZCZC68R1027DBQR1F22MFY",
+              "uuid": "01MAE3KKVE9GY8QA9HH1FBQET0",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276390024,
+            "lastAttempt": 1797917371272,
             "next": [
               "_root.validate-variant-price-links.create-price-lists"
             ],
             "_v": 0,
-            "startedAt": 1795276390024
+            "startedAt": 1797917371272
           },
           "response": {
             "variant_01M70Y000GM1QZKX7G9P8G7G1S": "pset_01M70Y0015KG6TB5NVSGRSMH4X"
@@ -110,57 +110,57 @@
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-price-lists",
-          "transaction_id": "auto-01M7ZCZFM458QY3MHGM25A7WE8",
+          "transaction_id": "auto-01MAE3KTW45V683965HVE2MPVT",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-variant-price-links.create-price-lists",
-            "uuid": "01M7ZCZC68TAXSXZMK6JRTH1CE",
+            "uuid": "01MAE3KKVEFF221JCKB29NXGPW",
             "depth": 2,
             "definition": {
               "action": "create-price-lists",
-              "uuid": "01M7ZCZC68TAXSXZMK6JRTH1CE",
+              "uuid": "01MAE3KKVEFF221JCKB29NXGPW",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276390027,
+            "lastAttempt": 1797917371275,
             "next": [
               "_root.validate-variant-price-links.create-price-lists.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276390027
+            "startedAt": 1797917371275
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "create-price-lists",
-          "transaction_id": "auto-01M7ZCZFM458QY3MHGM25A7WE8",
+          "transaction_id": "auto-01MAE3KTW45V683965HVE2MPVT",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-variant-price-links.create-price-lists",
-            "uuid": "01M7ZCZC68TAXSXZMK6JRTH1CE",
+            "uuid": "01MAE3KKVEFF221JCKB29NXGPW",
             "depth": 2,
             "definition": {
               "action": "create-price-lists",
-              "uuid": "01M7ZCZC68TAXSXZMK6JRTH1CE",
+              "uuid": "01MAE3KKVEFF221JCKB29NXGPW",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276390027,
+            "lastAttempt": 1797917371275,
             "next": [
               "_root.validate-variant-price-links.create-price-lists.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276390027
+            "startedAt": 1797917371275
           },
           "response": [
             {
-              "id": "plist_01M7ZCZFMD29MRVQQBASRNB1R5",
+              "id": "plist_01MAE3KTWEZ5E4R4FX45JDBKBT",
               "title": "WF PL",
               "description": "wf list",
               "status": "active",
@@ -169,25 +169,25 @@
               "ends_at": null,
               "rules_count": 0,
               "metadata": null,
-              "created_at": "2026-11-21T15:53:10.029Z",
-              "updated_at": "2026-11-21T15:53:10.029Z",
+              "created_at": "2026-12-22T05:29:31.278Z",
+              "updated_at": "2026-12-22T05:29:31.278Z",
               "deleted_at": null,
               "prices": [
                 {
-                  "id": "price_01M7ZCZFMD3DPAM0E51AHDKFNW",
+                  "id": "price_01MAE3KTWD96CPRMDKYCS7SP5F",
                   "title": null,
                   "currency_code": "eur",
                   "rules_count": 0,
                   "price_set_id": "pset_01M70Y0015KG6TB5NVSGRSMH4X",
-                  "price_list_id": "plist_01M7ZCZFMD29MRVQQBASRNB1R5",
+                  "price_list_id": "plist_01MAE3KTWEZ5E4R4FX45JDBKBT",
                   "raw_amount": {
                     "value": "5",
                     "precision": 20
                   },
                   "raw_min_quantity": null,
                   "raw_max_quantity": null,
-                  "created_at": "2026-11-21T15:53:10.029Z",
-                  "updated_at": "2026-11-21T15:53:10.029Z",
+                  "created_at": "2026-12-22T05:29:31.278Z",
+                  "updated_at": "2026-12-22T05:29:31.278Z",
                   "deleted_at": null,
                   "price_rules": [],
                   "amount": 5,
@@ -202,62 +202,62 @@
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-price-lists",
-          "transaction_id": "auto-01M7ZCZFM458QY3MHGM25A7WE8",
+          "transaction_id": "auto-01MAE3KTW45V683965HVE2MPVT",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-variant-price-links.create-price-lists.emit-event-step",
-            "uuid": "01M7ZCZC686KERE9CHQ01KB9DN",
+            "uuid": "01MAE3KKVE4ZYM34DE0FNXJD6M",
             "depth": 3,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCZC686KERE9CHQ01KB9DN",
+              "uuid": "01MAE3KKVE4ZYM34DE0FNXJD6M",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276390040,
+            "lastAttempt": 1797917371283,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276390040
+            "startedAt": 1797917371283
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "create-price-lists",
-          "transaction_id": "auto-01M7ZCZFM458QY3MHGM25A7WE8",
+          "transaction_id": "auto-01MAE3KTW45V683965HVE2MPVT",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-variant-price-links.create-price-lists.emit-event-step",
-            "uuid": "01M7ZCZC686KERE9CHQ01KB9DN",
+            "uuid": "01MAE3KKVE4ZYM34DE0FNXJD6M",
             "depth": 3,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCZC686KERE9CHQ01KB9DN",
+              "uuid": "01MAE3KKVE4ZYM34DE0FNXJD6M",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276390040,
+            "lastAttempt": 1797917371283,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276390040
+            "startedAt": 1797917371283
           },
           "response": {
-            "eventGroupId": "01M7ZCZFM4WXX9NDPVFHNK2XGC",
+            "eventGroupId": "01MAE3KTW59RFZP442DQRQ8ADE",
             "eventName": "price-list.created"
           }
         },
         {
           "event_type": "onFinish",
           "workflow_id": "create-price-lists",
-          "transaction_id": "auto-01M7ZCZFM458QY3MHGM25A7WE8",
+          "transaction_id": "auto-01MAE3KTW45V683965HVE2MPVT",
           "result": [
             {
-              "id": "plist_01M7ZCZFMD29MRVQQBASRNB1R5",
+              "id": "plist_01MAE3KTWEZ5E4R4FX45JDBKBT",
               "title": "WF PL",
               "description": "wf list",
               "status": "active",
@@ -266,25 +266,25 @@
               "ends_at": null,
               "rules_count": 0,
               "metadata": null,
-              "created_at": "2026-11-21T15:53:10.029Z",
-              "updated_at": "2026-11-21T15:53:10.029Z",
+              "created_at": "2026-12-22T05:29:31.278Z",
+              "updated_at": "2026-12-22T05:29:31.278Z",
               "deleted_at": null,
               "prices": [
                 {
-                  "id": "price_01M7ZCZFMD3DPAM0E51AHDKFNW",
+                  "id": "price_01MAE3KTWD96CPRMDKYCS7SP5F",
                   "title": null,
                   "currency_code": "eur",
                   "rules_count": 0,
                   "price_set_id": "pset_01M70Y0015KG6TB5NVSGRSMH4X",
-                  "price_list_id": "plist_01M7ZCZFMD29MRVQQBASRNB1R5",
+                  "price_list_id": "plist_01MAE3KTWEZ5E4R4FX45JDBKBT",
                   "raw_amount": {
                     "value": "5",
                     "precision": 20
                   },
                   "raw_min_quantity": null,
                   "raw_max_quantity": null,
-                  "created_at": "2026-11-21T15:53:10.029Z",
-                  "updated_at": "2026-11-21T15:53:10.029Z",
+                  "created_at": "2026-12-22T05:29:31.278Z",
+                  "updated_at": "2026-12-22T05:29:31.278Z",
                   "deleted_at": null,
                   "price_rules": [],
                   "amount": 5,
@@ -312,7 +312,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZCZFM458QY3MHGM25A7WE8",
+        "transactionId": "auto-01MAE3KTW45V683965HVE2MPVT",
         "workflowId": "create-price-lists",
         "hasFinished": true,
         "hasFailed": false
@@ -332,11 +332,11 @@
     "body": {
       "price_lists": [
         {
-          "id": "plist_01M7ZCZFMD29MRVQQBASRNB1R5",
+          "id": "plist_01MAE3KTWEZ5E4R4FX45JDBKBT",
           "title": "WF PL",
           "prices": [
             {
-              "id": "price_01M7ZCZFMD3DPAM0E51AHDKFNW"
+              "id": "price_01MAE3KTWD96CPRMDKYCS7SP5F"
             }
           ]
         }
@@ -361,62 +361,62 @@
         {
           "event_type": "onBegin",
           "workflow_id": "update-price-lists",
-          "transaction_id": "auto-01M7ZCZH45YBFXMZNBH957KVFA"
+          "transaction_id": "auto-01MAE3KWBXXW3K1AGG7YSQM3TZ"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-price-lists",
-          "transaction_id": "auto-01M7ZCZH45YBFXMZNBH957KVFA",
+          "transaction_id": "auto-01MAE3KWBXXW3K1AGG7YSQM3TZ",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-price-lists",
-            "uuid": "01M7ZCZC68XHZ5H0XBSCC4QH1J",
+            "uuid": "01MAE3KKVFXVV4SZ9W8J5HJRVX",
             "depth": 1,
             "definition": {
               "action": "validate-price-lists",
-              "uuid": "01M7ZCZC68XHZ5H0XBSCC4QH1J",
+              "uuid": "01MAE3KKVFXVV4SZ9W8J5HJRVX",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276391563,
+            "lastAttempt": 1797917372799,
             "next": [
               "_root.validate-price-lists.update-price-lists"
             ],
             "_v": 0,
-            "startedAt": 1795276391563
+            "startedAt": 1797917372799
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "update-price-lists",
-          "transaction_id": "auto-01M7ZCZH45YBFXMZNBH957KVFA",
+          "transaction_id": "auto-01MAE3KWBXXW3K1AGG7YSQM3TZ",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-price-lists",
-            "uuid": "01M7ZCZC68XHZ5H0XBSCC4QH1J",
+            "uuid": "01MAE3KKVFXVV4SZ9W8J5HJRVX",
             "depth": 1,
             "definition": {
               "action": "validate-price-lists",
-              "uuid": "01M7ZCZC68XHZ5H0XBSCC4QH1J",
+              "uuid": "01MAE3KKVFXVV4SZ9W8J5HJRVX",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276391563,
+            "lastAttempt": 1797917372799,
             "next": [
               "_root.validate-price-lists.update-price-lists"
             ],
             "_v": 0,
-            "startedAt": 1795276391563
+            "startedAt": 1797917372799
           },
           "response": {
-            "plist_01M7ZCZFMD29MRVQQBASRNB1R5": {
-              "id": "plist_01M7ZCZFMD29MRVQQBASRNB1R5",
+            "plist_01MAE3KTWEZ5E4R4FX45JDBKBT": {
+              "id": "plist_01MAE3KTWEZ5E4R4FX45JDBKBT",
               "title": "WF PL",
               "description": "wf list",
               "status": "active",
@@ -425,8 +425,8 @@
               "ends_at": null,
               "rules_count": 0,
               "metadata": null,
-              "created_at": "2026-11-21T15:53:10.029Z",
-              "updated_at": "2026-11-21T15:53:10.029Z",
+              "created_at": "2026-12-22T05:29:31.278Z",
+              "updated_at": "2026-12-22T05:29:31.278Z",
               "deleted_at": null
             }
           }
@@ -434,57 +434,57 @@
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-price-lists",
-          "transaction_id": "auto-01M7ZCZH45YBFXMZNBH957KVFA",
+          "transaction_id": "auto-01MAE3KWBXXW3K1AGG7YSQM3TZ",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-price-lists.update-price-lists",
-            "uuid": "01M7ZCZC68PEX7JBVG382P64DX",
+            "uuid": "01MAE3KKVFWGZHA8N2MH9960HC",
             "depth": 2,
             "definition": {
               "action": "update-price-lists",
-              "uuid": "01M7ZCZC68PEX7JBVG382P64DX",
+              "uuid": "01MAE3KKVFWGZHA8N2MH9960HC",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276391568,
+            "lastAttempt": 1797917372800,
             "next": [
               "_root.validate-price-lists.update-price-lists.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276391568
+            "startedAt": 1797917372800
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "update-price-lists",
-          "transaction_id": "auto-01M7ZCZH45YBFXMZNBH957KVFA",
+          "transaction_id": "auto-01MAE3KWBXXW3K1AGG7YSQM3TZ",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-price-lists.update-price-lists",
-            "uuid": "01M7ZCZC68PEX7JBVG382P64DX",
+            "uuid": "01MAE3KKVFWGZHA8N2MH9960HC",
             "depth": 2,
             "definition": {
               "action": "update-price-lists",
-              "uuid": "01M7ZCZC68PEX7JBVG382P64DX",
+              "uuid": "01MAE3KKVFWGZHA8N2MH9960HC",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276391568,
+            "lastAttempt": 1797917372800,
             "next": [
               "_root.validate-price-lists.update-price-lists.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276391568
+            "startedAt": 1797917372800
           },
           "response": [
             {
-              "id": "plist_01M7ZCZFMD29MRVQQBASRNB1R5",
+              "id": "plist_01MAE3KTWEZ5E4R4FX45JDBKBT",
               "title": "WF PL 2",
               "status": "draft"
             }
@@ -493,59 +493,59 @@
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-price-lists",
-          "transaction_id": "auto-01M7ZCZH45YBFXMZNBH957KVFA",
+          "transaction_id": "auto-01MAE3KWBXXW3K1AGG7YSQM3TZ",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-price-lists.update-price-lists.emit-event-step",
-            "uuid": "01M7ZCZC68C00A8G2RZJ88S7NF",
+            "uuid": "01MAE3KKVFBYCH0DSHEFYDVVC7",
             "depth": 3,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCZC68C00A8G2RZJ88S7NF",
+              "uuid": "01MAE3KKVFBYCH0DSHEFYDVVC7",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276391582,
+            "lastAttempt": 1797917372811,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276391582
+            "startedAt": 1797917372811
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "update-price-lists",
-          "transaction_id": "auto-01M7ZCZH45YBFXMZNBH957KVFA",
+          "transaction_id": "auto-01MAE3KWBXXW3K1AGG7YSQM3TZ",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-price-lists.update-price-lists.emit-event-step",
-            "uuid": "01M7ZCZC68C00A8G2RZJ88S7NF",
+            "uuid": "01MAE3KKVFBYCH0DSHEFYDVVC7",
             "depth": 3,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCZC68C00A8G2RZJ88S7NF",
+              "uuid": "01MAE3KKVFBYCH0DSHEFYDVVC7",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276391582,
+            "lastAttempt": 1797917372811,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276391582
+            "startedAt": 1797917372811
           },
           "response": {
-            "eventGroupId": "01M7ZCZH45HBA8JXK980R0N6MR",
+            "eventGroupId": "01MAE3KWBXANVH88B5YB8MMYWC",
             "eventName": "price-list.updated"
           }
         },
         {
           "event_type": "onFinish",
           "workflow_id": "update-price-lists",
-          "transaction_id": "auto-01M7ZCZH45YBFXMZNBH957KVFA",
+          "transaction_id": "auto-01MAE3KWBXXW3K1AGG7YSQM3TZ",
           "errors": []
         }
       ]
@@ -563,7 +563,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZCZH45YBFXMZNBH957KVFA",
+        "transactionId": "auto-01MAE3KWBXXW3K1AGG7YSQM3TZ",
         "workflowId": "update-price-lists",
         "hasFinished": true,
         "hasFailed": false
@@ -585,56 +585,56 @@
         {
           "event_type": "onBegin",
           "workflow_id": "update-price-lists",
-          "transaction_id": "auto-01M7ZCZJM218PQYTWS08MZ5VMS"
+          "transaction_id": "auto-01MAE3KXVBE3DGFCTXH48BF4MY"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-price-lists",
-          "transaction_id": "auto-01M7ZCZJM218PQYTWS08MZ5VMS",
+          "transaction_id": "auto-01MAE3KXVBE3DGFCTXH48BF4MY",
           "step": {
             "id": "_root.validate-price-lists",
-            "uuid": "01M7ZCZC68XHZ5H0XBSCC4QH1J",
+            "uuid": "01MAE3KKVFXVV4SZ9W8J5HJRVX",
             "depth": 1,
             "definition": {
               "action": "validate-price-lists",
-              "uuid": "01M7ZCZC68XHZ5H0XBSCC4QH1J",
+              "uuid": "01MAE3KKVFXVV4SZ9W8J5HJRVX",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276393093,
+            "lastAttempt": 1797917374319,
             "next": [
               "_root.validate-price-lists.update-price-lists"
             ],
             "_v": 0,
-            "startedAt": 1795276393093
+            "startedAt": 1797917374319
           }
         },
         {
           "event_type": "onStepFailure",
           "workflow_id": "update-price-lists",
-          "transaction_id": "auto-01M7ZCZJM218PQYTWS08MZ5VMS",
+          "transaction_id": "auto-01MAE3KXVBE3DGFCTXH48BF4MY",
           "step": {
             "id": "_root.validate-price-lists",
-            "uuid": "01M7ZCZC68XHZ5H0XBSCC4QH1J",
+            "uuid": "01MAE3KKVFXVV4SZ9W8J5HJRVX",
             "depth": 1,
             "definition": {
               "action": "validate-price-lists",
-              "uuid": "01M7ZCZC68XHZ5H0XBSCC4QH1J",
+              "uuid": "01MAE3KKVFXVV4SZ9W8J5HJRVX",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276393100,
+            "lastAttempt": 1797917374326,
             "next": [
               "_root.validate-price-lists.update-price-lists"
             ],
             "_v": 0,
-            "startedAt": 1795276393093
+            "startedAt": 1797917374319
           },
           "errors": [
             {
@@ -645,7 +645,7 @@
                 "name": "Error",
                 "__isMedusaError": true,
                 "type": "not_found",
-                "date": "2026-11-21T15:53:13.096Z"
+                "date": "2026-12-22T05:29:34.321Z"
               }
             }
           ]
@@ -653,12 +653,12 @@
         {
           "event_type": "onCompensateBegin",
           "workflow_id": "update-price-lists",
-          "transaction_id": "auto-01M7ZCZJM218PQYTWS08MZ5VMS"
+          "transaction_id": "auto-01MAE3KXVBE3DGFCTXH48BF4MY"
         },
         {
           "event_type": "onFinish",
           "workflow_id": "update-price-lists",
-          "transaction_id": "auto-01M7ZCZJM218PQYTWS08MZ5VMS",
+          "transaction_id": "auto-01MAE3KXVBE3DGFCTXH48BF4MY",
           "errors": [
             {
               "action": "validate-price-lists",
@@ -668,7 +668,7 @@
                 "name": "Error",
                 "__isMedusaError": true,
                 "type": "not_found",
-                "date": "2026-11-21T15:53:13.096Z"
+                "date": "2026-12-22T05:29:34.321Z"
               }
             }
           ]
@@ -706,190 +706,190 @@
         {
           "event_type": "onBegin",
           "workflow_id": "batch-price-list-prices",
-          "transaction_id": "auto-01M7ZCZM3F6EAYGTVST95D86ZN"
+          "transaction_id": "auto-01MAE3KZAR9ZJEAZRES6D3EZ36"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "batch-price-list-prices",
-          "transaction_id": "auto-01M7ZCZM3F6EAYGTVST95D86ZN",
+          "transaction_id": "auto-01MAE3KZAR9ZJEAZRES6D3EZ36",
           "step": {
             "stepFailed": false,
             "id": "_root.create-price-list-prices-as-step",
-            "uuid": "01M7ZCZC67Z65ZX5NTSD3ETZ7R",
+            "uuid": "01MAE3KKVEXT4HWN1ZJ1M7J8PJ",
             "depth": 1,
             "definition": {
               "action": "create-price-list-prices-as-step",
               "name": "create-price-list-prices-as-step",
               "async": false,
               "nested": false,
-              "uuid": "01M7ZCZC67Z65ZX5NTSD3ETZ7R",
+              "uuid": "01MAE3KKVEXT4HWN1ZJ1M7J8PJ",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276394609,
+            "lastAttempt": 1797917375833,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276394609
+            "startedAt": 1797917375833
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "batch-price-list-prices",
-          "transaction_id": "auto-01M7ZCZM3F6EAYGTVST95D86ZN",
+          "transaction_id": "auto-01MAE3KZAR9ZJEAZRES6D3EZ36",
           "step": {
             "stepFailed": false,
             "id": "_root.update-price-list-prices-as-step",
-            "uuid": "01M7ZCZC67HF6AM4WHW28B9CYR",
+            "uuid": "01MAE3KKVEBG0C5MW7NYAREKX8",
             "depth": 1,
             "definition": {
               "action": "update-price-list-prices-as-step",
               "name": "update-price-list-prices-as-step",
               "async": false,
               "nested": false,
-              "uuid": "01M7ZCZC67HF6AM4WHW28B9CYR",
+              "uuid": "01MAE3KKVEBG0C5MW7NYAREKX8",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276394609,
+            "lastAttempt": 1797917375833,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276394609
+            "startedAt": 1797917375833
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "batch-price-list-prices",
-          "transaction_id": "auto-01M7ZCZM3F6EAYGTVST95D86ZN",
+          "transaction_id": "auto-01MAE3KZAR9ZJEAZRES6D3EZ36",
           "step": {
             "stepFailed": false,
             "id": "_root.remove-price-list-prices-as-step",
-            "uuid": "01M7ZCZC6727HPACG18AMTPZYM",
+            "uuid": "01MAE3KKVEQKN33RC8HNP02HH5",
             "depth": 1,
             "definition": {
               "action": "remove-price-list-prices-as-step",
               "name": "remove-price-list-prices-as-step",
               "async": false,
               "nested": false,
-              "uuid": "01M7ZCZC6727HPACG18AMTPZYM",
+              "uuid": "01MAE3KKVEQKN33RC8HNP02HH5",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276394609,
+            "lastAttempt": 1797917375833,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276394609
+            "startedAt": 1797917375833
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "batch-price-list-prices",
-          "transaction_id": "auto-01M7ZCZM3F6EAYGTVST95D86ZN",
+          "transaction_id": "auto-01MAE3KZAR9ZJEAZRES6D3EZ36",
           "step": {
             "stepFailed": false,
             "id": "_root.remove-price-list-prices-as-step",
-            "uuid": "01M7ZCZC6727HPACG18AMTPZYM",
+            "uuid": "01MAE3KKVEQKN33RC8HNP02HH5",
             "depth": 1,
             "definition": {
               "action": "remove-price-list-prices-as-step",
               "name": "remove-price-list-prices-as-step",
               "async": false,
               "nested": false,
-              "uuid": "01M7ZCZC6727HPACG18AMTPZYM",
+              "uuid": "01MAE3KKVEQKN33RC8HNP02HH5",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276394609,
+            "lastAttempt": 1797917375833,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276394609
+            "startedAt": 1797917375833
           },
           "response": []
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "batch-price-list-prices",
-          "transaction_id": "auto-01M7ZCZM3F6EAYGTVST95D86ZN",
+          "transaction_id": "auto-01MAE3KZAR9ZJEAZRES6D3EZ36",
           "step": {
             "stepFailed": false,
             "id": "_root.create-price-list-prices-as-step",
-            "uuid": "01M7ZCZC67Z65ZX5NTSD3ETZ7R",
+            "uuid": "01MAE3KKVEXT4HWN1ZJ1M7J8PJ",
             "depth": 1,
             "definition": {
               "action": "create-price-list-prices-as-step",
               "name": "create-price-list-prices-as-step",
               "async": false,
               "nested": false,
-              "uuid": "01M7ZCZC67Z65ZX5NTSD3ETZ7R",
+              "uuid": "01MAE3KKVEXT4HWN1ZJ1M7J8PJ",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276394609,
+            "lastAttempt": 1797917375833,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276394609
+            "startedAt": 1797917375833
           },
           "response": [
             {
               "amount": 7,
               "currency_code": "usd",
               "price_set_id": "pset_01M70Y0015KG6TB5NVSGRSMH4X",
-              "price_list_id": "plist_01M7ZCZFMD29MRVQQBASRNB1R5",
+              "price_list_id": "plist_01MAE3KTWEZ5E4R4FX45JDBKBT",
               "raw_amount": {
                 "value": "7",
                 "precision": 20
               },
-              "id": "price_01M7ZCZM3VD6WWFPYNQKXJT9B2"
+              "id": "price_01MAE3KZB6BR8TZJ7XNCW2JVYB"
             }
           ]
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "batch-price-list-prices",
-          "transaction_id": "auto-01M7ZCZM3F6EAYGTVST95D86ZN",
+          "transaction_id": "auto-01MAE3KZAR9ZJEAZRES6D3EZ36",
           "step": {
             "stepFailed": false,
             "id": "_root.update-price-list-prices-as-step",
-            "uuid": "01M7ZCZC67HF6AM4WHW28B9CYR",
+            "uuid": "01MAE3KKVEBG0C5MW7NYAREKX8",
             "depth": 1,
             "definition": {
               "action": "update-price-list-prices-as-step",
               "name": "update-price-list-prices-as-step",
               "async": false,
               "nested": false,
-              "uuid": "01M7ZCZC67HF6AM4WHW28B9CYR",
+              "uuid": "01MAE3KKVEBG0C5MW7NYAREKX8",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276394609,
+            "lastAttempt": 1797917375833,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276394609
+            "startedAt": 1797917375833
           },
           "response": [
             {
-              "id": "price_01M7ZCZFMD3DPAM0E51AHDKFNW",
+              "id": "price_01MAE3KTWD96CPRMDKYCS7SP5F",
               "amount": 6,
               "currency_code": "eur",
               "price_set_id": "pset_01M70Y0015KG6TB5NVSGRSMH4X",
-              "price_list_id": "plist_01M7ZCZFMD29MRVQQBASRNB1R5",
+              "price_list_id": "plist_01MAE3KTWEZ5E4R4FX45JDBKBT",
               "raw_amount": {
                 "value": "6",
                 "precision": 20
@@ -900,28 +900,28 @@
         {
           "event_type": "onFinish",
           "workflow_id": "batch-price-list-prices",
-          "transaction_id": "auto-01M7ZCZM3F6EAYGTVST95D86ZN",
+          "transaction_id": "auto-01MAE3KZAR9ZJEAZRES6D3EZ36",
           "result": {
             "created": [
               {
                 "amount": 7,
                 "currency_code": "usd",
                 "price_set_id": "pset_01M70Y0015KG6TB5NVSGRSMH4X",
-                "price_list_id": "plist_01M7ZCZFMD29MRVQQBASRNB1R5",
+                "price_list_id": "plist_01MAE3KTWEZ5E4R4FX45JDBKBT",
                 "raw_amount": {
                   "value": "7",
                   "precision": 20
                 },
-                "id": "price_01M7ZCZM3VD6WWFPYNQKXJT9B2"
+                "id": "price_01MAE3KZB6BR8TZJ7XNCW2JVYB"
               }
             ],
             "updated": [
               {
-                "id": "price_01M7ZCZFMD3DPAM0E51AHDKFNW",
+                "id": "price_01MAE3KTWD96CPRMDKYCS7SP5F",
                 "amount": 6,
                 "currency_code": "eur",
                 "price_set_id": "pset_01M70Y0015KG6TB5NVSGRSMH4X",
-                "price_list_id": "plist_01M7ZCZFMD29MRVQQBASRNB1R5",
+                "price_list_id": "plist_01MAE3KTWEZ5E4R4FX45JDBKBT",
                 "raw_amount": {
                   "value": "6",
                   "precision": 20
@@ -947,7 +947,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZCZM3F6EAYGTVST95D86ZN",
+        "transactionId": "auto-01MAE3KZAR9ZJEAZRES6D3EZ36",
         "workflowId": "batch-price-list-prices",
         "hasFinished": true,
         "hasFailed": false
@@ -969,84 +969,84 @@
         {
           "event_type": "onBegin",
           "workflow_id": "create-price-list-prices",
-          "transaction_id": "auto-01M7ZCZNK5TMA265AY596QF1Q3"
+          "transaction_id": "auto-01MAE3M0TF2JS36CWBPQHMPCYJ"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-price-list-prices",
-          "transaction_id": "auto-01M7ZCZNK5TMA265AY596QF1Q3",
+          "transaction_id": "auto-01MAE3M0TF2JS36CWBPQHMPCYJ",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-price-lists",
-            "uuid": "01M7ZCZC66QNZQYE9D6AK648ZG",
+            "uuid": "01MAE3KKVCAY1AM2KWRQQPW9Y2",
             "depth": 1,
             "definition": {
               "action": "validate-price-lists",
-              "uuid": "01M7ZCZC66QNZQYE9D6AK648ZG",
+              "uuid": "01MAE3KKVCAY1AM2KWRQQPW9Y2",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276396136,
+            "lastAttempt": 1797917377363,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276396136
+            "startedAt": 1797917377363
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-price-list-prices",
-          "transaction_id": "auto-01M7ZCZNK5TMA265AY596QF1Q3",
+          "transaction_id": "auto-01MAE3M0TF2JS36CWBPQHMPCYJ",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-variant-price-links",
-            "uuid": "01M7ZCZC66XA8T5V8YFHZ2YTT0",
+            "uuid": "01MAE3KKVCEQZJS8BR7ZMCMG02",
             "depth": 1,
             "definition": {
               "action": "validate-variant-price-links",
-              "uuid": "01M7ZCZC66XA8T5V8YFHZ2YTT0",
+              "uuid": "01MAE3KKVCEQZJS8BR7ZMCMG02",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276396136,
+            "lastAttempt": 1797917377363,
             "next": [
               "_root.validate-variant-price-links.create-price-list-prices"
             ],
             "_v": 0,
-            "startedAt": 1795276396136
+            "startedAt": 1797917377363
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "create-price-list-prices",
-          "transaction_id": "auto-01M7ZCZNK5TMA265AY596QF1Q3",
+          "transaction_id": "auto-01MAE3M0TF2JS36CWBPQHMPCYJ",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-price-lists",
-            "uuid": "01M7ZCZC66QNZQYE9D6AK648ZG",
+            "uuid": "01MAE3KKVCAY1AM2KWRQQPW9Y2",
             "depth": 1,
             "definition": {
               "action": "validate-price-lists",
-              "uuid": "01M7ZCZC66QNZQYE9D6AK648ZG",
+              "uuid": "01MAE3KKVCAY1AM2KWRQQPW9Y2",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276396136,
+            "lastAttempt": 1797917377363,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276396136
+            "startedAt": 1797917377363
           },
           "response": {
-            "plist_01M7ZCZFMD29MRVQQBASRNB1R5": {
-              "id": "plist_01M7ZCZFMD29MRVQQBASRNB1R5",
+            "plist_01MAE3KTWEZ5E4R4FX45JDBKBT": {
+              "id": "plist_01MAE3KTWEZ5E4R4FX45JDBKBT",
               "title": "WF PL 2",
               "description": "wf list",
               "status": "draft",
@@ -1055,8 +1055,8 @@
               "ends_at": null,
               "rules_count": 0,
               "metadata": null,
-              "created_at": "2026-11-21T15:53:10.029Z",
-              "updated_at": "2026-11-21T15:53:11.577Z",
+              "created_at": "2026-12-22T05:29:31.278Z",
+              "updated_at": "2026-12-22T05:29:32.805Z",
               "deleted_at": null
             }
           }
@@ -1064,27 +1064,27 @@
         {
           "event_type": "onStepSuccess",
           "workflow_id": "create-price-list-prices",
-          "transaction_id": "auto-01M7ZCZNK5TMA265AY596QF1Q3",
+          "transaction_id": "auto-01MAE3M0TF2JS36CWBPQHMPCYJ",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-variant-price-links",
-            "uuid": "01M7ZCZC66XA8T5V8YFHZ2YTT0",
+            "uuid": "01MAE3KKVCEQZJS8BR7ZMCMG02",
             "depth": 1,
             "definition": {
               "action": "validate-variant-price-links",
-              "uuid": "01M7ZCZC66XA8T5V8YFHZ2YTT0",
+              "uuid": "01MAE3KKVCEQZJS8BR7ZMCMG02",
               "noCompensation": true,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276396136,
+            "lastAttempt": 1797917377363,
             "next": [
               "_root.validate-variant-price-links.create-price-list-prices"
             ],
             "_v": 0,
-            "startedAt": 1795276396136
+            "startedAt": 1797917377363
           },
           "response": {
             "variant_01M70Y000GM1QZKX7G9P8G7G1S": "pset_01M70Y0015KG6TB5NVSGRSMH4X"
@@ -1093,135 +1093,135 @@
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-price-list-prices",
-          "transaction_id": "auto-01M7ZCZNK5TMA265AY596QF1Q3",
+          "transaction_id": "auto-01MAE3M0TF2JS36CWBPQHMPCYJ",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-variant-price-links.create-price-list-prices",
-            "uuid": "01M7ZCZC66JASE11V4DACWBGY7",
+            "uuid": "01MAE3KKVC5KVX16AJZ1B17086",
             "depth": 2,
             "definition": {
               "action": "create-price-list-prices",
-              "uuid": "01M7ZCZC66JASE11V4DACWBGY7",
+              "uuid": "01MAE3KKVC5KVX16AJZ1B17086",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276396138,
+            "lastAttempt": 1797917377365,
             "next": [
               "_root.validate-variant-price-links.create-price-list-prices.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276396138
+            "startedAt": 1797917377365
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "create-price-list-prices",
-          "transaction_id": "auto-01M7ZCZNK5TMA265AY596QF1Q3",
+          "transaction_id": "auto-01MAE3M0TF2JS36CWBPQHMPCYJ",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-variant-price-links.create-price-list-prices",
-            "uuid": "01M7ZCZC66JASE11V4DACWBGY7",
+            "uuid": "01MAE3KKVC5KVX16AJZ1B17086",
             "depth": 2,
             "definition": {
               "action": "create-price-list-prices",
-              "uuid": "01M7ZCZC66JASE11V4DACWBGY7",
+              "uuid": "01MAE3KKVC5KVX16AJZ1B17086",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276396138,
+            "lastAttempt": 1797917377365,
             "next": [
               "_root.validate-variant-price-links.create-price-list-prices.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276396138
+            "startedAt": 1797917377365
           },
           "response": [
             {
               "amount": 9,
               "currency_code": "dkk",
               "price_set_id": "pset_01M70Y0015KG6TB5NVSGRSMH4X",
-              "price_list_id": "plist_01M7ZCZFMD29MRVQQBASRNB1R5",
+              "price_list_id": "plist_01MAE3KTWEZ5E4R4FX45JDBKBT",
               "raw_amount": {
                 "value": "9",
                 "precision": 20
               },
-              "id": "price_01M7ZCZNKE5DXNQ2KX5STPFDBH"
+              "id": "price_01MAE3M0TR81VDXM9CCBYFWT3V"
             }
           ]
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-price-list-prices",
-          "transaction_id": "auto-01M7ZCZNK5TMA265AY596QF1Q3",
+          "transaction_id": "auto-01MAE3M0TF2JS36CWBPQHMPCYJ",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-variant-price-links.create-price-list-prices.emit-event-step",
-            "uuid": "01M7ZCZC66D3XJT47FGNT4D41M",
+            "uuid": "01MAE3KKVDRKZ51SYGR31W25M9",
             "depth": 3,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCZC66D3XJT47FGNT4D41M",
+              "uuid": "01MAE3KKVDRKZ51SYGR31W25M9",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276396145,
+            "lastAttempt": 1797917377987,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276396145
+            "startedAt": 1797917377987
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "create-price-list-prices",
-          "transaction_id": "auto-01M7ZCZNK5TMA265AY596QF1Q3",
+          "transaction_id": "auto-01MAE3M0TF2JS36CWBPQHMPCYJ",
           "step": {
             "stepFailed": false,
             "id": "_root.validate-variant-price-links.create-price-list-prices.emit-event-step",
-            "uuid": "01M7ZCZC66D3XJT47FGNT4D41M",
+            "uuid": "01MAE3KKVDRKZ51SYGR31W25M9",
             "depth": 3,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCZC66D3XJT47FGNT4D41M",
+              "uuid": "01MAE3KKVDRKZ51SYGR31W25M9",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276396145,
+            "lastAttempt": 1797917377987,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276396145
+            "startedAt": 1797917377987
           },
           "response": {
-            "eventGroupId": "01M7ZCZNK6PVBP34N9EEMDQX6Q",
+            "eventGroupId": "01MAE3M0TFAH4S1MHAZ7JES9B6",
             "eventName": "price-list.prices_added"
           }
         },
         {
           "event_type": "onFinish",
           "workflow_id": "create-price-list-prices",
-          "transaction_id": "auto-01M7ZCZNK5TMA265AY596QF1Q3",
+          "transaction_id": "auto-01MAE3M0TF2JS36CWBPQHMPCYJ",
           "result": [
             {
               "amount": 9,
               "currency_code": "dkk",
               "price_set_id": "pset_01M70Y0015KG6TB5NVSGRSMH4X",
-              "price_list_id": "plist_01M7ZCZFMD29MRVQQBASRNB1R5",
+              "price_list_id": "plist_01MAE3KTWEZ5E4R4FX45JDBKBT",
               "raw_amount": {
                 "value": "9",
                 "precision": 20
               },
-              "id": "price_01M7ZCZNKE5DXNQ2KX5STPFDBH"
+              "id": "price_01MAE3M0TR81VDXM9CCBYFWT3V"
             }
           ],
           "errors": []
@@ -1241,7 +1241,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZCZNK5TMA265AY596QF1Q3",
+        "transactionId": "auto-01MAE3M0TF2JS36CWBPQHMPCYJ",
         "workflowId": "create-price-list-prices",
         "hasFinished": true,
         "hasFailed": false
@@ -1263,20 +1263,20 @@
         {
           "event_type": "onBegin",
           "workflow_id": "remove-price-list-prices",
-          "transaction_id": "auto-01M7ZCZQ2HWATWCNDW3JX6VX3A"
+          "transaction_id": "auto-01MAE3M2X2VWN02YJMXNE1NG9W"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "remove-price-list-prices",
-          "transaction_id": "auto-01M7ZCZQ2HWATWCNDW3JX6VX3A",
+          "transaction_id": "auto-01MAE3M2X2VWN02YJMXNE1NG9W",
           "step": {
             "stepFailed": false,
             "id": "_root.get-price-list-prices-to-remove",
-            "uuid": "01M7ZCZC674W5BV2402TKY4SBY",
+            "uuid": "01MAE3KKVD5WSMJ858RPHN0AFP",
             "depth": 1,
             "definition": {
               "action": "get-price-list-prices-to-remove",
-              "uuid": "01M7ZCZC674W5BV2402TKY4SBY",
+              "uuid": "01MAE3KKVD5WSMJ858RPHN0AFP",
               "noCompensation": true,
               "async": false,
               "compensateAsync": false,
@@ -1285,26 +1285,26 @@
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276397651,
+            "lastAttempt": 1797917379493,
             "next": [
               "_root.get-price-list-prices-to-remove.remove-price-list-prices"
             ],
             "_v": 0,
-            "startedAt": 1795276397651
+            "startedAt": 1797917379493
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "remove-price-list-prices",
-          "transaction_id": "auto-01M7ZCZQ2HWATWCNDW3JX6VX3A",
+          "transaction_id": "auto-01MAE3M2X2VWN02YJMXNE1NG9W",
           "step": {
             "stepFailed": false,
             "id": "_root.get-price-list-prices-to-remove",
-            "uuid": "01M7ZCZC674W5BV2402TKY4SBY",
+            "uuid": "01MAE3KKVD5WSMJ858RPHN0AFP",
             "depth": 1,
             "definition": {
               "action": "get-price-list-prices-to-remove",
-              "uuid": "01M7ZCZC674W5BV2402TKY4SBY",
+              "uuid": "01MAE3KKVD5WSMJ858RPHN0AFP",
               "noCompensation": true,
               "async": false,
               "compensateAsync": false,
@@ -1313,18 +1313,18 @@
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276397651,
+            "lastAttempt": 1797917379493,
             "next": [
               "_root.get-price-list-prices-to-remove.remove-price-list-prices"
             ],
             "_v": 0,
-            "startedAt": 1795276397651
+            "startedAt": 1797917379493
           },
           "response": {
             "data": [
               {
-                "id": "price_01M7ZCZFMD3DPAM0E51AHDKFNW",
-                "price_list_id": "plist_01M7ZCZFMD29MRVQQBASRNB1R5",
+                "id": "price_01MAE3KTWD96CPRMDKYCS7SP5F",
+                "price_list_id": "plist_01MAE3KTWEZ5E4R4FX45JDBKBT",
                 "price_set_id": "pset_01M70Y0015KG6TB5NVSGRSMH4X"
               }
             ]
@@ -1333,116 +1333,116 @@
         {
           "event_type": "onStepBegin",
           "workflow_id": "remove-price-list-prices",
-          "transaction_id": "auto-01M7ZCZQ2HWATWCNDW3JX6VX3A",
+          "transaction_id": "auto-01MAE3M2X2VWN02YJMXNE1NG9W",
           "step": {
             "stepFailed": false,
             "id": "_root.get-price-list-prices-to-remove.remove-price-list-prices",
-            "uuid": "01M7ZCZC67MDJTM251X0R6C0A0",
+            "uuid": "01MAE3KKVDW5EYJEQATWCYJ1QM",
             "depth": 2,
             "definition": {
               "action": "remove-price-list-prices",
-              "uuid": "01M7ZCZC67MDJTM251X0R6C0A0",
+              "uuid": "01MAE3KKVDW5EYJEQATWCYJ1QM",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276397652,
+            "lastAttempt": 1797917379495,
             "next": [
               "_root.get-price-list-prices-to-remove.remove-price-list-prices.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276397652
+            "startedAt": 1797917379495
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "remove-price-list-prices",
-          "transaction_id": "auto-01M7ZCZQ2HWATWCNDW3JX6VX3A",
+          "transaction_id": "auto-01MAE3M2X2VWN02YJMXNE1NG9W",
           "step": {
             "stepFailed": false,
             "id": "_root.get-price-list-prices-to-remove.remove-price-list-prices",
-            "uuid": "01M7ZCZC67MDJTM251X0R6C0A0",
+            "uuid": "01MAE3KKVDW5EYJEQATWCYJ1QM",
             "depth": 2,
             "definition": {
               "action": "remove-price-list-prices",
-              "uuid": "01M7ZCZC67MDJTM251X0R6C0A0",
+              "uuid": "01MAE3KKVDW5EYJEQATWCYJ1QM",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276397652,
+            "lastAttempt": 1797917379495,
             "next": [
               "_root.get-price-list-prices-to-remove.remove-price-list-prices.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276397652
+            "startedAt": 1797917379495
           },
           "response": [
-            "price_01M7ZCZFMD3DPAM0E51AHDKFNW"
+            "price_01MAE3KTWD96CPRMDKYCS7SP5F"
           ]
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "remove-price-list-prices",
-          "transaction_id": "auto-01M7ZCZQ2HWATWCNDW3JX6VX3A",
+          "transaction_id": "auto-01MAE3M2X2VWN02YJMXNE1NG9W",
           "step": {
             "stepFailed": false,
             "id": "_root.get-price-list-prices-to-remove.remove-price-list-prices.emit-event-step",
-            "uuid": "01M7ZCZC671Y6YYQ3A98T5XT7H",
+            "uuid": "01MAE3KKVD1W169N0T3D1QC2BX",
             "depth": 3,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCZC671Y6YYQ3A98T5XT7H",
+              "uuid": "01MAE3KKVD1W169N0T3D1QC2BX",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276397662,
+            "lastAttempt": 1797917380190,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276397662
+            "startedAt": 1797917380190
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "remove-price-list-prices",
-          "transaction_id": "auto-01M7ZCZQ2HWATWCNDW3JX6VX3A",
+          "transaction_id": "auto-01MAE3M2X2VWN02YJMXNE1NG9W",
           "step": {
             "stepFailed": false,
             "id": "_root.get-price-list-prices-to-remove.remove-price-list-prices.emit-event-step",
-            "uuid": "01M7ZCZC671Y6YYQ3A98T5XT7H",
+            "uuid": "01MAE3KKVD1W169N0T3D1QC2BX",
             "depth": 3,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCZC671Y6YYQ3A98T5XT7H",
+              "uuid": "01MAE3KKVD1W169N0T3D1QC2BX",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276397662,
+            "lastAttempt": 1797917380190,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276397662
+            "startedAt": 1797917380190
           },
           "response": {
-            "eventGroupId": "01M7ZCZQ2HFVJAK7BVKD1HSVRR",
+            "eventGroupId": "01MAE3M2X38DPR8T7RZMK4HWV4",
             "eventName": "price-list.prices_removed"
           }
         },
         {
           "event_type": "onFinish",
           "workflow_id": "remove-price-list-prices",
-          "transaction_id": "auto-01M7ZCZQ2HWATWCNDW3JX6VX3A",
+          "transaction_id": "auto-01MAE3M2X2VWN02YJMXNE1NG9W",
           "result": [
-            "price_01M7ZCZFMD3DPAM0E51AHDKFNW"
+            "price_01MAE3KTWD96CPRMDKYCS7SP5F"
           ],
           "errors": []
         }
@@ -1461,7 +1461,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZCZQ2HWATWCNDW3JX6VX3A",
+        "transactionId": "auto-01MAE3M2X2VWN02YJMXNE1NG9W",
         "workflowId": "remove-price-list-prices",
         "hasFinished": true,
         "hasFailed": false
@@ -1483,115 +1483,115 @@
         {
           "event_type": "onBegin",
           "workflow_id": "delete-price-lists",
-          "transaction_id": "auto-01M7ZCZRHYXHJ7GQF9MSGE2VYE"
+          "transaction_id": "auto-01MAE3M51XVWCCP3DKTE3V807D"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "delete-price-lists",
-          "transaction_id": "auto-01M7ZCZRHYXHJ7GQF9MSGE2VYE",
+          "transaction_id": "auto-01MAE3M51XVWCCP3DKTE3V807D",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-price-lists",
-            "uuid": "01M7ZCZC681XVHGWDHTAKX3QBS",
+            "uuid": "01MAE3KKVEHJ23S2284085MMK1",
             "depth": 1,
             "definition": {
               "action": "delete-price-lists",
-              "uuid": "01M7ZCZC681XVHGWDHTAKX3QBS",
+              "uuid": "01MAE3KKVEHJ23S2284085MMK1",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276399167,
+            "lastAttempt": 1797917381696,
             "next": [
               "_root.delete-price-lists.remove-remote-links"
             ],
             "_v": 0,
-            "startedAt": 1795276399167
+            "startedAt": 1797917381696
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "delete-price-lists",
-          "transaction_id": "auto-01M7ZCZRHYXHJ7GQF9MSGE2VYE",
+          "transaction_id": "auto-01MAE3M51XVWCCP3DKTE3V807D",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-price-lists",
-            "uuid": "01M7ZCZC681XVHGWDHTAKX3QBS",
+            "uuid": "01MAE3KKVEHJ23S2284085MMK1",
             "depth": 1,
             "definition": {
               "action": "delete-price-lists",
-              "uuid": "01M7ZCZC681XVHGWDHTAKX3QBS",
+              "uuid": "01MAE3KKVEHJ23S2284085MMK1",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276399167,
+            "lastAttempt": 1797917381696,
             "next": [
               "_root.delete-price-lists.remove-remote-links"
             ],
             "_v": 0,
-            "startedAt": 1795276399167
+            "startedAt": 1797917381696
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "delete-price-lists",
-          "transaction_id": "auto-01M7ZCZRHYXHJ7GQF9MSGE2VYE",
+          "transaction_id": "auto-01MAE3M51XVWCCP3DKTE3V807D",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-price-lists.remove-remote-links",
-            "uuid": "01M7ZCZC68TD7ZSX2HVETJEKXW",
+            "uuid": "01MAE3KKVE18T5QVF13Q16TBP5",
             "depth": 2,
             "definition": {
               "action": "remove-remote-links",
-              "uuid": "01M7ZCZC68TD7ZSX2HVETJEKXW",
+              "uuid": "01MAE3KKVE18T5QVF13Q16TBP5",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276399177,
+            "lastAttempt": 1797917381785,
             "next": [
               "_root.delete-price-lists.remove-remote-links.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276399177
+            "startedAt": 1797917381785
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "delete-price-lists",
-          "transaction_id": "auto-01M7ZCZRHYXHJ7GQF9MSGE2VYE",
+          "transaction_id": "auto-01MAE3M51XVWCCP3DKTE3V807D",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-price-lists.remove-remote-links",
-            "uuid": "01M7ZCZC68TD7ZSX2HVETJEKXW",
+            "uuid": "01MAE3KKVE18T5QVF13Q16TBP5",
             "depth": 2,
             "definition": {
               "action": "remove-remote-links",
-              "uuid": "01M7ZCZC68TD7ZSX2HVETJEKXW",
+              "uuid": "01MAE3KKVE18T5QVF13Q16TBP5",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276399177,
+            "lastAttempt": 1797917381785,
             "next": [
               "_root.delete-price-lists.remove-remote-links.emit-event-step"
             ],
             "_v": 0,
-            "startedAt": 1795276399177
+            "startedAt": 1797917381785
           },
           "response": {
             "pricing": {
               "price_list_id": [
-                "plist_01M7ZCZFMD29MRVQQBASRNB1R5"
+                "plist_01MAE3KTWEZ5E4R4FX45JDBKBT"
               ]
             }
           }
@@ -1599,59 +1599,59 @@
         {
           "event_type": "onStepBegin",
           "workflow_id": "delete-price-lists",
-          "transaction_id": "auto-01M7ZCZRHYXHJ7GQF9MSGE2VYE",
+          "transaction_id": "auto-01MAE3M51XVWCCP3DKTE3V807D",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-price-lists.remove-remote-links.emit-event-step",
-            "uuid": "01M7ZCZC68TPBE66XDHEKCMM23",
+            "uuid": "01MAE3KKVEJ7HE3RBZJ3CDAYQT",
             "depth": 3,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCZC68TPBE66XDHEKCMM23",
+              "uuid": "01MAE3KKVEJ7HE3RBZJ3CDAYQT",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276399178,
+            "lastAttempt": 1797917381786,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276399178
+            "startedAt": 1797917381786
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "delete-price-lists",
-          "transaction_id": "auto-01M7ZCZRHYXHJ7GQF9MSGE2VYE",
+          "transaction_id": "auto-01MAE3M51XVWCCP3DKTE3V807D",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-price-lists.remove-remote-links.emit-event-step",
-            "uuid": "01M7ZCZC68TPBE66XDHEKCMM23",
+            "uuid": "01MAE3KKVEJ7HE3RBZJ3CDAYQT",
             "depth": 3,
             "definition": {
               "action": "emit-event-step",
-              "uuid": "01M7ZCZC68TPBE66XDHEKCMM23",
+              "uuid": "01MAE3KKVEJ7HE3RBZJ3CDAYQT",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276399178,
+            "lastAttempt": 1797917381786,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276399178
+            "startedAt": 1797917381786
           },
           "response": {
-            "eventGroupId": "01M7ZCZRHY7TRNGA77AAMC5W5W",
+            "eventGroupId": "01MAE3M51XE0XXZ498G6VRA88C",
             "eventName": "price-list.deleted"
           }
         },
         {
           "event_type": "onFinish",
           "workflow_id": "delete-price-lists",
-          "transaction_id": "auto-01M7ZCZRHYXHJ7GQF9MSGE2VYE",
+          "transaction_id": "auto-01MAE3M51XVWCCP3DKTE3V807D",
           "errors": []
         }
       ]
@@ -1669,7 +1669,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZCZRHYXHJ7GQF9MSGE2VYE",
+        "transactionId": "auto-01MAE3M51XVWCCP3DKTE3V807D",
         "workflowId": "delete-price-lists",
         "hasFinished": true,
         "hasFailed": false
@@ -1691,63 +1691,63 @@
         {
           "event_type": "onBegin",
           "workflow_id": "create-price-preferences",
-          "transaction_id": "auto-01M7ZCZT19D3KBBE02Z0X5P6SQ"
+          "transaction_id": "auto-01MAE3M6KTTB195QFEFWXN0WF9"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-price-preferences",
-          "transaction_id": "auto-01M7ZCZT19D3KBBE02Z0X5P6SQ",
+          "transaction_id": "auto-01MAE3M6KTTB195QFEFWXN0WF9",
           "step": {
             "stepFailed": false,
             "id": "_root.create-price-preferences",
-            "uuid": "01M7ZCZC2B9N9FND03D58VSJC1",
+            "uuid": "01MAE3KKNV95920DVJTAFX8KAM",
             "depth": 1,
             "definition": {
               "action": "create-price-preferences",
-              "uuid": "01M7ZCZC2B9N9FND03D58VSJC1",
+              "uuid": "01MAE3KKNV95920DVJTAFX8KAM",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276400684,
+            "lastAttempt": 1797917383293,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276400684
+            "startedAt": 1797917383293
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "create-price-preferences",
-          "transaction_id": "auto-01M7ZCZT19D3KBBE02Z0X5P6SQ",
+          "transaction_id": "auto-01MAE3M6KTTB195QFEFWXN0WF9",
           "step": {
             "stepFailed": false,
             "id": "_root.create-price-preferences",
-            "uuid": "01M7ZCZC2B9N9FND03D58VSJC1",
+            "uuid": "01MAE3KKNV95920DVJTAFX8KAM",
             "depth": 1,
             "definition": {
               "action": "create-price-preferences",
-              "uuid": "01M7ZCZC2B9N9FND03D58VSJC1",
+              "uuid": "01MAE3KKNV95920DVJTAFX8KAM",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276400684,
+            "lastAttempt": 1797917383293,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276400684
+            "startedAt": 1797917383293
           },
           "response": [
             {
-              "id": "prpref_01M7ZCZT1DX78VXMJMC5YA185R",
+              "id": "prpref_01MAE3M6KY1PRECQA03Y84E54A",
               "attribute": "currency_code",
               "value": "jpy",
               "is_tax_inclusive": true,
-              "created_at": "2026-11-21T15:53:20.685Z",
-              "updated_at": "2026-11-21T15:53:20.685Z",
+              "created_at": "2026-12-22T05:29:43.294Z",
+              "updated_at": "2026-12-22T05:29:43.294Z",
               "deleted_at": null
             }
           ]
@@ -1755,15 +1755,15 @@
         {
           "event_type": "onFinish",
           "workflow_id": "create-price-preferences",
-          "transaction_id": "auto-01M7ZCZT19D3KBBE02Z0X5P6SQ",
+          "transaction_id": "auto-01MAE3M6KTTB195QFEFWXN0WF9",
           "result": [
             {
-              "id": "prpref_01M7ZCZT1DX78VXMJMC5YA185R",
+              "id": "prpref_01MAE3M6KY1PRECQA03Y84E54A",
               "attribute": "currency_code",
               "value": "jpy",
               "is_tax_inclusive": true,
-              "created_at": "2026-11-21T15:53:20.685Z",
-              "updated_at": "2026-11-21T15:53:20.685Z",
+              "created_at": "2026-12-22T05:29:43.294Z",
+              "updated_at": "2026-12-22T05:29:43.294Z",
               "deleted_at": null
             }
           ],
@@ -1784,7 +1784,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZCZT19D3KBBE02Z0X5P6SQ",
+        "transactionId": "auto-01MAE3M6KTTB195QFEFWXN0WF9",
         "workflowId": "create-price-preferences",
         "hasFinished": true,
         "hasFailed": false
@@ -1804,7 +1804,7 @@
     "body": {
       "price_preferences": [
         {
-          "id": "prpref_01M7ZCZT1DX78VXMJMC5YA185R"
+          "id": "prpref_01MAE3M6KY1PRECQA03Y84E54A"
         }
       ],
       "count": 1,
@@ -1827,52 +1827,52 @@
         {
           "event_type": "onBegin",
           "workflow_id": "create-price-preferences",
-          "transaction_id": "auto-01M7ZCZVGJT2WZ9GQ25T1EMXZJ"
+          "transaction_id": "auto-01MAE3M83HB5SYA8M1JJS5QJ7E"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-price-preferences",
-          "transaction_id": "auto-01M7ZCZVGJT2WZ9GQ25T1EMXZJ",
+          "transaction_id": "auto-01MAE3M83HB5SYA8M1JJS5QJ7E",
           "step": {
             "id": "_root.create-price-preferences",
-            "uuid": "01M7ZCZC2B9N9FND03D58VSJC1",
+            "uuid": "01MAE3KKNV95920DVJTAFX8KAM",
             "depth": 1,
             "definition": {
               "action": "create-price-preferences",
-              "uuid": "01M7ZCZC2B9N9FND03D58VSJC1",
+              "uuid": "01MAE3KKNV95920DVJTAFX8KAM",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276402197,
+            "lastAttempt": 1797917384821,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276402197
+            "startedAt": 1797917384821
           }
         },
         {
           "event_type": "onStepFailure",
           "workflow_id": "create-price-preferences",
-          "transaction_id": "auto-01M7ZCZVGJT2WZ9GQ25T1EMXZJ",
+          "transaction_id": "auto-01MAE3M83HB5SYA8M1JJS5QJ7E",
           "step": {
             "id": "_root.create-price-preferences",
-            "uuid": "01M7ZCZC2B9N9FND03D58VSJC1",
+            "uuid": "01MAE3KKNV95920DVJTAFX8KAM",
             "depth": 1,
             "definition": {
               "action": "create-price-preferences",
-              "uuid": "01M7ZCZC2B9N9FND03D58VSJC1",
+              "uuid": "01MAE3KKNV95920DVJTAFX8KAM",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276402210,
+            "lastAttempt": 1797917384834,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276402197
+            "startedAt": 1797917384821
           },
           "errors": [
             {
@@ -1883,7 +1883,7 @@
                 "name": "Error",
                 "__isMedusaError": true,
                 "type": "invalid_data",
-                "date": "2026-11-21T15:53:22.202Z"
+                "date": "2026-12-22T05:29:44.831Z"
               }
             }
           ]
@@ -1891,59 +1891,59 @@
         {
           "event_type": "onCompensateBegin",
           "workflow_id": "create-price-preferences",
-          "transaction_id": "auto-01M7ZCZVGJT2WZ9GQ25T1EMXZJ"
+          "transaction_id": "auto-01MAE3M83HB5SYA8M1JJS5QJ7E"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "create-price-preferences",
-          "transaction_id": "auto-01M7ZCZVGJT2WZ9GQ25T1EMXZJ",
+          "transaction_id": "auto-01MAE3M83HB5SYA8M1JJS5QJ7E",
           "step": {
             "id": "_root.create-price-preferences",
-            "uuid": "01M7ZCZC2B9N9FND03D58VSJC1",
+            "uuid": "01MAE3KKNV95920DVJTAFX8KAM",
             "depth": 1,
             "definition": {
               "action": "create-price-preferences",
-              "uuid": "01M7ZCZC2B9N9FND03D58VSJC1",
+              "uuid": "01MAE3KKNV95920DVJTAFX8KAM",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276402210,
+            "lastAttempt": 1797917384834,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276402197
+            "startedAt": 1797917384821
           }
         },
         {
           "event_type": "onCompensateStepSuccess",
           "workflow_id": "create-price-preferences",
-          "transaction_id": "auto-01M7ZCZVGJT2WZ9GQ25T1EMXZJ",
+          "transaction_id": "auto-01MAE3M83HB5SYA8M1JJS5QJ7E",
           "step": {
             "id": "_root.create-price-preferences",
-            "uuid": "01M7ZCZC2B9N9FND03D58VSJC1",
+            "uuid": "01MAE3KKNV95920DVJTAFX8KAM",
             "depth": 1,
             "definition": {
               "action": "create-price-preferences",
-              "uuid": "01M7ZCZC2B9N9FND03D58VSJC1",
+              "uuid": "01MAE3KKNV95920DVJTAFX8KAM",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276402210,
+            "lastAttempt": 1797917384834,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276402197
+            "startedAt": 1797917384821
           },
           "response": {}
         },
         {
           "event_type": "onFinish",
           "workflow_id": "create-price-preferences",
-          "transaction_id": "auto-01M7ZCZVGJT2WZ9GQ25T1EMXZJ",
+          "transaction_id": "auto-01MAE3M83HB5SYA8M1JJS5QJ7E",
           "errors": [
             {
               "action": "create-price-preferences",
@@ -1953,7 +1953,7 @@
                 "name": "Error",
                 "__isMedusaError": true,
                 "type": "invalid_data",
-                "date": "2026-11-21T15:53:22.202Z"
+                "date": "2026-12-22T05:29:44.831Z"
               }
             }
           ]
@@ -1991,63 +1991,63 @@
         {
           "event_type": "onBegin",
           "workflow_id": "update-price-preferences",
-          "transaction_id": "auto-01M7ZCZX02MK7ATRAH6JFDJ6GC"
+          "transaction_id": "auto-01MAE3M9K37FSH4JZ820ZKKV37"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "update-price-preferences",
-          "transaction_id": "auto-01M7ZCZX02MK7ATRAH6JFDJ6GC",
+          "transaction_id": "auto-01MAE3M9K37FSH4JZ820ZKKV37",
           "step": {
             "stepFailed": false,
             "id": "_root.update-price-preferences",
-            "uuid": "01M7ZCZC2BKP65WE6PQ3YERFVN",
+            "uuid": "01MAE3KKNVY40WXWERP95DCGE8",
             "depth": 1,
             "definition": {
               "action": "update-price-preferences",
-              "uuid": "01M7ZCZC2BKP65WE6PQ3YERFVN",
+              "uuid": "01MAE3KKNVY40WXWERP95DCGE8",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276403716,
+            "lastAttempt": 1797917386342,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276403716
+            "startedAt": 1797917386342
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "update-price-preferences",
-          "transaction_id": "auto-01M7ZCZX02MK7ATRAH6JFDJ6GC",
+          "transaction_id": "auto-01MAE3M9K37FSH4JZ820ZKKV37",
           "step": {
             "stepFailed": false,
             "id": "_root.update-price-preferences",
-            "uuid": "01M7ZCZC2BKP65WE6PQ3YERFVN",
+            "uuid": "01MAE3KKNVY40WXWERP95DCGE8",
             "depth": 1,
             "definition": {
               "action": "update-price-preferences",
-              "uuid": "01M7ZCZC2BKP65WE6PQ3YERFVN",
+              "uuid": "01MAE3KKNVY40WXWERP95DCGE8",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276403716,
+            "lastAttempt": 1797917386342,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276403716
+            "startedAt": 1797917386342
           },
           "response": [
             {
-              "id": "prpref_01M7ZCZT1DX78VXMJMC5YA185R",
+              "id": "prpref_01MAE3M6KY1PRECQA03Y84E54A",
               "attribute": "currency_code",
               "value": "jpy",
               "is_tax_inclusive": false,
-              "created_at": "2026-11-21T15:53:20.685Z",
-              "updated_at": "2026-11-21T15:53:23.719Z",
+              "created_at": "2026-12-22T05:29:43.294Z",
+              "updated_at": "2026-12-22T05:29:46.346Z",
               "deleted_at": null
             }
           ]
@@ -2055,15 +2055,15 @@
         {
           "event_type": "onFinish",
           "workflow_id": "update-price-preferences",
-          "transaction_id": "auto-01M7ZCZX02MK7ATRAH6JFDJ6GC",
+          "transaction_id": "auto-01MAE3M9K37FSH4JZ820ZKKV37",
           "result": [
             {
-              "id": "prpref_01M7ZCZT1DX78VXMJMC5YA185R",
+              "id": "prpref_01MAE3M6KY1PRECQA03Y84E54A",
               "attribute": "currency_code",
               "value": "jpy",
               "is_tax_inclusive": false,
-              "created_at": "2026-11-21T15:53:20.685Z",
-              "updated_at": "2026-11-21T15:53:23.719Z",
+              "created_at": "2026-12-22T05:29:43.294Z",
+              "updated_at": "2026-12-22T05:29:46.346Z",
               "deleted_at": null
             }
           ],
@@ -2084,7 +2084,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZCZX02MK7ATRAH6JFDJ6GC",
+        "transactionId": "auto-01MAE3M9K37FSH4JZ820ZKKV37",
         "workflowId": "update-price-preferences",
         "hasFinished": true,
         "hasFailed": false
@@ -2106,111 +2106,111 @@
         {
           "event_type": "onBegin",
           "workflow_id": "delete-price-preferences",
-          "transaction_id": "auto-01M7ZCZYFCDT58MQH4BRTVQ7AV"
+          "transaction_id": "auto-01MAE3MB2PZSPASWBAAN8QJ574"
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "delete-price-preferences",
-          "transaction_id": "auto-01M7ZCZYFCDT58MQH4BRTVQ7AV",
+          "transaction_id": "auto-01MAE3MB2PZSPASWBAAN8QJ574",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-price-preferences",
-            "uuid": "01M7ZCZC2BMJ8R5PDKX0VNQ2HF",
+            "uuid": "01MAE3KKNWG8D4G4ZSCK9MHS9E",
             "depth": 1,
             "definition": {
               "action": "delete-price-preferences",
-              "uuid": "01M7ZCZC2BMJ8R5PDKX0VNQ2HF",
+              "uuid": "01MAE3KKNWG8D4G4ZSCK9MHS9E",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276405229,
+            "lastAttempt": 1797917387866,
             "next": [
               "_root.delete-price-preferences.remove-remote-links"
             ],
             "_v": 0,
-            "startedAt": 1795276405229
+            "startedAt": 1797917387866
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "delete-price-preferences",
-          "transaction_id": "auto-01M7ZCZYFCDT58MQH4BRTVQ7AV",
+          "transaction_id": "auto-01MAE3MB2PZSPASWBAAN8QJ574",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-price-preferences",
-            "uuid": "01M7ZCZC2BMJ8R5PDKX0VNQ2HF",
+            "uuid": "01MAE3KKNWG8D4G4ZSCK9MHS9E",
             "depth": 1,
             "definition": {
               "action": "delete-price-preferences",
-              "uuid": "01M7ZCZC2BMJ8R5PDKX0VNQ2HF",
+              "uuid": "01MAE3KKNWG8D4G4ZSCK9MHS9E",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276405229,
+            "lastAttempt": 1797917387866,
             "next": [
               "_root.delete-price-preferences.remove-remote-links"
             ],
             "_v": 0,
-            "startedAt": 1795276405229
+            "startedAt": 1797917387866
           }
         },
         {
           "event_type": "onStepBegin",
           "workflow_id": "delete-price-preferences",
-          "transaction_id": "auto-01M7ZCZYFCDT58MQH4BRTVQ7AV",
+          "transaction_id": "auto-01MAE3MB2PZSPASWBAAN8QJ574",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-price-preferences.remove-remote-links",
-            "uuid": "01M7ZCZC2BMGMVQWJFHZF2QWY9",
+            "uuid": "01MAE3KKNWFF42KZ4C2D281NP1",
             "depth": 2,
             "definition": {
               "action": "remove-remote-links",
-              "uuid": "01M7ZCZC2BMGMVQWJFHZF2QWY9",
+              "uuid": "01MAE3KKNWFF42KZ4C2D281NP1",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276405235,
+            "lastAttempt": 1797917387892,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276405235
+            "startedAt": 1797917387892
           }
         },
         {
           "event_type": "onStepSuccess",
           "workflow_id": "delete-price-preferences",
-          "transaction_id": "auto-01M7ZCZYFCDT58MQH4BRTVQ7AV",
+          "transaction_id": "auto-01MAE3MB2PZSPASWBAAN8QJ574",
           "step": {
             "stepFailed": false,
             "id": "_root.delete-price-preferences.remove-remote-links",
-            "uuid": "01M7ZCZC2BMGMVQWJFHZF2QWY9",
+            "uuid": "01MAE3KKNWFF42KZ4C2D281NP1",
             "depth": 2,
             "definition": {
               "action": "remove-remote-links",
-              "uuid": "01M7ZCZC2BMGMVQWJFHZF2QWY9",
+              "uuid": "01MAE3KKNWFF42KZ4C2D281NP1",
               "noCompensation": false,
               "store": false
             },
             "saveResponse": true,
             "attempts": 1,
             "failures": 0,
-            "lastAttempt": 1795276405235,
+            "lastAttempt": 1797917387892,
             "next": [],
             "_v": 0,
-            "startedAt": 1795276405235
+            "startedAt": 1797917387892
           },
           "response": {
             "pricing": {
               "price_preference_id": [
-                "prpref_01M7ZCZT1DX78VXMJMC5YA185R"
+                "prpref_01MAE3M6KY1PRECQA03Y84E54A"
               ]
             }
           }
@@ -2218,7 +2218,7 @@
         {
           "event_type": "onFinish",
           "workflow_id": "delete-price-preferences",
-          "transaction_id": "auto-01M7ZCZYFCDT58MQH4BRTVQ7AV",
+          "transaction_id": "auto-01MAE3MB2PZSPASWBAAN8QJ574",
           "errors": []
         }
       ]
@@ -2236,7 +2236,7 @@
     },
     "body": {
       "acknowledgement": {
-        "transactionId": "auto-01M7ZCZYFCDT58MQH4BRTVQ7AV",
+        "transactionId": "auto-01MAE3MB2PZSPASWBAAN8QJ574",
         "workflowId": "delete-price-preferences",
         "hasFinished": true,
         "hasFailed": false

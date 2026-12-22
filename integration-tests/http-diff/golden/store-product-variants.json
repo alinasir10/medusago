@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzYyNzUsImV4cCI6MTc5NTM2MjY3NX0.m6lpfULGxF9N_XWkgyFMeO0LQIsa6Wyb5GgwMV4v-S4"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcxODEsImV4cCI6MTc5ODAwMzU4MX0.w1P1NKNmpoKZGboHRW-8XZs-QMFlyqm00sX1QlcmcXQ"
     }
   },
   "pk": {
@@ -25,17 +25,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZCVZQR1AM93MCD1WKPG0QA",
-        "token": "pk_813f28cc67c77473c271a8c1e80580863d00ffb532f10a9bff357d8ff8911c9c",
-        "redacted": "pk_813***c9c",
+        "id": "apk_01MAE3E1HP0FH0XSPZZ7QQ1MQ7",
+        "token": "pk_591e581f0190410a62d4602245fddf61dcf969f5a0ea9602f95983a2fee7ea45",
+        "redacted": "pk_591***a45",
         "title": "Store",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-11-21T15:51:15.448Z",
-        "updated_at": "2026-11-21T15:51:15.448Z",
+        "created_at": "2026-12-22T05:26:21.494Z",
+        "updated_at": "2026-12-22T05:26:21.494Z",
         "deleted_at": null
       }
     }
@@ -52,17 +52,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZCVZR1G3E4X7QHGCRG946R",
-        "token": "pk_3b2394e7e26ff7c017d9766d9c79c8f3ea2f0d0e98297e2c4ff791ac2739539b",
-        "redacted": "pk_3b2***39b",
+        "id": "apk_01MAE3E1HX8CYYNT36AES5YZSZ",
+        "token": "pk_329e690c6f9ed712c22fe12297582e37de61dce9e3d8dbaefada50b5419857e2",
+        "redacted": "pk_329***7e2",
         "title": "Two channels",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-11-21T15:51:15.457Z",
-        "updated_at": "2026-11-21T15:51:15.457Z",
+        "created_at": "2026-12-22T05:26:21.501Z",
+        "updated_at": "2026-12-22T05:26:21.501Z",
         "deleted_at": null
       }
     }
@@ -105,7 +105,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZCVZQR1AM93MCD1WKPG0QA"
+        "id": "apk_01MAE3E1HP0FH0XSPZZ7QQ1MQ7"
       }
     }
   },
@@ -121,7 +121,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZCVZR1G3E4X7QHGCRG946R"
+        "id": "apk_01MAE3E1HX8CYYNT36AES5YZSZ"
       }
     }
   },
@@ -773,7 +773,7 @@
     },
     "body": {
       "tax_rate": {
-        "id": "txr_01M7ZCVZW6JR6JY79YWNRG0WWQ"
+        "id": "txr_01MAE3E1NRH1CAK3M71KTHC9NN"
       }
     }
   },

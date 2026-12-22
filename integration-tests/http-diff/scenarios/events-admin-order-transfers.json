@@ -1,124 +1,979 @@
 [
-  {"name": "login", "method": "POST", "path": "/auth/user/emailpass", "body": {"email": "admin@medusa-test.com", "password": "supersecret"}},
-  {"name": "events_start", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "pk", "method": "POST", "bearer": "login", "path": "/admin/api-keys", "body": {"title": "Store", "type": "publishable"}},
-  {"name": "events__pk", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__pk", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "channels", "method": "GET", "bearer": "login", "path": "/admin/sales-channels?order=name&fields=id,name"},
-  {"name": "link", "method": "POST", "bearer": "login", "path": "/admin/api-keys/{{pk.api_key.id}}/sales-channels?fields=id", "body": {"add": ["{{channels.sales_channels.0.id}}"]}},
-  {"name": "events__link", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__link", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "locations", "method": "GET", "bearer": "login", "path": "/admin/stock-locations?fields=id"},
-  {"name": "profiles", "method": "GET", "bearer": "login", "path": "/admin/shipping-profiles?fields=id"},
-  {"name": "fs", "method": "POST", "bearer": "login", "path": "/admin/stock-locations/{{locations.stock_locations.0.id}}/fulfillment-sets?fields=id,fulfillment_sets.id", "body": {"name": "EU", "type": "shipping"}},
-  {"name": "events__fs", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__fs", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "zone", "method": "POST", "bearer": "login", "path": "/admin/fulfillment-sets/{{fs.stock_location.fulfillment_sets.0.id}}/service-zones?fields=id,service_zones.id", "body": {"name": "Germany", "geo_zones": [{"type": "country", "country_code": "de"}]}},
-  {"name": "events__zone", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__zone", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "link_provider", "method": "POST", "bearer": "login", "path": "/admin/stock-locations/{{locations.stock_locations.0.id}}/fulfillment-providers?fields=id", "body": {"add": ["manual_manual"]}},
-  {"name": "events__link_provider", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__link_provider", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "regions", "method": "GET", "path": "/store/regions?order=name&fields=id,name", "headers": {"x-publishable-api-key": "{{pk.api_key.token}}"}},
-  {"name": "so_std", "method": "POST", "bearer": "login", "path": "/admin/shipping-options?fields=id", "body": {"name": "Standard", "service_zone_id": "{{zone.fulfillment_set.service_zones.0.id}}", "shipping_profile_id": "{{profiles.shipping_profiles.0.id}}", "price_type": "flat", "provider_id": "manual_manual", "type": {"label": "Standard", "code": "standard", "description": "3-5 days"}, "prices": [{"currency_code": "eur", "amount": 5}, {"region_id": "{{regions.regions.0.id}}", "amount": 4.5}], "rules": [{"attribute": "enabled_in_store", "operator": "eq", "value": "true"}, {"attribute": "is_return", "operator": "eq", "value": "false"}]}},
-  {"name": "events__so_std", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__so_std", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "so_return", "method": "POST", "bearer": "login", "path": "/admin/shipping-options?fields=id", "body": {"name": "Return", "service_zone_id": "{{zone.fulfillment_set.service_zones.0.id}}", "shipping_profile_id": "{{profiles.shipping_profiles.0.id}}", "price_type": "flat", "provider_id": "manual_manual", "type": {"label": "Return", "code": "return"}, "prices": [{"currency_code": "eur", "amount": 7}], "rules": [{"attribute": "is_return", "operator": "eq", "value": "true"}]}},
-  {"name": "events__so_return", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__so_return", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "products", "method": "GET", "path": "/store/products?fields=id,title,variants.id&order=title", "headers": {"x-publishable-api-key": "{{pk.api_key.token}}"}},
-  {"name": "tax_region", "method": "GET", "bearer": "login", "path": "/admin/tax-regions?country_code=de&fields=id"},
-  {"name": "rate_default", "method": "POST", "bearer": "login", "path": "/admin/tax-rates?fields=id", "body": {"tax_region_id": "{{tax_region.tax_regions.0.id}}", "name": "DE VAT", "code": "DE19", "rate": 19, "is_default": true}},
-  {"name": "events__rate_default", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__rate_default", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "register", "method": "POST", "path": "/auth/customer/emailpass/register", "body": {"email": "buyer@example.test", "password": "secret"}},
-  {"name": "customer", "method": "POST", "path": "/store/customers?fields=id", "headers": {"x-publishable-api-key": "{{pk.api_key.token}}"}, "body": {"email": "buyer@example.test", "first_name": "Test", "last_name": "Buyer"}, "bearer": "register"},
-  {"name": "events__customer", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__customer", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "customer_login", "method": "POST", "path": "/auth/customer/emailpass", "body": {"email": "buyer@example.test", "password": "secret"}},
-  {"name": "cart", "method": "POST", "path": "/store/carts?fields=id,items.id", "headers": {"x-publishable-api-key": "{{pk.api_key.token}}"}, "body": {"region_id": "{{regions.regions.0.id}}", "shipping_address": {"first_name": "Test", "last_name": "Buyer", "address_1": "Example Street 1", "country_code": "de", "city": "Berlin", "postal_code": "10115"}, "billing_address": {"country_code": "de", "city": "Berlin"}, "items": [{"variant_id": "{{products.products.1.variants.0.id}}", "quantity": 2}], "metadata": {"source": "scenario"}}, "bearer": "customer_login"},
-  {"name": "events__cart", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__cart", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "add_shipping", "method": "POST", "path": "/store/carts/{{cart.cart.id}}/shipping-methods?fields=id", "headers": {"x-publishable-api-key": "{{pk.api_key.token}}"}, "body": {"option_id": "{{so_std.shipping_option.id}}"}, "bearer": "customer_login"},
-  {"name": "events__add_shipping", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__add_shipping", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "pc", "method": "POST", "path": "/store/payment-collections?fields=id", "headers": {"x-publishable-api-key": "{{pk.api_key.token}}"}, "body": {"cart_id": "{{cart.cart.id}}"}, "bearer": "customer_login"},
-  {"name": "events__pc", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__pc", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "session", "method": "POST", "path": "/store/payment-collections/{{pc.payment_collection.id}}/payment-sessions?fields=id", "headers": {"x-publishable-api-key": "{{pk.api_key.token}}"}, "body": {"provider_id": "pp_system_default"}, "bearer": "customer_login"},
-  {"name": "events__session", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__session", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "complete", "method": "POST", "path": "/store/carts/{{cart.cart.id}}/complete?fields=id,items.id", "headers": {"x-publishable-api-key": "{{pk.api_key.token}}"}, "body": {}, "bearer": "customer_login"},
-  {"name": "events__complete", "method": "GET", "path": "/events-capture", "sortby": {"events": "name"}},
-  {"name": "events_reset__complete", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "register2", "method": "POST", "path": "/auth/customer/emailpass/register", "body": {"email": "other@example.test", "password": "secret"}},
-  {"name": "customer2", "method": "POST", "path": "/store/customers?fields=id", "headers": {"x-publishable-api-key": "{{pk.api_key.token}}"}, "body": {"email": "other@example.test", "first_name": "Other", "last_name": "Buyer"}, "bearer": "register2"},
-  {"name": "events__customer2", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__customer2", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "customer2_login", "method": "POST", "path": "/auth/customer/emailpass", "body": {"email": "other@example.test", "password": "secret"}},
-  {"name": "alice", "method": "GET", "bearer": "login", "path": "/admin/customers?email=alice@example.test&fields=id"},
-  {"name": "transfer_self", "method": "POST", "bearer": "login", "path": "/admin/orders/{{complete.order.id}}/transfer", "body": {"customer_id": "{{customer.customer.id}}"}},
-  {"name": "events__transfer_self", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__transfer_self", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "transfer_guest_account", "method": "POST", "bearer": "login", "path": "/admin/orders/{{complete.order.id}}/transfer", "body": {"customer_id": "{{alice.customers.0.id}}"}},
-  {"name": "events__transfer_guest_account", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__transfer_guest_account", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "transfer", "method": "POST", "bearer": "login", "path": "/admin/orders/{{complete.order.id}}/transfer?fields=id,email,customer_id,status,version", "body": {"customer_id": "{{customer2.customer.id}}", "description": "move", "update_order_email": true}},
-  {"name": "events__transfer", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__transfer", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "changes", "method": "GET", "bearer": "login", "path": "/admin/orders/{{complete.order.id}}/changes?status=requested&fields=id,status,change_type,description,requested_by,actions.action,actions.reference,actions.reference_id,actions.details"},
-  {"name": "preview", "method": "GET", "bearer": "login", "path": "/admin/orders/{{complete.order.id}}/preview"},
-  {"name": "accept_bad", "method": "POST", "path": "/store/orders/{{complete.order.id}}/transfer/accept?fields=id", "headers": {"x-publishable-api-key": "{{pk.api_key.token}}"}, "body": {"token": "wrong"}},
-  {"name": "events__accept_bad", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__accept_bad", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "accept_empty", "method": "POST", "path": "/store/orders/{{complete.order.id}}/transfer/accept?fields=id", "headers": {"x-publishable-api-key": "{{pk.api_key.token}}"}, "body": {"token": ""}},
-  {"name": "events__accept_empty", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__accept_empty", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "decline_bad", "method": "POST", "path": "/store/orders/{{complete.order.id}}/transfer/decline?fields=id", "headers": {"x-publishable-api-key": "{{pk.api_key.token}}"}, "body": {"token": "wrong"}},
-  {"name": "events__decline_bad", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__decline_bad", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "cancel_wrong_customer", "method": "POST", "path": "/store/orders/{{complete.order.id}}/transfer/cancel?fields=id", "headers": {"x-publishable-api-key": "{{pk.api_key.token}}"}, "bearer": "customer_login"},
-  {"name": "events__cancel_wrong_customer", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__cancel_wrong_customer", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "cancel_no_auth", "method": "POST", "path": "/store/orders/{{complete.order.id}}/transfer/cancel?fields=id", "headers": {"x-publishable-api-key": "{{pk.api_key.token}}"}},
-  {"name": "events__cancel_no_auth", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__cancel_no_auth", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "accept", "method": "POST", "path": "/store/orders/{{complete.order.id}}/transfer/accept?fields=id,email,customer_id,status", "headers": {"x-publishable-api-key": "{{pk.api_key.token}}"}, "body": {"token": "{{changes.order_changes.0.actions.0.details.token}}"}},
-  {"name": "events__accept", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__accept", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "order_after_accept", "method": "GET", "bearer": "login", "path": "/admin/orders/{{complete.order.id}}?fields=id,email,customer_id,status,version"},
-  {"name": "request_store", "method": "POST", "path": "/store/orders/{{complete.order.id}}/transfer/request?fields=id,email,customer_id", "headers": {"x-publishable-api-key": "{{pk.api_key.token}}"}, "body": {"description": "back to me"}, "bearer": "customer_login"},
-  {"name": "events__request_store", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__request_store", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "cancel_store", "method": "POST", "path": "/store/orders/{{complete.order.id}}/transfer/cancel?fields=id,customer_id", "headers": {"x-publishable-api-key": "{{pk.api_key.token}}"}, "bearer": "customer_login"},
-  {"name": "events__cancel_store", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__cancel_store", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "transfer2", "method": "POST", "bearer": "login", "path": "/admin/orders/{{complete.order.id}}/transfer?fields=id,email,customer_id,status,version", "body": {"customer_id": "{{customer.customer.id}}"}},
-  {"name": "events__transfer2", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__transfer2", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "changes2", "method": "GET", "bearer": "login", "path": "/admin/orders/{{complete.order.id}}/changes?status=requested&fields=id,status,actions.details"},
-  {"name": "decline", "method": "POST", "path": "/store/orders/{{complete.order.id}}/transfer/decline?fields=id,customer_id", "headers": {"x-publishable-api-key": "{{pk.api_key.token}}"}, "body": {"token": "{{changes2.order_changes.0.actions.0.details.token}}"}},
-  {"name": "events__decline", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__decline", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "transfer3", "method": "POST", "bearer": "login", "path": "/admin/orders/{{complete.order.id}}/transfer?fields=id,email,customer_id,status,version", "body": {"customer_id": "{{customer.customer.id}}"}},
-  {"name": "events__transfer3", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__transfer3", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "admin_cancel", "method": "POST", "bearer": "login", "path": "/admin/orders/{{complete.order.id}}/transfer/cancel?fields=id,email,customer_id,status,version"},
-  {"name": "events__admin_cancel", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__admin_cancel", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "admin_cancel_none", "method": "POST", "bearer": "login", "path": "/admin/orders/{{complete.order.id}}/transfer/cancel?fields=id,email,customer_id,status,version"},
-  {"name": "events__admin_cancel_none", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__admin_cancel_none", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "guest_bad_email", "method": "POST", "bearer": "login", "path": "/admin/orders/{{complete.order.id}}/transfer/guest", "body": {"email": "not-an-email"}},
-  {"name": "events__guest_bad_email", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__guest_bad_email", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "guest_registered", "method": "POST", "bearer": "login", "path": "/admin/orders/{{complete.order.id}}/transfer/guest", "body": {"email": "buyer@example.test"}},
-  {"name": "events__guest_registered", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__guest_registered", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "guest", "method": "POST", "bearer": "login", "path": "/admin/orders/{{complete.order.id}}/transfer/guest?fields=id,email,customer_id,status,version", "body": {"email": "guest@example.test", "internal_note": "phone"}},
-  {"name": "events__guest", "method": "GET", "path": "/events-capture"},
-  {"name": "events_reset__guest", "method": "POST", "path": "/events-capture", "body": {}},
-  {"name": "guest_customers", "method": "GET", "bearer": "login", "path": "/admin/customers?email=guest@example.test&fields=email,has_account"},
-  {"name": "all_changes", "method": "GET", "bearer": "login", "path": "/admin/orders/{{complete.order.id}}/changes?fields=id,change_type,status,version,created_by,requested_by,confirmed_by,declined_at,actions.action,actions.reference_id,actions.details"},
-  {"name": "order_final", "method": "GET", "bearer": "login", "path": "/admin/orders/{{complete.order.id}}"}
+ {
+  "name": "login",
+  "method": "POST",
+  "path": "/auth/user/emailpass",
+  "body": {
+   "email": "admin@medusa-test.com",
+   "password": "supersecret"
+  }
+ },
+ {
+  "name": "events_start",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "pk",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/api-keys",
+  "body": {
+   "title": "Store",
+   "type": "publishable"
+  }
+ },
+ {
+  "name": "events__pk",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__pk",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "channels",
+  "method": "GET",
+  "bearer": "login",
+  "path": "/admin/sales-channels?order=name&fields=id,name"
+ },
+ {
+  "name": "link",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/api-keys/{{pk.api_key.id}}/sales-channels?fields=id",
+  "body": {
+   "add": [
+    "{{channels.sales_channels.0.id}}"
+   ]
+  }
+ },
+ {
+  "name": "events__link",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__link",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "locations",
+  "method": "GET",
+  "bearer": "login",
+  "path": "/admin/stock-locations?fields=id"
+ },
+ {
+  "name": "profiles",
+  "method": "GET",
+  "bearer": "login",
+  "path": "/admin/shipping-profiles?fields=id"
+ },
+ {
+  "name": "fs",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/stock-locations/{{locations.stock_locations.0.id}}/fulfillment-sets?fields=id,fulfillment_sets.id",
+  "body": {
+   "name": "EU",
+   "type": "shipping"
+  }
+ },
+ {
+  "name": "events__fs",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__fs",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "zone",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/fulfillment-sets/{{fs.stock_location.fulfillment_sets.0.id}}/service-zones?fields=id,service_zones.id",
+  "body": {
+   "name": "Germany",
+   "geo_zones": [
+    {
+     "type": "country",
+     "country_code": "de"
+    }
+   ]
+  }
+ },
+ {
+  "name": "events__zone",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__zone",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "link_provider",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/stock-locations/{{locations.stock_locations.0.id}}/fulfillment-providers?fields=id",
+  "body": {
+   "add": [
+    "manual_manual"
+   ]
+  }
+ },
+ {
+  "name": "events__link_provider",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__link_provider",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "regions",
+  "method": "GET",
+  "path": "/store/regions?order=name&fields=id,name",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "so_std",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/shipping-options?fields=id",
+  "body": {
+   "name": "Standard",
+   "service_zone_id": "{{zone.fulfillment_set.service_zones.0.id}}",
+   "shipping_profile_id": "{{profiles.shipping_profiles.0.id}}",
+   "price_type": "flat",
+   "provider_id": "manual_manual",
+   "type": {
+    "label": "Standard",
+    "code": "standard",
+    "description": "3-5 days"
+   },
+   "prices": [
+    {
+     "currency_code": "eur",
+     "amount": 5
+    },
+    {
+     "region_id": "{{regions.regions.0.id}}",
+     "amount": 4.5
+    }
+   ],
+   "rules": [
+    {
+     "attribute": "enabled_in_store",
+     "operator": "eq",
+     "value": "true"
+    },
+    {
+     "attribute": "is_return",
+     "operator": "eq",
+     "value": "false"
+    }
+   ]
+  }
+ },
+ {
+  "name": "events__so_std",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__so_std",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "so_return",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/shipping-options?fields=id",
+  "body": {
+   "name": "Return",
+   "service_zone_id": "{{zone.fulfillment_set.service_zones.0.id}}",
+   "shipping_profile_id": "{{profiles.shipping_profiles.0.id}}",
+   "price_type": "flat",
+   "provider_id": "manual_manual",
+   "type": {
+    "label": "Return",
+    "code": "return"
+   },
+   "prices": [
+    {
+     "currency_code": "eur",
+     "amount": 7
+    }
+   ],
+   "rules": [
+    {
+     "attribute": "is_return",
+     "operator": "eq",
+     "value": "true"
+    }
+   ]
+  }
+ },
+ {
+  "name": "events__so_return",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__so_return",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "products",
+  "method": "GET",
+  "path": "/store/products?fields=id,title,variants.id&order=title",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "tax_region",
+  "method": "GET",
+  "bearer": "login",
+  "path": "/admin/tax-regions?country_code=de&fields=id"
+ },
+ {
+  "name": "rate_default",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/tax-rates?fields=id",
+  "body": {
+   "tax_region_id": "{{tax_region.tax_regions.0.id}}",
+   "name": "DE VAT",
+   "code": "DE19",
+   "rate": 19,
+   "is_default": true
+  }
+ },
+ {
+  "name": "events__rate_default",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__rate_default",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "register",
+  "method": "POST",
+  "path": "/auth/customer/emailpass/register",
+  "body": {
+   "email": "buyer@example.test",
+   "password": "secret"
+  }
+ },
+ {
+  "name": "customer",
+  "method": "POST",
+  "path": "/store/customers?fields=id",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  },
+  "body": {
+   "email": "buyer@example.test",
+   "first_name": "Test",
+   "last_name": "Buyer"
+  },
+  "bearer": "register"
+ },
+ {
+  "name": "events__customer",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__customer",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "customer_login",
+  "method": "POST",
+  "path": "/auth/customer/emailpass",
+  "body": {
+   "email": "buyer@example.test",
+   "password": "secret"
+  }
+ },
+ {
+  "name": "cart",
+  "method": "POST",
+  "path": "/store/carts?fields=id,items.id",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  },
+  "body": {
+   "region_id": "{{regions.regions.0.id}}",
+   "shipping_address": {
+    "first_name": "Test",
+    "last_name": "Buyer",
+    "address_1": "Example Street 1",
+    "country_code": "de",
+    "city": "Berlin",
+    "postal_code": "10115"
+   },
+   "billing_address": {
+    "country_code": "de",
+    "city": "Berlin"
+   },
+   "items": [
+    {
+     "variant_id": "{{products.products.1.variants.0.id}}",
+     "quantity": 2
+    }
+   ],
+   "metadata": {
+    "source": "scenario"
+   }
+  },
+  "bearer": "customer_login"
+ },
+ {
+  "name": "events__cart",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__cart",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "add_shipping",
+  "method": "POST",
+  "path": "/store/carts/{{cart.cart.id}}/shipping-methods?fields=id",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  },
+  "body": {
+   "option_id": "{{so_std.shipping_option.id}}"
+  },
+  "bearer": "customer_login"
+ },
+ {
+  "name": "events__add_shipping",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__add_shipping",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "pc",
+  "method": "POST",
+  "path": "/store/payment-collections?fields=id",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  },
+  "body": {
+   "cart_id": "{{cart.cart.id}}"
+  },
+  "bearer": "customer_login"
+ },
+ {
+  "name": "events__pc",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__pc",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "session",
+  "method": "POST",
+  "path": "/store/payment-collections/{{pc.payment_collection.id}}/payment-sessions?fields=id",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  },
+  "body": {
+   "provider_id": "pp_system_default"
+  },
+  "bearer": "customer_login"
+ },
+ {
+  "name": "events__session",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__session",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "complete",
+  "method": "POST",
+  "path": "/store/carts/{{cart.cart.id}}/complete?fields=id,items.id",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  },
+  "body": {},
+  "bearer": "customer_login"
+ },
+ {
+  "name": "events__complete",
+  "method": "GET",
+  "path": "/events-capture",
+  "sortby": {
+   "events": "name"
+  }
+ },
+ {
+  "name": "events_reset__complete",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "register2",
+  "method": "POST",
+  "path": "/auth/customer/emailpass/register",
+  "body": {
+   "email": "other@example.test",
+   "password": "secret"
+  }
+ },
+ {
+  "name": "customer2",
+  "method": "POST",
+  "path": "/store/customers?fields=id",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  },
+  "body": {
+   "email": "other@example.test",
+   "first_name": "Other",
+   "last_name": "Buyer"
+  },
+  "bearer": "register2"
+ },
+ {
+  "name": "events__customer2",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__customer2",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "customer2_login",
+  "method": "POST",
+  "path": "/auth/customer/emailpass",
+  "body": {
+   "email": "other@example.test",
+   "password": "secret"
+  }
+ },
+ {
+  "name": "alice",
+  "method": "GET",
+  "bearer": "login",
+  "path": "/admin/customers?email=alice@example.test&fields=id"
+ },
+ {
+  "name": "transfer_self",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/orders/{{complete.order.id}}/transfer",
+  "body": {
+   "customer_id": "{{customer.customer.id}}"
+  }
+ },
+ {
+  "name": "events__transfer_self",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__transfer_self",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "transfer_guest_account",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/orders/{{complete.order.id}}/transfer",
+  "body": {
+   "customer_id": "{{alice.customers.0.id}}"
+  }
+ },
+ {
+  "name": "events__transfer_guest_account",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__transfer_guest_account",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "transfer",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/orders/{{complete.order.id}}/transfer?fields=id,email,customer_id,status,version",
+  "body": {
+   "customer_id": "{{customer2.customer.id}}",
+   "description": "move",
+   "update_order_email": true
+  }
+ },
+ {
+  "name": "events__transfer",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__transfer",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "changes",
+  "method": "GET",
+  "bearer": "login",
+  "path": "/admin/orders/{{complete.order.id}}/changes?status=requested&fields=id,status,change_type,description,requested_by,actions.action,actions.reference,actions.reference_id,actions.details"
+ },
+ {
+  "name": "token_changes",
+  "method": "POST",
+  "path": "/index-query",
+  "body": {
+   "mode": "graph",
+   "entity": "order_change",
+   "fields": [
+    "id",
+    "actions.details"
+   ],
+   "filters": {
+    "order_id": "{{complete.order.id}}",
+    "status": "requested"
+   }
+  }
+ },
+ {
+  "name": "preview",
+  "method": "GET",
+  "bearer": "login",
+  "path": "/admin/orders/{{complete.order.id}}/preview"
+ },
+ {
+  "name": "accept_bad",
+  "method": "POST",
+  "path": "/store/orders/{{complete.order.id}}/transfer/accept?fields=id",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  },
+  "body": {
+   "token": "wrong"
+  }
+ },
+ {
+  "name": "events__accept_bad",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__accept_bad",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "accept_empty",
+  "method": "POST",
+  "path": "/store/orders/{{complete.order.id}}/transfer/accept?fields=id",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  },
+  "body": {
+   "token": ""
+  }
+ },
+ {
+  "name": "events__accept_empty",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__accept_empty",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "decline_bad",
+  "method": "POST",
+  "path": "/store/orders/{{complete.order.id}}/transfer/decline?fields=id",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  },
+  "body": {
+   "token": "wrong"
+  }
+ },
+ {
+  "name": "events__decline_bad",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__decline_bad",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "cancel_wrong_customer",
+  "method": "POST",
+  "path": "/store/orders/{{complete.order.id}}/transfer/cancel?fields=id",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  },
+  "bearer": "customer_login"
+ },
+ {
+  "name": "events__cancel_wrong_customer",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__cancel_wrong_customer",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "cancel_no_auth",
+  "method": "POST",
+  "path": "/store/orders/{{complete.order.id}}/transfer/cancel?fields=id",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  }
+ },
+ {
+  "name": "events__cancel_no_auth",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__cancel_no_auth",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "accept",
+  "method": "POST",
+  "path": "/store/orders/{{complete.order.id}}/transfer/accept?fields=id,email,customer_id,status",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  },
+  "body": {
+   "token": "{{token_changes.data.0.actions.0.details.token}}"
+  }
+ },
+ {
+  "name": "events__accept",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__accept",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "order_after_accept",
+  "method": "GET",
+  "bearer": "login",
+  "path": "/admin/orders/{{complete.order.id}}?fields=id,email,customer_id,status,version"
+ },
+ {
+  "name": "request_store",
+  "method": "POST",
+  "path": "/store/orders/{{complete.order.id}}/transfer/request?fields=id,email,customer_id",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  },
+  "body": {
+   "description": "back to me"
+  },
+  "bearer": "customer_login"
+ },
+ {
+  "name": "events__request_store",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__request_store",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "cancel_store",
+  "method": "POST",
+  "path": "/store/orders/{{complete.order.id}}/transfer/cancel?fields=id,customer_id",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  },
+  "bearer": "customer_login"
+ },
+ {
+  "name": "events__cancel_store",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__cancel_store",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "transfer2",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/orders/{{complete.order.id}}/transfer?fields=id,email,customer_id,status,version",
+  "body": {
+   "customer_id": "{{customer.customer.id}}"
+  }
+ },
+ {
+  "name": "events__transfer2",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__transfer2",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "changes2",
+  "method": "GET",
+  "bearer": "login",
+  "path": "/admin/orders/{{complete.order.id}}/changes?status=requested&fields=id,status,actions.details"
+ },
+ {
+  "name": "token_changes2",
+  "method": "POST",
+  "path": "/index-query",
+  "body": {
+   "mode": "graph",
+   "entity": "order_change",
+   "fields": [
+    "id",
+    "actions.details"
+   ],
+   "filters": {
+    "order_id": "{{complete.order.id}}",
+    "status": "requested"
+   }
+  }
+ },
+ {
+  "name": "decline",
+  "method": "POST",
+  "path": "/store/orders/{{complete.order.id}}/transfer/decline?fields=id,customer_id",
+  "headers": {
+   "x-publishable-api-key": "{{pk.api_key.token}}"
+  },
+  "body": {
+   "token": "{{token_changes2.data.0.actions.0.details.token}}"
+  }
+ },
+ {
+  "name": "events__decline",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__decline",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "transfer3",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/orders/{{complete.order.id}}/transfer?fields=id,email,customer_id,status,version",
+  "body": {
+   "customer_id": "{{customer.customer.id}}"
+  }
+ },
+ {
+  "name": "events__transfer3",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__transfer3",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "admin_cancel",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/orders/{{complete.order.id}}/transfer/cancel?fields=id,email,customer_id,status,version"
+ },
+ {
+  "name": "events__admin_cancel",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__admin_cancel",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "admin_cancel_none",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/orders/{{complete.order.id}}/transfer/cancel?fields=id,email,customer_id,status,version"
+ },
+ {
+  "name": "events__admin_cancel_none",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__admin_cancel_none",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "guest_bad_email",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/orders/{{complete.order.id}}/transfer/guest",
+  "body": {
+   "email": "not-an-email"
+  }
+ },
+ {
+  "name": "events__guest_bad_email",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__guest_bad_email",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "guest_registered",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/orders/{{complete.order.id}}/transfer/guest",
+  "body": {
+   "email": "buyer@example.test"
+  }
+ },
+ {
+  "name": "events__guest_registered",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__guest_registered",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "guest",
+  "method": "POST",
+  "bearer": "login",
+  "path": "/admin/orders/{{complete.order.id}}/transfer/guest?fields=id,email,customer_id,status,version",
+  "body": {
+   "email": "guest@example.test",
+   "internal_note": "phone"
+  }
+ },
+ {
+  "name": "events__guest",
+  "method": "GET",
+  "path": "/events-capture"
+ },
+ {
+  "name": "events_reset__guest",
+  "method": "POST",
+  "path": "/events-capture",
+  "body": {}
+ },
+ {
+  "name": "guest_customers",
+  "method": "GET",
+  "bearer": "login",
+  "path": "/admin/customers?email=guest@example.test&fields=email,has_account"
+ },
+ {
+  "name": "all_changes",
+  "method": "GET",
+  "bearer": "login",
+  "path": "/admin/orders/{{complete.order.id}}/changes?fields=id,change_type,status,version,created_by,requested_by,confirmed_by,declined_at,actions.action,actions.reference_id,actions.details"
+ },
+ {
+  "name": "order_final",
+  "method": "GET",
+  "bearer": "login",
+  "path": "/admin/orders/{{complete.order.id}}"
+ }
 ]

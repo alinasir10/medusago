@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzU4NjUsImV4cCI6MTc5NTM2MjI2NX0.SSms2EpA6E5LjcXuiiQfhgm8RM7ntiWrBe1bks8DPtk"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcwNjMsImV4cCI6MTc5ODAwMzQ2M30.UfHn0WyblKZhQ7d8ia5R-u6ThrqJNzi2M4QzEsxq8JY"
     }
   },
   "events_start": {
@@ -37,15 +37,15 @@
     },
     "body": {
       "stock_location": {
-        "id": "sloc_01M7ZCFFG4Y1N6RH8ZSX19WH9Q",
+        "id": "sloc_01MAE3AEA01P9ZBFDCTN7N4KWC",
         "name": "London Hub",
         "metadata": {
           "a": 1
         },
-        "created_at": "2026-11-21T15:44:25.604Z",
-        "updated_at": "2026-11-21T15:44:25.604Z",
+        "created_at": "2026-12-22T05:24:23.488Z",
+        "updated_at": "2026-12-22T05:24:23.488Z",
         "address": {
-          "id": "laddr_01M7ZCFFG43GV6F0P1QATD28BG",
+          "id": "laddr_01MAE3AEA09FF2GEYJ172JBB52",
           "address_1": "1 Test Street",
           "address_2": null,
           "city": "London",
@@ -73,13 +73,13 @@
         {
           "name": "stock_location.stock-location-address.created",
           "data": {
-            "id": "laddr_01M7ZCFFG43GV6F0P1QATD28BG"
+            "id": "laddr_01MAE3AEA09FF2GEYJ172JBB52"
           },
           "metadata": {
             "source": "stock_location",
             "object": "stock_location_address",
             "action": "created",
-            "eventGroupId": "01M7ZCFFG0CDFY6YHRDGSD866X"
+            "eventGroupId": "01MAE3AE9XN13W8V7T1RBXQ41B"
           },
           "options": {
             "internal": true
@@ -88,13 +88,13 @@
         {
           "name": "stock_location.stock-location.created",
           "data": {
-            "id": "sloc_01M7ZCFFG4Y1N6RH8ZSX19WH9Q"
+            "id": "sloc_01MAE3AEA01P9ZBFDCTN7N4KWC"
           },
           "metadata": {
             "source": "stock_location",
             "object": "stock_location",
             "action": "created",
-            "eventGroupId": "01M7ZCFFG0CDFY6YHRDGSD866X"
+            "eventGroupId": "01MAE3AE9XN13W8V7T1RBXQ41B"
           },
           "options": {
             "internal": true
@@ -127,7 +127,7 @@
     },
     "body": {
       "stock_location": {
-        "id": "sloc_01M7ZCFFHNEKY0Q0RY6C9188EW",
+        "id": "sloc_01MAE3AEAFY8C1XVVKE7QWCSV4",
         "name": "Paris",
         "address": null
       }
@@ -146,13 +146,13 @@
         {
           "name": "stock_location.stock-location.created",
           "data": {
-            "id": "sloc_01M7ZCFFHNEKY0Q0RY6C9188EW"
+            "id": "sloc_01MAE3AEAFY8C1XVVKE7QWCSV4"
           },
           "metadata": {
             "source": "stock_location",
             "object": "stock_location",
             "action": "created",
-            "eventGroupId": "01M7ZCFFHK14GD6C6FC5909588"
+            "eventGroupId": "01MAE3AEADKCN7CWSE5MYCF88A"
           },
           "options": {
             "internal": true
@@ -225,9 +225,9 @@
     "body": {
       "stock_location": {
         "name": "London Hub",
-        "id": "sloc_01M7ZCFFG4Y1N6RH8ZSX19WH9Q",
+        "id": "sloc_01MAE3AEA01P9ZBFDCTN7N4KWC",
         "address": {
-          "id": "laddr_01M7ZCFFG43GV6F0P1QATD28BG",
+          "id": "laddr_01MAE3AEA09FF2GEYJ172JBB52",
           "address_1": "1 Test Street",
           "address_2": null,
           "company": null,
@@ -239,8 +239,8 @@
           "metadata": {
             "dock": 3
           },
-          "created_at": "2026-11-21T15:44:25.604Z",
-          "updated_at": "2026-11-21T15:44:25.604Z",
+          "created_at": "2026-12-22T05:24:23.488Z",
+          "updated_at": "2026-12-22T05:24:23.488Z",
           "deleted_at": null
         }
       }
@@ -258,15 +258,15 @@
     },
     "body": {
       "stock_location": {
-        "id": "sloc_01M7ZCFFG4Y1N6RH8ZSX19WH9Q",
+        "id": "sloc_01MAE3AEA01P9ZBFDCTN7N4KWC",
         "name": "London Main",
         "metadata": {
           "a": 1
         },
-        "created_at": "2026-11-21T15:44:25.604Z",
-        "updated_at": "2026-11-21T15:44:25.710Z",
+        "created_at": "2026-12-22T05:24:23.488Z",
+        "updated_at": "2026-12-22T05:24:23.530Z",
         "address": {
-          "id": "laddr_01M7ZCFFG43GV6F0P1QATD28BG",
+          "id": "laddr_01MAE3AEA09FF2GEYJ172JBB52",
           "address_1": "2 Test Street",
           "address_2": null,
           "city": null,
@@ -294,13 +294,13 @@
         {
           "name": "stock_location.stock-location-address.updated",
           "data": {
-            "id": "laddr_01M7ZCFFG43GV6F0P1QATD28BG"
+            "id": "laddr_01MAE3AEA09FF2GEYJ172JBB52"
           },
           "metadata": {
             "source": "stock_location",
             "object": "stock_location_address",
             "action": "updated",
-            "eventGroupId": "01M7ZCFFJVY557ZYSDRCEFY13T"
+            "eventGroupId": "01MAE3AEAZAJPX897ZZNQDF2AY"
           },
           "options": {
             "internal": true
@@ -309,13 +309,13 @@
         {
           "name": "stock_location.stock-location.updated",
           "data": {
-            "id": "sloc_01M7ZCFFG4Y1N6RH8ZSX19WH9Q"
+            "id": "sloc_01MAE3AEA01P9ZBFDCTN7N4KWC"
           },
           "metadata": {
             "source": "stock_location",
             "object": "stock_location",
             "action": "updated",
-            "eventGroupId": "01M7ZCFFJVY557ZYSDRCEFY13T"
+            "eventGroupId": "01MAE3AEAZAJPX897ZZNQDF2AY"
           },
           "options": {
             "internal": true
@@ -348,7 +348,7 @@
     },
     "body": {
       "stock_location": {
-        "id": "sloc_01M7ZCFFHNEKY0Q0RY6C9188EW",
+        "id": "sloc_01MAE3AEAFY8C1XVVKE7QWCSV4",
         "name": "Paris",
         "address": null
       }
@@ -367,13 +367,13 @@
         {
           "name": "stock_location.stock-location-address.created",
           "data": {
-            "id": "laddr_01M7ZCFFKVVBHGXK09G75044VM"
+            "id": "laddr_01MAE3AEBNE0V2KGQHTR0WSWRA"
           },
           "metadata": {
             "source": "stock_location",
             "object": "stock_location_address",
             "action": "created",
-            "eventGroupId": "01M7ZCFFKQ2MSESC4DCQAH33EK"
+            "eventGroupId": "01MAE3AEBHHCRT57XNBR8RRDBJ"
           },
           "options": {
             "internal": true
@@ -382,13 +382,13 @@
         {
           "name": "stock_location.stock-location.updated",
           "data": {
-            "id": "sloc_01M7ZCFFHNEKY0Q0RY6C9188EW"
+            "id": "sloc_01MAE3AEAFY8C1XVVKE7QWCSV4"
           },
           "metadata": {
             "source": "stock_location",
             "object": "stock_location",
             "action": "updated",
-            "eventGroupId": "01M7ZCFFKQ2MSESC4DCQAH33EK"
+            "eventGroupId": "01MAE3AEBHHCRT57XNBR8RRDBJ"
           },
           "options": {
             "internal": true
@@ -421,7 +421,7 @@
     },
     "body": {
       "stock_location": {
-        "id": "sloc_01M7ZCFFG4Y1N6RH8ZSX19WH9Q",
+        "id": "sloc_01MAE3AEA01P9ZBFDCTN7N4KWC",
         "sales_channels": [
           {
             "name": "Default Sales Channel",
@@ -444,13 +444,13 @@
         {
           "name": "LinkSalesChannelStockLocation.attached",
           "data": {
-            "id": "scloc_01M7ZCFFMFQ56HWJ80MDTA77RC"
+            "id": "scloc_01MAE3AEC2NVCSEQZHXFZ0KQGH"
           },
           "metadata": {
             "source": "SalesChannelSalesChannelStockLocationLocationLink",
             "object": "LinkSalesChannelStockLocation",
             "action": "attached",
-            "eventGroupId": "01M7ZCFFMDJ3Y4Y4XVNYNWS1AC"
+            "eventGroupId": "01MAE3AEBZZM22CCNYQS39W3YS"
           },
           "options": {
             "internal": true
@@ -483,7 +483,7 @@
     },
     "body": {
       "stock_location": {
-        "id": "sloc_01M7ZCFFG4Y1N6RH8ZSX19WH9Q",
+        "id": "sloc_01MAE3AEA01P9ZBFDCTN7N4KWC",
         "fulfillment_providers": [
           {
             "id": "manual_manual"
@@ -505,13 +505,13 @@
         {
           "name": "LinkLocationFulfillmentProvider.attached",
           "data": {
-            "id": "locfp_01M7ZCFFMXN7DBBYXBPV0BKQZP"
+            "id": "locfp_01MAE3AECFN8RQB9CWDSNM4637"
           },
           "metadata": {
             "source": "StockLocationStockLocationFulfillmentFulfillmentProviderLink",
             "object": "LinkLocationFulfillmentProvider",
             "action": "attached",
-            "eventGroupId": "01M7ZCFFMVX1RGWJK81BTS4MF0"
+            "eventGroupId": "01MAE3AECDP37PHMCTFW1VYAS3"
           },
           "options": {
             "internal": true
@@ -550,7 +550,7 @@
         },
         {
           "name": "London Main",
-          "id": "sloc_01M7ZCFFG4Y1N6RH8ZSX19WH9Q"
+          "id": "sloc_01MAE3AEA01P9ZBFDCTN7N4KWC"
         }
       ],
       "count": 2,
@@ -570,7 +570,7 @@
     },
     "body": {
       "stock_location": {
-        "id": "sloc_01M7ZCFFG4Y1N6RH8ZSX19WH9Q",
+        "id": "sloc_01MAE3AEA01P9ZBFDCTN7N4KWC",
         "sales_channels": []
       }
     }
@@ -588,13 +588,13 @@
         {
           "name": "LinkSalesChannelStockLocation.detached",
           "data": {
-            "id": "scloc_01M7ZCFFMFQ56HWJ80MDTA77RC"
+            "id": "scloc_01MAE3AEC2NVCSEQZHXFZ0KQGH"
           },
           "metadata": {
             "source": "SalesChannelSalesChannelStockLocationLocationLink",
             "object": "LinkSalesChannelStockLocation",
             "action": "detached",
-            "eventGroupId": "01M7ZCFFNJ7M06MZB9A536YWSK"
+            "eventGroupId": "01MAE3AED1TZPE6JWC4B8JEATV"
           },
           "options": {
             "internal": true
@@ -627,7 +627,7 @@
     },
     "body": {
       "stock_location": {
-        "id": "sloc_01M7ZCFFG4Y1N6RH8ZSX19WH9Q",
+        "id": "sloc_01MAE3AEA01P9ZBFDCTN7N4KWC",
         "fulfillment_providers": []
       }
     }
@@ -645,13 +645,13 @@
         {
           "name": "LinkLocationFulfillmentProvider.detached",
           "data": {
-            "id": "locfp_01M7ZCFFMXN7DBBYXBPV0BKQZP"
+            "id": "locfp_01MAE3AECFN8RQB9CWDSNM4637"
           },
           "metadata": {
             "source": "StockLocationStockLocationFulfillmentFulfillmentProviderLink",
             "object": "LinkLocationFulfillmentProvider",
             "action": "detached",
-            "eventGroupId": "01M7ZCFFP1B36PBTCXR2TKPA11"
+            "eventGroupId": "01MAE3AEDDQ32KJFPF0AGQSWFX"
           },
           "options": {
             "internal": true
@@ -684,7 +684,7 @@
     },
     "body": {
       "stock_location": {
-        "id": "sloc_01M7ZCFFG4Y1N6RH8ZSX19WH9Q"
+        "id": "sloc_01MAE3AEA01P9ZBFDCTN7N4KWC"
       }
     }
   },
@@ -701,13 +701,13 @@
         {
           "name": "LinkSalesChannelStockLocation.attached",
           "data": {
-            "id": "scloc_01M7ZCFFPEXGFE5HJH79QSGAVC"
+            "id": "scloc_01MAE3AEDSFRCG1MHKRDJG371R"
           },
           "metadata": {
             "source": "SalesChannelSalesChannelStockLocationLocationLink",
             "object": "LinkSalesChannelStockLocation",
             "action": "attached",
-            "eventGroupId": "01M7ZCFFPD6D49B1D5ANK6WCP5"
+            "eventGroupId": "01MAE3AEDR35QGZZ2XYJ1NJ5HV"
           },
           "options": {
             "internal": true
@@ -739,7 +739,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "sloc_01M7ZCFFG4Y1N6RH8ZSX19WH9Q",
+      "id": "sloc_01MAE3AEA01P9ZBFDCTN7N4KWC",
       "object": "stock_location",
       "deleted": true
     }
@@ -757,13 +757,13 @@
         {
           "name": "stock_location.stock-location.deleted",
           "data": {
-            "id": "sloc_01M7ZCFFG4Y1N6RH8ZSX19WH9Q"
+            "id": "sloc_01MAE3AEA01P9ZBFDCTN7N4KWC"
           },
           "metadata": {
             "source": "stock_location",
             "object": "stock_location",
             "action": "deleted",
-            "eventGroupId": "01M7ZCFFPQ59P8ADF8PMP28KPQ"
+            "eventGroupId": "01MAE3AEDY1FH9YW72XKECZTCE"
           },
           "options": {
             "internal": true
@@ -772,13 +772,13 @@
         {
           "name": "stock_location.stock-location-address.deleted",
           "data": {
-            "id": "laddr_01M7ZCFFG43GV6F0P1QATD28BG"
+            "id": "laddr_01MAE3AEA09FF2GEYJ172JBB52"
           },
           "metadata": {
             "source": "stock_location",
             "object": "stock_location_address",
             "action": "deleted",
-            "eventGroupId": "01M7ZCFFPQ59P8ADF8PMP28KPQ"
+            "eventGroupId": "01MAE3AEDY1FH9YW72XKECZTCE"
           },
           "options": {
             "internal": true
@@ -787,13 +787,13 @@
         {
           "name": "LinkSalesChannelStockLocation.detached",
           "data": {
-            "id": "scloc_01M7ZCFFPEXGFE5HJH79QSGAVC"
+            "id": "scloc_01MAE3AEDSFRCG1MHKRDJG371R"
           },
           "metadata": {
             "source": "SalesChannelSalesChannelStockLocationLocationLink",
             "object": "LinkSalesChannelStockLocation",
             "action": "detached",
-            "eventGroupId": "01M7ZCFFPQ59P8ADF8PMP28KPQ"
+            "eventGroupId": "01MAE3AEDY1FH9YW72XKECZTCE"
           },
           "options": {
             "internal": true
@@ -826,7 +826,7 @@
     },
     "body": {
       "type": "not_found",
-      "message": "Stock location with id: sloc_01M7ZCFFG4Y1N6RH8ZSX19WH9Q was not found"
+      "message": "Stock location with id: sloc_01MAE3AEA01P9ZBFDCTN7N4KWC was not found"
     }
   },
   "sc_locations": {
@@ -884,7 +884,7 @@
         },
         {
           "name": "Paris",
-          "id": "sloc_01M7ZCFFHNEKY0Q0RY6C9188EW"
+          "id": "sloc_01MAE3AEAFY8C1XVVKE7QWCSV4"
         }
       ],
       "count": 2,

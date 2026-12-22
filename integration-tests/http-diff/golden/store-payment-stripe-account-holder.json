@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzU2MTYsImV4cCI6MTc5NTM2MjAxNn0._ifa9OhXND52lB7OvA5kNmSNs-ksoQrT4hOTciVy5c8"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTczMTIsImV4cCI6MTc5ODAwMzcxMn0.UYgeWs_Ay7oMPHA1xceXQW5pYl5r_SeY-lk5unVSYmY"
     }
   },
   "pk": {
@@ -25,17 +25,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZC7WPB585H6A9F5YPCEYPF",
-        "token": "pk_a0eee224fe48364f1bf4fabf64f9c49155330f03a6fb42da285fa618bb39bf56",
-        "redacted": "pk_a0e***f56",
+        "id": "apk_01MAE3J11WS9T8M9KEX470C5BV",
+        "token": "pk_e6a9184fed7390b4ed78959ba8fb8051af3491cbf9b73068f8cd645082b5171b",
+        "redacted": "pk_e6a***71b",
         "title": "Store",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-11-21T15:40:16.971Z",
-        "updated_at": "2026-11-21T15:40:16.971Z",
+        "created_at": "2026-12-22T05:28:32.060Z",
+        "updated_at": "2026-12-22T05:28:32.060Z",
         "deleted_at": null
       }
     }
@@ -78,7 +78,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZC7WPB585H6A9F5YPCEYPF"
+        "id": "apk_01MAE3J11WS9T8M9KEX470C5BV"
       }
     }
   },
@@ -139,7 +139,7 @@
         "id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
         "fulfillment_sets": [
           {
-            "id": "fuset_01M7ZC7WQKFR3SP9XTNEYTG39A"
+            "id": "fuset_01MAE3J12VG4Y8PR9ZVKEVH2CY"
           }
         ]
       }
@@ -157,10 +157,10 @@
     },
     "body": {
       "fulfillment_set": {
-        "id": "fuset_01M7ZC7WQKFR3SP9XTNEYTG39A",
+        "id": "fuset_01MAE3J12VG4Y8PR9ZVKEVH2CY",
         "service_zones": [
           {
-            "id": "serzo_01M7ZC7WRBBYCJCFDQMGAHKM73"
+            "id": "serzo_01MAE3J13A34YHHRAQH00JSJCN"
           }
         ]
       }
@@ -220,7 +220,7 @@
     },
     "body": {
       "shipping_option": {
-        "id": "so_01M7ZC7WW2K2NSBTJHM9Q17R3R"
+        "id": "so_01MAE3J14AEBXYQMM0EEXHCYDY"
       }
     }
   },
@@ -358,7 +358,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNN1pDN1gyOUgwOFNWQTdSUzFCQVEwTjciLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7fSwidXNlcl9tZXRhZGF0YSI6e30sImlhdCI6MTc5NTI3NTYxNywiZXhwIjoxNzk1MzYyMDE3fQ._qw_1uxrblbAG9FTgwEnrVH6uzOyvEhuOC3lJf4lGTw"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQUUzSjE3N0dBMzhQNFdZOUpUTTMxRTkiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7fSwidXNlcl9tZXRhZGF0YSI6e30sImlhdCI6MTc5NzkxNzMxMiwiZXhwIjoxNzk4MDAzNzEyfQ.UImyy0_6Y3gZJglHa-p8yZhVtZ3WFByoimS1ipe7AXM"
     }
   },
   "customer": {
@@ -373,7 +373,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZC7X31D0JCXXX27ENQMFRQ"
+        "id": "cus_01MAE3J17K800NDTRYYGSB84E9"
       }
     }
   },
@@ -388,7 +388,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMU03WkM3WDMxRDBKQ1hYWDI3RU5RTUZSUSIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNN1pDN1gyOUgwOFNWQTdSUzFCQVEwTjciLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxTTdaQzdYMzFEMEpDWFhYMjdFTlFNRlJRIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzU2MTcsImV4cCI6MTc5NTM2MjAxN30.CoRWADszncMA6tRJTiCQVzHK3TPh7HJsLc_DEGZG8Oc"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMU1BRTNKMTdLODAwTkRUUllZR1NCODRFOSIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQUUzSjE3N0dBMzhQNFdZOUpUTTMxRTkiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxTUFFM0oxN0s4MDBORFRSWVlHU0I4NEU5In0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTczMTIsImV4cCI6MTc5ODAwMzcxMn0.wqtHuKVGh2VubOPDgNnrZCesz-rhIQAQ8xepmHh-fqA"
     }
   },
   "address": {
@@ -403,7 +403,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZC7X31D0JCXXX27ENQMFRQ"
+        "id": "cus_01MAE3J17K800NDTRYYGSB84E9"
       }
     }
   },
@@ -419,7 +419,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZC7X712H8F2AA82NCN5R29",
+        "id": "cart_01MAE3J1B5N2S0Z3TXN92AWBW6",
         "total": 19
       }
     }
@@ -436,7 +436,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZC7X712H8F2AA82NCN5R29",
+        "id": "cart_01MAE3J1B5N2S0Z3TXN92AWBW6",
         "total": 24
       }
     }
@@ -453,7 +453,7 @@
     },
     "body": {
       "payment_collection": {
-        "id": "pay_col_01M7ZC7XJX1D4Y7FGVN7P6WWFT",
+        "id": "pay_col_01MAE3J1GW90V4MYX1G3M6Y0S8",
         "amount": 24
       }
     }
@@ -485,7 +485,7 @@
         "path": "/v1/customers",
         "query": "",
         "body": "email=buyer1%40example.test&name=Test%20Buyer&phone=&address[city]=Berlin&address[country]=de&address[line1]=Example%20Street%201&address[line2]=&address[postal_code]=10115&address[state]=",
-        "idempotency_key": "cus_01M7ZC7X31D0JCXXX27ENQMFRQ",
+        "idempotency_key": "pp_stripe_stripe:cus_01MAE3J17K800NDTRYYGSB84E9",
         "stripe_version": "2024-04-10",
         "content_type": "application/x-www-form-urlencoded"
       },
@@ -493,8 +493,8 @@
         "method": "POST",
         "path": "/v1/payment_intents",
         "query": "",
-        "body": "amount=2400&currency=eur&metadata[session_id]=payses_01M7ZC7XMZ5JSS9Y2VA92974TY&description=fake_failure&capture_method=manual&expand[0]=payment_method&customer=cus_fake0001",
-        "idempotency_key": "payses_01M7ZC7XMZ5JSS9Y2VA92974TY",
+        "body": "amount=2400&currency=eur&metadata[session_id]=payses_01MAE3J1KFDCC3VDC22NC97S8P&description=fake_failure&capture_method=manual&expand[0]=payment_method&customer=cus_fake0001",
+        "idempotency_key": "payses_01MAE3J1KFDCC3VDC22NC97S8P",
         "stripe_version": "2024-04-10",
         "content_type": "application/x-www-form-urlencoded"
       }
@@ -512,12 +512,12 @@
     },
     "body": {
       "payment_collection": {
-        "id": "pay_col_01M7ZC7XJX1D4Y7FGVN7P6WWFT",
+        "id": "pay_col_01MAE3J1GW90V4MYX1G3M6Y0S8",
         "amount": 24,
         "status": "not_paid",
         "payment_sessions": [
           {
-            "id": "payses_01M7ZC7XP8Y8SPF2SCPFJVP5FG",
+            "id": "payses_01MAE3J1N5FB62E1V1KEB02JFR",
             "provider_id": "pp_stripe_stripe",
             "status": "pending",
             "amount": 24,
@@ -531,7 +531,7 @@
               "customer": "cus_fake0001",
               "livemode": false,
               "metadata": {
-                "session_id": "payses_01M7ZC7XP8Y8SPF2SCPFJVP5FG"
+                "session_id": "payses_01MAE3J1N5FB62E1V1KEB02JFR"
               },
               "canceled_at": null,
               "description": "Scenario order",
@@ -568,7 +568,7 @@
         "path": "/v1/customers",
         "query": "",
         "body": "email=buyer1%40example.test&name=Test%20Buyer&phone=&address[city]=Berlin&address[country]=de&address[line1]=Example%20Street%201&address[line2]=&address[postal_code]=10115&address[state]=",
-        "idempotency_key": "cus_01M7ZC7X31D0JCXXX27ENQMFRQ",
+        "idempotency_key": "pp_stripe_stripe:cus_01MAE3J17K800NDTRYYGSB84E9",
         "stripe_version": "2024-04-10",
         "content_type": "application/x-www-form-urlencoded"
       },
@@ -576,8 +576,8 @@
         "method": "POST",
         "path": "/v1/payment_intents",
         "query": "",
-        "body": "amount=2400&currency=eur&metadata[session_id]=payses_01M7ZC7XMZ5JSS9Y2VA92974TY&description=fake_failure&capture_method=manual&expand[0]=payment_method&customer=cus_fake0001",
-        "idempotency_key": "payses_01M7ZC7XMZ5JSS9Y2VA92974TY",
+        "body": "amount=2400&currency=eur&metadata[session_id]=payses_01MAE3J1KFDCC3VDC22NC97S8P&description=fake_failure&capture_method=manual&expand[0]=payment_method&customer=cus_fake0001",
+        "idempotency_key": "payses_01MAE3J1KFDCC3VDC22NC97S8P",
         "stripe_version": "2024-04-10",
         "content_type": "application/x-www-form-urlencoded"
       },
@@ -585,8 +585,8 @@
         "method": "POST",
         "path": "/v1/payment_intents",
         "query": "",
-        "body": "amount=2400&currency=eur&metadata[session_id]=payses_01M7ZC7XP8Y8SPF2SCPFJVP5FG&description=Scenario%20order&capture_method=manual&expand[0]=payment_method&customer=cus_fake0001",
-        "idempotency_key": "payses_01M7ZC7XP8Y8SPF2SCPFJVP5FG",
+        "body": "amount=2400&currency=eur&metadata[session_id]=payses_01MAE3J1N5FB62E1V1KEB02JFR&description=Scenario%20order&capture_method=manual&expand[0]=payment_method&customer=cus_fake0001",
+        "idempotency_key": "payses_01MAE3J1N5FB62E1V1KEB02JFR",
         "stripe_version": "2024-04-10",
         "content_type": "application/x-www-form-urlencoded"
       }

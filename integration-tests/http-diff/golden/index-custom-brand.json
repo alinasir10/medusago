@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUzMDgsImV4cCI6MTc5NTM2MTcwOH0.RuFv10w2cTQjLF6BEeWijDPAf3ARa1by3txD0ETtswI"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcwNjksImV4cCI6MTc5ODAwMzQ2OX0.QiH4L-0zYYqI3FbHjmTLEaeR6NbGBY-t3R8lOueCkPo"
     }
   },
   "details": {
@@ -26,7 +26,7 @@
     "body": {
       "metadata": [
         {
-          "id": "idxmeta_01M7ZBYCBP5YYJ8GCSEG734PKK",
+          "id": "idxmeta_01MAE3AHXH4KZTBTXBPNACRQKN",
           "entity": "LinkProductProductBrandBrand",
           "status": "done",
           "fields": [
@@ -34,36 +34,35 @@
             "id",
             "product_id"
           ],
-          "updated_at": "2026-11-21T15:35:05.354Z",
+          "updated_at": "2026-12-22T05:24:27.211Z",
           "last_synced_key": null
         },
         {
-          "id": "idxmeta_01M7ZBYCBPADK4CH4G6R2Z9ZX2",
-          "entity": "BrandLogo",
-          "status": "done",
-          "fields": [
-            "brand.id",
-            "id",
-            "position",
-            "url"
-          ],
-          "updated_at": "2026-11-21T15:35:05.363Z",
-          "last_synced_key": null
-        },
-        {
-          "id": "idxmeta_01M7ZBYCBPCKK9NK2HH03KG2T7",
-          "entity": "ProductVariant",
+          "id": "idxmeta_01MAE3AHXH4S81PZRG0FAF7WYG",
+          "entity": "SalesChannel",
           "status": "done",
           "fields": [
             "id",
-            "product.id",
-            "sku"
+            "name"
           ],
-          "updated_at": "2026-11-21T15:35:05.394Z",
-          "last_synced_key": "variant_01M70Y000GVS02WWBRV8TTXVZ4"
+          "updated_at": "2026-12-22T05:24:27.248Z",
+          "last_synced_key": "sc_01M70XZZXA6H8R3VPGTTWJMHK3"
         },
         {
-          "id": "idxmeta_01M7ZBYCBPHW5GCQ9SE1430SQY",
+          "id": "idxmeta_01MAE3AHXH5FK6K6DJTWNGSGJ9",
+          "entity": "Product",
+          "status": "done",
+          "fields": [
+            "handle",
+            "id",
+            "status",
+            "title"
+          ],
+          "updated_at": "2026-12-22T05:24:27.280Z",
+          "last_synced_key": "prod_01M70XZZZ4QCEP179PD336GCSV"
+        },
+        {
+          "id": "idxmeta_01MAE3AHXH9EA5M0DXAXEBZ7B7",
           "entity": "LinkBrandSalesChannel",
           "status": "done",
           "fields": [
@@ -71,11 +70,11 @@
             "id",
             "sales_channel_id"
           ],
-          "updated_at": "2026-11-21T15:35:05.404Z",
+          "updated_at": "2026-12-22T05:24:27.289Z",
           "last_synced_key": null
         },
         {
-          "id": "idxmeta_01M7ZBYCBPRKMKCHA8NM92ZPY5",
+          "id": "idxmeta_01MAE3AHXHJSM8X59FHRBWFD3Z",
           "entity": "Brand",
           "status": "done",
           "fields": [
@@ -88,32 +87,33 @@
             "rating",
             "status"
           ],
-          "updated_at": "2026-11-21T15:35:05.414Z",
+          "updated_at": "2026-12-22T05:24:27.299Z",
           "last_synced_key": null
         },
         {
-          "id": "idxmeta_01M7ZBYCBPV6B7NET3FP0542J3",
-          "entity": "Product",
+          "id": "idxmeta_01MAE3AHXHS1E3RKPSZDSQ7ZD0",
+          "entity": "BrandLogo",
           "status": "done",
           "fields": [
-            "handle",
+            "brand.id",
             "id",
-            "status",
-            "title"
+            "position",
+            "url"
           ],
-          "updated_at": "2026-11-21T15:35:05.435Z",
-          "last_synced_key": "prod_01M70XZZZ4QCEP179PD336GCSV"
+          "updated_at": "2026-12-22T05:24:27.306Z",
+          "last_synced_key": null
         },
         {
-          "id": "idxmeta_01M7ZBYCBPYTD1T5Y4XZD04N0V",
-          "entity": "SalesChannel",
+          "id": "idxmeta_01MAE3AHXHTV4W5WRNW8QJBFS5",
+          "entity": "ProductVariant",
           "status": "done",
           "fields": [
             "id",
-            "name"
+            "product.id",
+            "sku"
           ],
-          "updated_at": "2026-11-21T15:35:05.575Z",
-          "last_synced_key": "sc_01M70XZZXA6H8R3VPGTTWJMHK3"
+          "updated_at": "2026-12-22T05:24:27.338Z",
+          "last_synced_key": "variant_01M70Y000GVS02WWBRV8TTXVZ4"
         }
       ]
     }
@@ -142,7 +142,7 @@
     },
     "body": {
       "brand": {
-        "id": "brand_01M7ZBYF24E1T33P9G27F0ZNPH",
+        "id": "brand_01MAE3AMGHRPB4AJZ166RPXZYC",
         "name": "Acme",
         "handle": "acme",
         "description": null,
@@ -155,26 +155,26 @@
         "metadata": null,
         "launched_at": null,
         "raw_revenue": null,
-        "created_at": "2026-11-21T15:35:08.100Z",
-        "updated_at": "2026-11-21T15:35:08.100Z",
+        "created_at": "2026-12-22T05:24:29.841Z",
+        "updated_at": "2026-12-22T05:24:29.841Z",
         "deleted_at": null,
         "logos": [
           {
-            "id": "blogo_01M7ZBYF24Y2ZWGBCGBKCFVN83",
+            "id": "blogo_01MAE3AMGG68ERK3XFBDXYE6NH",
             "url": "https://cdn.example.test/acme.png",
             "position": 1,
-            "brand_id": "brand_01M7ZBYF24E1T33P9G27F0ZNPH",
-            "created_at": "2026-11-21T15:35:08.100Z",
-            "updated_at": "2026-11-21T15:35:08.100Z",
+            "brand_id": "brand_01MAE3AMGHRPB4AJZ166RPXZYC",
+            "created_at": "2026-12-22T05:24:29.841Z",
+            "updated_at": "2026-12-22T05:24:29.841Z",
             "deleted_at": null
           },
           {
-            "id": "blogo_01M7ZBYF24TC2FKZATA478A6NH",
+            "id": "blogo_01MAE3AMGGWWP87H7A4639317J",
             "url": "https://cdn.example.test/acme-dark.png",
             "position": 2,
-            "brand_id": "brand_01M7ZBYF24E1T33P9G27F0ZNPH",
-            "created_at": "2026-11-21T15:35:08.100Z",
-            "updated_at": "2026-11-21T15:35:08.100Z",
+            "brand_id": "brand_01MAE3AMGHRPB4AJZ166RPXZYC",
+            "created_at": "2026-12-22T05:24:29.841Z",
+            "updated_at": "2026-12-22T05:24:29.841Z",
             "deleted_at": null
           }
         ],
@@ -194,7 +194,7 @@
     },
     "body": {
       "brand": {
-        "id": "brand_01M7ZBYF2YH5YDZCR9EXSWPCBX",
+        "id": "brand_01MAE3AMH0Z8GK7KCRNHFN0PK5",
         "name": "Bolt",
         "handle": "bolt",
         "description": null,
@@ -207,8 +207,8 @@
         "metadata": null,
         "launched_at": null,
         "raw_revenue": null,
-        "created_at": "2026-11-21T15:35:08.126Z",
-        "updated_at": "2026-11-21T15:35:08.126Z",
+        "created_at": "2026-12-22T05:24:29.856Z",
+        "updated_at": "2026-12-22T05:24:29.856Z",
         "deleted_at": null,
         "logos": [],
         "revenue": null
@@ -226,7 +226,7 @@
     "body": {
       "data": [
         {
-          "id": "brand_01M7ZBYF24E1T33P9G27F0ZNPH",
+          "id": "brand_01MAE3AMGHRPB4AJZ166RPXZYC",
           "handle": "acme",
           "is_active": true,
           "name": "Acme",
@@ -235,19 +235,19 @@
           "status": "published",
           "logos": [
             {
-              "id": "blogo_01M7ZBYF24TC2FKZATA478A6NH",
-              "position": 2,
-              "url": "https://cdn.example.test/acme-dark.png"
-            },
-            {
-              "id": "blogo_01M7ZBYF24Y2ZWGBCGBKCFVN83",
+              "id": "blogo_01MAE3AMGG68ERK3XFBDXYE6NH",
               "position": 1,
               "url": "https://cdn.example.test/acme.png"
+            },
+            {
+              "id": "blogo_01MAE3AMGGWWP87H7A4639317J",
+              "position": 2,
+              "url": "https://cdn.example.test/acme-dark.png"
             }
           ]
         },
         {
-          "id": "brand_01M7ZBYF2YH5YDZCR9EXSWPCBX",
+          "id": "brand_01MAE3AMH0Z8GK7KCRNHFN0PK5",
           "handle": "bolt",
           "is_active": true,
           "name": "Bolt",
@@ -273,10 +273,10 @@
       "created": [
         {
           "product_id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
-          "brand_id": "brand_01M7ZBYF24E1T33P9G27F0ZNPH",
-          "id": "link_01M7ZBYFA01FTNHP8ZVP0Z6N5Q",
-          "created_at": "2026-11-21T15:35:08.352Z",
-          "updated_at": "2026-11-21T15:35:08.352Z",
+          "brand_id": "brand_01MAE3AMGHRPB4AJZ166RPXZYC",
+          "id": "link_01MAE3AMRDJ8AP311FHSSRDEKR",
+          "created_at": "2026-12-22T05:24:30.106Z",
+          "updated_at": "2026-12-22T05:24:30.106Z",
           "deleted_at": null
         }
       ],
@@ -298,7 +298,7 @@
           "title": "Medusa T-Shirt",
           "brand": {
             "name": "Acme",
-            "id": "brand_01M7ZBYF24E1T33P9G27F0ZNPH"
+            "id": "brand_01MAE3AMGHRPB4AJZ166RPXZYC"
           }
         }
       ]
@@ -332,7 +332,7 @@
     },
     "body": {
       "brand": {
-        "id": "brand_01M7ZBYF24E1T33P9G27F0ZNPH",
+        "id": "brand_01MAE3AMGHRPB4AJZ166RPXZYC",
         "name": "Acme Corp",
         "handle": "acme",
         "description": null,
@@ -346,8 +346,8 @@
         "launched_at": null,
         "profile": null,
         "raw_revenue": null,
-        "created_at": "2026-11-21T15:35:08.100Z",
-        "updated_at": "2026-11-21T15:35:08.576Z",
+        "created_at": "2026-12-22T05:24:29.841Z",
+        "updated_at": "2026-12-22T05:24:30.335Z",
         "deleted_at": null,
         "revenue": null
       }
@@ -383,17 +383,17 @@
     "body": {
       "created": [
         {
-          "brand_id": "brand_01M7ZBYF24E1T33P9G27F0ZNPH",
+          "brand_id": "brand_01MAE3AMGHRPB4AJZ166RPXZYC",
           "sales_channel_id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
-          "id": "link_01M7ZBYFQQX1ZTGWV45KV3ZGG8",
+          "id": "link_01MAE3AN6QYTBGQ3RZA8KK64RS",
           "priority": 0,
           "featured": false,
           "note": null,
           "weight": null,
           "settings": null,
           "starts_at": null,
-          "created_at": "2026-11-21T15:35:08.791Z",
-          "updated_at": "2026-11-21T15:35:08.791Z",
+          "created_at": "2026-12-22T05:24:30.564Z",
+          "updated_at": "2026-12-22T05:24:30.564Z",
           "deleted_at": null
         }
       ]
@@ -410,7 +410,7 @@
     "body": {
       "data": [
         {
-          "id": "brand_01M7ZBYF24E1T33P9G27F0ZNPH",
+          "id": "brand_01MAE3AMGHRPB4AJZ166RPXZYC",
           "name": "Acme Corp",
           "sales_channels": {
             "id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
@@ -463,11 +463,11 @@
       "dismissed": [
         {
           "product_id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
-          "brand_id": "brand_01M7ZBYF24E1T33P9G27F0ZNPH",
-          "id": "link_01M7ZBYFA01FTNHP8ZVP0Z6N5Q",
-          "created_at": "2026-11-21T15:35:08.352Z",
-          "updated_at": "2026-11-21T15:35:08.352Z",
-          "deleted_at": "2026-11-21T15:35:09.016Z"
+          "brand_id": "brand_01MAE3AMGHRPB4AJZ166RPXZYC",
+          "id": "link_01MAE3AMRDJ8AP311FHSSRDEKR",
+          "created_at": "2026-12-22T05:24:30.106Z",
+          "updated_at": "2026-12-22T05:24:30.106Z",
+          "deleted_at": "2026-12-22T05:24:30.778Z"
         }
       ]
     }
@@ -495,11 +495,11 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "brand_01M7ZBYF2YH5YDZCR9EXSWPCBX",
+      "id": "brand_01MAE3AMH0Z8GK7KCRNHFN0PK5",
       "deleted": true,
       "cascaded": {
         "brand_id": [
-          "brand_01M7ZBYF2YH5YDZCR9EXSWPCBX"
+          "brand_01MAE3AMH0Z8GK7KCRNHFN0PK5"
         ]
       }
     }
@@ -527,16 +527,16 @@
     "body": {
       "data": [
         {
-          "id": "brand_01M7ZBYF24E1T33P9G27F0ZNPH",
+          "id": "brand_01MAE3AMGHRPB4AJZ166RPXZYC",
           "name": "Acme Corp",
           "logos": [
             {
-              "id": "blogo_01M7ZBYF24Y2ZWGBCGBKCFVN83",
-              "url": "https://cdn.example.test/acme.png"
+              "id": "blogo_01MAE3AMGGWWP87H7A4639317J",
+              "url": "https://cdn.example.test/acme-dark.png"
             },
             {
-              "id": "blogo_01M7ZBYF24TC2FKZATA478A6NH",
-              "url": "https://cdn.example.test/acme-dark.png"
+              "id": "blogo_01MAE3AMGG68ERK3XFBDXYE6NH",
+              "url": "https://cdn.example.test/acme.png"
             }
           ],
           "sales_channels": {
@@ -560,7 +560,7 @@
     "body": {
       "metadata": [
         {
-          "id": "idxmeta_01M7ZBYCBP5YYJ8GCSEG734PKK",
+          "id": "idxmeta_01MAE3AHXH4KZTBTXBPNACRQKN",
           "entity": "LinkProductProductBrandBrand",
           "status": "done",
           "fields": [
@@ -568,36 +568,35 @@
             "id",
             "product_id"
           ],
-          "updated_at": "2026-11-21T15:35:05.354Z",
+          "updated_at": "2026-12-22T05:24:27.211Z",
           "last_synced_key": null
         },
         {
-          "id": "idxmeta_01M7ZBYCBPADK4CH4G6R2Z9ZX2",
-          "entity": "BrandLogo",
-          "status": "done",
-          "fields": [
-            "brand.id",
-            "id",
-            "position",
-            "url"
-          ],
-          "updated_at": "2026-11-21T15:35:05.363Z",
-          "last_synced_key": null
-        },
-        {
-          "id": "idxmeta_01M7ZBYCBPCKK9NK2HH03KG2T7",
-          "entity": "ProductVariant",
+          "id": "idxmeta_01MAE3AHXH4S81PZRG0FAF7WYG",
+          "entity": "SalesChannel",
           "status": "done",
           "fields": [
             "id",
-            "product.id",
-            "sku"
+            "name"
           ],
-          "updated_at": "2026-11-21T15:35:05.394Z",
-          "last_synced_key": "variant_01M70Y000GVS02WWBRV8TTXVZ4"
+          "updated_at": "2026-12-22T05:24:27.248Z",
+          "last_synced_key": "sc_01M70XZZXA6H8R3VPGTTWJMHK3"
         },
         {
-          "id": "idxmeta_01M7ZBYCBPHW5GCQ9SE1430SQY",
+          "id": "idxmeta_01MAE3AHXH5FK6K6DJTWNGSGJ9",
+          "entity": "Product",
+          "status": "done",
+          "fields": [
+            "handle",
+            "id",
+            "status",
+            "title"
+          ],
+          "updated_at": "2026-12-22T05:24:27.280Z",
+          "last_synced_key": "prod_01M70XZZZ4QCEP179PD336GCSV"
+        },
+        {
+          "id": "idxmeta_01MAE3AHXH9EA5M0DXAXEBZ7B7",
           "entity": "LinkBrandSalesChannel",
           "status": "done",
           "fields": [
@@ -605,11 +604,11 @@
             "id",
             "sales_channel_id"
           ],
-          "updated_at": "2026-11-21T15:35:05.404Z",
+          "updated_at": "2026-12-22T05:24:27.289Z",
           "last_synced_key": null
         },
         {
-          "id": "idxmeta_01M7ZBYCBPRKMKCHA8NM92ZPY5",
+          "id": "idxmeta_01MAE3AHXHJSM8X59FHRBWFD3Z",
           "entity": "Brand",
           "status": "done",
           "fields": [
@@ -622,32 +621,33 @@
             "rating",
             "status"
           ],
-          "updated_at": "2026-11-21T15:35:05.414Z",
+          "updated_at": "2026-12-22T05:24:27.299Z",
           "last_synced_key": null
         },
         {
-          "id": "idxmeta_01M7ZBYCBPV6B7NET3FP0542J3",
-          "entity": "Product",
+          "id": "idxmeta_01MAE3AHXHS1E3RKPSZDSQ7ZD0",
+          "entity": "BrandLogo",
           "status": "done",
           "fields": [
-            "handle",
+            "brand.id",
             "id",
-            "status",
-            "title"
+            "position",
+            "url"
           ],
-          "updated_at": "2026-11-21T15:35:05.435Z",
-          "last_synced_key": "prod_01M70XZZZ4QCEP179PD336GCSV"
+          "updated_at": "2026-12-22T05:24:27.306Z",
+          "last_synced_key": null
         },
         {
-          "id": "idxmeta_01M7ZBYCBPYTD1T5Y4XZD04N0V",
-          "entity": "SalesChannel",
+          "id": "idxmeta_01MAE3AHXHTV4W5WRNW8QJBFS5",
+          "entity": "ProductVariant",
           "status": "done",
           "fields": [
             "id",
-            "name"
+            "product.id",
+            "sku"
           ],
-          "updated_at": "2026-11-21T15:35:05.575Z",
-          "last_synced_key": "sc_01M70XZZXA6H8R3VPGTTWJMHK3"
+          "updated_at": "2026-12-22T05:24:27.338Z",
+          "last_synced_key": "variant_01M70Y000GVS02WWBRV8TTXVZ4"
         }
       ]
     }

@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUyNTYsImV4cCI6MTc5NTM2MTY1Nn0.6QLv6QUChon6trno7k9bFu1iuRGMKhQPfCPZrGuiytE"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY4ODYsImV4cCI6MTc5ODAwMzI4Nn0.lHXBMl2okDpBmcAuxsIICI9FIL73ig_BTqul7_zi68U"
     }
   },
   "refs": {
@@ -55,16 +55,16 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZBWWH9AR19MNVEB2F3VHDN",
+        "id": "prod_01MAE351HHWNY084ZR7J91BPX4",
         "options": [
           {
-            "id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH",
+            "id": "opt_01MAE351HHPE4W6G83TKBCAEJA",
             "title": "Size"
           }
         ],
         "variants": [
           {
-            "id": "variant_01M7ZBWWJVKDBY9TVMDB35JNEK"
+            "id": "variant_01MAE351K25EZHM3PE2N9ZY1QF"
           }
         ]
       }
@@ -82,14 +82,14 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZBWWH9AR19MNVEB2F3VHDN",
+        "id": "prod_01MAE351HHWNY084ZR7J91BPX4",
         "variants": [
           {
-            "id": "variant_01M7ZBWWJVKDBY9TVMDB35JNEK",
+            "id": "variant_01MAE351K25EZHM3PE2N9ZY1QF",
             "title": "S"
           },
           {
-            "id": "variant_01M7ZBWWNCG7YM2RYM40GK7H05",
+            "id": "variant_01MAE351MVGQFWVT7R7GV9WBFV",
             "title": "M"
           }
         ]
@@ -123,11 +123,11 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZBWWH9AR19MNVEB2F3VHDN",
+        "id": "prod_01MAE351HHWNY084ZR7J91BPX4",
         "title": "Wool Socks",
         "variants": [
           {
-            "id": "variant_01M7ZBWWJVKDBY9TVMDB35JNEK",
+            "id": "variant_01MAE351K25EZHM3PE2N9ZY1QF",
             "title": "S updated",
             "sku": "SOCK-S",
             "barcode": null,
@@ -146,28 +146,28 @@
             "metadata": null,
             "variant_rank": 0,
             "thumbnail": null,
-            "product_id": "prod_01M7ZBWWH9AR19MNVEB2F3VHDN",
-            "created_at": "2026-11-21T15:34:16.411Z",
-            "updated_at": "2026-11-21T15:34:16.568Z",
+            "product_id": "prod_01MAE351HHWNY084ZR7J91BPX4",
+            "created_at": "2026-12-22T05:21:26.626Z",
+            "updated_at": "2026-12-22T05:21:26.762Z",
             "deleted_at": null,
             "options": [
               {
                 "value": "S",
-                "option_id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH"
+                "option_id": "opt_01MAE351HHPE4W6G83TKBCAEJA"
               }
             ],
             "prices": [
               {
-                "id": "price_01M7ZBWWSBXN1XJ52A8Y3K5KH4",
+                "id": "price_01MAE351R7927283WWMHS3RKV6",
                 "amount": 12,
                 "currency_code": "eur",
-                "variant_id": "variant_01M7ZBWWJVKDBY9TVMDB35JNEK",
+                "variant_id": "variant_01MAE351K25EZHM3PE2N9ZY1QF",
                 "rules": {}
               }
             ]
           },
           {
-            "id": "variant_01M7ZBWWQQN9BW147C027B1X35",
+            "id": "variant_01MAE351QANX5WR6X67D0QWB5H",
             "title": "L",
             "sku": "SOCK-L",
             "barcode": null,
@@ -186,22 +186,22 @@
             "metadata": null,
             "variant_rank": 0,
             "thumbnail": null,
-            "product_id": "prod_01M7ZBWWH9AR19MNVEB2F3VHDN",
-            "created_at": "2026-11-21T15:34:16.567Z",
-            "updated_at": "2026-11-21T15:34:16.567Z",
+            "product_id": "prod_01MAE351HHWNY084ZR7J91BPX4",
+            "created_at": "2026-12-22T05:21:26.762Z",
+            "updated_at": "2026-12-22T05:21:26.762Z",
             "deleted_at": null,
             "options": [
               {
                 "value": "L",
-                "option_id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH"
+                "option_id": "opt_01MAE351HHPE4W6G83TKBCAEJA"
               }
             ],
             "prices": [
               {
-                "id": "price_01M7ZBWWSQX2J572VZRJS8AQRN",
+                "id": "price_01MAE351RCGS20VRKEGB7B8QZ6",
                 "amount": 13,
                 "currency_code": "usd",
-                "variant_id": "variant_01M7ZBWWQQN9BW147C027B1X35",
+                "variant_id": "variant_01MAE351QANX5WR6X67D0QWB5H",
                 "rules": {}
               }
             ]
@@ -209,42 +209,42 @@
         ],
         "options": [
           {
-            "id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH",
+            "id": "opt_01MAE351HHPE4W6G83TKBCAEJA",
             "title": "Size",
             "is_exclusive": true,
             "metadata": null,
-            "created_at": "2026-11-21T15:34:16.363Z",
-            "updated_at": "2026-11-21T15:34:16.363Z",
+            "created_at": "2026-12-22T05:21:26.578Z",
+            "updated_at": "2026-12-22T05:21:26.578Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7ZBWWHAQAW05G4QA1B43RCK",
-                "value": "L",
-                "rank": null,
-                "metadata": null,
-                "option_id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH",
-                "created_at": "2026-11-21T15:34:16.363Z",
-                "updated_at": "2026-11-21T15:34:16.363Z",
-                "deleted_at": null
-              },
-              {
-                "id": "optval_01M7ZBWWHAM7JYKA31CPDZ4QCP",
-                "value": "M",
-                "rank": null,
-                "metadata": null,
-                "option_id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH",
-                "created_at": "2026-11-21T15:34:16.363Z",
-                "updated_at": "2026-11-21T15:34:16.363Z",
-                "deleted_at": null
-              },
-              {
-                "id": "optval_01M7ZBWWHA1N95PVA2VGY5H5EC",
+                "id": "optval_01MAE351HJEHSXBAMSR3MJQCHK",
                 "value": "S",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH",
-                "created_at": "2026-11-21T15:34:16.363Z",
-                "updated_at": "2026-11-21T15:34:16.363Z",
+                "option_id": "opt_01MAE351HHPE4W6G83TKBCAEJA",
+                "created_at": "2026-12-22T05:21:26.578Z",
+                "updated_at": "2026-12-22T05:21:26.578Z",
+                "deleted_at": null
+              },
+              {
+                "id": "optval_01MAE351HJ4SS4BFBM32E7HJGQ",
+                "value": "M",
+                "rank": 1,
+                "metadata": null,
+                "option_id": "opt_01MAE351HHPE4W6G83TKBCAEJA",
+                "created_at": "2026-12-22T05:21:26.578Z",
+                "updated_at": "2026-12-22T05:21:26.578Z",
+                "deleted_at": null
+              },
+              {
+                "id": "optval_01MAE351HJ3V7RBM1GEREYVDXD",
+                "value": "L",
+                "rank": 2,
+                "metadata": null,
+                "option_id": "opt_01MAE351HHPE4W6G83TKBCAEJA",
+                "created_at": "2026-12-22T05:21:26.578Z",
+                "updated_at": "2026-12-22T05:21:26.578Z",
                 "deleted_at": null
               }
             ]
@@ -265,11 +265,11 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZBWWH9AR19MNVEB2F3VHDN",
+        "id": "prod_01MAE351HHWNY084ZR7J91BPX4",
         "title": "Wool Socks",
         "variants": [
           {
-            "id": "variant_01M7ZBWWJVKDBY9TVMDB35JNEK",
+            "id": "variant_01MAE351K25EZHM3PE2N9ZY1QF",
             "title": "S updated",
             "sku": "SOCK-S",
             "barcode": null,
@@ -288,28 +288,28 @@
             "metadata": null,
             "variant_rank": 0,
             "thumbnail": null,
-            "product_id": "prod_01M7ZBWWH9AR19MNVEB2F3VHDN",
-            "created_at": "2026-11-21T15:34:16.411Z",
-            "updated_at": "2026-11-21T15:34:16.568Z",
+            "product_id": "prod_01MAE351HHWNY084ZR7J91BPX4",
+            "created_at": "2026-12-22T05:21:26.626Z",
+            "updated_at": "2026-12-22T05:21:26.762Z",
             "deleted_at": null,
             "options": [
               {
                 "value": "S",
-                "option_id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH"
+                "option_id": "opt_01MAE351HHPE4W6G83TKBCAEJA"
               }
             ],
             "prices": [
               {
-                "id": "price_01M7ZBWWSBXN1XJ52A8Y3K5KH4",
+                "id": "price_01MAE351R7927283WWMHS3RKV6",
                 "amount": 12,
                 "currency_code": "eur",
-                "variant_id": "variant_01M7ZBWWJVKDBY9TVMDB35JNEK",
+                "variant_id": "variant_01MAE351K25EZHM3PE2N9ZY1QF",
                 "rules": {}
               }
             ]
           },
           {
-            "id": "variant_01M7ZBWWQQN9BW147C027B1X35",
+            "id": "variant_01MAE351QANX5WR6X67D0QWB5H",
             "title": "L",
             "sku": "SOCK-L",
             "barcode": null,
@@ -328,22 +328,22 @@
             "metadata": null,
             "variant_rank": 0,
             "thumbnail": null,
-            "product_id": "prod_01M7ZBWWH9AR19MNVEB2F3VHDN",
-            "created_at": "2026-11-21T15:34:16.567Z",
-            "updated_at": "2026-11-21T15:34:16.567Z",
+            "product_id": "prod_01MAE351HHWNY084ZR7J91BPX4",
+            "created_at": "2026-12-22T05:21:26.762Z",
+            "updated_at": "2026-12-22T05:21:26.762Z",
             "deleted_at": null,
             "options": [
               {
                 "value": "L",
-                "option_id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH"
+                "option_id": "opt_01MAE351HHPE4W6G83TKBCAEJA"
               }
             ],
             "prices": [
               {
-                "id": "price_01M7ZBWWSQX2J572VZRJS8AQRN",
+                "id": "price_01MAE351RCGS20VRKEGB7B8QZ6",
                 "amount": 13,
                 "currency_code": "usd",
-                "variant_id": "variant_01M7ZBWWQQN9BW147C027B1X35",
+                "variant_id": "variant_01MAE351QANX5WR6X67D0QWB5H",
                 "rules": {}
               }
             ]
@@ -351,42 +351,42 @@
         ],
         "options": [
           {
-            "id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH",
+            "id": "opt_01MAE351HHPE4W6G83TKBCAEJA",
             "title": "Size",
             "is_exclusive": true,
             "metadata": null,
-            "created_at": "2026-11-21T15:34:16.363Z",
-            "updated_at": "2026-11-21T15:34:16.363Z",
+            "created_at": "2026-12-22T05:21:26.578Z",
+            "updated_at": "2026-12-22T05:21:26.578Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7ZBWWHAQAW05G4QA1B43RCK",
-                "value": "L",
-                "rank": null,
-                "metadata": null,
-                "option_id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH",
-                "created_at": "2026-11-21T15:34:16.363Z",
-                "updated_at": "2026-11-21T15:34:16.363Z",
-                "deleted_at": null
-              },
-              {
-                "id": "optval_01M7ZBWWHAM7JYKA31CPDZ4QCP",
-                "value": "M",
-                "rank": null,
-                "metadata": null,
-                "option_id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH",
-                "created_at": "2026-11-21T15:34:16.363Z",
-                "updated_at": "2026-11-21T15:34:16.363Z",
-                "deleted_at": null
-              },
-              {
-                "id": "optval_01M7ZBWWHA1N95PVA2VGY5H5EC",
+                "id": "optval_01MAE351HJEHSXBAMSR3MJQCHK",
                 "value": "S",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH",
-                "created_at": "2026-11-21T15:34:16.363Z",
-                "updated_at": "2026-11-21T15:34:16.363Z",
+                "option_id": "opt_01MAE351HHPE4W6G83TKBCAEJA",
+                "created_at": "2026-12-22T05:21:26.578Z",
+                "updated_at": "2026-12-22T05:21:26.578Z",
+                "deleted_at": null
+              },
+              {
+                "id": "optval_01MAE351HJ4SS4BFBM32E7HJGQ",
+                "value": "M",
+                "rank": 1,
+                "metadata": null,
+                "option_id": "opt_01MAE351HHPE4W6G83TKBCAEJA",
+                "created_at": "2026-12-22T05:21:26.578Z",
+                "updated_at": "2026-12-22T05:21:26.578Z",
+                "deleted_at": null
+              },
+              {
+                "id": "optval_01MAE351HJ3V7RBM1GEREYVDXD",
+                "value": "L",
+                "rank": 2,
+                "metadata": null,
+                "option_id": "opt_01MAE351HHPE4W6G83TKBCAEJA",
+                "created_at": "2026-12-22T05:21:26.578Z",
+                "updated_at": "2026-12-22T05:21:26.578Z",
                 "deleted_at": null
               }
             ]
@@ -469,7 +469,7 @@
     },
     "body": {
       "product_option": {
-        "id": "opt_01M7ZBWWYERBPEXM70VHE4039V",
+        "id": "opt_01MAE351WEN3R2J3YQ4NWA5K2H",
         "title": "Color"
       }
     }
@@ -501,11 +501,11 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZBWWH9AR19MNVEB2F3VHDN",
+        "id": "prod_01MAE351HHWNY084ZR7J91BPX4",
         "title": "Wool Socks",
         "variants": [
           {
-            "id": "variant_01M7ZBWWJVKDBY9TVMDB35JNEK",
+            "id": "variant_01MAE351K25EZHM3PE2N9ZY1QF",
             "title": "S updated",
             "sku": "SOCK-S",
             "barcode": null,
@@ -524,26 +524,26 @@
             "metadata": null,
             "variant_rank": 0,
             "thumbnail": null,
-            "product_id": "prod_01M7ZBWWH9AR19MNVEB2F3VHDN",
-            "created_at": "2026-11-21T15:34:16.411Z",
-            "updated_at": "2026-11-21T15:34:16.568Z",
+            "product_id": "prod_01MAE351HHWNY084ZR7J91BPX4",
+            "created_at": "2026-12-22T05:21:26.626Z",
+            "updated_at": "2026-12-22T05:21:26.762Z",
             "deleted_at": null,
             "options": [
               {
                 "value": "S",
-                "option_id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH"
+                "option_id": "opt_01MAE351HHPE4W6G83TKBCAEJA"
               },
               {
                 "value": "Red",
-                "option_id": "opt_01M7ZBWWYERBPEXM70VHE4039V"
+                "option_id": "opt_01MAE351WEN3R2J3YQ4NWA5K2H"
               }
             ],
             "prices": [
               {
-                "id": "price_01M7ZBWWSBXN1XJ52A8Y3K5KH4",
+                "id": "price_01MAE351R7927283WWMHS3RKV6",
                 "amount": 12,
                 "currency_code": "eur",
-                "variant_id": "variant_01M7ZBWWJVKDBY9TVMDB35JNEK",
+                "variant_id": "variant_01MAE351K25EZHM3PE2N9ZY1QF",
                 "rules": {}
               }
             ]
@@ -551,73 +551,73 @@
         ],
         "options": [
           {
-            "id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH",
+            "id": "opt_01MAE351HHPE4W6G83TKBCAEJA",
             "title": "Size",
             "is_exclusive": true,
             "metadata": null,
-            "created_at": "2026-11-21T15:34:16.363Z",
-            "updated_at": "2026-11-21T15:34:16.363Z",
+            "created_at": "2026-12-22T05:21:26.578Z",
+            "updated_at": "2026-12-22T05:21:26.578Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7ZBWWHA1N95PVA2VGY5H5EC",
+                "id": "optval_01MAE351HJEHSXBAMSR3MJQCHK",
                 "value": "S",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH",
-                "created_at": "2026-11-21T15:34:16.363Z",
-                "updated_at": "2026-11-21T15:34:16.363Z",
+                "option_id": "opt_01MAE351HHPE4W6G83TKBCAEJA",
+                "created_at": "2026-12-22T05:21:26.578Z",
+                "updated_at": "2026-12-22T05:21:26.578Z",
                 "deleted_at": null
               },
               {
-                "id": "optval_01M7ZBWWHAM7JYKA31CPDZ4QCP",
+                "id": "optval_01MAE351HJ4SS4BFBM32E7HJGQ",
                 "value": "M",
-                "rank": null,
+                "rank": 1,
                 "metadata": null,
-                "option_id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH",
-                "created_at": "2026-11-21T15:34:16.363Z",
-                "updated_at": "2026-11-21T15:34:16.363Z",
+                "option_id": "opt_01MAE351HHPE4W6G83TKBCAEJA",
+                "created_at": "2026-12-22T05:21:26.578Z",
+                "updated_at": "2026-12-22T05:21:26.578Z",
                 "deleted_at": null
               },
               {
-                "id": "optval_01M7ZBWWHAQAW05G4QA1B43RCK",
+                "id": "optval_01MAE351HJ3V7RBM1GEREYVDXD",
                 "value": "L",
-                "rank": null,
+                "rank": 2,
                 "metadata": null,
-                "option_id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH",
-                "created_at": "2026-11-21T15:34:16.363Z",
-                "updated_at": "2026-11-21T15:34:16.363Z",
+                "option_id": "opt_01MAE351HHPE4W6G83TKBCAEJA",
+                "created_at": "2026-12-22T05:21:26.578Z",
+                "updated_at": "2026-12-22T05:21:26.578Z",
                 "deleted_at": null
               }
             ]
           },
           {
-            "id": "opt_01M7ZBWWYERBPEXM70VHE4039V",
+            "id": "opt_01MAE351WEN3R2J3YQ4NWA5K2H",
             "title": "Color",
             "is_exclusive": false,
             "metadata": null,
-            "created_at": "2026-11-21T15:34:16.782Z",
-            "updated_at": "2026-11-21T15:34:16.782Z",
+            "created_at": "2026-12-22T05:21:26.926Z",
+            "updated_at": "2026-12-22T05:21:26.926Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7ZBWWYEQ7BJ9G6KGEHGFNP6",
+                "id": "optval_01MAE351WEC0HN41MHGYN5V2YG",
                 "value": "Red",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZBWWYERBPEXM70VHE4039V",
-                "created_at": "2026-11-21T15:34:16.782Z",
-                "updated_at": "2026-11-21T15:34:16.782Z",
+                "option_id": "opt_01MAE351WEN3R2J3YQ4NWA5K2H",
+                "created_at": "2026-12-22T05:21:26.926Z",
+                "updated_at": "2026-12-22T05:21:26.926Z",
                 "deleted_at": null
               },
               {
-                "id": "optval_01M7ZBWWYE8Y3VZD9HAC0QG0KY",
+                "id": "optval_01MAE351WETRKX652BW1HCFB1Q",
                 "value": "Blue",
-                "rank": null,
+                "rank": 1,
                 "metadata": null,
-                "option_id": "opt_01M7ZBWWYERBPEXM70VHE4039V",
-                "created_at": "2026-11-21T15:34:16.782Z",
-                "updated_at": "2026-11-21T15:34:16.782Z",
+                "option_id": "opt_01MAE351WEN3R2J3YQ4NWA5K2H",
+                "created_at": "2026-12-22T05:21:26.926Z",
+                "updated_at": "2026-12-22T05:21:26.926Z",
                 "deleted_at": null
               }
             ]
@@ -638,11 +638,11 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZBWWH9AR19MNVEB2F3VHDN",
+        "id": "prod_01MAE351HHWNY084ZR7J91BPX4",
         "title": "Wool Socks",
         "variants": [
           {
-            "id": "variant_01M7ZBWWJVKDBY9TVMDB35JNEK",
+            "id": "variant_01MAE351K25EZHM3PE2N9ZY1QF",
             "title": "S updated",
             "sku": "SOCK-S",
             "barcode": null,
@@ -661,26 +661,26 @@
             "metadata": null,
             "variant_rank": 0,
             "thumbnail": null,
-            "product_id": "prod_01M7ZBWWH9AR19MNVEB2F3VHDN",
-            "created_at": "2026-11-21T15:34:16.411Z",
-            "updated_at": "2026-11-21T15:34:16.568Z",
+            "product_id": "prod_01MAE351HHWNY084ZR7J91BPX4",
+            "created_at": "2026-12-22T05:21:26.626Z",
+            "updated_at": "2026-12-22T05:21:26.762Z",
             "deleted_at": null,
             "options": [
               {
                 "value": "S",
-                "option_id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH"
+                "option_id": "opt_01MAE351HHPE4W6G83TKBCAEJA"
               },
               {
                 "value": "Red",
-                "option_id": "opt_01M7ZBWWYERBPEXM70VHE4039V"
+                "option_id": "opt_01MAE351WEN3R2J3YQ4NWA5K2H"
               }
             ],
             "prices": [
               {
-                "id": "price_01M7ZBWWSBXN1XJ52A8Y3K5KH4",
+                "id": "price_01MAE351R7927283WWMHS3RKV6",
                 "amount": 12,
                 "currency_code": "eur",
-                "variant_id": "variant_01M7ZBWWJVKDBY9TVMDB35JNEK",
+                "variant_id": "variant_01MAE351K25EZHM3PE2N9ZY1QF",
                 "rules": {}
               }
             ]
@@ -688,73 +688,73 @@
         ],
         "options": [
           {
-            "id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH",
+            "id": "opt_01MAE351HHPE4W6G83TKBCAEJA",
             "title": "Size",
             "is_exclusive": true,
             "metadata": null,
-            "created_at": "2026-11-21T15:34:16.363Z",
-            "updated_at": "2026-11-21T15:34:16.363Z",
+            "created_at": "2026-12-22T05:21:26.578Z",
+            "updated_at": "2026-12-22T05:21:26.578Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7ZBWWHA1N95PVA2VGY5H5EC",
+                "id": "optval_01MAE351HJEHSXBAMSR3MJQCHK",
                 "value": "S",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH",
-                "created_at": "2026-11-21T15:34:16.363Z",
-                "updated_at": "2026-11-21T15:34:16.363Z",
+                "option_id": "opt_01MAE351HHPE4W6G83TKBCAEJA",
+                "created_at": "2026-12-22T05:21:26.578Z",
+                "updated_at": "2026-12-22T05:21:26.578Z",
                 "deleted_at": null
               },
               {
-                "id": "optval_01M7ZBWWHAM7JYKA31CPDZ4QCP",
+                "id": "optval_01MAE351HJ4SS4BFBM32E7HJGQ",
                 "value": "M",
-                "rank": null,
+                "rank": 1,
                 "metadata": null,
-                "option_id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH",
-                "created_at": "2026-11-21T15:34:16.363Z",
-                "updated_at": "2026-11-21T15:34:16.363Z",
+                "option_id": "opt_01MAE351HHPE4W6G83TKBCAEJA",
+                "created_at": "2026-12-22T05:21:26.578Z",
+                "updated_at": "2026-12-22T05:21:26.578Z",
                 "deleted_at": null
               },
               {
-                "id": "optval_01M7ZBWWHAQAW05G4QA1B43RCK",
+                "id": "optval_01MAE351HJ3V7RBM1GEREYVDXD",
                 "value": "L",
-                "rank": null,
+                "rank": 2,
                 "metadata": null,
-                "option_id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH",
-                "created_at": "2026-11-21T15:34:16.363Z",
-                "updated_at": "2026-11-21T15:34:16.363Z",
+                "option_id": "opt_01MAE351HHPE4W6G83TKBCAEJA",
+                "created_at": "2026-12-22T05:21:26.578Z",
+                "updated_at": "2026-12-22T05:21:26.578Z",
                 "deleted_at": null
               }
             ]
           },
           {
-            "id": "opt_01M7ZBWWYERBPEXM70VHE4039V",
+            "id": "opt_01MAE351WEN3R2J3YQ4NWA5K2H",
             "title": "Color",
             "is_exclusive": false,
             "metadata": null,
-            "created_at": "2026-11-21T15:34:16.782Z",
-            "updated_at": "2026-11-21T15:34:16.782Z",
+            "created_at": "2026-12-22T05:21:26.926Z",
+            "updated_at": "2026-12-22T05:21:26.926Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7ZBWWYEQ7BJ9G6KGEHGFNP6",
+                "id": "optval_01MAE351WEC0HN41MHGYN5V2YG",
                 "value": "Red",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZBWWYERBPEXM70VHE4039V",
-                "created_at": "2026-11-21T15:34:16.782Z",
-                "updated_at": "2026-11-21T15:34:16.782Z",
+                "option_id": "opt_01MAE351WEN3R2J3YQ4NWA5K2H",
+                "created_at": "2026-12-22T05:21:26.926Z",
+                "updated_at": "2026-12-22T05:21:26.926Z",
                 "deleted_at": null
               },
               {
-                "id": "optval_01M7ZBWWYE8Y3VZD9HAC0QG0KY",
+                "id": "optval_01MAE351WETRKX652BW1HCFB1Q",
                 "value": "Blue",
-                "rank": null,
+                "rank": 1,
                 "metadata": null,
-                "option_id": "opt_01M7ZBWWYERBPEXM70VHE4039V",
-                "created_at": "2026-11-21T15:34:16.782Z",
-                "updated_at": "2026-11-21T15:34:16.782Z",
+                "option_id": "opt_01MAE351WEN3R2J3YQ4NWA5K2H",
+                "created_at": "2026-12-22T05:21:26.926Z",
+                "updated_at": "2026-12-22T05:21:26.926Z",
                 "deleted_at": null
               }
             ]
@@ -775,11 +775,11 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZBWWH9AR19MNVEB2F3VHDN",
+        "id": "prod_01MAE351HHWNY084ZR7J91BPX4",
         "title": "Wool Socks",
         "variants": [
           {
-            "id": "variant_01M7ZBWWJVKDBY9TVMDB35JNEK",
+            "id": "variant_01MAE351K25EZHM3PE2N9ZY1QF",
             "title": "S updated",
             "sku": "SOCK-S",
             "barcode": null,
@@ -798,22 +798,22 @@
             "metadata": null,
             "variant_rank": 0,
             "thumbnail": null,
-            "product_id": "prod_01M7ZBWWH9AR19MNVEB2F3VHDN",
-            "created_at": "2026-11-21T15:34:16.411Z",
-            "updated_at": "2026-11-21T15:34:16.941Z",
+            "product_id": "prod_01MAE351HHWNY084ZR7J91BPX4",
+            "created_at": "2026-12-22T05:21:26.626Z",
+            "updated_at": "2026-12-22T05:21:27.045Z",
             "deleted_at": null,
             "options": [
               {
                 "value": "S",
-                "option_id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH"
+                "option_id": "opt_01MAE351HHPE4W6G83TKBCAEJA"
               }
             ],
             "prices": [
               {
-                "id": "price_01M7ZBWWSBXN1XJ52A8Y3K5KH4",
+                "id": "price_01MAE351R7927283WWMHS3RKV6",
                 "amount": 12,
                 "currency_code": "eur",
-                "variant_id": "variant_01M7ZBWWJVKDBY9TVMDB35JNEK",
+                "variant_id": "variant_01MAE351K25EZHM3PE2N9ZY1QF",
                 "rules": {}
               }
             ]
@@ -821,42 +821,42 @@
         ],
         "options": [
           {
-            "id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH",
+            "id": "opt_01MAE351HHPE4W6G83TKBCAEJA",
             "title": "Size",
             "is_exclusive": true,
             "metadata": null,
-            "created_at": "2026-11-21T15:34:16.363Z",
-            "updated_at": "2026-11-21T15:34:16.363Z",
+            "created_at": "2026-12-22T05:21:26.578Z",
+            "updated_at": "2026-12-22T05:21:26.578Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7ZBWWHAQAW05G4QA1B43RCK",
-                "value": "L",
-                "rank": null,
-                "metadata": null,
-                "option_id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH",
-                "created_at": "2026-11-21T15:34:16.363Z",
-                "updated_at": "2026-11-21T15:34:16.363Z",
-                "deleted_at": null
-              },
-              {
-                "id": "optval_01M7ZBWWHAM7JYKA31CPDZ4QCP",
-                "value": "M",
-                "rank": null,
-                "metadata": null,
-                "option_id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH",
-                "created_at": "2026-11-21T15:34:16.363Z",
-                "updated_at": "2026-11-21T15:34:16.363Z",
-                "deleted_at": null
-              },
-              {
-                "id": "optval_01M7ZBWWHA1N95PVA2VGY5H5EC",
+                "id": "optval_01MAE351HJEHSXBAMSR3MJQCHK",
                 "value": "S",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZBWWH9J69WDB9CSMH6WYEH",
-                "created_at": "2026-11-21T15:34:16.363Z",
-                "updated_at": "2026-11-21T15:34:16.363Z",
+                "option_id": "opt_01MAE351HHPE4W6G83TKBCAEJA",
+                "created_at": "2026-12-22T05:21:26.578Z",
+                "updated_at": "2026-12-22T05:21:26.578Z",
+                "deleted_at": null
+              },
+              {
+                "id": "optval_01MAE351HJ4SS4BFBM32E7HJGQ",
+                "value": "M",
+                "rank": 1,
+                "metadata": null,
+                "option_id": "opt_01MAE351HHPE4W6G83TKBCAEJA",
+                "created_at": "2026-12-22T05:21:26.578Z",
+                "updated_at": "2026-12-22T05:21:26.578Z",
+                "deleted_at": null
+              },
+              {
+                "id": "optval_01MAE351HJ3V7RBM1GEREYVDXD",
+                "value": "L",
+                "rank": 2,
+                "metadata": null,
+                "option_id": "opt_01MAE351HHPE4W6G83TKBCAEJA",
+                "created_at": "2026-12-22T05:21:26.578Z",
+                "updated_at": "2026-12-22T05:21:26.578Z",
                 "deleted_at": null
               }
             ]
@@ -878,7 +878,7 @@
     "body": {
       "variants": [
         {
-          "id": "variant_01M7ZBWWJVKDBY9TVMDB35JNEK",
+          "id": "variant_01MAE351K25EZHM3PE2N9ZY1QF",
           "title": "S updated",
           "manage_inventory": false,
           "inventory_items": []

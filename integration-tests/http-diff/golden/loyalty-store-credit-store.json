@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzYwMDgsImV4cCI6MTc5NTM2MjQwOH0.dS8-hYRfBK4-cGfrdf154Nc5rVTrmkLB1bHT2-1biR4"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTc1NzAsImV4cCI6MTc5ODAwMzk3MH0.N1ws4BzdqkokG9SP5mLZnhXt36sKz82jBlaqeq5zX6Y"
     }
   },
   "pk": {
@@ -25,17 +25,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZCKV2NCZFHNZ2WWE83YZ7A",
-        "token": "pk_79dfb34341f6f91161b0946f469b7d72750433eb4b29b8902f7e463823ab7c1c",
-        "redacted": "pk_79d***c1c",
+        "id": "apk_01MAE3SWZNNXPY4KSCH90ZTGVH",
+        "token": "pk_bc28a732ccafc0b0ae2ac4bffdbd8a4e42ffd55d7bec854b38844f7c3a8f5bf0",
+        "redacted": "pk_bc2***bf0",
         "title": "Store",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-11-21T15:46:48.534Z",
-        "updated_at": "2026-11-21T15:46:48.534Z",
+        "created_at": "2026-12-22T05:32:50.037Z",
+        "updated_at": "2026-12-22T05:32:50.037Z",
         "deleted_at": null
       }
     }
@@ -51,7 +51,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNN1pDS1Y1UTRHMUtFVEc0UVJURTFLQUUiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7fSwidXNlcl9tZXRhZGF0YSI6e30sImlhdCI6MTc5NTI3NjAwOCwiZXhwIjoxNzk1MzYyNDA4fQ.3qBDO0VIaKL1sCk3yhqbhgazkfgYz5ykMthsCY2T9og"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQUUzU1gxQVM1MkMyMVE4NUtKUzMwQkUiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7fSwidXNlcl9tZXRhZGF0YSI6e30sImlhdCI6MTc5NzkxNzU3MCwiZXhwIjoxNzk4MDAzOTcwfQ.I8ZBc2-V4DZPnLELHRcNx5w0ZsU8o4nQPe4qyA0rSlQ"
     }
   },
   "cust1": {
@@ -66,7 +66,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZCKV69FCTFPC4DF65B3EN5",
+        "id": "cus_01MAE3SX1S103KGF35AJNSMKD9",
         "email": "initial@customer.test",
         "company_name": null,
         "first_name": null,
@@ -75,8 +75,8 @@
         "metadata": null,
         "has_account": true,
         "deleted_at": null,
-        "created_at": "2026-11-21T15:46:48.649Z",
-        "updated_at": "2026-11-21T15:46:48.649Z",
+        "created_at": "2026-12-22T05:32:50.105Z",
+        "updated_at": "2026-12-22T05:32:50.105Z",
         "addresses": []
       }
     }
@@ -92,7 +92,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMU03WkNLVjY5RkNURlBDNERGNjVCM0VONSIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNN1pDS1Y1UTRHMUtFVEc0UVJURTFLQUUiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxTTdaQ0tWNjlGQ1RGUEM0REY2NUIzRU41In0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzYwMDgsImV4cCI6MTc5NTM2MjQwOH0.aixXZgicKW5BMTTQOMg0N-gbiAd5bucOA9Y5UBJMP14"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMU1BRTNTWDFTMTAzS0dGMzVBSk5TTUtEOSIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQUUzU1gxQVM1MkMyMVE4NUtKUzMwQkUiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxTUFFM1NYMVMxMDNLR0YzNUFKTlNNS0Q5In0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTc1NzAsImV4cCI6MTc5ODAwMzk3MH0.rJrHooxV0qEQ0H0QkSB5qisao1AQSJGvSJoM7tl_SFw"
     }
   },
   "reg2": {
@@ -106,7 +106,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNN1pDS1Y5UjM0M01TSzhIREVNRlNLRjUiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7fSwidXNlcl9tZXRhZGF0YSI6e30sImlhdCI6MTc5NTI3NjAwOCwiZXhwIjoxNzk1MzYyNDA4fQ.7tgQlfZZL23EoXARYTNuB876Om5rRi0BCjxSFDUDhqw"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQUUzU1g0WTJaTjFFS0NTSkFGMUpCMUgiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7fSwidXNlcl9tZXRhZGF0YSI6e30sImlhdCI6MTc5NzkxNzU3MCwiZXhwIjoxNzk4MDAzOTcwfQ.18F8LQ8QsIeNL_zuRUoU_9yCHJccthhKyPGTHdqb0zE"
     }
   },
   "cust2": {
@@ -121,7 +121,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZCKVA73QX7XERV6D2NJDVJ",
+        "id": "cus_01MAE3SX59B761Y2F62R6D4G7Z",
         "email": "invited@customer.test",
         "company_name": null,
         "first_name": null,
@@ -130,8 +130,8 @@
         "metadata": null,
         "has_account": true,
         "deleted_at": null,
-        "created_at": "2026-11-21T15:46:48.775Z",
-        "updated_at": "2026-11-21T15:46:48.775Z",
+        "created_at": "2026-12-22T05:32:50.217Z",
+        "updated_at": "2026-12-22T05:32:50.217Z",
         "addresses": []
       }
     }
@@ -147,7 +147,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMU03WkNLVkE3M1FYN1hFUlY2RDJOSkRWSiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNN1pDS1Y5UjM0M01TSzhIREVNRlNLRjUiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxTTdaQ0tWQTczUVg3WEVSVjZEMk5KRFZKIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzYwMDgsImV4cCI6MTc5NTM2MjQwOH0.tU1HxZx-jKzX9iEKhLoUv3OemYrZMpTuHd5I4xIDoj0"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMU1BRTNTWDU5Qjc2MVkyRjYyUjZENEc3WiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQUUzU1g0WTJaTjFFS0NTSkFGMUpCMUgiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxTUFFM1NYNTlCNzYxWTJGNjJSNkQ0RzdaIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTc1NzAsImV4cCI6MTc5ODAwMzk3MH0.PVIhu7pcAeTa1eTVQvLggedBvAlGsKpRJnm76Rzhtm8"
     }
   },
   "acc1": {
@@ -162,8 +162,8 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCKVCE6GTK1DJGYZFXXF62",
-        "code": "SC-DQGN-D64M-4Z8C-GF5U"
+        "id": "sc_acc_01MAE3SX737DR7ZWTDDS01339T",
+        "code": "SC-WKNK-RHQ2-PCJU-WM2C"
       }
     }
   },
@@ -179,8 +179,8 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCKVCSK64S41DYV63MRFKZ",
-        "code": "SC-29BN-TJP2-3YLL-U5KD"
+        "id": "sc_acc_01MAE3SX7C6PF9GN37GET6F9E2",
+        "code": "SC-2T4P-82HG-P2AJ-7PXV"
       }
     }
   },
@@ -197,14 +197,14 @@
     "body": {
       "store_credit_accounts": [
         {
-          "id": "sc_acc_01M7ZCKVCE6GTK1DJGYZFXXF62",
+          "id": "sc_acc_01MAE3SX737DR7ZWTDDS01339T",
           "currency_code": "usd",
-          "customer_id": "cus_01M7ZCKV69FCTFPC4DF65B3EN5",
-          "updated_at": "2026-11-21T15:46:48.846Z",
-          "created_at": "2026-11-21T15:46:48.846Z",
+          "customer_id": "cus_01MAE3SX1S103KGF35AJNSMKD9",
+          "updated_at": "2026-12-22T05:32:50.275Z",
+          "created_at": "2026-12-22T05:32:50.275Z",
           "metadata": null,
           "customer": {
-            "id": "cus_01M7ZCKV69FCTFPC4DF65B3EN5",
+            "id": "cus_01MAE3SX1S103KGF35AJNSMKD9",
             "company_name": null,
             "first_name": null,
             "last_name": null,
@@ -213,8 +213,8 @@
             "has_account": true,
             "metadata": null,
             "created_by": null,
-            "created_at": "2026-11-21T15:46:48.649Z",
-            "updated_at": "2026-11-21T15:46:48.649Z",
+            "created_at": "2026-12-22T05:32:50.105Z",
+            "updated_at": "2026-12-22T05:32:50.105Z",
             "deleted_at": null
           },
           "balance": 0,
@@ -240,14 +240,14 @@
     "body": {
       "store_credit_accounts": [
         {
-          "id": "sc_acc_01M7ZCKVCSK64S41DYV63MRFKZ",
+          "id": "sc_acc_01MAE3SX7C6PF9GN37GET6F9E2",
           "currency_code": "usd",
-          "customer_id": "cus_01M7ZCKVA73QX7XERV6D2NJDVJ",
-          "updated_at": "2026-11-21T15:46:48.857Z",
-          "created_at": "2026-11-21T15:46:48.857Z",
+          "customer_id": "cus_01MAE3SX59B761Y2F62R6D4G7Z",
+          "updated_at": "2026-12-22T05:32:50.284Z",
+          "created_at": "2026-12-22T05:32:50.284Z",
           "metadata": null,
           "customer": {
-            "id": "cus_01M7ZCKVA73QX7XERV6D2NJDVJ",
+            "id": "cus_01MAE3SX59B761Y2F62R6D4G7Z",
             "company_name": null,
             "first_name": null,
             "last_name": null,
@@ -256,8 +256,8 @@
             "has_account": true,
             "metadata": null,
             "created_by": null,
-            "created_at": "2026-11-21T15:46:48.775Z",
-            "updated_at": "2026-11-21T15:46:48.775Z",
+            "created_at": "2026-12-22T05:32:50.217Z",
+            "updated_at": "2026-12-22T05:32:50.217Z",
             "deleted_at": null
           },
           "balance": 0,
@@ -330,8 +330,8 @@
     "body": {
       "store_credit_accounts": [
         {
-          "id": "sc_acc_01M7ZCKVCE6GTK1DJGYZFXXF62",
-          "code": "SC-DQGN-D64M-4Z8C-GF5U",
+          "id": "sc_acc_01MAE3SX737DR7ZWTDDS01339T",
+          "code": "SC-WKNK-RHQ2-PCJU-WM2C",
           "transactions": [],
           "balance": 0,
           "debits": 0,
@@ -356,7 +356,7 @@
     "body": {
       "store_credit_accounts": [
         {
-          "id": "sc_acc_01M7ZCKVCE6GTK1DJGYZFXXF62",
+          "id": "sc_acc_01MAE3SX737DR7ZWTDDS01339T",
           "balance": 0,
           "debits": 0,
           "credits": 0
@@ -393,17 +393,17 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCKVCE6GTK1DJGYZFXXF62",
+        "id": "sc_acc_01MAE3SX737DR7ZWTDDS01339T",
         "currency_code": "usd",
-        "customer_id": "cus_01M7ZCKV69FCTFPC4DF65B3EN5",
+        "customer_id": "cus_01MAE3SX1S103KGF35AJNSMKD9",
         "credits": 0,
         "debits": 0,
         "balance": 0,
-        "updated_at": "2026-11-21T15:46:48.846Z",
-        "created_at": "2026-11-21T15:46:48.846Z",
+        "updated_at": "2026-12-22T05:32:50.275Z",
+        "created_at": "2026-12-22T05:32:50.275Z",
         "metadata": null,
         "customer": {
-          "id": "cus_01M7ZCKV69FCTFPC4DF65B3EN5",
+          "id": "cus_01MAE3SX1S103KGF35AJNSMKD9",
           "company_name": null,
           "first_name": null,
           "last_name": null,
@@ -412,8 +412,8 @@
           "has_account": true,
           "metadata": null,
           "created_by": null,
-          "created_at": "2026-11-21T15:46:48.649Z",
-          "updated_at": "2026-11-21T15:46:48.649Z",
+          "created_at": "2026-12-22T05:32:50.105Z",
+          "updated_at": "2026-12-22T05:32:50.105Z",
           "deleted_at": null
         }
       }
@@ -431,17 +431,17 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCKVCSK64S41DYV63MRFKZ",
+        "id": "sc_acc_01MAE3SX7C6PF9GN37GET6F9E2",
         "currency_code": "usd",
-        "customer_id": "cus_01M7ZCKVA73QX7XERV6D2NJDVJ",
+        "customer_id": "cus_01MAE3SX59B761Y2F62R6D4G7Z",
         "credits": 0,
         "debits": 0,
         "balance": 0,
-        "updated_at": "2026-11-21T15:46:48.857Z",
-        "created_at": "2026-11-21T15:46:48.857Z",
+        "updated_at": "2026-12-22T05:32:50.284Z",
+        "created_at": "2026-12-22T05:32:50.284Z",
         "metadata": null,
         "customer": {
-          "id": "cus_01M7ZCKVA73QX7XERV6D2NJDVJ",
+          "id": "cus_01MAE3SX59B761Y2F62R6D4G7Z",
           "company_name": null,
           "first_name": null,
           "last_name": null,
@@ -450,8 +450,8 @@
           "has_account": true,
           "metadata": null,
           "created_by": null,
-          "created_at": "2026-11-21T15:46:48.775Z",
-          "updated_at": "2026-11-21T15:46:48.775Z",
+          "created_at": "2026-12-22T05:32:50.217Z",
+          "updated_at": "2026-12-22T05:32:50.217Z",
           "deleted_at": null
         }
       }
@@ -469,7 +469,7 @@
     },
     "body": {
       "type": "not_found",
-      "message": "StoreCreditAccount id not found: sc_acc_01M7ZCKVCSK64S41DYV63MRFKZ"
+      "message": "StoreCreditAccount id not found: sc_acc_01MAE3SX7C6PF9GN37GET6F9E2"
     }
   },
   "get_fields": {
@@ -513,8 +513,8 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCKVFBBJM3PWZP7F4MECTR",
-        "code": "SC-UGU8-Z5TG-HNPT-J2D8"
+        "id": "sc_acc_01MAE3SX9HY0JHMYMX038HXSBN",
+        "code": "SC-3TVB-M4MD-RTHG-QSMT"
       }
     }
   },
@@ -530,7 +530,7 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCKVFBBJM3PWZP7F4MECTR",
+        "id": "sc_acc_01MAE3SX9HY0JHMYMX038HXSBN",
         "balance": 100
       }
     }
@@ -592,8 +592,8 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCKVFBBJM3PWZP7F4MECTR",
-        "code": "SC-UGU8-Z5TG-HNPT-J2D8",
+        "id": "sc_acc_01MAE3SX9HY0JHMYMX038HXSBN",
+        "code": "SC-3TVB-M4MD-RTHG-QSMT",
         "customer_id": null,
         "currency_code": "usd",
         "balance": 0
@@ -643,48 +643,48 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCKVFBBJM3PWZP7F4MECTR",
+        "id": "sc_acc_01MAE3SX9HY0JHMYMX038HXSBN",
         "currency_code": "usd",
         "customer_id": null,
-        "code": "SC-UGU8-Z5TG-HNPT-J2D8",
+        "code": "SC-3TVB-M4MD-RTHG-QSMT",
         "credits": 100,
         "debits": 100,
         "balance": 0,
-        "updated_at": "2026-11-21T15:46:48.939Z",
-        "created_at": "2026-11-21T15:46:48.939Z",
+        "updated_at": "2026-12-22T05:32:50.353Z",
+        "created_at": "2026-12-22T05:32:50.353Z",
         "metadata": null,
         "transactions": [
           {
-            "id": "sc_trx_01M7ZCKVFTRC5533PEBA8ECZET",
+            "id": "sc_trx_01MAE3SX9VF1EPF53E4R6F6VHA",
             "type": "credit",
             "reference": "user",
             "reference_id": "user_01M70Y01SPRY6AWYTJKZK9YEES",
             "note": "Gift",
-            "account_id": "sc_acc_01M7ZCKVFBBJM3PWZP7F4MECTR",
+            "account_id": "sc_acc_01MAE3SX9HY0JHMYMX038HXSBN",
             "metadata": null,
             "raw_amount": {
               "value": "100",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:46:48.955Z",
-            "updated_at": "2026-11-21T15:46:48.955Z",
+            "created_at": "2026-12-22T05:32:50.363Z",
+            "updated_at": "2026-12-22T05:32:50.363Z",
             "deleted_at": null,
             "amount": 100
           },
           {
-            "id": "sc_trx_01M7ZCKVHCZ2JAB2SP1VMN6V0W",
+            "id": "sc_trx_01MAE3SXB0SKDG5CEKR27NFG5X",
             "type": "debit",
             "reference": "store-credit",
-            "reference_id": "sc_acc_01M7ZCKVCE6GTK1DJGYZFXXF62",
+            "reference_id": "sc_acc_01MAE3SX737DR7ZWTDDS01339T",
             "note": null,
-            "account_id": "sc_acc_01M7ZCKVFBBJM3PWZP7F4MECTR",
+            "account_id": "sc_acc_01MAE3SX9HY0JHMYMX038HXSBN",
             "metadata": null,
             "raw_amount": {
               "value": "100",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:46:49.004Z",
-            "updated_at": "2026-11-21T15:46:49.004Z",
+            "created_at": "2026-12-22T05:32:50.400Z",
+            "updated_at": "2026-12-22T05:32:50.400Z",
             "deleted_at": null,
             "amount": 100
           }
@@ -704,37 +704,37 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCKVCE6GTK1DJGYZFXXF62",
+        "id": "sc_acc_01MAE3SX737DR7ZWTDDS01339T",
         "currency_code": "usd",
-        "customer_id": "cus_01M7ZCKV69FCTFPC4DF65B3EN5",
-        "code": "SC-DQGN-D64M-4Z8C-GF5U",
+        "customer_id": "cus_01MAE3SX1S103KGF35AJNSMKD9",
+        "code": "SC-WKNK-RHQ2-PCJU-WM2C",
         "credits": 100,
         "debits": 0,
         "balance": 100,
-        "updated_at": "2026-11-21T15:46:48.846Z",
-        "created_at": "2026-11-21T15:46:48.846Z",
+        "updated_at": "2026-12-22T05:32:50.275Z",
+        "created_at": "2026-12-22T05:32:50.275Z",
         "metadata": null,
         "transactions": [
           {
-            "id": "sc_trx_01M7ZCKVHJQDYC0DQTEF4EJ58G",
+            "id": "sc_trx_01MAE3SXB2RD7AGKYZMFBP4TWB",
             "type": "credit",
             "reference": "store-credit",
-            "reference_id": "sc_acc_01M7ZCKVFBBJM3PWZP7F4MECTR",
+            "reference_id": "sc_acc_01MAE3SX9HY0JHMYMX038HXSBN",
             "note": null,
-            "account_id": "sc_acc_01M7ZCKVCE6GTK1DJGYZFXXF62",
+            "account_id": "sc_acc_01MAE3SX737DR7ZWTDDS01339T",
             "metadata": null,
             "raw_amount": {
               "value": "100",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:46:49.010Z",
-            "updated_at": "2026-11-21T15:46:49.010Z",
+            "created_at": "2026-12-22T05:32:50.402Z",
+            "updated_at": "2026-12-22T05:32:50.402Z",
             "deleted_at": null,
             "amount": 100
           }
         ],
         "customer": {
-          "id": "cus_01M7ZCKV69FCTFPC4DF65B3EN5",
+          "id": "cus_01MAE3SX1S103KGF35AJNSMKD9",
           "company_name": null,
           "first_name": null,
           "last_name": null,
@@ -743,8 +743,8 @@
           "has_account": true,
           "metadata": null,
           "created_by": null,
-          "created_at": "2026-11-21T15:46:48.649Z",
-          "updated_at": "2026-11-21T15:46:48.649Z",
+          "created_at": "2026-12-22T05:32:50.105Z",
+          "updated_at": "2026-12-22T05:32:50.105Z",
           "deleted_at": null
         }
       }
@@ -762,8 +762,8 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCKVK0GQFWV5VRVYPJJ2R0",
-        "code": "SC-BCME-PBK9-HHJA-BD4J"
+        "id": "sc_acc_01MAE3SXC4316DNE1NEWJ380NV",
+        "code": "SC-7WAK-CP4Z-YQFW-CTWX"
       }
     }
   },
@@ -779,7 +779,7 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCKVK0GQFWV5VRVYPJJ2R0",
+        "id": "sc_acc_01MAE3SXC4316DNE1NEWJ380NV",
         "balance": 30
       }
     }
@@ -796,8 +796,8 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCKVK0GQFWV5VRVYPJJ2R0",
-        "code": "SC-BCME-PBK9-HHJA-BD4J",
+        "id": "sc_acc_01MAE3SXC4316DNE1NEWJ380NV",
+        "code": "SC-7WAK-CP4Z-YQFW-CTWX",
         "customer_id": null,
         "currency_code": "eur",
         "balance": 0
@@ -817,25 +817,25 @@
     "body": {
       "store_credit_accounts": [
         {
-          "id": "sc_acc_01M7ZCKVKXBCNQ1QX2P3QYNJVZ",
+          "id": "sc_acc_01MAE3SXCNSV8RDC16WQJEN7M8",
           "currency_code": "eur",
-          "customer_id": "cus_01M7ZCKVA73QX7XERV6D2NJDVJ",
-          "code": "SC-QWKN-A3FY-33VP-DQXK",
+          "customer_id": "cus_01MAE3SX59B761Y2F62R6D4G7Z",
+          "code": "SC-Q37H-57CF-PBAA-KPHS",
           "transactions": [
             {
-              "id": "sc_trx_01M7ZCKVM6P4QXJY0EFKEAFT7Q",
+              "id": "sc_trx_01MAE3SXCTZECCXA4EE8SH6MHE",
               "type": "credit",
               "reference": "store-credit",
-              "reference_id": "sc_acc_01M7ZCKVK0GQFWV5VRVYPJJ2R0",
+              "reference_id": "sc_acc_01MAE3SXC4316DNE1NEWJ380NV",
               "note": null,
-              "account_id": "sc_acc_01M7ZCKVKXBCNQ1QX2P3QYNJVZ",
+              "account_id": "sc_acc_01MAE3SXCNSV8RDC16WQJEN7M8",
               "metadata": null,
               "raw_amount": {
                 "value": "30",
                 "precision": 20
               },
-              "created_at": "2026-11-21T15:46:49.094Z",
-              "updated_at": "2026-11-21T15:46:49.094Z",
+              "created_at": "2026-12-22T05:32:50.458Z",
+              "updated_at": "2026-12-22T05:32:50.458Z",
               "deleted_at": null,
               "amount": 30
             }

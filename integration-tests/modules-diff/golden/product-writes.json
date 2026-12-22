@@ -2,35 +2,35 @@
   "mat": {
     "result": [
       {
-        "id": "opt_01M7715F18K015F3GEYEHAD8KT",
+        "id": "opt_01MAE2XEMQWYZCZRWFMWD5M0F2",
         "title": "Material",
         "is_exclusive": false,
         "metadata": null,
-        "created_at": "2026-11-12T04:44:56.744Z",
-        "updated_at": "2026-11-12T04:44:56.744Z",
+        "created_at": "2026-12-22T05:17:17.847Z",
+        "updated_at": "2026-12-22T05:17:17.847Z",
         "deleted_at": null,
         "products": [],
         "values": [
           {
-            "id": "optval_01M7715F18ZCZ2MPDS3ZQMFY28",
+            "id": "optval_01MAE2XEMQJCFYXFRVDBP34XR6",
             "value": "Cotton",
-            "rank": null,
+            "rank": 0,
             "metadata": null,
-            "option_id": "opt_01M7715F18K015F3GEYEHAD8KT",
-            "created_at": "2026-11-12T04:44:56.745Z",
-            "updated_at": "2026-11-12T04:44:56.745Z",
+            "option_id": "opt_01MAE2XEMQWYZCZRWFMWD5M0F2",
+            "created_at": "2026-12-22T05:17:17.847Z",
+            "updated_at": "2026-12-22T05:17:17.847Z",
             "deleted_at": null,
             "variants": [],
             "product_options": []
           },
           {
-            "id": "optval_01M7715F18T41156M93TYYC862",
+            "id": "optval_01MAE2XEMQW1Y442NT1RFZ97SH",
             "value": "Wool",
-            "rank": null,
+            "rank": 1,
             "metadata": null,
-            "option_id": "opt_01M7715F18K015F3GEYEHAD8KT",
-            "created_at": "2026-11-12T04:44:56.745Z",
-            "updated_at": "2026-11-12T04:44:56.745Z",
+            "option_id": "opt_01MAE2XEMQWYZCZRWFMWD5M0F2",
+            "created_at": "2026-12-22T05:17:17.847Z",
+            "updated_at": "2026-12-22T05:17:17.847Z",
             "deleted_at": null,
             "variants": [],
             "product_options": []
@@ -49,7 +49,7 @@
   "sock": {
     "result": [
       {
-        "id": "prod_01M7715F22EJVRT21N58K3BFVD",
+        "id": "prod_01MAE2XEN4SW6VM987KY7MVKZW",
         "title": "Sock",
         "handle": "sock",
         "subtitle": null,
@@ -72,12 +72,12 @@
         "type": null,
         "collection_id": null,
         "collection": null,
-        "created_at": "2026-11-12T04:44:56.773Z",
-        "updated_at": "2026-11-12T04:44:56.773Z",
+        "created_at": "2026-12-22T05:17:17.862Z",
+        "updated_at": "2026-12-22T05:17:17.862Z",
         "deleted_at": null,
         "variants": [
           {
-            "id": "variant_01M7715F224VW7Q908GB5ZTQHW",
+            "id": "variant_01MAE2XEN494R6ZBRF0B08BDP9",
             "title": "Sock M",
             "sku": "SOCK-M",
             "barcode": null,
@@ -96,29 +96,29 @@
             "metadata": null,
             "variant_rank": 0,
             "thumbnail": null,
-            "product_id": "prod_01M7715F22EJVRT21N58K3BFVD",
-            "created_at": "2026-11-12T04:44:56.773Z",
-            "updated_at": "2026-11-12T04:44:56.773Z",
+            "product_id": "prod_01MAE2XEN4SW6VM987KY7MVKZW",
+            "created_at": "2026-12-22T05:17:17.862Z",
+            "updated_at": "2026-12-22T05:17:17.862Z",
             "deleted_at": null,
             "images": [],
             "options": [
               {
-                "id": "optval_01M7715F24XAFVNM28PEQJ9KZE",
+                "id": "optval_01MAE2XEN5CMY57F22VGXEQANS",
                 "value": "M",
-                "rank": null,
+                "rank": 1,
                 "metadata": null,
-                "option_id": "opt_01M7715F22R29TGQDK4RMEV8R0",
+                "option_id": "opt_01MAE2XEN4SWJWS1PM0V15XGEQ",
                 "option": {
-                  "id": "opt_01M7715F22R29TGQDK4RMEV8R0",
+                  "id": "opt_01MAE2XEN4SWJWS1PM0V15XGEQ",
                   "title": "Size",
                   "is_exclusive": true,
                   "metadata": null,
-                  "created_at": "2026-11-12T04:44:56.773Z",
-                  "updated_at": "2026-11-12T04:44:56.773Z",
+                  "created_at": "2026-12-22T05:17:17.862Z",
+                  "updated_at": "2026-12-22T05:17:17.862Z",
                   "deleted_at": null
                 },
-                "created_at": "2026-11-12T04:44:56.773Z",
-                "updated_at": "2026-11-12T04:44:56.773Z",
+                "created_at": "2026-12-22T05:17:17.862Z",
+                "updated_at": "2026-12-22T05:17:17.862Z",
                 "deleted_at": null,
                 "product_options": []
               }
@@ -128,26 +128,38 @@
         "tags": [],
         "options": [
           {
-            "id": "opt_01M7715F22R29TGQDK4RMEV8R0",
+            "id": "opt_01MAE2XEN4SWJWS1PM0V15XGEQ",
             "title": "Size",
             "is_exclusive": true,
             "metadata": null,
-            "created_at": "2026-11-12T04:44:56.773Z",
-            "updated_at": "2026-11-12T04:44:56.773Z",
+            "created_at": "2026-12-22T05:17:17.862Z",
+            "updated_at": "2026-12-22T05:17:17.862Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7715F24XAFVNM28PEQJ9KZE",
-                "value": "M",
-                "rank": null,
+                "id": "optval_01MAE2XEN5MCWFZ9YASBW0KVJN",
+                "value": "S",
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7715F22R29TGQDK4RMEV8R0",
-                "created_at": "2026-11-12T04:44:56.773Z",
-                "updated_at": "2026-11-12T04:44:56.773Z",
+                "option_id": "opt_01MAE2XEN4SWJWS1PM0V15XGEQ",
+                "created_at": "2026-12-22T05:17:17.862Z",
+                "updated_at": "2026-12-22T05:17:17.862Z",
+                "deleted_at": null,
+                "variants": [],
+                "product_options": []
+              },
+              {
+                "id": "optval_01MAE2XEN5CMY57F22VGXEQANS",
+                "value": "M",
+                "rank": 1,
+                "metadata": null,
+                "option_id": "opt_01MAE2XEN4SWJWS1PM0V15XGEQ",
+                "created_at": "2026-12-22T05:17:17.862Z",
+                "updated_at": "2026-12-22T05:17:17.862Z",
                 "deleted_at": null,
                 "variants": [
                   {
-                    "id": "variant_01M7715F224VW7Q908GB5ZTQHW",
+                    "id": "variant_01MAE2XEN494R6ZBRF0B08BDP9",
                     "title": "Sock M",
                     "sku": "SOCK-M",
                     "barcode": null,
@@ -166,25 +178,13 @@
                     "metadata": null,
                     "variant_rank": 0,
                     "thumbnail": null,
-                    "product_id": "prod_01M7715F22EJVRT21N58K3BFVD",
-                    "created_at": "2026-11-12T04:44:56.773Z",
-                    "updated_at": "2026-11-12T04:44:56.773Z",
+                    "product_id": "prod_01MAE2XEN4SW6VM987KY7MVKZW",
+                    "created_at": "2026-12-22T05:17:17.862Z",
+                    "updated_at": "2026-12-22T05:17:17.862Z",
                     "deleted_at": null,
                     "images": []
                   }
                 ],
-                "product_options": []
-              },
-              {
-                "id": "optval_01M7715F24TV94R4ESNMZC6SZC",
-                "value": "S",
-                "rank": null,
-                "metadata": null,
-                "option_id": "opt_01M7715F22R29TGQDK4RMEV8R0",
-                "created_at": "2026-11-12T04:44:56.773Z",
-                "updated_at": "2026-11-12T04:44:56.773Z",
-                "deleted_at": null,
-                "variants": [],
                 "product_options": []
               }
             ]
@@ -195,7 +195,7 @@
         "categories": []
       },
       {
-        "id": "prod_01M7715F22BJVZB2C2F4ZQ2X4T",
+        "id": "prod_01MAE2XEN4Q58MKXWGH7NVVAQJ",
         "title": "Tie",
         "handle": "tie",
         "subtitle": null,
@@ -218,12 +218,12 @@
         "type": null,
         "collection_id": null,
         "collection": null,
-        "created_at": "2026-11-12T04:44:56.773Z",
-        "updated_at": "2026-11-12T04:44:56.773Z",
+        "created_at": "2026-12-22T05:17:17.862Z",
+        "updated_at": "2026-12-22T05:17:17.862Z",
         "deleted_at": null,
         "variants": [
           {
-            "id": "variant_01M7715F22Z07PV1VEXMTZC4P1",
+            "id": "variant_01MAE2XEN439Q93J32EME21XTT",
             "title": "Tie blue",
             "sku": "TIE-B",
             "barcode": null,
@@ -244,29 +244,29 @@
             },
             "variant_rank": 3,
             "thumbnail": null,
-            "product_id": "prod_01M7715F22BJVZB2C2F4ZQ2X4T",
-            "created_at": "2026-11-12T04:44:56.773Z",
-            "updated_at": "2026-11-12T04:44:56.773Z",
+            "product_id": "prod_01MAE2XEN4Q58MKXWGH7NVVAQJ",
+            "created_at": "2026-12-22T05:17:17.862Z",
+            "updated_at": "2026-12-22T05:17:17.862Z",
             "deleted_at": null,
             "images": [],
             "options": [
               {
-                "id": "optval_01M7715F24P5B1GBGWJ2PJXM0J",
+                "id": "optval_01MAE2XEN51S6K8MFGRBEM6W73",
                 "value": "Blue",
-                "rank": null,
+                "rank": 1,
                 "metadata": null,
-                "option_id": "opt_01M7715F22QRAQCC7SKP3D5XR0",
+                "option_id": "opt_01MAE2XEN46EBCHZ46E1BEX995",
                 "option": {
-                  "id": "opt_01M7715F22QRAQCC7SKP3D5XR0",
+                  "id": "opt_01MAE2XEN46EBCHZ46E1BEX995",
                   "title": "Color",
                   "is_exclusive": false,
                   "metadata": null,
-                  "created_at": "2026-11-12T04:44:56.773Z",
-                  "updated_at": "2026-11-12T04:44:56.773Z",
+                  "created_at": "2026-12-22T05:17:17.862Z",
+                  "updated_at": "2026-12-22T05:17:17.862Z",
                   "deleted_at": null
                 },
-                "created_at": "2026-11-12T04:44:56.773Z",
-                "updated_at": "2026-11-12T04:44:56.773Z",
+                "created_at": "2026-12-22T05:17:17.862Z",
+                "updated_at": "2026-12-22T05:17:17.862Z",
                 "deleted_at": null,
                 "product_options": []
               }
@@ -276,26 +276,38 @@
         "tags": [],
         "options": [
           {
-            "id": "opt_01M7715F22QRAQCC7SKP3D5XR0",
+            "id": "opt_01MAE2XEN46EBCHZ46E1BEX995",
             "title": "Color",
             "is_exclusive": false,
             "metadata": null,
-            "created_at": "2026-11-12T04:44:56.773Z",
-            "updated_at": "2026-11-12T04:44:56.773Z",
+            "created_at": "2026-12-22T05:17:17.862Z",
+            "updated_at": "2026-12-22T05:17:17.862Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7715F24P5B1GBGWJ2PJXM0J",
-                "value": "Blue",
-                "rank": null,
+                "id": "optval_01MAE2XEN5QAH7DM33EY5ED47D",
+                "value": "Red",
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7715F22QRAQCC7SKP3D5XR0",
-                "created_at": "2026-11-12T04:44:56.773Z",
-                "updated_at": "2026-11-12T04:44:56.773Z",
+                "option_id": "opt_01MAE2XEN46EBCHZ46E1BEX995",
+                "created_at": "2026-12-22T05:17:17.862Z",
+                "updated_at": "2026-12-22T05:17:17.862Z",
+                "deleted_at": null,
+                "variants": [],
+                "product_options": []
+              },
+              {
+                "id": "optval_01MAE2XEN51S6K8MFGRBEM6W73",
+                "value": "Blue",
+                "rank": 1,
+                "metadata": null,
+                "option_id": "opt_01MAE2XEN46EBCHZ46E1BEX995",
+                "created_at": "2026-12-22T05:17:17.862Z",
+                "updated_at": "2026-12-22T05:17:17.862Z",
                 "deleted_at": null,
                 "variants": [
                   {
-                    "id": "variant_01M7715F22Z07PV1VEXMTZC4P1",
+                    "id": "variant_01MAE2XEN439Q93J32EME21XTT",
                     "title": "Tie blue",
                     "sku": "TIE-B",
                     "barcode": null,
@@ -316,25 +328,13 @@
                     },
                     "variant_rank": 3,
                     "thumbnail": null,
-                    "product_id": "prod_01M7715F22BJVZB2C2F4ZQ2X4T",
-                    "created_at": "2026-11-12T04:44:56.773Z",
-                    "updated_at": "2026-11-12T04:44:56.773Z",
+                    "product_id": "prod_01MAE2XEN4Q58MKXWGH7NVVAQJ",
+                    "created_at": "2026-12-22T05:17:17.862Z",
+                    "updated_at": "2026-12-22T05:17:17.862Z",
                     "deleted_at": null,
                     "images": []
                   }
                 ],
-                "product_options": []
-              },
-              {
-                "id": "optval_01M7715F24DZQ3R5BWK1ZZ6EF8",
-                "value": "Red",
-                "rank": null,
-                "metadata": null,
-                "option_id": "opt_01M7715F22QRAQCC7SKP3D5XR0",
-                "created_at": "2026-11-12T04:44:56.773Z",
-                "updated_at": "2026-11-12T04:44:56.773Z",
-                "deleted_at": null,
-                "variants": [],
                 "product_options": []
               }
             ]
@@ -353,7 +353,7 @@
   "sock.variants": {
     "result": [
       {
-        "id": "variant_01M7715F224VW7Q908GB5ZTQHW",
+        "id": "variant_01MAE2XEN494R6ZBRF0B08BDP9",
         "title": "Sock M",
         "sku": "SOCK-M",
         "barcode": null,
@@ -372,37 +372,37 @@
         "metadata": null,
         "variant_rank": 0,
         "thumbnail": null,
-        "product_id": "prod_01M7715F22EJVRT21N58K3BFVD",
+        "product_id": "prod_01MAE2XEN4SW6VM987KY7MVKZW",
         "product": {
-          "id": "prod_01M7715F22EJVRT21N58K3BFVD"
+          "id": "prod_01MAE2XEN4SW6VM987KY7MVKZW"
         },
-        "created_at": "2026-11-12T04:44:56.773Z",
-        "updated_at": "2026-11-12T04:44:56.773Z",
+        "created_at": "2026-12-22T05:17:17.862Z",
+        "updated_at": "2026-12-22T05:17:17.862Z",
         "deleted_at": null,
         "options": [
           {
-            "id": "optval_01M7715F24XAFVNM28PEQJ9KZE",
+            "id": "optval_01MAE2XEN5CMY57F22VGXEQANS",
             "value": "M",
-            "rank": null,
+            "rank": 1,
             "metadata": null,
-            "option_id": "opt_01M7715F22R29TGQDK4RMEV8R0",
+            "option_id": "opt_01MAE2XEN4SWJWS1PM0V15XGEQ",
             "option": {
-              "id": "opt_01M7715F22R29TGQDK4RMEV8R0",
+              "id": "opt_01MAE2XEN4SWJWS1PM0V15XGEQ",
               "title": "Size",
               "is_exclusive": true,
               "metadata": null,
-              "created_at": "2026-11-12T04:44:56.773Z",
-              "updated_at": "2026-11-12T04:44:56.773Z",
+              "created_at": "2026-12-22T05:17:17.862Z",
+              "updated_at": "2026-12-22T05:17:17.862Z",
               "deleted_at": null
             },
-            "created_at": "2026-11-12T04:44:56.773Z",
-            "updated_at": "2026-11-12T04:44:56.773Z",
+            "created_at": "2026-12-22T05:17:17.862Z",
+            "updated_at": "2026-12-22T05:17:17.862Z",
             "deleted_at": null
           }
         ]
       },
       {
-        "id": "variant_01M7715F22Z07PV1VEXMTZC4P1",
+        "id": "variant_01MAE2XEN439Q93J32EME21XTT",
         "title": "Tie blue",
         "sku": "TIE-B",
         "barcode": null,
@@ -423,31 +423,31 @@
         },
         "variant_rank": 3,
         "thumbnail": null,
-        "product_id": "prod_01M7715F22BJVZB2C2F4ZQ2X4T",
+        "product_id": "prod_01MAE2XEN4Q58MKXWGH7NVVAQJ",
         "product": {
-          "id": "prod_01M7715F22BJVZB2C2F4ZQ2X4T"
+          "id": "prod_01MAE2XEN4Q58MKXWGH7NVVAQJ"
         },
-        "created_at": "2026-11-12T04:44:56.773Z",
-        "updated_at": "2026-11-12T04:44:56.773Z",
+        "created_at": "2026-12-22T05:17:17.862Z",
+        "updated_at": "2026-12-22T05:17:17.862Z",
         "deleted_at": null,
         "options": [
           {
-            "id": "optval_01M7715F24P5B1GBGWJ2PJXM0J",
+            "id": "optval_01MAE2XEN51S6K8MFGRBEM6W73",
             "value": "Blue",
-            "rank": null,
+            "rank": 1,
             "metadata": null,
-            "option_id": "opt_01M7715F22QRAQCC7SKP3D5XR0",
+            "option_id": "opt_01MAE2XEN46EBCHZ46E1BEX995",
             "option": {
-              "id": "opt_01M7715F22QRAQCC7SKP3D5XR0",
+              "id": "opt_01MAE2XEN46EBCHZ46E1BEX995",
               "title": "Color",
               "is_exclusive": false,
               "metadata": null,
-              "created_at": "2026-11-12T04:44:56.773Z",
-              "updated_at": "2026-11-12T04:44:56.773Z",
+              "created_at": "2026-12-22T05:17:17.862Z",
+              "updated_at": "2026-12-22T05:17:17.862Z",
               "deleted_at": null
             },
-            "created_at": "2026-11-12T04:44:56.773Z",
-            "updated_at": "2026-11-12T04:44:56.773Z",
+            "created_at": "2026-12-22T05:17:17.862Z",
+            "updated_at": "2026-12-22T05:17:17.862Z",
             "deleted_at": null
           }
         ]
@@ -456,7 +456,7 @@
   },
   "scarf": {
     "result": {
-      "id": "prod_01M7715F3VFWJPX4RYQRBJBWJF",
+      "id": "prod_01MAE2XEQB5GY52KHNN321S00R",
       "title": "Scarf",
       "handle": "scarf",
       "subtitle": null,
@@ -479,12 +479,12 @@
       "type": null,
       "collection_id": null,
       "collection": null,
-      "created_at": "2026-11-12T04:44:56.829Z",
-      "updated_at": "2026-11-12T04:44:56.829Z",
+      "created_at": "2026-12-22T05:17:17.937Z",
+      "updated_at": "2026-12-22T05:17:17.937Z",
       "deleted_at": null,
       "variants": [
         {
-          "id": "variant_01M7715F3VEJE5CG0HJPPS3KBV",
+          "id": "variant_01MAE2XEQBSENTTRBSPA8D71GX",
           "title": "Scarf cotton",
           "sku": "SCARF-C",
           "barcode": null,
@@ -503,9 +503,9 @@
           "metadata": null,
           "variant_rank": 0,
           "thumbnail": null,
-          "product_id": "prod_01M7715F3VFWJPX4RYQRBJBWJF",
-          "created_at": "2026-11-12T04:44:56.829Z",
-          "updated_at": "2026-11-12T04:44:56.829Z",
+          "product_id": "prod_01MAE2XEQB5GY52KHNN321S00R",
+          "created_at": "2026-12-22T05:17:17.937Z",
+          "updated_at": "2026-12-22T05:17:17.937Z",
           "deleted_at": null,
           "images": [],
           "options": []
@@ -514,32 +514,32 @@
       "tags": [],
       "options": [
         {
-          "id": "opt_01M7715F18K015F3GEYEHAD8KT",
+          "id": "opt_01MAE2XEMQWYZCZRWFMWD5M0F2",
           "title": "Material",
           "is_exclusive": false,
           "metadata": null,
-          "created_at": "2026-11-12T04:44:56.744Z",
-          "updated_at": "2026-11-12T04:44:56.744Z",
+          "created_at": "2026-12-22T05:17:17.847Z",
+          "updated_at": "2026-12-22T05:17:17.847Z",
           "deleted_at": null,
           "values": [
             {
-              "id": "optval_01M7715F18ZCZ2MPDS3ZQMFY28",
+              "id": "optval_01MAE2XEMQJCFYXFRVDBP34XR6",
               "value": "Cotton",
-              "rank": null,
+              "rank": 0,
               "metadata": null,
-              "option_id": "opt_01M7715F18K015F3GEYEHAD8KT",
-              "created_at": "2026-11-12T04:44:56.745Z",
-              "updated_at": "2026-11-12T04:44:56.745Z",
+              "option_id": "opt_01MAE2XEMQWYZCZRWFMWD5M0F2",
+              "created_at": "2026-12-22T05:17:17.847Z",
+              "updated_at": "2026-12-22T05:17:17.847Z",
               "deleted_at": null
             },
             {
-              "id": "optval_01M7715F18T41156M93TYYC862",
+              "id": "optval_01MAE2XEMQW1Y442NT1RFZ97SH",
               "value": "Wool",
-              "rank": null,
+              "rank": 1,
               "metadata": null,
-              "option_id": "opt_01M7715F18K015F3GEYEHAD8KT",
-              "created_at": "2026-11-12T04:44:56.745Z",
-              "updated_at": "2026-11-12T04:44:56.745Z",
+              "option_id": "opt_01MAE2XEMQWYZCZRWFMWD5M0F2",
+              "created_at": "2026-12-22T05:17:17.847Z",
+              "updated_at": "2026-12-22T05:17:17.847Z",
               "deleted_at": null
             }
           ]
@@ -553,7 +553,7 @@
   "scarf.variants": {
     "result": [
       {
-        "id": "variant_01M7715F3VEJE5CG0HJPPS3KBV",
+        "id": "variant_01MAE2XEQBSENTTRBSPA8D71GX",
         "title": "Scarf cotton",
         "sku": "SCARF-C",
         "barcode": null,
@@ -572,12 +572,12 @@
         "metadata": null,
         "variant_rank": 0,
         "thumbnail": null,
-        "product_id": "prod_01M7715F3VFWJPX4RYQRBJBWJF",
+        "product_id": "prod_01MAE2XEQB5GY52KHNN321S00R",
         "product": {
-          "id": "prod_01M7715F3VFWJPX4RYQRBJBWJF"
+          "id": "prod_01MAE2XEQB5GY52KHNN321S00R"
         },
-        "created_at": "2026-11-12T04:44:56.829Z",
-        "updated_at": "2026-11-12T04:44:56.829Z",
+        "created_at": "2026-12-22T05:17:17.937Z",
+        "updated_at": "2026-12-22T05:17:17.937Z",
         "deleted_at": null,
         "options": []
       }
@@ -592,7 +592,7 @@
   "create.variants.value-subset-ok": {
     "result": [
       {
-        "id": "prod_01M7715F4QBZJ1JZ7QTQBTE6X2",
+        "id": "prod_01MAE2XER94P3DV6RH5YVBNQJ5",
         "title": "Mitten",
         "handle": "mitten",
         "subtitle": null,
@@ -615,12 +615,12 @@
         "type": null,
         "collection_id": null,
         "collection": null,
-        "created_at": "2026-11-12T04:44:56.857Z",
-        "updated_at": "2026-11-12T04:44:56.857Z",
+        "created_at": "2026-12-22T05:17:17.963Z",
+        "updated_at": "2026-12-22T05:17:17.963Z",
         "deleted_at": null,
         "variants": [
           {
-            "id": "variant_01M7715F4Q11ZG0KQRA6PNGTQK",
+            "id": "variant_01MAE2XER9FCGWPEZBXSGB1CZ1",
             "title": "Mitten wool",
             "sku": "MITTEN-W",
             "barcode": null,
@@ -639,9 +639,9 @@
             "metadata": null,
             "variant_rank": 0,
             "thumbnail": null,
-            "product_id": "prod_01M7715F4QBZJ1JZ7QTQBTE6X2",
-            "created_at": "2026-11-12T04:44:56.857Z",
-            "updated_at": "2026-11-12T04:44:56.857Z",
+            "product_id": "prod_01MAE2XER94P3DV6RH5YVBNQJ5",
+            "created_at": "2026-12-22T05:17:17.963Z",
+            "updated_at": "2026-12-22T05:17:17.963Z",
             "deleted_at": null,
             "images": [],
             "options": []
@@ -650,22 +650,22 @@
         "tags": [],
         "options": [
           {
-            "id": "opt_01M7715F18K015F3GEYEHAD8KT",
+            "id": "opt_01MAE2XEMQWYZCZRWFMWD5M0F2",
             "title": "Material",
             "is_exclusive": false,
             "metadata": null,
-            "created_at": "2026-11-12T04:44:56.744Z",
-            "updated_at": "2026-11-12T04:44:56.744Z",
+            "created_at": "2026-12-22T05:17:17.847Z",
+            "updated_at": "2026-12-22T05:17:17.847Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7715F18T41156M93TYYC862",
+                "id": "optval_01MAE2XEMQW1Y442NT1RFZ97SH",
                 "value": "Wool",
-                "rank": null,
+                "rank": 1,
                 "metadata": null,
-                "option_id": "opt_01M7715F18K015F3GEYEHAD8KT",
-                "created_at": "2026-11-12T04:44:56.745Z",
-                "updated_at": "2026-11-12T04:44:56.745Z",
+                "option_id": "opt_01MAE2XEMQWYZCZRWFMWD5M0F2",
+                "created_at": "2026-12-22T05:17:17.847Z",
+                "updated_at": "2026-12-22T05:17:17.847Z",
                 "deleted_at": null
               }
             ]
@@ -692,7 +692,7 @@
   "create.variants.no-options": {
     "result": [
       {
-        "id": "prod_01M7715F5CBB9VKRP93YR03R64",
+        "id": "prod_01MAE2XERSVJZ318D7SJ030AKJ",
         "title": "Pin",
         "handle": "pin",
         "subtitle": null,
@@ -715,12 +715,12 @@
         "type": null,
         "collection_id": null,
         "collection": null,
-        "created_at": "2026-11-12T04:44:56.877Z",
-        "updated_at": "2026-11-12T04:44:56.877Z",
+        "created_at": "2026-12-22T05:17:17.977Z",
+        "updated_at": "2026-12-22T05:17:17.977Z",
         "deleted_at": null,
         "variants": [
           {
-            "id": "variant_01M7715F5CW56PVS12H8Y4MFE2",
+            "id": "variant_01MAE2XERS484BEEV87WH07QKG",
             "title": "Pin default",
             "sku": "PIN",
             "barcode": null,
@@ -739,9 +739,9 @@
             "metadata": null,
             "variant_rank": 0,
             "thumbnail": null,
-            "product_id": "prod_01M7715F5CBB9VKRP93YR03R64",
-            "created_at": "2026-11-12T04:44:56.877Z",
-            "updated_at": "2026-11-12T04:44:56.877Z",
+            "product_id": "prod_01MAE2XERSVJZ318D7SJ030AKJ",
+            "created_at": "2026-12-22T05:17:17.977Z",
+            "updated_at": "2026-12-22T05:17:17.977Z",
             "deleted_at": null,
             "images": [],
             "options": []
@@ -758,7 +758,7 @@
   "variants.after-creates": {
     "result": [
       {
-        "id": "variant_01M7715F4Q11ZG0KQRA6PNGTQK",
+        "id": "variant_01MAE2XER9FCGWPEZBXSGB1CZ1",
         "title": "Mitten wool",
         "sku": "MITTEN-W",
         "barcode": null,
@@ -777,17 +777,17 @@
         "metadata": null,
         "variant_rank": 0,
         "thumbnail": null,
-        "product_id": "prod_01M7715F4QBZJ1JZ7QTQBTE6X2",
+        "product_id": "prod_01MAE2XER94P3DV6RH5YVBNQJ5",
         "product": {
-          "id": "prod_01M7715F4QBZJ1JZ7QTQBTE6X2"
+          "id": "prod_01MAE2XER94P3DV6RH5YVBNQJ5"
         },
-        "created_at": "2026-11-12T04:44:56.857Z",
-        "updated_at": "2026-11-12T04:44:56.857Z",
+        "created_at": "2026-12-22T05:17:17.963Z",
+        "updated_at": "2026-12-22T05:17:17.963Z",
         "deleted_at": null,
         "options": []
       },
       {
-        "id": "variant_01M7715F5CW56PVS12H8Y4MFE2",
+        "id": "variant_01MAE2XERS484BEEV87WH07QKG",
         "title": "Pin default",
         "sku": "PIN",
         "barcode": null,
@@ -806,17 +806,17 @@
         "metadata": null,
         "variant_rank": 0,
         "thumbnail": null,
-        "product_id": "prod_01M7715F5CBB9VKRP93YR03R64",
+        "product_id": "prod_01MAE2XERSVJZ318D7SJ030AKJ",
         "product": {
-          "id": "prod_01M7715F5CBB9VKRP93YR03R64"
+          "id": "prod_01MAE2XERSVJZ318D7SJ030AKJ"
         },
-        "created_at": "2026-11-12T04:44:56.877Z",
-        "updated_at": "2026-11-12T04:44:56.877Z",
+        "created_at": "2026-12-22T05:17:17.977Z",
+        "updated_at": "2026-12-22T05:17:17.977Z",
         "deleted_at": null,
         "options": []
       },
       {
-        "id": "variant_01M7715F3VEJE5CG0HJPPS3KBV",
+        "id": "variant_01MAE2XEQBSENTTRBSPA8D71GX",
         "title": "Scarf cotton",
         "sku": "SCARF-C",
         "barcode": null,
@@ -835,12 +835,12 @@
         "metadata": null,
         "variant_rank": 0,
         "thumbnail": null,
-        "product_id": "prod_01M7715F3VFWJPX4RYQRBJBWJF",
+        "product_id": "prod_01MAE2XEQB5GY52KHNN321S00R",
         "product": {
-          "id": "prod_01M7715F3VFWJPX4RYQRBJBWJF"
+          "id": "prod_01MAE2XEQB5GY52KHNN321S00R"
         },
-        "created_at": "2026-11-12T04:44:56.829Z",
-        "updated_at": "2026-11-12T04:44:56.829Z",
+        "created_at": "2026-12-22T05:17:17.937Z",
+        "updated_at": "2026-12-22T05:17:17.937Z",
         "deleted_at": null,
         "options": []
       }
@@ -849,7 +849,7 @@
   "cap": {
     "result": [
       {
-        "id": "prod_01M7715F5WSVNTJ64DRR538Z65",
+        "id": "prod_01MAE2XES4R8TK9CR77T1NKQTG",
         "title": "Cap",
         "handle": "cap",
         "subtitle": null,
@@ -872,29 +872,29 @@
         "type": null,
         "collection_id": null,
         "collection": null,
-        "created_at": "2026-11-12T04:44:56.893Z",
-        "updated_at": "2026-11-12T04:44:56.893Z",
+        "created_at": "2026-12-22T05:17:17.988Z",
+        "updated_at": "2026-12-22T05:17:17.988Z",
         "deleted_at": null,
         "variants": [],
         "tags": [],
         "options": [
           {
-            "id": "opt_01M7715F5W7DSPBWC37105HG7G",
+            "id": "opt_01MAE2XES4MWQJBS00PTSH0F2F",
             "title": "Fit",
             "is_exclusive": true,
             "metadata": null,
-            "created_at": "2026-11-12T04:44:56.893Z",
-            "updated_at": "2026-11-12T04:44:56.893Z",
+            "created_at": "2026-12-22T05:17:17.988Z",
+            "updated_at": "2026-12-22T05:17:17.988Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7715F5X1YEVDS6DF4VKSCED",
+                "id": "optval_01MAE2XES4YCGYS2ZQDTP5HDDV",
                 "value": "One",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7715F5W7DSPBWC37105HG7G",
-                "created_at": "2026-11-12T04:44:56.893Z",
-                "updated_at": "2026-11-12T04:44:56.893Z",
+                "option_id": "opt_01MAE2XES4MWQJBS00PTSH0F2F",
+                "created_at": "2026-12-22T05:17:17.988Z",
+                "updated_at": "2026-12-22T05:17:17.988Z",
                 "deleted_at": null,
                 "variants": [],
                 "product_options": []
@@ -911,23 +911,23 @@
   "shade": {
     "result": [
       {
-        "id": "opt_01M7715F6QXHEC4JH60TJV18XX",
+        "id": "opt_01MAE2XESHTS16Q9A89EDH88TH",
         "title": "Shade",
         "is_exclusive": false,
         "metadata": null,
-        "created_at": "2026-11-12T04:44:56.919Z",
-        "updated_at": "2026-11-12T04:44:56.919Z",
+        "created_at": "2026-12-22T05:17:18.001Z",
+        "updated_at": "2026-12-22T05:17:18.001Z",
         "deleted_at": null,
         "products": [],
         "values": [
           {
-            "id": "optval_01M7715F6QCNRENRD7HE8NM6ZA",
+            "id": "optval_01MAE2XESH73TKWWCXQ5XMQW70",
             "value": "Dark",
-            "rank": null,
+            "rank": 0,
             "metadata": null,
-            "option_id": "opt_01M7715F6QXHEC4JH60TJV18XX",
-            "created_at": "2026-11-12T04:44:56.919Z",
-            "updated_at": "2026-11-12T04:44:56.919Z",
+            "option_id": "opt_01MAE2XESHTS16Q9A89EDH88TH",
+            "created_at": "2026-12-22T05:17:18.001Z",
+            "updated_at": "2026-12-22T05:17:18.001Z",
             "deleted_at": null,
             "variants": [],
             "product_options": []
@@ -938,7 +938,7 @@
   },
   "cap.link": {
     "result": {
-      "id": "prod_01M7715F5WSVNTJ64DRR538Z65",
+      "id": "prod_01MAE2XES4R8TK9CR77T1NKQTG",
       "title": "Cap",
       "handle": "cap",
       "subtitle": null,
@@ -961,28 +961,28 @@
       "type": null,
       "collection_id": null,
       "collection": null,
-      "created_at": "2026-11-12T04:44:56.893Z",
-      "updated_at": "2026-11-12T04:44:56.893Z",
+      "created_at": "2026-12-22T05:17:17.988Z",
+      "updated_at": "2026-12-22T05:17:17.988Z",
       "deleted_at": null,
       "tags": [],
       "options": [
         {
-          "id": "opt_01M7715F5W7DSPBWC37105HG7G",
+          "id": "opt_01MAE2XES4MWQJBS00PTSH0F2F",
           "title": "Fit",
           "is_exclusive": true,
           "metadata": null,
-          "created_at": "2026-11-12T04:44:56.893Z",
-          "updated_at": "2026-11-12T04:44:56.893Z",
+          "created_at": "2026-12-22T05:17:17.988Z",
+          "updated_at": "2026-12-22T05:17:17.988Z",
           "deleted_at": null,
           "values": [
             {
-              "id": "optval_01M7715F5X1YEVDS6DF4VKSCED",
+              "id": "optval_01MAE2XES4YCGYS2ZQDTP5HDDV",
               "value": "One",
-              "rank": null,
+              "rank": 0,
               "metadata": null,
-              "option_id": "opt_01M7715F5W7DSPBWC37105HG7G",
-              "created_at": "2026-11-12T04:44:56.893Z",
-              "updated_at": "2026-11-12T04:44:56.893Z",
+              "option_id": "opt_01MAE2XES4MWQJBS00PTSH0F2F",
+              "created_at": "2026-12-22T05:17:17.988Z",
+              "updated_at": "2026-12-22T05:17:17.988Z",
               "deleted_at": null
             }
           ]
@@ -999,12 +999,12 @@
   "update.options.add-existing-titled": {
     "error": {
       "type": "invalid_data",
-      "message": "Product option with id: opt_01M7715F18K015F3GEYEHAD8KT, already exists."
+      "message": "Product option with id: opt_01MAE2XEMQWYZCZRWFMWD5M0F2, already exists."
     }
   },
   "update.options.keep-own": {
     "result": {
-      "id": "prod_01M7715F5WSVNTJ64DRR538Z65",
+      "id": "prod_01MAE2XES4R8TK9CR77T1NKQTG",
       "title": "Cap",
       "handle": "cap",
       "subtitle": null,
@@ -1027,28 +1027,28 @@
       "type": null,
       "collection_id": null,
       "collection": null,
-      "created_at": "2026-11-12T04:44:56.893Z",
-      "updated_at": "2026-11-12T04:44:56.893Z",
+      "created_at": "2026-12-22T05:17:17.988Z",
+      "updated_at": "2026-12-22T05:17:17.988Z",
       "deleted_at": null,
       "tags": [],
       "options": [
         {
-          "id": "opt_01M7715F5W7DSPBWC37105HG7G",
+          "id": "opt_01MAE2XES4MWQJBS00PTSH0F2F",
           "title": "Fit",
           "is_exclusive": true,
           "metadata": null,
-          "created_at": "2026-11-12T04:44:56.893Z",
-          "updated_at": "2026-11-12T04:44:56.893Z",
+          "created_at": "2026-12-22T05:17:17.988Z",
+          "updated_at": "2026-12-22T05:17:17.988Z",
           "deleted_at": null,
           "values": [
             {
-              "id": "optval_01M7715F5X1YEVDS6DF4VKSCED",
+              "id": "optval_01MAE2XES4YCGYS2ZQDTP5HDDV",
               "value": "One",
-              "rank": null,
+              "rank": 0,
               "metadata": null,
-              "option_id": "opt_01M7715F5W7DSPBWC37105HG7G",
-              "created_at": "2026-11-12T04:44:56.893Z",
-              "updated_at": "2026-11-12T04:44:56.893Z",
+              "option_id": "opt_01MAE2XES4MWQJBS00PTSH0F2F",
+              "created_at": "2026-12-22T05:17:17.988Z",
+              "updated_at": "2026-12-22T05:17:17.988Z",
               "deleted_at": null
             }
           ]
@@ -1059,25 +1059,25 @@
   "cap.after-keep-own": {
     "result": [
       {
-        "id": "prod_01M7715F5WSVNTJ64DRR538Z65",
+        "id": "prod_01MAE2XES4R8TK9CR77T1NKQTG",
         "options": [
           {
-            "id": "opt_01M7715F5W7DSPBWC37105HG7G",
+            "id": "opt_01MAE2XES4MWQJBS00PTSH0F2F",
             "title": "Fit",
             "is_exclusive": true,
             "metadata": null,
-            "created_at": "2026-11-12T04:44:56.893Z",
-            "updated_at": "2026-11-12T04:44:56.893Z",
+            "created_at": "2026-12-22T05:17:17.988Z",
+            "updated_at": "2026-12-22T05:17:17.988Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7715F5X1YEVDS6DF4VKSCED",
+                "id": "optval_01MAE2XES4YCGYS2ZQDTP5HDDV",
                 "value": "One",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7715F5W7DSPBWC37105HG7G",
-                "created_at": "2026-11-12T04:44:56.893Z",
-                "updated_at": "2026-11-12T04:44:56.893Z",
+                "option_id": "opt_01MAE2XES4MWQJBS00PTSH0F2F",
+                "created_at": "2026-12-22T05:17:17.988Z",
+                "updated_at": "2026-12-22T05:17:17.988Z",
                 "deleted_at": null
               }
             ]
@@ -1089,7 +1089,7 @@
   "update.options.rename-own": {
     "result": [
       {
-        "id": "prod_01M7715F5WSVNTJ64DRR538Z65",
+        "id": "prod_01MAE2XES4R8TK9CR77T1NKQTG",
         "title": "Cap 2",
         "handle": "cap",
         "subtitle": null,
@@ -1112,30 +1112,30 @@
         "type": null,
         "collection_id": null,
         "collection": null,
-        "created_at": "2026-11-12T04:44:56.893Z",
-        "updated_at": "2026-11-12T04:44:57.029Z",
+        "created_at": "2026-12-22T05:17:17.988Z",
+        "updated_at": "2026-12-22T05:17:18.063Z",
         "deleted_at": null,
         "tags": [],
         "options": [
           {
-            "id": "opt_01M7715F5W7DSPBWC37105HG7G",
+            "id": "opt_01MAE2XES4MWQJBS00PTSH0F2F",
             "title": "Fits",
             "is_exclusive": true,
             "metadata": {
               "k": "v"
             },
-            "created_at": "2026-11-12T04:44:56.893Z",
-            "updated_at": "2026-11-12T04:44:57.029Z",
+            "created_at": "2026-12-22T05:17:17.988Z",
+            "updated_at": "2026-12-22T05:17:18.063Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7715F5X1YEVDS6DF4VKSCED",
+                "id": "optval_01MAE2XES4YCGYS2ZQDTP5HDDV",
                 "value": "One",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7715F5W7DSPBWC37105HG7G",
-                "created_at": "2026-11-12T04:44:56.893Z",
-                "updated_at": "2026-11-12T04:44:56.893Z",
+                "option_id": "opt_01MAE2XES4MWQJBS00PTSH0F2F",
+                "created_at": "2026-12-22T05:17:17.988Z",
+                "updated_at": "2026-12-22T05:17:17.988Z",
                 "deleted_at": null
               }
             ]
@@ -1147,18 +1147,18 @@
   "cap.after-rename-own": {
     "result": [
       {
-        "id": "prod_01M7715F5WSVNTJ64DRR538Z65",
+        "id": "prod_01MAE2XES4R8TK9CR77T1NKQTG",
         "title": "Cap 2",
         "options": [
           {
-            "id": "opt_01M7715F5W7DSPBWC37105HG7G",
+            "id": "opt_01MAE2XES4MWQJBS00PTSH0F2F",
             "title": "Fits",
             "is_exclusive": true,
             "metadata": {
               "k": "v"
             },
-            "created_at": "2026-11-12T04:44:56.893Z",
-            "updated_at": "2026-11-12T04:44:57.029Z",
+            "created_at": "2026-12-22T05:17:17.988Z",
+            "updated_at": "2026-12-22T05:17:18.063Z",
             "deleted_at": null
           }
         ]
@@ -1167,7 +1167,7 @@
   },
   "update.options.values": {
     "result": {
-      "id": "prod_01M7715F5WSVNTJ64DRR538Z65",
+      "id": "prod_01MAE2XES4R8TK9CR77T1NKQTG",
       "title": "Cap 2",
       "handle": "cap",
       "subtitle": null,
@@ -1190,20 +1190,20 @@
       "type": null,
       "collection_id": null,
       "collection": null,
-      "created_at": "2026-11-12T04:44:56.893Z",
-      "updated_at": "2026-11-12T04:44:57.029Z",
+      "created_at": "2026-12-22T05:17:17.988Z",
+      "updated_at": "2026-12-22T05:17:18.063Z",
       "deleted_at": null,
       "tags": [],
       "options": [
         {
-          "id": "opt_01M7715F5W7DSPBWC37105HG7G",
+          "id": "opt_01MAE2XES4MWQJBS00PTSH0F2F",
           "title": "Fits",
           "is_exclusive": true,
           "metadata": {
             "k": "v"
           },
-          "created_at": "2026-11-12T04:44:56.893Z",
-          "updated_at": "2026-11-12T04:44:57.051Z",
+          "created_at": "2026-12-22T05:17:17.988Z",
+          "updated_at": "2026-12-22T05:17:18.078Z",
           "deleted_at": null,
           "values": []
         }
@@ -1222,7 +1222,7 @@
   "scarf.after-options-new": {
     "result": [
       {
-        "id": "prod_01M7715F3VFWJPX4RYQRBJBWJF",
+        "id": "prod_01MAE2XEQB5GY52KHNN321S00R",
         "title": "Scarf",
         "handle": "scarf",
         "subtitle": null,
@@ -1245,17 +1245,17 @@
         "type": null,
         "collection_id": null,
         "collection": null,
-        "created_at": "2026-11-12T04:44:56.829Z",
-        "updated_at": "2026-11-12T04:44:56.829Z",
+        "created_at": "2026-12-22T05:17:17.937Z",
+        "updated_at": "2026-12-22T05:17:17.937Z",
         "deleted_at": null,
         "options": [
           {
-            "id": "opt_01M7715F18K015F3GEYEHAD8KT",
+            "id": "opt_01MAE2XEMQWYZCZRWFMWD5M0F2",
             "title": "Material",
             "is_exclusive": false,
             "metadata": null,
-            "created_at": "2026-11-12T04:44:56.744Z",
-            "updated_at": "2026-11-12T04:44:56.744Z",
+            "created_at": "2026-12-22T05:17:17.847Z",
+            "updated_at": "2026-12-22T05:17:17.847Z",
             "deleted_at": null
           }
         ]
@@ -1265,7 +1265,7 @@
   "update.options.empty": {
     "result": [
       {
-        "id": "prod_01M7715F3VFWJPX4RYQRBJBWJF",
+        "id": "prod_01MAE2XEQB5GY52KHNN321S00R",
         "title": "Scarf",
         "handle": "scarf",
         "subtitle": null,
@@ -1288,8 +1288,8 @@
         "type": null,
         "collection_id": null,
         "collection": null,
-        "created_at": "2026-11-12T04:44:56.829Z",
-        "updated_at": "2026-11-12T04:44:56.829Z",
+        "created_at": "2026-12-22T05:17:17.937Z",
+        "updated_at": "2026-12-22T05:17:17.937Z",
         "deleted_at": null,
         "tags": [],
         "options": []
@@ -1299,7 +1299,7 @@
   "scarf.after-options-empty": {
     "result": [
       {
-        "id": "prod_01M7715F3VFWJPX4RYQRBJBWJF",
+        "id": "prod_01MAE2XEQB5GY52KHNN321S00R",
         "title": "Scarf",
         "handle": "scarf",
         "subtitle": null,
@@ -1322,8 +1322,8 @@
         "type": null,
         "collection_id": null,
         "collection": null,
-        "created_at": "2026-11-12T04:44:56.829Z",
-        "updated_at": "2026-11-12T04:44:56.829Z",
+        "created_at": "2026-12-22T05:17:17.937Z",
+        "updated_at": "2026-12-22T05:17:17.937Z",
         "deleted_at": null,
         "options": []
       }
@@ -1332,65 +1332,65 @@
   "options.after": {
     "result": [
       {
-        "id": "opt_01M7715F5W7DSPBWC37105HG7G",
+        "id": "opt_01MAE2XES4MWQJBS00PTSH0F2F",
         "title": "Fits",
         "is_exclusive": true,
         "metadata": {
           "k": "v"
         },
-        "created_at": "2026-11-12T04:44:56.893Z",
-        "updated_at": "2026-11-12T04:44:57.051Z",
+        "created_at": "2026-12-22T05:17:17.988Z",
+        "updated_at": "2026-12-22T05:17:18.078Z",
         "deleted_at": null,
         "values": []
       },
       {
-        "id": "opt_01M7715F18K015F3GEYEHAD8KT",
+        "id": "opt_01MAE2XEMQWYZCZRWFMWD5M0F2",
         "title": "Material",
         "is_exclusive": false,
         "metadata": null,
-        "created_at": "2026-11-12T04:44:56.744Z",
-        "updated_at": "2026-11-12T04:44:56.744Z",
+        "created_at": "2026-12-22T05:17:17.847Z",
+        "updated_at": "2026-12-22T05:17:17.847Z",
         "deleted_at": null,
         "values": [
           {
-            "id": "optval_01M7715F18ZCZ2MPDS3ZQMFY28",
+            "id": "optval_01MAE2XEMQJCFYXFRVDBP34XR6",
             "value": "Cotton",
-            "rank": null,
+            "rank": 0,
             "metadata": null,
-            "option_id": "opt_01M7715F18K015F3GEYEHAD8KT",
-            "created_at": "2026-11-12T04:44:56.745Z",
-            "updated_at": "2026-11-12T04:44:56.745Z",
+            "option_id": "opt_01MAE2XEMQWYZCZRWFMWD5M0F2",
+            "created_at": "2026-12-22T05:17:17.847Z",
+            "updated_at": "2026-12-22T05:17:17.847Z",
             "deleted_at": null
           },
           {
-            "id": "optval_01M7715F18T41156M93TYYC862",
+            "id": "optval_01MAE2XEMQW1Y442NT1RFZ97SH",
             "value": "Wool",
-            "rank": null,
+            "rank": 1,
             "metadata": null,
-            "option_id": "opt_01M7715F18K015F3GEYEHAD8KT",
-            "created_at": "2026-11-12T04:44:56.745Z",
-            "updated_at": "2026-11-12T04:44:56.745Z",
+            "option_id": "opt_01MAE2XEMQWYZCZRWFMWD5M0F2",
+            "created_at": "2026-12-22T05:17:17.847Z",
+            "updated_at": "2026-12-22T05:17:17.847Z",
             "deleted_at": null
           }
         ]
       },
       {
-        "id": "opt_01M7715F6QXHEC4JH60TJV18XX",
+        "id": "opt_01MAE2XESHTS16Q9A89EDH88TH",
         "title": "Shade",
         "is_exclusive": false,
         "metadata": null,
-        "created_at": "2026-11-12T04:44:56.919Z",
-        "updated_at": "2026-11-12T04:44:56.919Z",
+        "created_at": "2026-12-22T05:17:18.001Z",
+        "updated_at": "2026-12-22T05:17:18.001Z",
         "deleted_at": null,
         "values": [
           {
-            "id": "optval_01M7715F6QCNRENRD7HE8NM6ZA",
+            "id": "optval_01MAE2XESH73TKWWCXQ5XMQW70",
             "value": "Dark",
-            "rank": null,
+            "rank": 0,
             "metadata": null,
-            "option_id": "opt_01M7715F6QXHEC4JH60TJV18XX",
-            "created_at": "2026-11-12T04:44:56.919Z",
-            "updated_at": "2026-11-12T04:44:56.919Z",
+            "option_id": "opt_01MAE2XESHTS16Q9A89EDH88TH",
+            "created_at": "2026-12-22T05:17:18.001Z",
+            "updated_at": "2026-12-22T05:17:18.001Z",
             "deleted_at": null
           }
         ]

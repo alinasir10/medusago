@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUyODEsImV4cCI6MTc5NTM2MTY4MX0.A3HLrVnWoGxXFM6bLneyoLWy1N8MdDSLjEfip6wQtKY"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY5MDEsImV4cCI6MTc5ODAwMzMwMX0.auHbaHU24g50ZS--2fDU5otiJ8DElHYHHMMw6Nvyau4"
     }
   },
   "list": {
@@ -115,11 +115,11 @@
     },
     "body": {
       "region": {
-        "id": "reg_01M7ZBXN1HP6EW1P743XETBPP1",
+        "id": "reg_01MAE35FXZ0PHF92RJBS78K5ZX",
         "name": "Nordics",
         "currency_code": "sek",
-        "created_at": "2026-11-21T15:34:41.459Z",
-        "updated_at": "2026-11-21T15:34:41.459Z",
+        "created_at": "2026-12-22T05:21:41.314Z",
+        "updated_at": "2026-12-22T05:21:41.314Z",
         "deleted_at": null,
         "automatic_taxes": true,
         "metadata": {
@@ -132,10 +132,10 @@
             "num_code": "208",
             "name": "DENMARK",
             "display_name": "Denmark",
-            "region_id": "reg_01M7ZBXN1HP6EW1P743XETBPP1",
+            "region_id": "reg_01MAE35FXZ0PHF92RJBS78K5ZX",
             "metadata": null,
             "created_at": "2026-11-09T15:25:03.902Z",
-            "updated_at": "2026-11-21T15:34:41.460Z",
+            "updated_at": "2026-12-22T05:21:41.314Z",
             "deleted_at": null
           },
           {
@@ -144,10 +144,10 @@
             "num_code": "752",
             "name": "SWEDEN",
             "display_name": "Sweden",
-            "region_id": "reg_01M7ZBXN1HP6EW1P743XETBPP1",
+            "region_id": "reg_01MAE35FXZ0PHF92RJBS78K5ZX",
             "metadata": null,
             "created_at": "2026-11-09T15:25:03.902Z",
-            "updated_at": "2026-11-21T15:34:41.460Z",
+            "updated_at": "2026-12-22T05:21:41.314Z",
             "deleted_at": null
           }
         ]
@@ -166,7 +166,7 @@
     },
     "body": {
       "region": {
-        "id": "reg_01M7ZBXN2K7Q6B8PQT3FC0NDQR",
+        "id": "reg_01MAE35FZ16TE7R3MS53Q21JR3",
         "name": "Empty",
         "payment_providers": []
       }
@@ -275,7 +275,7 @@
     "body": {
       "region": {
         "currency_code": "sek",
-        "id": "reg_01M7ZBXN1HP6EW1P743XETBPP1",
+        "id": "reg_01MAE35FXZ0PHF92RJBS78K5ZX",
         "countries": [
           {
             "iso_2": "dk",
@@ -283,10 +283,10 @@
             "num_code": "208",
             "name": "DENMARK",
             "display_name": "Denmark",
-            "region_id": "reg_01M7ZBXN1HP6EW1P743XETBPP1",
+            "region_id": "reg_01MAE35FXZ0PHF92RJBS78K5ZX",
             "metadata": null,
             "created_at": "2026-11-09T15:25:03.902Z",
-            "updated_at": "2026-11-21T15:34:41.460Z",
+            "updated_at": "2026-12-22T05:21:41.314Z",
             "deleted_at": null
           },
           {
@@ -295,10 +295,10 @@
             "num_code": "752",
             "name": "SWEDEN",
             "display_name": "Sweden",
-            "region_id": "reg_01M7ZBXN1HP6EW1P743XETBPP1",
+            "region_id": "reg_01MAE35FXZ0PHF92RJBS78K5ZX",
             "metadata": null,
             "created_at": "2026-11-09T15:25:03.902Z",
-            "updated_at": "2026-11-21T15:34:41.460Z",
+            "updated_at": "2026-12-22T05:21:41.314Z",
             "deleted_at": null
           }
         ],
@@ -342,13 +342,13 @@
     "body": {
       "price_preferences": [
         {
-          "id": "prpref_01M7ZBXN239KSM6H7CYJKZGB57",
+          "id": "prpref_01MAE35FYMTZQJB65JBNG34M2J",
           "attribute": "region_id",
-          "value": "reg_01M7ZBXN1HP6EW1P743XETBPP1",
+          "value": "reg_01MAE35FXZ0PHF92RJBS78K5ZX",
           "is_tax_inclusive": true,
-          "created_at": "2026-11-21T15:34:41.475Z",
+          "created_at": "2026-12-22T05:21:41.332Z",
           "deleted_at": null,
-          "updated_at": "2026-11-21T15:34:41.475Z"
+          "updated_at": "2026-12-22T05:21:41.332Z"
         }
       ],
       "count": 1,
@@ -374,7 +374,7 @@
           "b": 2
         },
         "automatic_taxes": false,
-        "id": "reg_01M7ZBXN1HP6EW1P743XETBPP1",
+        "id": "reg_01MAE35FXZ0PHF92RJBS78K5ZX",
         "countries": [
           {
             "iso_2": "dk",
@@ -382,10 +382,10 @@
             "num_code": "208",
             "name": "DENMARK",
             "display_name": "Denmark",
-            "region_id": "reg_01M7ZBXN1HP6EW1P743XETBPP1",
+            "region_id": "reg_01MAE35FXZ0PHF92RJBS78K5ZX",
             "metadata": null,
             "created_at": "2026-11-09T15:25:03.902Z",
-            "updated_at": "2026-11-21T15:34:41.612Z",
+            "updated_at": "2026-12-22T05:21:41.431Z",
             "deleted_at": null
           },
           {
@@ -394,10 +394,10 @@
             "num_code": "246",
             "name": "FINLAND",
             "display_name": "Finland",
-            "region_id": "reg_01M7ZBXN1HP6EW1P743XETBPP1",
+            "region_id": "reg_01MAE35FXZ0PHF92RJBS78K5ZX",
             "metadata": null,
             "created_at": "2026-11-09T15:25:03.902Z",
-            "updated_at": "2026-11-21T15:34:41.612Z",
+            "updated_at": "2026-12-22T05:21:41.431Z",
             "deleted_at": null
           }
         ],
@@ -418,13 +418,13 @@
     "body": {
       "price_preferences": [
         {
-          "id": "prpref_01M7ZBXN239KSM6H7CYJKZGB57",
+          "id": "prpref_01MAE35FYMTZQJB65JBNG34M2J",
           "attribute": "region_id",
-          "value": "reg_01M7ZBXN1HP6EW1P743XETBPP1",
+          "value": "reg_01MAE35FXZ0PHF92RJBS78K5ZX",
           "is_tax_inclusive": false,
-          "created_at": "2026-11-21T15:34:41.475Z",
+          "created_at": "2026-12-22T05:21:41.332Z",
           "deleted_at": null,
-          "updated_at": "2026-11-21T15:34:41.622Z"
+          "updated_at": "2026-12-22T05:21:41.441Z"
         }
       ],
       "count": 1,
@@ -444,11 +444,11 @@
     },
     "body": {
       "region": {
-        "id": "reg_01M7ZBXN1HP6EW1P743XETBPP1",
+        "id": "reg_01MAE35FXZ0PHF92RJBS78K5ZX",
         "name": "Nordic",
         "currency_code": "sek",
-        "created_at": "2026-11-21T15:34:41.459Z",
-        "updated_at": "2026-11-21T15:34:41.612Z",
+        "created_at": "2026-12-22T05:21:41.314Z",
+        "updated_at": "2026-12-22T05:21:41.431Z",
         "deleted_at": null,
         "automatic_taxes": false,
         "metadata": {
@@ -462,10 +462,10 @@
             "num_code": "208",
             "name": "DENMARK",
             "display_name": "Denmark",
-            "region_id": "reg_01M7ZBXN1HP6EW1P743XETBPP1",
+            "region_id": "reg_01MAE35FXZ0PHF92RJBS78K5ZX",
             "metadata": null,
             "created_at": "2026-11-09T15:25:03.902Z",
-            "updated_at": "2026-11-21T15:34:41.612Z",
+            "updated_at": "2026-12-22T05:21:41.431Z",
             "deleted_at": null
           },
           {
@@ -474,10 +474,10 @@
             "num_code": "246",
             "name": "FINLAND",
             "display_name": "Finland",
-            "region_id": "reg_01M7ZBXN1HP6EW1P743XETBPP1",
+            "region_id": "reg_01MAE35FXZ0PHF92RJBS78K5ZX",
             "metadata": null,
             "created_at": "2026-11-09T15:25:03.902Z",
-            "updated_at": "2026-11-21T15:34:41.612Z",
+            "updated_at": "2026-12-22T05:21:41.431Z",
             "deleted_at": null
           }
         ],
@@ -505,11 +505,11 @@
     },
     "body": {
       "region": {
-        "id": "reg_01M7ZBXN1HP6EW1P743XETBPP1",
+        "id": "reg_01MAE35FXZ0PHF92RJBS78K5ZX",
         "name": "Nordic",
         "currency_code": "sek",
-        "created_at": "2026-11-21T15:34:41.459Z",
-        "updated_at": "2026-11-21T15:34:41.612Z",
+        "created_at": "2026-12-22T05:21:41.314Z",
+        "updated_at": "2026-12-22T05:21:41.431Z",
         "deleted_at": null,
         "automatic_taxes": false,
         "metadata": {
@@ -523,10 +523,10 @@
             "num_code": "208",
             "name": "DENMARK",
             "display_name": "Denmark",
-            "region_id": "reg_01M7ZBXN1HP6EW1P743XETBPP1",
+            "region_id": "reg_01MAE35FXZ0PHF92RJBS78K5ZX",
             "metadata": null,
             "created_at": "2026-11-09T15:25:03.902Z",
-            "updated_at": "2026-11-21T15:34:41.612Z",
+            "updated_at": "2026-12-22T05:21:41.431Z",
             "deleted_at": null
           },
           {
@@ -535,10 +535,10 @@
             "num_code": "246",
             "name": "FINLAND",
             "display_name": "Finland",
-            "region_id": "reg_01M7ZBXN1HP6EW1P743XETBPP1",
+            "region_id": "reg_01MAE35FXZ0PHF92RJBS78K5ZX",
             "metadata": null,
             "created_at": "2026-11-09T15:25:03.902Z",
-            "updated_at": "2026-11-21T15:34:41.612Z",
+            "updated_at": "2026-12-22T05:21:41.431Z",
             "deleted_at": null
           }
         ]
@@ -587,11 +587,11 @@
     },
     "body": {
       "region": {
-        "id": "reg_01M7ZBXN1HP6EW1P743XETBPP1",
+        "id": "reg_01MAE35FXZ0PHF92RJBS78K5ZX",
         "name": "Nordic",
         "currency_code": "nok",
-        "created_at": "2026-11-21T15:34:41.459Z",
-        "updated_at": "2026-11-21T15:34:41.695Z",
+        "created_at": "2026-12-22T05:21:41.314Z",
+        "updated_at": "2026-12-22T05:21:41.515Z",
         "deleted_at": null,
         "automatic_taxes": false,
         "metadata": {
@@ -613,7 +613,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "reg_01M7ZBXN1HP6EW1P743XETBPP1",
+      "id": "reg_01MAE35FXZ0PHF92RJBS78K5ZX",
       "object": "region",
       "deleted": true
     }
@@ -630,7 +630,7 @@
     },
     "body": {
       "type": "not_found",
-      "message": "Region with id: reg_01M7ZBXN1HP6EW1P743XETBPP1 not found"
+      "message": "Region with id: reg_01MAE35FXZ0PHF92RJBS78K5ZX not found"
     }
   },
   "reuse_countries": {
@@ -645,11 +645,11 @@
     },
     "body": {
       "region": {
-        "id": "reg_01M7ZBXN9Z49D9TZ0KS8JEVSYX",
+        "id": "reg_01MAE35G58TXV5RK04EF1CQNY9",
         "name": "Reuse",
         "currency_code": "dkk",
-        "created_at": "2026-11-21T15:34:41.729Z",
-        "updated_at": "2026-11-21T15:34:41.729Z",
+        "created_at": "2026-12-22T05:21:41.546Z",
+        "updated_at": "2026-12-22T05:21:41.546Z",
         "deleted_at": null,
         "automatic_taxes": true,
         "metadata": null,
@@ -660,10 +660,10 @@
             "num_code": "246",
             "name": "FINLAND",
             "display_name": "Finland",
-            "region_id": "reg_01M7ZBXN9Z49D9TZ0KS8JEVSYX",
+            "region_id": "reg_01MAE35G58TXV5RK04EF1CQNY9",
             "metadata": null,
             "created_at": "2026-11-09T15:25:03.902Z",
-            "updated_at": "2026-11-21T15:34:41.729Z",
+            "updated_at": "2026-12-22T05:21:41.546Z",
             "deleted_at": null
           }
         ]
@@ -701,7 +701,7 @@
         {
           "name": "Empty",
           "currency_code": "gbp",
-          "id": "reg_01M7ZBXN2K7Q6B8PQT3FC0NDQR"
+          "id": "reg_01MAE35FZ16TE7R3MS53Q21JR3"
         },
         {
           "name": "Europe",
@@ -711,7 +711,7 @@
         {
           "name": "Reuse",
           "currency_code": "dkk",
-          "id": "reg_01M7ZBXN9Z49D9TZ0KS8JEVSYX"
+          "id": "reg_01MAE35G58TXV5RK04EF1CQNY9"
         },
         {
           "name": "United States",

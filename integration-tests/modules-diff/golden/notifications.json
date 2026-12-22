@@ -2,13 +2,13 @@
   "fail": {
     "error": {
       "type": "Error",
-      "message": "Could not find a notification provider for channel: email for notification id noti_01M7N72F3KGMSY6VPVZRKYD5CJ"
+      "message": "Could not find a notification provider for channel: email for notification id noti_01MAE2XBYHWGHWMTZG5YAV7VX7"
     }
   },
   "failed": {
     "result": [
       {
-        "id": "noti_01M7N72F3KGMSY6VPVZRKYD5CJ",
+        "id": "noti_01MAE2XBYHWGHWMTZG5YAV7VX7",
         "to": "customer@example.test",
         "from": null,
         "channel": "email",
@@ -27,8 +27,8 @@
         "status": "failure",
         "provider_id": null,
         "provider": null,
-        "created_at": "2026-11-17T16:57:32.019Z",
-        "updated_at": "2026-11-17T16:57:32.029Z",
+        "created_at": "2026-12-22T05:17:15.089Z",
+        "updated_at": "2026-12-22T05:17:15.095Z",
         "deleted_at": null
       }
     ]
@@ -39,7 +39,7 @@
   "retried": {
     "result": [
       {
-        "id": "noti_01M7N72F3KGMSY6VPVZRKYD5CJ",
+        "id": "noti_01MAE2XBYHWGHWMTZG5YAV7VX7",
         "to": "admin@example.test",
         "from": null,
         "channel": "feed",
@@ -60,8 +60,8 @@
         "provider": {
           "id": "local"
         },
-        "created_at": "2026-11-17T16:57:32.019Z",
-        "updated_at": "2026-11-17T16:57:32.036Z",
+        "created_at": "2026-12-22T05:17:15.089Z",
+        "updated_at": "2026-12-22T05:17:15.103Z",
         "deleted_at": null
       }
     ]
@@ -72,7 +72,7 @@
   "all": {
     "result": [
       {
-        "id": "noti_01M7N72F3KGMSY6VPVZRKYD5CJ",
+        "id": "noti_01MAE2XBYHWGHWMTZG5YAV7VX7",
         "to": "admin@example.test",
         "from": null,
         "channel": "feed",
@@ -93,8 +93,8 @@
         "provider": {
           "id": "local"
         },
-        "created_at": "2026-11-17T16:57:32.019Z",
-        "updated_at": "2026-11-17T16:57:32.036Z",
+        "created_at": "2026-12-22T05:17:15.089Z",
+        "updated_at": "2026-12-22T05:17:15.103Z",
         "deleted_at": null
       }
     ]
@@ -102,13 +102,13 @@
   "batch": {
     "error": {
       "type": "Error",
-      "message": "Could not find a notification provider for channel: email for notification id noti_01M7N72F4EH24W6A33E80KV38P"
+      "message": "Could not find a notification provider for channel: email for notification id noti_01MAE2XBZ94QNZS3YKANHQ5VAJ"
     }
   },
   "batch_retry": {
     "result": [
       {
-        "id": "noti_01M7N72F4PMAKP8XQCEJPB262C",
+        "id": "noti_01MAE2XBZJYM7QGC5VB3XMCK48",
         "to": "c@example.test",
         "from": null,
         "channel": "feed",
@@ -126,8 +126,8 @@
         "provider": {
           "id": "local"
         },
-        "created_at": "2026-11-17T16:57:32.054Z",
-        "updated_at": "2026-11-17T16:57:32.060Z",
+        "created_at": "2026-12-22T05:17:15.122Z",
+        "updated_at": "2026-12-22T05:17:15.125Z",
         "deleted_at": null
       }
     ]
@@ -135,7 +135,7 @@
   "batch_rows": {
     "result": [
       {
-        "id": "noti_01M7N72F4EH24W6A33E80KV38P",
+        "id": "noti_01MAE2XBZ94QNZS3YKANHQ5VAJ",
         "to": "a@example.test",
         "from": null,
         "channel": "feed",
@@ -154,12 +154,12 @@
         "provider": {
           "id": "local"
         },
-        "created_at": "2026-11-17T16:57:32.046Z",
-        "updated_at": "2026-11-17T16:57:32.060Z",
+        "created_at": "2026-12-22T05:17:15.113Z",
+        "updated_at": "2026-12-22T05:17:15.125Z",
         "deleted_at": null
       },
       {
-        "id": "noti_01M7N72F4PMAKP8XQCEJPB262C",
+        "id": "noti_01MAE2XBZJYM7QGC5VB3XMCK48",
         "to": "c@example.test",
         "from": null,
         "channel": "feed",
@@ -178,12 +178,12 @@
         "provider": {
           "id": "local"
         },
-        "created_at": "2026-11-17T16:57:32.054Z",
-        "updated_at": "2026-11-17T16:57:32.060Z",
+        "created_at": "2026-12-22T05:17:15.122Z",
+        "updated_at": "2026-12-22T05:17:15.125Z",
         "deleted_at": null
       },
       {
-        "id": "noti_01M7N72F4EQS130XXJ1WACX3E7",
+        "id": "noti_01MAE2XBZ9S1YJRKA5314H7YYB",
         "to": "b@example.test",
         "from": null,
         "channel": "feed",
@@ -202,8 +202,8 @@
         "provider": {
           "id": "local"
         },
-        "created_at": "2026-11-17T16:57:32.046Z",
-        "updated_at": "2026-11-17T16:57:32.050Z",
+        "created_at": "2026-12-22T05:17:15.113Z",
+        "updated_at": "2026-12-22T05:17:15.117Z",
         "deleted_at": null
       }
     ]

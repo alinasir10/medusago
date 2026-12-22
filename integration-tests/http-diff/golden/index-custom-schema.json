@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUzMjIsImV4cCI6MTc5NTM2MTcyMn0.62pUS6nESd6p9cSYMrAjd03aqmvje8TUHjmUQKyfHfA"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcwNzksImV4cCI6MTc5ODAwMzQ3OX0.5C9isGQzslyiJXNaw-uaY803T2ElBxJBb3bUwbj1jC8"
     }
   },
   "details": {
@@ -26,69 +26,43 @@
     "body": {
       "metadata": [
         {
-          "id": "idxmeta_01M7ZBYVDH4CQFTR2B2JJA3VXV",
-          "entity": "LinkProductSalesChannel",
+          "id": "idxmeta_01MAE3AVHE0K8Z93JA9A4HDNJ9",
+          "entity": "ProductTag",
           "status": "done",
           "fields": [
             "id",
-            "product_id",
-            "sales_channel_id"
+            "products.id",
+            "value"
           ],
-          "updated_at": "2026-11-21T15:35:20.849Z",
-          "last_synced_key": "prodsc_01M70Y0002YTTWN2T1HYEKBZMB"
+          "updated_at": "2026-12-22T05:24:37.104Z",
+          "last_synced_key": "ptag_01M70XZZYMKZWGDM4XE7RYZ5N8"
         },
         {
-          "id": "idxmeta_01M7ZBYVDH4G3P0G2RMPN3BMN9",
-          "entity": "Price",
-          "status": "done",
-          "fields": [
-            "amount",
-            "currency_code",
-            "id",
-            "price_list_id",
-            "price_set.id"
-          ],
-          "updated_at": "2026-11-21T15:35:20.875Z",
-          "last_synced_key": "price_01M70Y005DJ7YX0G85JA4YC01F"
-        },
-        {
-          "id": "idxmeta_01M7ZBYVDH4QVTMJSQZ7NR32DQ",
-          "entity": "LinkProductVariantPriceSet",
+          "id": "idxmeta_01MAE3AVHE18AEXHV2XFP4BKA2",
+          "entity": "InventoryItem",
           "status": "done",
           "fields": [
             "id",
-            "price_set_id",
-            "variant_id"
-          ],
-          "updated_at": "2026-11-21T15:35:20.895Z",
-          "last_synced_key": "pvps_01M70Y001K043N5D6XPV0P5P6Y"
-        },
-        {
-          "id": "idxmeta_01M7ZBYVDH9Q0KKSZQTVW6G3MQ",
-          "entity": "PriceSet",
-          "status": "done",
-          "fields": [
-            "id"
-          ],
-          "updated_at": "2026-11-21T15:35:20.912Z",
-          "last_synced_key": "pset_01M70Y0015WAMJ741KRV0MC7H5"
-        },
-        {
-          "id": "idxmeta_01M7ZBYVDHBNTBNQSBCASQQCPV",
-          "entity": "ProductVariant",
-          "status": "done",
-          "fields": [
-            "id",
-            "product.id",
-            "product_id",
             "sku",
             "title"
           ],
-          "updated_at": "2026-11-21T15:35:20.933Z",
-          "last_synced_key": "variant_01M70Y000GVS02WWBRV8TTXVZ4"
+          "updated_at": "2026-12-22T05:24:37.132Z",
+          "last_synced_key": "iitem_01M70Y000RZ502C3BB7AG00VH9"
         },
         {
-          "id": "idxmeta_01M7ZBYVDHF3RPVNJNNBJ72RNZ",
+          "id": "idxmeta_01MAE3AVHE3R5AYB7F6ZQH6HPP",
+          "entity": "LinkProductVariantInventoryItem",
+          "status": "done",
+          "fields": [
+            "id",
+            "inventory_item_id",
+            "variant_id"
+          ],
+          "updated_at": "2026-12-22T05:24:37.160Z",
+          "last_synced_key": "pvitem_01M70Y0010SJHDKR8HHD1RZH9R"
+        },
+        {
+          "id": "idxmeta_01MAE3AVHE4PTYNX3HRZ9VPVXE",
           "entity": "Product",
           "status": "done",
           "fields": [
@@ -103,59 +77,37 @@
             "type_id",
             "updated_at"
           ],
-          "updated_at": "2026-11-21T15:35:20.953Z",
+          "updated_at": "2026-12-22T05:24:37.184Z",
           "last_synced_key": "prod_01M70XZZZ4QCEP179PD336GCSV"
         },
         {
-          "id": "idxmeta_01M7ZBYVDHHYYDGK0Z2E4J9G2J",
-          "entity": "SalesChannel",
+          "id": "idxmeta_01MAE3AVHEDJAZX69GHR35Q8H4",
+          "entity": "Price",
+          "status": "done",
+          "fields": [
+            "amount",
+            "currency_code",
+            "id",
+            "price_list_id",
+            "price_set.id"
+          ],
+          "updated_at": "2026-12-22T05:24:37.220Z",
+          "last_synced_key": "price_01M70Y005DJ7YX0G85JA4YC01F"
+        },
+        {
+          "id": "idxmeta_01MAE3AVHEFXBPPAVA89MT8QET",
+          "entity": "LinkProductSalesChannel",
           "status": "done",
           "fields": [
             "id",
-            "is_disabled",
-            "name"
+            "product_id",
+            "sales_channel_id"
           ],
-          "updated_at": "2026-11-21T15:35:20.968Z",
-          "last_synced_key": "sc_01M70XZZXA6H8R3VPGTTWJMHK3"
+          "updated_at": "2026-12-22T05:24:37.250Z",
+          "last_synced_key": "prodsc_01M70Y0002YTTWN2T1HYEKBZMB"
         },
         {
-          "id": "idxmeta_01M7ZBYVDN5ZTPEXXWV29D534B",
-          "entity": "LinkProductVariantInventoryItem",
-          "status": "done",
-          "fields": [
-            "id",
-            "inventory_item_id",
-            "variant_id"
-          ],
-          "updated_at": "2026-11-21T15:35:20.984Z",
-          "last_synced_key": "pvitem_01M70Y0010SJHDKR8HHD1RZH9R"
-        },
-        {
-          "id": "idxmeta_01M7ZBYVDND0QG9E8SA2KZBHPM",
-          "entity": "ProductTag",
-          "status": "done",
-          "fields": [
-            "id",
-            "products.id",
-            "value"
-          ],
-          "updated_at": "2026-11-21T15:35:21.002Z",
-          "last_synced_key": "ptag_01M70XZZYMKZWGDM4XE7RYZ5N8"
-        },
-        {
-          "id": "idxmeta_01M7ZBYVDNE05T2SK9QYJ501BR",
-          "entity": "InventoryItem",
-          "status": "done",
-          "fields": [
-            "id",
-            "sku",
-            "title"
-          ],
-          "updated_at": "2026-11-21T15:35:21.021Z",
-          "last_synced_key": "iitem_01M70Y000RZ502C3BB7AG00VH9"
-        },
-        {
-          "id": "idxmeta_01M7ZBYVDNTMX2EXP1ZHC3HJ5A",
+          "id": "idxmeta_01MAE3AVHEG94JGSWQT1QTNAFS",
           "entity": "ProductCollection",
           "status": "done",
           "fields": [
@@ -164,8 +116,56 @@
             "products.id",
             "title"
           ],
-          "updated_at": "2026-11-21T15:35:21.047Z",
+          "updated_at": "2026-12-22T05:24:37.278Z",
           "last_synced_key": "pcol_01M70XZZYG2EDQEDPZXZAWBP3Q"
+        },
+        {
+          "id": "idxmeta_01MAE3AVHEH6A03QKDPRYGDCCT",
+          "entity": "LinkProductVariantPriceSet",
+          "status": "done",
+          "fields": [
+            "id",
+            "price_set_id",
+            "variant_id"
+          ],
+          "updated_at": "2026-12-22T05:24:37.465Z",
+          "last_synced_key": "pvps_01M70Y001K043N5D6XPV0P5P6Y"
+        },
+        {
+          "id": "idxmeta_01MAE3AVHES3TBM72Y3RAM5SRP",
+          "entity": "ProductVariant",
+          "status": "done",
+          "fields": [
+            "id",
+            "product.id",
+            "product_id",
+            "sku",
+            "title"
+          ],
+          "updated_at": "2026-12-22T05:24:37.515Z",
+          "last_synced_key": "variant_01M70Y000GVS02WWBRV8TTXVZ4"
+        },
+        {
+          "id": "idxmeta_01MAE3AVHEVNH7JQ7EAN2CKP5B",
+          "entity": "SalesChannel",
+          "status": "done",
+          "fields": [
+            "id",
+            "is_disabled",
+            "name"
+          ],
+          "updated_at": "2026-12-22T05:24:37.558Z",
+          "last_synced_key": "sc_01M70XZZXA6H8R3VPGTTWJMHK3"
+        },
+        {
+          "id": "idxmeta_01MAE3AVHEY6WZJNC2TRTVFDCX",
+          "entity": "PriceSet",
+          "status": "done",
+          "fields": [
+            "id"
+          ],
+          "updated_at": "2026-12-22T05:24:37.653Z",
+          "last_synced_key": "pset_01M70Y0015WAMJ741KRV0MC7H5"
         }
       ]
     }
@@ -666,7 +666,7 @@
     },
     "body": {
       "collection": {
-        "id": "pcol_01M7ZBYY2M9SCSK83FFFBNQ7E1",
+        "id": "pcol_01MAE3AYXJCWVSZG7NK5M4WGV1",
         "title": "Winter",
         "handle": "winter"
       }
@@ -683,7 +683,7 @@
     "body": {
       "data": [
         {
-          "id": "pcol_01M7ZBYY2M9SCSK83FFFBNQ7E1",
+          "id": "pcol_01MAE3AYXJCWVSZG7NK5M4WGV1",
           "title": "Winter"
         }
       ]
@@ -701,7 +701,7 @@
     },
     "body": {
       "collection": {
-        "id": "pcol_01M7ZBYY2M9SCSK83FFFBNQ7E1"
+        "id": "pcol_01MAE3AYXJCWVSZG7NK5M4WGV1"
       }
     }
   },
@@ -717,7 +717,7 @@
       "data": [
         {
           "id": "prod_01M70XZZZ4QCEP179PD336GCSV",
-          "collection_id": "pcol_01M7ZBYY2M9SCSK83FFFBNQ7E1",
+          "collection_id": "pcol_01MAE3AYXJCWVSZG7NK5M4WGV1",
           "collection": {
             "id": "pcol_01M70XZZYG2EDQEDPZXZAWBP3Q",
             "title": "Summer Sale"
@@ -766,7 +766,7 @@
       "data": [
         {
           "id": "prod_01M70XZZZ4QCEP179PD336GCSV",
-          "collection_id": "pcol_01M7ZBYY2M9SCSK83FFFBNQ7E1",
+          "collection_id": "pcol_01MAE3AYXJCWVSZG7NK5M4WGV1",
           "title": "Medusa Sweatpants",
           "collection": {
             "id": "pcol_01M70XZZYG2EDQEDPZXZAWBP3Q",
@@ -837,69 +837,43 @@
     "body": {
       "metadata": [
         {
-          "id": "idxmeta_01M7ZBYVDH4CQFTR2B2JJA3VXV",
-          "entity": "LinkProductSalesChannel",
+          "id": "idxmeta_01MAE3AVHE0K8Z93JA9A4HDNJ9",
+          "entity": "ProductTag",
           "status": "done",
           "fields": [
             "id",
-            "product_id",
-            "sales_channel_id"
+            "products.id",
+            "value"
           ],
-          "updated_at": "2026-11-21T15:35:20.849Z",
-          "last_synced_key": "prodsc_01M70Y0002YTTWN2T1HYEKBZMB"
+          "updated_at": "2026-12-22T05:24:37.104Z",
+          "last_synced_key": "ptag_01M70XZZYMKZWGDM4XE7RYZ5N8"
         },
         {
-          "id": "idxmeta_01M7ZBYVDH4G3P0G2RMPN3BMN9",
-          "entity": "Price",
-          "status": "done",
-          "fields": [
-            "amount",
-            "currency_code",
-            "id",
-            "price_list_id",
-            "price_set.id"
-          ],
-          "updated_at": "2026-11-21T15:35:20.875Z",
-          "last_synced_key": "price_01M70Y005DJ7YX0G85JA4YC01F"
-        },
-        {
-          "id": "idxmeta_01M7ZBYVDH4QVTMJSQZ7NR32DQ",
-          "entity": "LinkProductVariantPriceSet",
+          "id": "idxmeta_01MAE3AVHE18AEXHV2XFP4BKA2",
+          "entity": "InventoryItem",
           "status": "done",
           "fields": [
             "id",
-            "price_set_id",
-            "variant_id"
-          ],
-          "updated_at": "2026-11-21T15:35:20.895Z",
-          "last_synced_key": "pvps_01M70Y001K043N5D6XPV0P5P6Y"
-        },
-        {
-          "id": "idxmeta_01M7ZBYVDH9Q0KKSZQTVW6G3MQ",
-          "entity": "PriceSet",
-          "status": "done",
-          "fields": [
-            "id"
-          ],
-          "updated_at": "2026-11-21T15:35:20.912Z",
-          "last_synced_key": "pset_01M70Y0015WAMJ741KRV0MC7H5"
-        },
-        {
-          "id": "idxmeta_01M7ZBYVDHBNTBNQSBCASQQCPV",
-          "entity": "ProductVariant",
-          "status": "done",
-          "fields": [
-            "id",
-            "product.id",
-            "product_id",
             "sku",
             "title"
           ],
-          "updated_at": "2026-11-21T15:35:20.933Z",
-          "last_synced_key": "variant_01M70Y000GVS02WWBRV8TTXVZ4"
+          "updated_at": "2026-12-22T05:24:37.132Z",
+          "last_synced_key": "iitem_01M70Y000RZ502C3BB7AG00VH9"
         },
         {
-          "id": "idxmeta_01M7ZBYVDHF3RPVNJNNBJ72RNZ",
+          "id": "idxmeta_01MAE3AVHE3R5AYB7F6ZQH6HPP",
+          "entity": "LinkProductVariantInventoryItem",
+          "status": "done",
+          "fields": [
+            "id",
+            "inventory_item_id",
+            "variant_id"
+          ],
+          "updated_at": "2026-12-22T05:24:37.160Z",
+          "last_synced_key": "pvitem_01M70Y0010SJHDKR8HHD1RZH9R"
+        },
+        {
+          "id": "idxmeta_01MAE3AVHE4PTYNX3HRZ9VPVXE",
           "entity": "Product",
           "status": "done",
           "fields": [
@@ -914,59 +888,37 @@
             "type_id",
             "updated_at"
           ],
-          "updated_at": "2026-11-21T15:35:20.953Z",
+          "updated_at": "2026-12-22T05:24:37.184Z",
           "last_synced_key": "prod_01M70XZZZ4QCEP179PD336GCSV"
         },
         {
-          "id": "idxmeta_01M7ZBYVDHHYYDGK0Z2E4J9G2J",
-          "entity": "SalesChannel",
+          "id": "idxmeta_01MAE3AVHEDJAZX69GHR35Q8H4",
+          "entity": "Price",
+          "status": "done",
+          "fields": [
+            "amount",
+            "currency_code",
+            "id",
+            "price_list_id",
+            "price_set.id"
+          ],
+          "updated_at": "2026-12-22T05:24:37.220Z",
+          "last_synced_key": "price_01M70Y005DJ7YX0G85JA4YC01F"
+        },
+        {
+          "id": "idxmeta_01MAE3AVHEFXBPPAVA89MT8QET",
+          "entity": "LinkProductSalesChannel",
           "status": "done",
           "fields": [
             "id",
-            "is_disabled",
-            "name"
+            "product_id",
+            "sales_channel_id"
           ],
-          "updated_at": "2026-11-21T15:35:20.968Z",
-          "last_synced_key": "sc_01M70XZZXA6H8R3VPGTTWJMHK3"
+          "updated_at": "2026-12-22T05:24:37.250Z",
+          "last_synced_key": "prodsc_01M70Y0002YTTWN2T1HYEKBZMB"
         },
         {
-          "id": "idxmeta_01M7ZBYVDN5ZTPEXXWV29D534B",
-          "entity": "LinkProductVariantInventoryItem",
-          "status": "done",
-          "fields": [
-            "id",
-            "inventory_item_id",
-            "variant_id"
-          ],
-          "updated_at": "2026-11-21T15:35:20.984Z",
-          "last_synced_key": "pvitem_01M70Y0010SJHDKR8HHD1RZH9R"
-        },
-        {
-          "id": "idxmeta_01M7ZBYVDND0QG9E8SA2KZBHPM",
-          "entity": "ProductTag",
-          "status": "done",
-          "fields": [
-            "id",
-            "products.id",
-            "value"
-          ],
-          "updated_at": "2026-11-21T15:35:21.002Z",
-          "last_synced_key": "ptag_01M70XZZYMKZWGDM4XE7RYZ5N8"
-        },
-        {
-          "id": "idxmeta_01M7ZBYVDNE05T2SK9QYJ501BR",
-          "entity": "InventoryItem",
-          "status": "done",
-          "fields": [
-            "id",
-            "sku",
-            "title"
-          ],
-          "updated_at": "2026-11-21T15:35:21.021Z",
-          "last_synced_key": "iitem_01M70Y000RZ502C3BB7AG00VH9"
-        },
-        {
-          "id": "idxmeta_01M7ZBYVDNTMX2EXP1ZHC3HJ5A",
+          "id": "idxmeta_01MAE3AVHEG94JGSWQT1QTNAFS",
           "entity": "ProductCollection",
           "status": "done",
           "fields": [
@@ -975,8 +927,56 @@
             "products.id",
             "title"
           ],
-          "updated_at": "2026-11-21T15:35:21.047Z",
+          "updated_at": "2026-12-22T05:24:37.278Z",
           "last_synced_key": "pcol_01M70XZZYG2EDQEDPZXZAWBP3Q"
+        },
+        {
+          "id": "idxmeta_01MAE3AVHEH6A03QKDPRYGDCCT",
+          "entity": "LinkProductVariantPriceSet",
+          "status": "done",
+          "fields": [
+            "id",
+            "price_set_id",
+            "variant_id"
+          ],
+          "updated_at": "2026-12-22T05:24:37.465Z",
+          "last_synced_key": "pvps_01M70Y001K043N5D6XPV0P5P6Y"
+        },
+        {
+          "id": "idxmeta_01MAE3AVHES3TBM72Y3RAM5SRP",
+          "entity": "ProductVariant",
+          "status": "done",
+          "fields": [
+            "id",
+            "product.id",
+            "product_id",
+            "sku",
+            "title"
+          ],
+          "updated_at": "2026-12-22T05:24:37.515Z",
+          "last_synced_key": "variant_01M70Y000GVS02WWBRV8TTXVZ4"
+        },
+        {
+          "id": "idxmeta_01MAE3AVHEVNH7JQ7EAN2CKP5B",
+          "entity": "SalesChannel",
+          "status": "done",
+          "fields": [
+            "id",
+            "is_disabled",
+            "name"
+          ],
+          "updated_at": "2026-12-22T05:24:37.558Z",
+          "last_synced_key": "sc_01M70XZZXA6H8R3VPGTTWJMHK3"
+        },
+        {
+          "id": "idxmeta_01MAE3AVHEY6WZJNC2TRTVFDCX",
+          "entity": "PriceSet",
+          "status": "done",
+          "fields": [
+            "id"
+          ],
+          "updated_at": "2026-12-22T05:24:37.653Z",
+          "last_synced_key": "pset_01M70Y0015WAMJ741KRV0MC7H5"
         }
       ]
     }
@@ -994,69 +994,31 @@
     "body": {
       "metadata": [
         {
-          "id": "idxmeta_01M7ZBYVDH4CQFTR2B2JJA3VXV",
-          "entity": "LinkProductSalesChannel",
+          "id": "idxmeta_01MAE3AVHE18AEXHV2XFP4BKA2",
+          "entity": "InventoryItem",
           "status": "done",
           "fields": [
             "id",
-            "product_id",
-            "sales_channel_id"
-          ],
-          "updated_at": "2026-11-21T15:35:20.849Z",
-          "last_synced_key": "prodsc_01M70Y0002YTTWN2T1HYEKBZMB"
-        },
-        {
-          "id": "idxmeta_01M7ZBYVDH4G3P0G2RMPN3BMN9",
-          "entity": "Price",
-          "status": "done",
-          "fields": [
-            "amount",
-            "currency_code",
-            "id",
-            "price_list_id",
-            "price_set.id"
-          ],
-          "updated_at": "2026-11-21T15:35:20.875Z",
-          "last_synced_key": "price_01M70Y005DJ7YX0G85JA4YC01F"
-        },
-        {
-          "id": "idxmeta_01M7ZBYVDH4QVTMJSQZ7NR32DQ",
-          "entity": "LinkProductVariantPriceSet",
-          "status": "done",
-          "fields": [
-            "id",
-            "price_set_id",
-            "variant_id"
-          ],
-          "updated_at": "2026-11-21T15:35:20.895Z",
-          "last_synced_key": "pvps_01M70Y001K043N5D6XPV0P5P6Y"
-        },
-        {
-          "id": "idxmeta_01M7ZBYVDH9Q0KKSZQTVW6G3MQ",
-          "entity": "PriceSet",
-          "status": "done",
-          "fields": [
-            "id"
-          ],
-          "updated_at": "2026-11-21T15:35:20.912Z",
-          "last_synced_key": "pset_01M70Y0015WAMJ741KRV0MC7H5"
-        },
-        {
-          "id": "idxmeta_01M7ZBYVDHBNTBNQSBCASQQCPV",
-          "entity": "ProductVariant",
-          "status": "done",
-          "fields": [
-            "id",
-            "product.id",
-            "product_id",
             "sku",
             "title"
           ],
-          "updated_at": "2026-11-21T15:35:20.933Z",
-          "last_synced_key": "variant_01M70Y000GVS02WWBRV8TTXVZ4"
+          "updated_at": "2026-12-22T05:24:37.132Z",
+          "last_synced_key": "iitem_01M70Y000RZ502C3BB7AG00VH9"
         },
         {
-          "id": "idxmeta_01M7ZBYVDHF3RPVNJNNBJ72RNZ",
+          "id": "idxmeta_01MAE3AVHE3R5AYB7F6ZQH6HPP",
+          "entity": "LinkProductVariantInventoryItem",
+          "status": "done",
+          "fields": [
+            "id",
+            "inventory_item_id",
+            "variant_id"
+          ],
+          "updated_at": "2026-12-22T05:24:37.160Z",
+          "last_synced_key": "pvitem_01M70Y0010SJHDKR8HHD1RZH9R"
+        },
+        {
+          "id": "idxmeta_01MAE3AVHE4PTYNX3HRZ9VPVXE",
           "entity": "Product",
           "status": "done",
           "fields": [
@@ -1070,47 +1032,37 @@
             "type_id",
             "updated_at"
           ],
-          "updated_at": "2026-11-21T15:35:26.315Z",
+          "updated_at": "2026-12-22T05:24:43.427Z",
           "last_synced_key": "prod_01M70XZZZ4QCEP179PD336GCSV"
         },
         {
-          "id": "idxmeta_01M7ZBYVDHHYYDGK0Z2E4J9G2J",
-          "entity": "SalesChannel",
+          "id": "idxmeta_01MAE3AVHEDJAZX69GHR35Q8H4",
+          "entity": "Price",
+          "status": "done",
+          "fields": [
+            "amount",
+            "currency_code",
+            "id",
+            "price_list_id",
+            "price_set.id"
+          ],
+          "updated_at": "2026-12-22T05:24:37.220Z",
+          "last_synced_key": "price_01M70Y005DJ7YX0G85JA4YC01F"
+        },
+        {
+          "id": "idxmeta_01MAE3AVHEFXBPPAVA89MT8QET",
+          "entity": "LinkProductSalesChannel",
           "status": "done",
           "fields": [
             "id",
-            "is_disabled",
-            "name"
+            "product_id",
+            "sales_channel_id"
           ],
-          "updated_at": "2026-11-21T15:35:20.968Z",
-          "last_synced_key": "sc_01M70XZZXA6H8R3VPGTTWJMHK3"
+          "updated_at": "2026-12-22T05:24:37.250Z",
+          "last_synced_key": "prodsc_01M70Y0002YTTWN2T1HYEKBZMB"
         },
         {
-          "id": "idxmeta_01M7ZBYVDN5ZTPEXXWV29D534B",
-          "entity": "LinkProductVariantInventoryItem",
-          "status": "done",
-          "fields": [
-            "id",
-            "inventory_item_id",
-            "variant_id"
-          ],
-          "updated_at": "2026-11-21T15:35:20.984Z",
-          "last_synced_key": "pvitem_01M70Y0010SJHDKR8HHD1RZH9R"
-        },
-        {
-          "id": "idxmeta_01M7ZBYVDNE05T2SK9QYJ501BR",
-          "entity": "InventoryItem",
-          "status": "done",
-          "fields": [
-            "id",
-            "sku",
-            "title"
-          ],
-          "updated_at": "2026-11-21T15:35:21.021Z",
-          "last_synced_key": "iitem_01M70Y000RZ502C3BB7AG00VH9"
-        },
-        {
-          "id": "idxmeta_01M7ZBYVDNTMX2EXP1ZHC3HJ5A",
+          "id": "idxmeta_01MAE3AVHEG94JGSWQT1QTNAFS",
           "entity": "ProductCollection",
           "status": "done",
           "fields": [
@@ -1118,11 +1070,59 @@
             "products.id",
             "title"
           ],
-          "updated_at": "2026-11-21T15:35:26.345Z",
-          "last_synced_key": "pcol_01M7ZBYY2M9SCSK83FFFBNQ7E1"
+          "updated_at": "2026-12-22T05:24:43.459Z",
+          "last_synced_key": "pcol_01MAE3AYXJCWVSZG7NK5M4WGV1"
         },
         {
-          "id": "idxmeta_01M7ZBZ0SW684E8RSYNY1QG70T",
+          "id": "idxmeta_01MAE3AVHEH6A03QKDPRYGDCCT",
+          "entity": "LinkProductVariantPriceSet",
+          "status": "done",
+          "fields": [
+            "id",
+            "price_set_id",
+            "variant_id"
+          ],
+          "updated_at": "2026-12-22T05:24:37.465Z",
+          "last_synced_key": "pvps_01M70Y001K043N5D6XPV0P5P6Y"
+        },
+        {
+          "id": "idxmeta_01MAE3AVHES3TBM72Y3RAM5SRP",
+          "entity": "ProductVariant",
+          "status": "done",
+          "fields": [
+            "id",
+            "product.id",
+            "product_id",
+            "sku",
+            "title"
+          ],
+          "updated_at": "2026-12-22T05:24:37.515Z",
+          "last_synced_key": "variant_01M70Y000GVS02WWBRV8TTXVZ4"
+        },
+        {
+          "id": "idxmeta_01MAE3AVHEVNH7JQ7EAN2CKP5B",
+          "entity": "SalesChannel",
+          "status": "done",
+          "fields": [
+            "id",
+            "is_disabled",
+            "name"
+          ],
+          "updated_at": "2026-12-22T05:24:37.558Z",
+          "last_synced_key": "sc_01M70XZZXA6H8R3VPGTTWJMHK3"
+        },
+        {
+          "id": "idxmeta_01MAE3AVHEY6WZJNC2TRTVFDCX",
+          "entity": "PriceSet",
+          "status": "done",
+          "fields": [
+            "id"
+          ],
+          "updated_at": "2026-12-22T05:24:37.653Z",
+          "last_synced_key": "pset_01M70Y0015WAMJ741KRV0MC7H5"
+        },
+        {
+          "id": "idxmeta_01MAE3B1Q69SJV7YV33ATZJ5N1",
           "entity": "ProductType",
           "status": "done",
           "fields": [
@@ -1130,7 +1130,7 @@
             "products.id",
             "value"
           ],
-          "updated_at": "2026-11-21T15:35:26.367Z",
+          "updated_at": "2026-12-22T05:24:43.486Z",
           "last_synced_key": "ptyp_01M70XZZYC1YA9MY5K0S9BK6T7"
         }
       ]
@@ -1218,7 +1218,7 @@
           "title": "Summer Sale"
         },
         {
-          "id": "pcol_01M7ZBYY2M9SCSK83FFFBNQ7E1",
+          "id": "pcol_01MAE3AYXJCWVSZG7NK5M4WGV1",
           "title": "Winter"
         }
       ]

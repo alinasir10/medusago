@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzYwMDgsImV4cCI6MTc5NTM2MjQwOH0.dS8-hYRfBK4-cGfrdf154Nc5rVTrmkLB1bHT2-1biR4"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTc1NjAsImV4cCI6MTc5ODAwMzk2MH0.oBhK23fLGifE3NSaUNiS96g4Y2BB4UJE1Ox3KvVlDs0"
     }
   },
   "me": {
@@ -41,7 +41,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZCKV671VW9WE4TK9FX4BEJ"
+        "id": "cus_01MAE3SKQQGHB7JYV7BG3WC8NJ"
       }
     }
   },
@@ -57,7 +57,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZCKV6KBVP8WFVF99GSEF9N"
+        "id": "cus_01MAE3SKR2RG6GP80SAAA68JN0"
       }
     }
   },
@@ -73,18 +73,18 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCKV6WHQZ0ZWPS5ZRV8QYC",
+        "id": "sc_acc_01MAE3SKR9DR2VHG89NXTGBWXS",
         "currency_code": "usd",
-        "customer_id": "cus_01M7ZCKV671VW9WE4TK9FX4BEJ",
-        "code": "SC-3SCW-HVLR-TXU2-2B4P",
+        "customer_id": "cus_01MAE3SKQQGHB7JYV7BG3WC8NJ",
+        "code": "SC-PMPF-DGQP-U8ZN-6CQL",
         "credits": 0,
         "debits": 0,
         "balance": 0,
-        "updated_at": "2026-11-21T15:46:48.669Z",
-        "created_at": "2026-11-21T15:46:48.669Z",
+        "updated_at": "2026-12-22T05:32:40.586Z",
+        "created_at": "2026-12-22T05:32:40.585Z",
         "metadata": null,
         "customer": {
-          "id": "cus_01M7ZCKV671VW9WE4TK9FX4BEJ",
+          "id": "cus_01MAE3SKQQGHB7JYV7BG3WC8NJ",
           "company_name": null,
           "first_name": null,
           "last_name": null,
@@ -93,8 +93,8 @@
           "has_account": false,
           "metadata": null,
           "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-          "created_at": "2026-11-21T15:46:48.647Z",
-          "updated_at": "2026-11-21T15:46:48.647Z",
+          "created_at": "2026-12-22T05:32:40.568Z",
+          "updated_at": "2026-12-22T05:32:40.568Z",
           "deleted_at": null
         }
       }
@@ -112,18 +112,18 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCKV79877DVPZJEPH3T0GC",
+        "id": "sc_acc_01MAE3SKRRSA6XFY5TE9W0QMP7",
         "currency_code": "usd",
-        "customer_id": "cus_01M7ZCKV6KBVP8WFVF99GSEF9N",
-        "code": "SC-BAVT-ZSVB-6Y4X-EA4R",
+        "customer_id": "cus_01MAE3SKR2RG6GP80SAAA68JN0",
+        "code": "SC-7X5Z-9VAS-BWJA-3EP7",
         "credits": 0,
         "debits": 0,
         "balance": 0,
-        "updated_at": "2026-11-21T15:46:48.681Z",
-        "created_at": "2026-11-21T15:46:48.681Z",
+        "updated_at": "2026-12-22T05:32:40.600Z",
+        "created_at": "2026-12-22T05:32:40.600Z",
         "metadata": null,
         "customer": {
-          "id": "cus_01M7ZCKV6KBVP8WFVF99GSEF9N",
+          "id": "cus_01MAE3SKR2RG6GP80SAAA68JN0",
           "company_name": null,
           "first_name": null,
           "last_name": null,
@@ -132,8 +132,8 @@
           "has_account": false,
           "metadata": null,
           "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-          "created_at": "2026-11-21T15:46:48.659Z",
-          "updated_at": "2026-11-21T15:46:48.659Z",
+          "created_at": "2026-12-22T05:32:40.578Z",
+          "updated_at": "2026-12-22T05:32:40.578Z",
           "deleted_at": null
         }
       }
@@ -152,15 +152,15 @@
     "body": {
       "store_credit_accounts": [
         {
-          "id": "sc_acc_01M7ZCKV6WHQZ0ZWPS5ZRV8QYC",
+          "id": "sc_acc_01MAE3SKR9DR2VHG89NXTGBWXS",
           "currency_code": "usd",
-          "customer_id": "cus_01M7ZCKV671VW9WE4TK9FX4BEJ",
-          "code": "SC-3SCW-HVLR-TXU2-2B4P",
-          "updated_at": "2026-11-21T15:46:48.669Z",
-          "created_at": "2026-11-21T15:46:48.669Z",
+          "customer_id": "cus_01MAE3SKQQGHB7JYV7BG3WC8NJ",
+          "code": "SC-PMPF-DGQP-U8ZN-6CQL",
+          "updated_at": "2026-12-22T05:32:40.586Z",
+          "created_at": "2026-12-22T05:32:40.585Z",
           "metadata": null,
           "customer": {
-            "id": "cus_01M7ZCKV671VW9WE4TK9FX4BEJ",
+            "id": "cus_01MAE3SKQQGHB7JYV7BG3WC8NJ",
             "company_name": null,
             "first_name": null,
             "last_name": null,
@@ -169,8 +169,8 @@
             "has_account": false,
             "metadata": null,
             "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-            "created_at": "2026-11-21T15:46:48.647Z",
-            "updated_at": "2026-11-21T15:46:48.647Z",
+            "created_at": "2026-12-22T05:32:40.568Z",
+            "updated_at": "2026-12-22T05:32:40.568Z",
             "deleted_at": null
           },
           "balance": 0,
@@ -178,15 +178,15 @@
           "credits": 0
         },
         {
-          "id": "sc_acc_01M7ZCKV79877DVPZJEPH3T0GC",
+          "id": "sc_acc_01MAE3SKRRSA6XFY5TE9W0QMP7",
           "currency_code": "usd",
-          "customer_id": "cus_01M7ZCKV6KBVP8WFVF99GSEF9N",
-          "code": "SC-BAVT-ZSVB-6Y4X-EA4R",
-          "updated_at": "2026-11-21T15:46:48.681Z",
-          "created_at": "2026-11-21T15:46:48.681Z",
+          "customer_id": "cus_01MAE3SKR2RG6GP80SAAA68JN0",
+          "code": "SC-7X5Z-9VAS-BWJA-3EP7",
+          "updated_at": "2026-12-22T05:32:40.600Z",
+          "created_at": "2026-12-22T05:32:40.600Z",
           "metadata": null,
           "customer": {
-            "id": "cus_01M7ZCKV6KBVP8WFVF99GSEF9N",
+            "id": "cus_01MAE3SKR2RG6GP80SAAA68JN0",
             "company_name": null,
             "first_name": null,
             "last_name": null,
@@ -195,8 +195,8 @@
             "has_account": false,
             "metadata": null,
             "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-            "created_at": "2026-11-21T15:46:48.659Z",
-            "updated_at": "2026-11-21T15:46:48.659Z",
+            "created_at": "2026-12-22T05:32:40.578Z",
+            "updated_at": "2026-12-22T05:32:40.578Z",
             "deleted_at": null
           },
           "balance": 0,
@@ -222,15 +222,15 @@
     "body": {
       "store_credit_accounts": [
         {
-          "id": "sc_acc_01M7ZCKV6WHQZ0ZWPS5ZRV8QYC",
+          "id": "sc_acc_01MAE3SKR9DR2VHG89NXTGBWXS",
           "currency_code": "usd",
-          "customer_id": "cus_01M7ZCKV671VW9WE4TK9FX4BEJ",
-          "code": "SC-3SCW-HVLR-TXU2-2B4P",
-          "updated_at": "2026-11-21T15:46:48.669Z",
-          "created_at": "2026-11-21T15:46:48.669Z",
+          "customer_id": "cus_01MAE3SKQQGHB7JYV7BG3WC8NJ",
+          "code": "SC-PMPF-DGQP-U8ZN-6CQL",
+          "updated_at": "2026-12-22T05:32:40.586Z",
+          "created_at": "2026-12-22T05:32:40.585Z",
           "metadata": null,
           "customer": {
-            "id": "cus_01M7ZCKV671VW9WE4TK9FX4BEJ",
+            "id": "cus_01MAE3SKQQGHB7JYV7BG3WC8NJ",
             "company_name": null,
             "first_name": null,
             "last_name": null,
@@ -239,8 +239,8 @@
             "has_account": false,
             "metadata": null,
             "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-            "created_at": "2026-11-21T15:46:48.647Z",
-            "updated_at": "2026-11-21T15:46:48.647Z",
+            "created_at": "2026-12-22T05:32:40.568Z",
+            "updated_at": "2026-12-22T05:32:40.568Z",
             "deleted_at": null
           },
           "balance": 0,
@@ -266,8 +266,8 @@
     "body": {
       "store_credit_accounts": [
         {
-          "id": "sc_acc_01M7ZCKV79877DVPZJEPH3T0GC",
-          "customer_id": "cus_01M7ZCKV6KBVP8WFVF99GSEF9N",
+          "id": "sc_acc_01MAE3SKRRSA6XFY5TE9W0QMP7",
+          "customer_id": "cus_01MAE3SKR2RG6GP80SAAA68JN0",
           "balance": 0,
           "debits": 0,
           "credits": 0
@@ -291,13 +291,13 @@
     "body": {
       "store_credit_accounts": [
         {
-          "id": "sc_acc_01M7ZCKV6WHQZ0ZWPS5ZRV8QYC",
+          "id": "sc_acc_01MAE3SKR9DR2VHG89NXTGBWXS",
           "balance": 0,
           "debits": 0,
           "credits": 0
         },
         {
-          "id": "sc_acc_01M7ZCKV79877DVPZJEPH3T0GC",
+          "id": "sc_acc_01MAE3SKRRSA6XFY5TE9W0QMP7",
           "balance": 0,
           "debits": 0,
           "credits": 0
@@ -321,14 +321,14 @@
     "body": {
       "store_credit_accounts": [
         {
-          "id": "sc_acc_01M7ZCKV79877DVPZJEPH3T0GC",
+          "id": "sc_acc_01MAE3SKRRSA6XFY5TE9W0QMP7",
           "currency_code": "usd",
           "balance": 0,
           "debits": 0,
           "credits": 0
         },
         {
-          "id": "sc_acc_01M7ZCKV6WHQZ0ZWPS5ZRV8QYC",
+          "id": "sc_acc_01MAE3SKR9DR2VHG89NXTGBWXS",
           "currency_code": "usd",
           "balance": 0,
           "debits": 0,
@@ -367,18 +367,18 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCKV6WHQZ0ZWPS5ZRV8QYC",
+        "id": "sc_acc_01MAE3SKR9DR2VHG89NXTGBWXS",
         "currency_code": "usd",
-        "customer_id": "cus_01M7ZCKV671VW9WE4TK9FX4BEJ",
-        "code": "SC-3SCW-HVLR-TXU2-2B4P",
+        "customer_id": "cus_01MAE3SKQQGHB7JYV7BG3WC8NJ",
+        "code": "SC-PMPF-DGQP-U8ZN-6CQL",
         "credits": 0,
         "debits": 0,
         "balance": 0,
-        "updated_at": "2026-11-21T15:46:48.669Z",
-        "created_at": "2026-11-21T15:46:48.669Z",
+        "updated_at": "2026-12-22T05:32:40.586Z",
+        "created_at": "2026-12-22T05:32:40.585Z",
         "metadata": null,
         "customer": {
-          "id": "cus_01M7ZCKV671VW9WE4TK9FX4BEJ",
+          "id": "cus_01MAE3SKQQGHB7JYV7BG3WC8NJ",
           "company_name": null,
           "first_name": null,
           "last_name": null,
@@ -387,8 +387,8 @@
           "has_account": false,
           "metadata": null,
           "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-          "created_at": "2026-11-21T15:46:48.647Z",
-          "updated_at": "2026-11-21T15:46:48.647Z",
+          "created_at": "2026-12-22T05:32:40.568Z",
+          "updated_at": "2026-12-22T05:32:40.568Z",
           "deleted_at": null
         }
       }
@@ -406,8 +406,8 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCKV6WHQZ0ZWPS5ZRV8QYC",
-        "code": "SC-3SCW-HVLR-TXU2-2B4P",
+        "id": "sc_acc_01MAE3SKR9DR2VHG89NXTGBWXS",
+        "code": "SC-PMPF-DGQP-U8ZN-6CQL",
         "balance": 0
       }
     }
@@ -439,7 +439,7 @@
     },
     "body": {
       "type": "invalid_data",
-      "message": "Store credit account with customer_id: cus_01M7ZCKV671VW9WE4TK9FX4BEJ, currency_code: usd, already exists."
+      "message": "Store credit account with customer_id: cus_01MAE3SKQQGHB7JYV7BG3WC8NJ, currency_code: usd, already exists."
     }
   },
   "create_missing_currency": {
@@ -484,20 +484,20 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCKV9FQRP4VJJ9H3E9QD47",
+        "id": "sc_acc_01MAE3SKTX0F57E18R5E9Y2MBZ",
         "currency_code": "eur",
-        "customer_id": "cus_01M7ZCKV671VW9WE4TK9FX4BEJ",
-        "code": "SC-9NJH-K23D-4FDW-A2CM",
+        "customer_id": "cus_01MAE3SKQQGHB7JYV7BG3WC8NJ",
+        "code": "SC-QNM3-ZJXS-6QGP-R5WQ",
         "credits": 0,
         "debits": 0,
         "balance": 0,
-        "updated_at": "2026-11-21T15:46:48.751Z",
-        "created_at": "2026-11-21T15:46:48.751Z",
+        "updated_at": "2026-12-22T05:32:40.669Z",
+        "created_at": "2026-12-22T05:32:40.669Z",
         "metadata": {
           "tier": "gold"
         },
         "customer": {
-          "id": "cus_01M7ZCKV671VW9WE4TK9FX4BEJ",
+          "id": "cus_01MAE3SKQQGHB7JYV7BG3WC8NJ",
           "company_name": null,
           "first_name": null,
           "last_name": null,
@@ -506,8 +506,8 @@
           "has_account": false,
           "metadata": null,
           "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-          "created_at": "2026-11-21T15:46:48.647Z",
-          "updated_at": "2026-11-21T15:46:48.647Z",
+          "created_at": "2026-12-22T05:32:40.568Z",
+          "updated_at": "2026-12-22T05:32:40.568Z",
           "deleted_at": null
         }
       }
@@ -525,15 +525,15 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCKV9RJ26200G8M010CT42",
+        "id": "sc_acc_01MAE3SKV5G7T859G5ZR3TGEH9",
         "currency_code": "usd",
         "customer_id": null,
-        "code": "SC-UT63-RBRB-UYCV-XFE8",
+        "code": "SC-7GBF-ADPT-GPT2-SCZV",
         "credits": 0,
         "debits": 0,
         "balance": 0,
-        "updated_at": "2026-11-21T15:46:48.760Z",
-        "created_at": "2026-11-21T15:46:48.760Z",
+        "updated_at": "2026-12-22T05:32:40.677Z",
+        "created_at": "2026-12-22T05:32:40.677Z",
         "metadata": null,
         "transactions": []
       }
@@ -551,31 +551,31 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCKV9RJ26200G8M010CT42",
+        "id": "sc_acc_01MAE3SKV5G7T859G5ZR3TGEH9",
         "currency_code": "usd",
         "customer_id": null,
-        "code": "SC-UT63-RBRB-UYCV-XFE8",
+        "code": "SC-7GBF-ADPT-GPT2-SCZV",
         "credits": 100,
         "debits": 0,
         "balance": 100,
-        "updated_at": "2026-11-21T15:46:48.760Z",
-        "created_at": "2026-11-21T15:46:48.760Z",
+        "updated_at": "2026-12-22T05:32:40.677Z",
+        "created_at": "2026-12-22T05:32:40.677Z",
         "metadata": null,
         "transactions": [
           {
-            "id": "sc_trx_01M7ZCKVA6Q97AQ9E8FRSY1EYZ",
+            "id": "sc_trx_01MAE3SKVJFNWWP69Z9CVT8Y03",
             "type": "credit",
             "reference": "user",
             "reference_id": "user_01M70Y01SPRY6AWYTJKZK9YEES",
             "note": "Crediting an account 1",
-            "account_id": "sc_acc_01M7ZCKV9RJ26200G8M010CT42",
+            "account_id": "sc_acc_01MAE3SKV5G7T859G5ZR3TGEH9",
             "metadata": null,
             "raw_amount": {
               "value": "100",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:46:48.774Z",
-            "updated_at": "2026-11-21T15:46:48.774Z",
+            "created_at": "2026-12-22T05:32:40.690Z",
+            "updated_at": "2026-12-22T05:32:40.690Z",
             "deleted_at": null,
             "amount": 100
           }
@@ -595,48 +595,48 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCKV9RJ26200G8M010CT42",
+        "id": "sc_acc_01MAE3SKV5G7T859G5ZR3TGEH9",
         "currency_code": "usd",
         "customer_id": null,
-        "code": "SC-UT63-RBRB-UYCV-XFE8",
+        "code": "SC-7GBF-ADPT-GPT2-SCZV",
         "credits": 250,
         "debits": 0,
         "balance": 250,
-        "updated_at": "2026-11-21T15:46:48.760Z",
-        "created_at": "2026-11-21T15:46:48.760Z",
+        "updated_at": "2026-12-22T05:32:40.677Z",
+        "created_at": "2026-12-22T05:32:40.677Z",
         "metadata": null,
         "transactions": [
           {
-            "id": "sc_trx_01M7ZCKVA6Q97AQ9E8FRSY1EYZ",
+            "id": "sc_trx_01MAE3SKVJFNWWP69Z9CVT8Y03",
             "type": "credit",
             "reference": "user",
             "reference_id": "user_01M70Y01SPRY6AWYTJKZK9YEES",
             "note": "Crediting an account 1",
-            "account_id": "sc_acc_01M7ZCKV9RJ26200G8M010CT42",
+            "account_id": "sc_acc_01MAE3SKV5G7T859G5ZR3TGEH9",
             "metadata": null,
             "raw_amount": {
               "value": "100",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:46:48.774Z",
-            "updated_at": "2026-11-21T15:46:48.774Z",
+            "created_at": "2026-12-22T05:32:40.690Z",
+            "updated_at": "2026-12-22T05:32:40.690Z",
             "deleted_at": null,
             "amount": 100
           },
           {
-            "id": "sc_trx_01M7ZCKVAQ7XXQGRQW97KDVWMN",
+            "id": "sc_trx_01MAE3SKVZA352YHZH0WT2F4CQ",
             "type": "credit",
             "reference": "user",
             "reference_id": "user_01M70Y01SPRY6AWYTJKZK9YEES",
             "note": "Crediting an account 2",
-            "account_id": "sc_acc_01M7ZCKV9RJ26200G8M010CT42",
+            "account_id": "sc_acc_01MAE3SKV5G7T859G5ZR3TGEH9",
             "metadata": null,
             "raw_amount": {
               "value": "150",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:46:48.791Z",
-            "updated_at": "2026-11-21T15:46:48.791Z",
+            "created_at": "2026-12-22T05:32:40.703Z",
+            "updated_at": "2026-12-22T05:32:40.703Z",
             "deleted_at": null,
             "amount": 150
           }
@@ -656,7 +656,7 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCKV9RJ26200G8M010CT42",
+        "id": "sc_acc_01MAE3SKV5G7T859G5ZR3TGEH9",
         "balance": 262.5,
         "credits": 262.5,
         "debits": 0
@@ -676,36 +676,36 @@
     "body": {
       "transactions": [
         {
-          "id": "sc_trx_01M7ZCKVA6Q97AQ9E8FRSY1EYZ",
+          "id": "sc_trx_01MAE3SKVJFNWWP69Z9CVT8Y03",
           "amount": 100,
           "type": "credit",
           "reference": "user",
           "reference_id": "user_01M70Y01SPRY6AWYTJKZK9YEES",
           "note": "Crediting an account 1",
-          "updated_at": "2026-11-21T15:46:48.774Z",
-          "created_at": "2026-11-21T15:46:48.774Z",
+          "updated_at": "2026-12-22T05:32:40.690Z",
+          "created_at": "2026-12-22T05:32:40.690Z",
           "metadata": null
         },
         {
-          "id": "sc_trx_01M7ZCKVAQ7XXQGRQW97KDVWMN",
+          "id": "sc_trx_01MAE3SKVZA352YHZH0WT2F4CQ",
           "amount": 150,
           "type": "credit",
           "reference": "user",
           "reference_id": "user_01M70Y01SPRY6AWYTJKZK9YEES",
           "note": "Crediting an account 2",
-          "updated_at": "2026-11-21T15:46:48.791Z",
-          "created_at": "2026-11-21T15:46:48.791Z",
+          "updated_at": "2026-12-22T05:32:40.703Z",
+          "created_at": "2026-12-22T05:32:40.703Z",
           "metadata": null
         },
         {
-          "id": "sc_trx_01M7ZCKVB2B8MVPG9K6QEM4QFW",
+          "id": "sc_trx_01MAE3SKW8YTSS48FRCA57EYSQ",
           "amount": 12.5,
           "type": "credit",
           "reference": "user",
           "reference_id": "user_01M70Y01SPRY6AWYTJKZK9YEES",
           "note": "",
-          "updated_at": "2026-11-21T15:46:48.802Z",
-          "created_at": "2026-11-21T15:46:48.802Z",
+          "updated_at": "2026-12-22T05:32:40.712Z",
+          "created_at": "2026-12-22T05:32:40.712Z",
           "metadata": null
         }
       ],
@@ -727,14 +727,14 @@
     "body": {
       "transactions": [
         {
-          "id": "sc_trx_01M7ZCKVAQ7XXQGRQW97KDVWMN",
+          "id": "sc_trx_01MAE3SKVZA352YHZH0WT2F4CQ",
           "amount": 150,
           "type": "credit",
           "reference": "user",
           "reference_id": "user_01M70Y01SPRY6AWYTJKZK9YEES",
           "note": "Crediting an account 2",
-          "updated_at": "2026-11-21T15:46:48.791Z",
-          "created_at": "2026-11-21T15:46:48.791Z",
+          "updated_at": "2026-12-22T05:32:40.703Z",
+          "created_at": "2026-12-22T05:32:40.703Z",
           "metadata": null
         }
       ],
@@ -815,82 +815,82 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCKV9RJ26200G8M010CT42",
+        "id": "sc_acc_01MAE3SKV5G7T859G5ZR3TGEH9",
         "currency_code": "usd",
         "customer_id": null,
-        "code": "SC-UT63-RBRB-UYCV-XFE8",
+        "code": "SC-7GBF-ADPT-GPT2-SCZV",
         "credits": 262.5,
         "debits": 40,
         "balance": 222.5,
-        "updated_at": "2026-11-21T15:46:48.760Z",
-        "created_at": "2026-11-21T15:46:48.760Z",
+        "updated_at": "2026-12-22T05:32:40.677Z",
+        "created_at": "2026-12-22T05:32:40.677Z",
         "metadata": null,
         "transactions": [
           {
-            "id": "sc_trx_01M7ZCKVA6Q97AQ9E8FRSY1EYZ",
+            "id": "sc_trx_01MAE3SKVJFNWWP69Z9CVT8Y03",
             "type": "credit",
             "reference": "user",
             "reference_id": "user_01M70Y01SPRY6AWYTJKZK9YEES",
             "note": "Crediting an account 1",
-            "account_id": "sc_acc_01M7ZCKV9RJ26200G8M010CT42",
+            "account_id": "sc_acc_01MAE3SKV5G7T859G5ZR3TGEH9",
             "metadata": null,
             "raw_amount": {
               "value": "100",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:46:48.774Z",
-            "updated_at": "2026-11-21T15:46:48.774Z",
+            "created_at": "2026-12-22T05:32:40.690Z",
+            "updated_at": "2026-12-22T05:32:40.690Z",
             "deleted_at": null,
             "amount": 100
           },
           {
-            "id": "sc_trx_01M7ZCKVAQ7XXQGRQW97KDVWMN",
+            "id": "sc_trx_01MAE3SKVZA352YHZH0WT2F4CQ",
             "type": "credit",
             "reference": "user",
             "reference_id": "user_01M70Y01SPRY6AWYTJKZK9YEES",
             "note": "Crediting an account 2",
-            "account_id": "sc_acc_01M7ZCKV9RJ26200G8M010CT42",
+            "account_id": "sc_acc_01MAE3SKV5G7T859G5ZR3TGEH9",
             "metadata": null,
             "raw_amount": {
               "value": "150",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:46:48.791Z",
-            "updated_at": "2026-11-21T15:46:48.791Z",
+            "created_at": "2026-12-22T05:32:40.703Z",
+            "updated_at": "2026-12-22T05:32:40.703Z",
             "deleted_at": null,
             "amount": 150
           },
           {
-            "id": "sc_trx_01M7ZCKVB2B8MVPG9K6QEM4QFW",
+            "id": "sc_trx_01MAE3SKW8YTSS48FRCA57EYSQ",
             "type": "credit",
             "reference": "user",
             "reference_id": "user_01M70Y01SPRY6AWYTJKZK9YEES",
             "note": "",
-            "account_id": "sc_acc_01M7ZCKV9RJ26200G8M010CT42",
+            "account_id": "sc_acc_01MAE3SKV5G7T859G5ZR3TGEH9",
             "metadata": null,
             "raw_amount": {
               "value": "12.5",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:46:48.802Z",
-            "updated_at": "2026-11-21T15:46:48.802Z",
+            "created_at": "2026-12-22T05:32:40.712Z",
+            "updated_at": "2026-12-22T05:32:40.712Z",
             "deleted_at": null,
             "amount": 12.5
           },
           {
-            "id": "sc_trx_01M7ZCKVCAAHAPNG83402P35M0",
+            "id": "sc_trx_01MAE3SKX3Z30ZEAFFZ844FQHZ",
             "type": "debit",
             "reference": "user",
             "reference_id": "user_01M70Y01SPRY6AWYTJKZK9YEES",
             "note": "Credit issued by mistake",
-            "account_id": "sc_acc_01M7ZCKV9RJ26200G8M010CT42",
+            "account_id": "sc_acc_01MAE3SKV5G7T859G5ZR3TGEH9",
             "metadata": null,
             "raw_amount": {
               "value": "40",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:46:48.842Z",
-            "updated_at": "2026-11-21T15:46:48.842Z",
+            "created_at": "2026-12-22T05:32:40.739Z",
+            "updated_at": "2026-12-22T05:32:40.739Z",
             "deleted_at": null,
             "amount": 40
           }
@@ -955,7 +955,7 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCKV9RJ26200G8M010CT42",
+        "id": "sc_acc_01MAE3SKV5G7T859G5ZR3TGEH9",
         "balance": 0,
         "credits": 262.5,
         "debits": 262.5
@@ -974,99 +974,99 @@
     },
     "body": {
       "store_credit_account": {
-        "id": "sc_acc_01M7ZCKV9RJ26200G8M010CT42",
+        "id": "sc_acc_01MAE3SKV5G7T859G5ZR3TGEH9",
         "currency_code": "usd",
         "customer_id": null,
-        "code": "SC-UT63-RBRB-UYCV-XFE8",
+        "code": "SC-7GBF-ADPT-GPT2-SCZV",
         "credits": 262.5,
         "debits": 262.5,
         "balance": 0,
-        "updated_at": "2026-11-21T15:46:48.760Z",
-        "created_at": "2026-11-21T15:46:48.760Z",
+        "updated_at": "2026-12-22T05:32:40.677Z",
+        "created_at": "2026-12-22T05:32:40.677Z",
         "metadata": null,
         "transactions": [
           {
-            "id": "sc_trx_01M7ZCKVA6Q97AQ9E8FRSY1EYZ",
+            "id": "sc_trx_01MAE3SKVJFNWWP69Z9CVT8Y03",
             "type": "credit",
             "reference": "user",
             "reference_id": "user_01M70Y01SPRY6AWYTJKZK9YEES",
             "note": "Crediting an account 1",
-            "account_id": "sc_acc_01M7ZCKV9RJ26200G8M010CT42",
+            "account_id": "sc_acc_01MAE3SKV5G7T859G5ZR3TGEH9",
             "metadata": null,
             "raw_amount": {
               "value": "100",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:46:48.774Z",
-            "updated_at": "2026-11-21T15:46:48.774Z",
+            "created_at": "2026-12-22T05:32:40.690Z",
+            "updated_at": "2026-12-22T05:32:40.690Z",
             "deleted_at": null,
             "amount": 100
           },
           {
-            "id": "sc_trx_01M7ZCKVAQ7XXQGRQW97KDVWMN",
+            "id": "sc_trx_01MAE3SKVZA352YHZH0WT2F4CQ",
             "type": "credit",
             "reference": "user",
             "reference_id": "user_01M70Y01SPRY6AWYTJKZK9YEES",
             "note": "Crediting an account 2",
-            "account_id": "sc_acc_01M7ZCKV9RJ26200G8M010CT42",
+            "account_id": "sc_acc_01MAE3SKV5G7T859G5ZR3TGEH9",
             "metadata": null,
             "raw_amount": {
               "value": "150",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:46:48.791Z",
-            "updated_at": "2026-11-21T15:46:48.791Z",
+            "created_at": "2026-12-22T05:32:40.703Z",
+            "updated_at": "2026-12-22T05:32:40.703Z",
             "deleted_at": null,
             "amount": 150
           },
           {
-            "id": "sc_trx_01M7ZCKVB2B8MVPG9K6QEM4QFW",
+            "id": "sc_trx_01MAE3SKW8YTSS48FRCA57EYSQ",
             "type": "credit",
             "reference": "user",
             "reference_id": "user_01M70Y01SPRY6AWYTJKZK9YEES",
             "note": "",
-            "account_id": "sc_acc_01M7ZCKV9RJ26200G8M010CT42",
+            "account_id": "sc_acc_01MAE3SKV5G7T859G5ZR3TGEH9",
             "metadata": null,
             "raw_amount": {
               "value": "12.5",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:46:48.802Z",
-            "updated_at": "2026-11-21T15:46:48.802Z",
+            "created_at": "2026-12-22T05:32:40.712Z",
+            "updated_at": "2026-12-22T05:32:40.712Z",
             "deleted_at": null,
             "amount": 12.5
           },
           {
-            "id": "sc_trx_01M7ZCKVCAAHAPNG83402P35M0",
+            "id": "sc_trx_01MAE3SKX3Z30ZEAFFZ844FQHZ",
             "type": "debit",
             "reference": "user",
             "reference_id": "user_01M70Y01SPRY6AWYTJKZK9YEES",
             "note": "Credit issued by mistake",
-            "account_id": "sc_acc_01M7ZCKV9RJ26200G8M010CT42",
+            "account_id": "sc_acc_01MAE3SKV5G7T859G5ZR3TGEH9",
             "metadata": null,
             "raw_amount": {
               "value": "40",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:46:48.842Z",
-            "updated_at": "2026-11-21T15:46:48.842Z",
+            "created_at": "2026-12-22T05:32:40.739Z",
+            "updated_at": "2026-12-22T05:32:40.739Z",
             "deleted_at": null,
             "amount": 40
           },
           {
-            "id": "sc_trx_01M7ZCKVDD8FZ3ET5AYX3E1FT5",
+            "id": "sc_trx_01MAE3SKXXNDYPHBRF7CGC1ZTG",
             "type": "debit",
             "reference": "user",
             "reference_id": "user_01M70Y01SPRY6AWYTJKZK9YEES",
             "note": "",
-            "account_id": "sc_acc_01M7ZCKV9RJ26200G8M010CT42",
+            "account_id": "sc_acc_01MAE3SKV5G7T859G5ZR3TGEH9",
             "metadata": null,
             "raw_amount": {
               "value": "222.5",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:46:48.877Z",
-            "updated_at": "2026-11-21T15:46:48.877Z",
+            "created_at": "2026-12-22T05:32:40.765Z",
+            "updated_at": "2026-12-22T05:32:40.765Z",
             "deleted_at": null,
             "amount": 222.5
           }
@@ -1087,8 +1087,8 @@
     "body": {
       "store_credit_accounts": [
         {
-          "id": "sc_acc_01M7ZCKV6WHQZ0ZWPS5ZRV8QYC",
-          "customer_id": "cus_01M7ZCKV671VW9WE4TK9FX4BEJ",
+          "id": "sc_acc_01MAE3SKR9DR2VHG89NXTGBWXS",
+          "customer_id": "cus_01MAE3SKQQGHB7JYV7BG3WC8NJ",
           "currency_code": "usd",
           "metadata": null,
           "balance": 0,
@@ -1096,8 +1096,8 @@
           "credits": 0
         },
         {
-          "id": "sc_acc_01M7ZCKV79877DVPZJEPH3T0GC",
-          "customer_id": "cus_01M7ZCKV6KBVP8WFVF99GSEF9N",
+          "id": "sc_acc_01MAE3SKRRSA6XFY5TE9W0QMP7",
+          "customer_id": "cus_01MAE3SKR2RG6GP80SAAA68JN0",
           "currency_code": "usd",
           "metadata": null,
           "balance": 0,
@@ -1105,8 +1105,8 @@
           "credits": 0
         },
         {
-          "id": "sc_acc_01M7ZCKV9FQRP4VJJ9H3E9QD47",
-          "customer_id": "cus_01M7ZCKV671VW9WE4TK9FX4BEJ",
+          "id": "sc_acc_01MAE3SKTX0F57E18R5E9Y2MBZ",
+          "customer_id": "cus_01MAE3SKQQGHB7JYV7BG3WC8NJ",
           "currency_code": "eur",
           "metadata": {
             "tier": "gold"
@@ -1116,7 +1116,7 @@
           "credits": 0
         },
         {
-          "id": "sc_acc_01M7ZCKV9RJ26200G8M010CT42",
+          "id": "sc_acc_01MAE3SKV5G7T859G5ZR3TGEH9",
           "customer_id": null,
           "currency_code": "usd",
           "metadata": null,
@@ -1143,24 +1143,24 @@
     "body": {
       "store_credit_accounts": [
         {
-          "id": "sc_acc_01M7ZCKV9FQRP4VJJ9H3E9QD47",
+          "id": "sc_acc_01MAE3SKTX0F57E18R5E9Y2MBZ",
           "currency_code": "eur",
-          "customer_id": "cus_01M7ZCKV671VW9WE4TK9FX4BEJ",
+          "customer_id": "cus_01MAE3SKQQGHB7JYV7BG3WC8NJ",
           "customer": {
             "email": "loyal-one@example.test",
-            "id": "cus_01M7ZCKV671VW9WE4TK9FX4BEJ"
+            "id": "cus_01MAE3SKQQGHB7JYV7BG3WC8NJ"
           },
           "balance": 0,
           "debits": 0,
           "credits": 0
         },
         {
-          "id": "sc_acc_01M7ZCKV6WHQZ0ZWPS5ZRV8QYC",
+          "id": "sc_acc_01MAE3SKR9DR2VHG89NXTGBWXS",
           "currency_code": "usd",
-          "customer_id": "cus_01M7ZCKV671VW9WE4TK9FX4BEJ",
+          "customer_id": "cus_01MAE3SKQQGHB7JYV7BG3WC8NJ",
           "customer": {
             "email": "loyal-one@example.test",
-            "id": "cus_01M7ZCKV671VW9WE4TK9FX4BEJ"
+            "id": "cus_01MAE3SKQQGHB7JYV7BG3WC8NJ"
           },
           "balance": 0,
           "debits": 0,

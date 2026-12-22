@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTYyODI0OTMsImV4cCI6MTc5NjM2ODg5M30.0jhlyvDtIPDJYCj2cTMhHXm9LLhfJx-7QGiTqA6529c"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcxMTQsImV4cCI6MTc5ODAwMzUxNH0.VvA4jMDb12ZrMbghrbsd7qfjAHeos9zl5n_g1z8YL5o"
     }
   },
   "pk": {
@@ -25,17 +25,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M8XCFB1A8T3QEHXQRSC6HP1C",
-        "token": "pk_3abdfdb176c2f3e74416e016731efa48930a809352ae9809b7a8ecb35176e9d6",
-        "redacted": "pk_3ab***9d6",
+        "id": "apk_01MAE3BZVE5WF7XTQMREE10CRJ",
+        "token": "pk_698d87142d053527665510d581dd1ad9a73ed207b46677d116f2038fa90626ce",
+        "redacted": "pk_698***6ce",
         "title": "Store",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-12-03T07:21:33.994Z",
-        "updated_at": "2026-12-03T07:21:33.994Z",
+        "created_at": "2026-12-22T05:25:14.222Z",
+        "updated_at": "2026-12-22T05:25:14.222Z",
         "deleted_at": null
       }
     }
@@ -78,7 +78,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M8XCFB1A8T3QEHXQRSC6HP1C"
+        "id": "apk_01MAE3BZVE5WF7XTQMREE10CRJ"
       }
     }
   },
@@ -166,7 +166,7 @@
     },
     "body": {
       "customer_group": {
-        "id": "cusgroup_01M8XCFB2X3VGHGKEDXNWCD422",
+        "id": "cusgroup_01MAE3BZWW34XG9116Z1DHFZBZ",
         "name": "Excluded Group"
       }
     }
@@ -183,7 +183,7 @@
     },
     "body": {
       "promotion": {
-        "id": "promo_01M8XCFB37NZ4T1AYZCVRVP0FQ",
+        "id": "promo_01MAE3BZX6A7RQH1JPTJK791PM",
         "code": "AUTONE",
         "rules": [
           {
@@ -206,14 +206,14 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M8XCFB6HYF2DEQKQYGVHAEC0",
+        "id": "cart_01MAE3BZZE2379B36E2QM6NP5E",
         "total": 8.55,
         "subtotal": 9.5,
         "discount_total": 0.95,
         "item_total": 8.55,
         "items": [
           {
-            "id": "cali_01M8XCFB6JE4WG2T9KTYKKCHTQ",
+            "id": "cali_01MAE3BZZFSTEVDB0NW5QHY1DE",
             "quantity": 1,
             "unit_price": 9.5,
             "total": 8.55,
@@ -229,7 +229,7 @@
         "promotions": [
           {
             "code": "AUTONE",
-            "id": "promo_01M8XCFB37NZ4T1AYZCVRVP0FQ"
+            "id": "promo_01MAE3BZX6A7RQH1JPTJK791PM"
           }
         ]
       }
@@ -247,14 +247,14 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M8XCFB6HYF2DEQKQYGVHAEC0",
+        "id": "cart_01MAE3BZZE2379B36E2QM6NP5E",
         "total": 8.55,
         "subtotal": 9.5,
         "discount_total": 0.95,
         "item_total": 8.55,
         "items": [
           {
-            "id": "cali_01M8XCFB6JE4WG2T9KTYKKCHTQ",
+            "id": "cali_01MAE3BZZFSTEVDB0NW5QHY1DE",
             "quantity": 1,
             "unit_price": 9.5,
             "total": 8.55,
@@ -270,7 +270,7 @@
         "promotions": [
           {
             "code": "AUTONE",
-            "id": "promo_01M8XCFB37NZ4T1AYZCVRVP0FQ"
+            "id": "promo_01MAE3BZX6A7RQH1JPTJK791PM"
           }
         ]
       }

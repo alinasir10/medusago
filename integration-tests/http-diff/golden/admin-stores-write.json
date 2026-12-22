@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUzNTUsImV4cCI6MTc5NTM2MTc1NX0._-Gpz75jSFQod1XQMFrTGfgdeh36Rbzm4wPLyLokeFk"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY5MzUsImV4cCI6MTc5ODAwMzMzNX0.wbS-iOLSNG5-vfCvskwYQG1NW9fAxzn7VMVfOmC18Sw"
     }
   },
   "list": {
@@ -223,7 +223,7 @@
           "a": 1
         },
         "created_at": "2026-11-09T19:54:05.054Z",
-        "updated_at": "2026-11-21T15:35:55.967Z",
+        "updated_at": "2026-12-22T05:22:15.446Z",
         "supported_currencies": [
           {
             "id": "stocur_01M70XZZX0GYPBFZT50SNMMW4E",
@@ -299,15 +299,15 @@
           "a": 1
         },
         "created_at": "2026-11-09T19:54:05.054Z",
-        "updated_at": "2026-11-21T15:35:56.004Z",
+        "updated_at": "2026-12-22T05:22:15.467Z",
         "supported_currencies": [
           {
-            "id": "stocur_01M7ZBZXV5KTBC2VA2EMGKAR42",
+            "id": "stocur_01MAE36H9CN1ERG9A2898H7FYT",
             "currency_code": "usd",
             "is_default": true,
             "store_id": "store_01M70XZZVZGMCRNBFVVWA8Q8A3",
-            "created_at": "2026-11-21T15:35:56.003Z",
-            "updated_at": "2026-11-21T15:35:56.003Z",
+            "created_at": "2026-12-22T05:22:15.479Z",
+            "updated_at": "2026-12-22T05:22:15.479Z",
             "deleted_at": null,
             "currency": {
               "code": "usd",
@@ -326,12 +326,12 @@
             }
           },
           {
-            "id": "stocur_01M7ZBZXV5XDV9WA45527MYN49",
+            "id": "stocur_01MAE36H9CP5ZA8YV2EKASWFSF",
             "currency_code": "eur",
             "is_default": false,
             "store_id": "store_01M70XZZVZGMCRNBFVVWA8Q8A3",
-            "created_at": "2026-11-21T15:35:56.003Z",
-            "updated_at": "2026-11-21T15:35:56.003Z",
+            "created_at": "2026-12-22T05:22:15.479Z",
+            "updated_at": "2026-12-22T05:22:15.479Z",
             "deleted_at": null,
             "currency": {
               "code": "eur",
@@ -350,12 +350,12 @@
             }
           },
           {
-            "id": "stocur_01M7ZBZXV5HT0NXK00VM5QKA82",
+            "id": "stocur_01MAE36H9CSFK35BDB2ECH3RZH",
             "currency_code": "gbp",
             "is_default": false,
             "store_id": "store_01M70XZZVZGMCRNBFVVWA8Q8A3",
-            "created_at": "2026-11-21T15:35:56.003Z",
-            "updated_at": "2026-11-21T15:35:56.003Z",
+            "created_at": "2026-12-22T05:22:15.479Z",
+            "updated_at": "2026-12-22T05:22:15.479Z",
             "deleted_at": null,
             "currency": {
               "code": "gbp",
@@ -393,7 +393,7 @@
         {
           "value": "USD",
           "is_tax_inclusive": true,
-          "id": "prpref_01M7ZBZXVE0VVZKA28ZET68CN1"
+          "id": "prpref_01MAE36H9K6E1W1AHYHYHTKE96"
         },
         {
           "value": "eur",
@@ -403,7 +403,7 @@
         {
           "value": "gbp",
           "is_tax_inclusive": false,
-          "id": "prpref_01M7ZBZXVEGK11Y05BK9SYCVV8"
+          "id": "prpref_01MAE36H9K83NDW2K5TQSH3P5E"
         },
         {
           "value": "usd",
@@ -482,15 +482,15 @@
           "a": 1
         },
         "created_at": "2026-11-09T19:54:05.054Z",
-        "updated_at": "2026-11-21T15:35:56.059Z",
+        "updated_at": "2026-12-22T05:22:15.525Z",
         "supported_currencies": [
           {
-            "id": "stocur_01M7ZBZXWWJ03TWTGDHS8415AA",
+            "id": "stocur_01MAE36HB6DFZQ2XR1VW1BJNT9",
             "currency_code": "zzz",
             "is_default": true,
             "store_id": "store_01M70XZZVZGMCRNBFVVWA8Q8A3",
-            "created_at": "2026-11-21T15:35:56.059Z",
-            "updated_at": "2026-11-21T15:35:56.059Z",
+            "created_at": "2026-12-22T05:22:15.537Z",
+            "updated_at": "2026-12-22T05:22:15.537Z",
             "deleted_at": null
           }
         ],
@@ -550,12 +550,12 @@
         "metadata": null,
         "supported_currencies": [
           {
-            "id": "stocur_01M7ZBZXWWJ03TWTGDHS8415AA",
+            "id": "stocur_01MAE36HB6DFZQ2XR1VW1BJNT9",
             "currency_code": "zzz",
             "is_default": true,
             "store_id": "store_01M70XZZVZGMCRNBFVVWA8Q8A3",
-            "created_at": "2026-11-21T15:35:56.059Z",
-            "updated_at": "2026-11-21T15:35:56.059Z",
+            "created_at": "2026-12-22T05:22:15.537Z",
+            "updated_at": "2026-12-22T05:22:15.537Z",
             "deleted_at": null
           }
         ]
@@ -594,12 +594,12 @@
           "id": "store_01M70XZZVZGMCRNBFVVWA8Q8A3",
           "supported_currencies": [
             {
-              "id": "stocur_01M7ZBZXWWJ03TWTGDHS8415AA",
+              "id": "stocur_01MAE36HB6DFZQ2XR1VW1BJNT9",
               "currency_code": "zzz",
               "is_default": true,
               "store_id": "store_01M70XZZVZGMCRNBFVVWA8Q8A3",
-              "created_at": "2026-11-21T15:35:56.059Z",
-              "updated_at": "2026-11-21T15:35:56.059Z",
+              "created_at": "2026-12-22T05:22:15.537Z",
+              "updated_at": "2026-12-22T05:22:15.537Z",
               "deleted_at": null
             }
           ]

@@ -1,0 +1,423 @@
+{
+  "login": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTc1NjUsImV4cCI6MTc5ODAwMzk2NX0.NJhKGARncEoM1kliL6S9220m0--PglT6wY2KfD1h6A8"
+    }
+  },
+  "pk": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "api_key": {
+        "id": "apk_01MAE3SR88VHEZKP77HEV65VVA",
+        "token": "pk_355d583f8afd449db1c2ffffb1040ca1d3cafed006a342c5845eea3f50ce8b6f",
+        "redacted": "pk_355***b6f",
+        "title": "Store",
+        "type": "publishable",
+        "last_used_at": null,
+        "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
+        "revoked_by": null,
+        "revoked_at": null,
+        "created_at": "2026-12-22T05:32:45.192Z",
+        "updated_at": "2026-12-22T05:32:45.192Z",
+        "deleted_at": null
+      }
+    }
+  },
+  "channels": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "sales_channels": [
+        {
+          "id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
+          "name": "Default Sales Channel"
+        },
+        {
+          "id": "sc_01M70XZZXA6H8R3VPGTTWJMHK3",
+          "name": "Webshop"
+        }
+      ],
+      "count": 2,
+      "offset": 0,
+      "limit": 20
+    }
+  },
+  "link": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "api_key": {
+        "id": "apk_01MAE3SR88VHEZKP77HEV65VVA"
+      }
+    }
+  },
+  "regions": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "regions": [
+        {
+          "id": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9",
+          "name": "Europe"
+        },
+        {
+          "id": "reg_01M70XZZXEVGVSAJJZV0JE97QY",
+          "name": "United States"
+        }
+      ],
+      "count": 2,
+      "offset": 0,
+      "limit": 50
+    }
+  },
+  "products": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "products": [
+        {
+          "id": "prod_01M70XZZZ4QCEP179PD336GCSV",
+          "title": "Medusa Sweatpants",
+          "variants": [
+            {
+              "id": "variant_01M70Y000GM1QZKX7G9P8G7G1S"
+            },
+            {
+              "id": "variant_01M70Y000GVS02WWBRV8TTXVZ4"
+            }
+          ]
+        },
+        {
+          "id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
+          "title": "Medusa T-Shirt",
+          "variants": [
+            {
+              "id": "variant_01M70Y000GD1GFQ2A5BCFM4S8Q"
+            },
+            {
+              "id": "variant_01M70Y000GR2HDG6AHJXMDD8MS"
+            }
+          ]
+        }
+      ],
+      "count": 2,
+      "offset": 0,
+      "limit": 50
+    }
+  },
+  "reg1": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQUUzU1JCQUNKUDBHOTlTTUVDRDBONTciLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7fSwidXNlcl9tZXRhZGF0YSI6e30sImlhdCI6MTc5NzkxNzU2NSwiZXhwIjoxNzk4MDAzOTY1fQ.cXQ1xL9QPe33RG-9INjOTs82ve-Q9XBvyQGCzUNZ9WQ"
+    }
+  },
+  "cust1": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "customer": {
+        "id": "cus_01MAE3SRBTGPRP16YK4N73YAGF"
+      }
+    }
+  },
+  "tok1": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMU1BRTNTUkJUR1BSUDE2WUs0TjczWUFHRiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQUUzU1JCQUNKUDBHOTlTTUVDRDBONTciLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxTUFFM1NSQlRHUFJQMTZZSzRONzNZQUdGIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTc1NjUsImV4cCI6MTc5ODAwMzk2NX0.tdc0bZxPHFkdbBkx9bfyeihtSLa9h3kece4fyd9vonA"
+    }
+  },
+  "cart": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "cart": {
+        "id": "cart_01MAE3SRF9AQQKHCVR8FCX3RY7",
+        "total": 19,
+        "items": [
+          {
+            "id": "cali_01MAE3SRF9A1P192J1555SE62S"
+          }
+        ]
+      }
+    }
+  },
+  "acc": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "store_credit_account": {
+        "id": "sc_acc_01MAE3SRHFBCSH847AX4EBNNRR"
+      }
+    }
+  },
+  "credit": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "store_credit_account": {
+        "id": "sc_acc_01MAE3SRHFBCSH847AX4EBNNRR",
+        "balance": 50
+      }
+    }
+  },
+  "gc": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "gift_card": {
+        "id": "gcard_01MAE3SRJ3ZFEAFV2JB7V862DS",
+        "code": "EURO3"
+      }
+    }
+  },
+  "gc_usd": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "gift_card": {
+        "id": "gcard_01MAE3SRJPBFVVAG4KCZJKQM6Z",
+        "code": "USD3"
+      }
+    }
+  },
+  "gift": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "cart": {
+        "id": "cart_01MAE3SRF9AQQKHCVR8FCX3RY7",
+        "currency_code": "eur",
+        "total": 16,
+        "credit_line_total": 3,
+        "gift_cards": [
+          {
+            "code": "EURO3",
+            "id": "gcard_01MAE3SRJ3ZFEAFV2JB7V862DS"
+          }
+        ]
+      }
+    }
+  },
+  "gift_other_currency": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "invalid_data",
+      "message": "Gift card (USD3) currency does not match cart currency"
+    }
+  },
+  "sc": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "cart": {
+        "id": "cart_01MAE3SRF9AQQKHCVR8FCX3RY7",
+        "currency_code": "eur",
+        "total": 14,
+        "credit_line_total": 5,
+        "gift_cards": [
+          {
+            "code": "EURO3",
+            "id": "gcard_01MAE3SRJ3ZFEAFV2JB7V862DS"
+          }
+        ]
+      }
+    }
+  },
+  "to_usd": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "cart": {
+        "id": "cart_01MAE3SRF9AQQKHCVR8FCX3RY7",
+        "currency_code": "usd",
+        "total": 30,
+        "credit_line_total": 0,
+        "gift_cards": []
+      }
+    }
+  },
+  "sc_usd": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "invalid_data",
+      "message": "Store credit account not found for the customer on the cart in that currency."
+    }
+  },
+  "back_to_eur": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "cart": {
+        "id": "cart_01MAE3SRF9AQQKHCVR8FCX3RY7",
+        "currency_code": "eur",
+        "total": 19,
+        "credit_line_total": 0,
+        "gift_cards": []
+      }
+    }
+  },
+  "acc_after": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "store_credit_account": {
+        "id": "sc_acc_01MAE3SRHFBCSH847AX4EBNNRR",
+        "balance": 50
+      }
+    }
+  }
+}

@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzU4OTIsImV4cCI6MTc5NTM2MjI5Mn0.dCrSVC23nSVfviTAQlboa99zQFNRRNKRuZLm1xeWu4Y"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcwNjIsImV4cCI6MTc5ODAwMzQ2Mn0.qQoUrdn9V4JtTKOoFeBgceQsLpDrnAqIaLu1ODMjTDQ"
     }
   },
   "providers": {
@@ -80,14 +80,14 @@
     },
     "body": {
       "tax_region": {
-        "id": "txreg_01M7ZCGA0KWB38GM3NS0BCVZ5H",
+        "id": "txreg_01MAE3AD21ZW6HCYSHD9GBHGF3",
         "country_code": "gb",
         "province_code": null,
         "parent_id": null,
         "provider_id": "tp_system",
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-        "created_at": "2026-11-21T15:44:52.755Z",
-        "updated_at": "2026-11-21T15:44:52.755Z",
+        "created_at": "2026-12-22T05:24:22.209Z",
+        "updated_at": "2026-12-22T05:24:22.209Z",
         "deleted_at": null,
         "metadata": {
           "a": 1
@@ -96,19 +96,19 @@
         "parent": null,
         "tax_rates": [
           {
-            "id": "txr_01M7ZCGA0SMCAXJ8FMMF0YC6GV",
+            "id": "txr_01MAE3AD2ABSA2294RDQ1E6B5K",
             "rate": 20,
             "code": "VAT",
             "name": "Standard VAT",
             "is_default": true,
             "is_combinable": false,
-            "tax_region_id": "txreg_01M7ZCGA0KWB38GM3NS0BCVZ5H",
+            "tax_region_id": "txreg_01MAE3AD21ZW6HCYSHD9GBHGF3",
             "metadata": {
               "k": "v"
             },
             "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-            "created_at": "2026-11-21T15:44:52.761Z",
-            "updated_at": "2026-11-21T15:44:52.761Z",
+            "created_at": "2026-12-22T05:24:22.218Z",
+            "updated_at": "2026-12-22T05:24:22.218Z",
             "deleted_at": null,
             "rules": []
           }
@@ -129,13 +129,13 @@
         {
           "name": "tax.tax-region.created",
           "data": {
-            "id": "txreg_01M7ZCGA0KWB38GM3NS0BCVZ5H"
+            "id": "txreg_01MAE3AD21ZW6HCYSHD9GBHGF3"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_region",
             "action": "created",
-            "eventGroupId": "01M7ZCGA0DQ0VYD6PK1G6DGHHK"
+            "eventGroupId": "01MAE3AD1S95358D15WXS52X90"
           },
           "options": {
             "internal": true
@@ -144,13 +144,13 @@
         {
           "name": "tax.tax-rate.created",
           "data": {
-            "id": "txr_01M7ZCGA0SMCAXJ8FMMF0YC6GV"
+            "id": "txr_01MAE3AD2ABSA2294RDQ1E6B5K"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_rate",
             "action": "created",
-            "eventGroupId": "01M7ZCGA0DQ0VYD6PK1G6DGHHK"
+            "eventGroupId": "01MAE3AD1S95358D15WXS52X90"
           },
           "options": {
             "internal": true
@@ -261,23 +261,23 @@
     },
     "body": {
       "tax_region": {
-        "id": "txreg_01M7ZCGA3HFT4WZNDJ5CVB06FW",
+        "id": "txreg_01MAE3AD3PA1QZGR2F3AK4HYW3",
         "country_code": "gb",
         "province_code": "gb-sct",
-        "parent_id": "txreg_01M7ZCGA0KWB38GM3NS0BCVZ5H",
+        "parent_id": "txreg_01MAE3AD21ZW6HCYSHD9GBHGF3",
         "tax_rates": [
           {
-            "id": "txr_01M7ZCGA3MYEH6TE0QWSZ19A4J",
+            "id": "txr_01MAE3AD42MYSXEDFDD9HQ6QQH",
             "rate": null,
             "code": "SCT",
             "name": "Scottish",
             "is_default": true,
             "is_combinable": true,
-            "tax_region_id": "txreg_01M7ZCGA3HFT4WZNDJ5CVB06FW",
+            "tax_region_id": "txreg_01MAE3AD3PA1QZGR2F3AK4HYW3",
             "metadata": null,
             "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-            "created_at": "2026-11-21T15:44:52.852Z",
-            "updated_at": "2026-11-21T15:44:52.852Z",
+            "created_at": "2026-12-22T05:24:22.274Z",
+            "updated_at": "2026-12-22T05:24:22.274Z",
             "deleted_at": null
           }
         ]
@@ -297,13 +297,13 @@
         {
           "name": "tax.tax-region.created",
           "data": {
-            "id": "txreg_01M7ZCGA3HFT4WZNDJ5CVB06FW"
+            "id": "txreg_01MAE3AD3PA1QZGR2F3AK4HYW3"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_region",
             "action": "created",
-            "eventGroupId": "01M7ZCGA3CY0W6QPJH49CHVYSY"
+            "eventGroupId": "01MAE3AD3JNEXSK7B7XVMDN7WV"
           },
           "options": {
             "internal": true
@@ -312,13 +312,13 @@
         {
           "name": "tax.tax-rate.created",
           "data": {
-            "id": "txr_01M7ZCGA3MYEH6TE0QWSZ19A4J"
+            "id": "txr_01MAE3AD42MYSXEDFDD9HQ6QQH"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_rate",
             "action": "created",
-            "eventGroupId": "01M7ZCGA3CY0W6QPJH49CHVYSY"
+            "eventGroupId": "01MAE3AD3JNEXSK7B7XVMDN7WV"
           },
           "options": {
             "internal": true
@@ -429,44 +429,44 @@
     },
     "body": {
       "tax_region": {
-        "id": "txreg_01M7ZCGA0KWB38GM3NS0BCVZ5H",
+        "id": "txreg_01MAE3AD21ZW6HCYSHD9GBHGF3",
         "country_code": "gb",
         "province_code": null,
         "parent_id": null,
         "provider_id": "tp_system",
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-        "created_at": "2026-11-21T15:44:52.755Z",
-        "updated_at": "2026-11-21T15:44:52.755Z",
+        "created_at": "2026-12-22T05:24:22.209Z",
+        "updated_at": "2026-12-22T05:24:22.209Z",
         "deleted_at": null,
         "metadata": {
           "a": 1
         },
         "children": [
           {
-            "id": "txreg_01M7ZCGA3HFT4WZNDJ5CVB06FW",
+            "id": "txreg_01MAE3AD3PA1QZGR2F3AK4HYW3",
             "country_code": "gb",
             "province_code": "gb-sct",
             "metadata": null,
             "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
             "provider_id": null,
             "provider": null,
-            "parent_id": "txreg_01M7ZCGA0KWB38GM3NS0BCVZ5H",
-            "created_at": "2026-11-21T15:44:52.849Z",
-            "updated_at": "2026-11-21T15:44:52.849Z",
+            "parent_id": "txreg_01MAE3AD21ZW6HCYSHD9GBHGF3",
+            "created_at": "2026-12-22T05:24:22.262Z",
+            "updated_at": "2026-12-22T05:24:22.262Z",
             "deleted_at": null,
             "tax_rates": [
               {
-                "id": "txr_01M7ZCGA3MYEH6TE0QWSZ19A4J",
+                "id": "txr_01MAE3AD42MYSXEDFDD9HQ6QQH",
                 "rate": null,
                 "code": "SCT",
                 "name": "Scottish",
                 "is_default": true,
                 "is_combinable": true,
-                "tax_region_id": "txreg_01M7ZCGA3HFT4WZNDJ5CVB06FW",
+                "tax_region_id": "txreg_01MAE3AD3PA1QZGR2F3AK4HYW3",
                 "metadata": null,
                 "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-                "created_at": "2026-11-21T15:44:52.852Z",
-                "updated_at": "2026-11-21T15:44:52.852Z",
+                "created_at": "2026-12-22T05:24:22.274Z",
+                "updated_at": "2026-12-22T05:24:22.274Z",
                 "deleted_at": null,
                 "rules": []
               }
@@ -476,19 +476,19 @@
         "parent": null,
         "tax_rates": [
           {
-            "id": "txr_01M7ZCGA0SMCAXJ8FMMF0YC6GV",
+            "id": "txr_01MAE3AD2ABSA2294RDQ1E6B5K",
             "rate": 20,
             "code": "VAT",
             "name": "Standard VAT",
             "is_default": true,
             "is_combinable": false,
-            "tax_region_id": "txreg_01M7ZCGA0KWB38GM3NS0BCVZ5H",
+            "tax_region_id": "txreg_01MAE3AD21ZW6HCYSHD9GBHGF3",
             "metadata": {
               "k": "v"
             },
             "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-            "created_at": "2026-11-21T15:44:52.761Z",
-            "updated_at": "2026-11-21T15:44:52.761Z",
+            "created_at": "2026-12-22T05:24:22.218Z",
+            "updated_at": "2026-12-22T05:24:22.218Z",
             "deleted_at": null,
             "rules": []
           }
@@ -508,7 +508,7 @@
     },
     "body": {
       "tax_region": {
-        "id": "txreg_01M7ZCGA3HFT4WZNDJ5CVB06FW",
+        "id": "txreg_01MAE3AD3PA1QZGR2F3AK4HYW3",
         "province_code": "gb-sco",
         "metadata": {
           "x": 1
@@ -529,13 +529,13 @@
         {
           "name": "tax.tax-region.updated",
           "data": {
-            "id": "txreg_01M7ZCGA3HFT4WZNDJ5CVB06FW"
+            "id": "txreg_01MAE3AD3PA1QZGR2F3AK4HYW3"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_region",
             "action": "updated",
-            "eventGroupId": "01M7ZCGA4R5YCP4E35RA2TA8F4"
+            "eventGroupId": "01MAE3AD571Y6TKDACH1MFS15Z"
           },
           "options": {
             "internal": true
@@ -646,20 +646,20 @@
     },
     "body": {
       "tax_rate": {
-        "id": "txr_01M7ZCGA5HKNPE3KX6056Z49Z8",
+        "id": "txr_01MAE3AD60TTPFMDKD5EY7BQJ3",
         "name": "Reduced",
         "code": "RED",
         "rate": 5,
-        "tax_region_id": "txreg_01M7ZCGA0KWB38GM3NS0BCVZ5H",
+        "tax_region_id": "txreg_01MAE3AD21ZW6HCYSHD9GBHGF3",
         "is_default": false,
         "is_combinable": false,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-        "created_at": "2026-11-21T15:44:52.914Z",
-        "updated_at": "2026-11-21T15:44:52.914Z",
+        "created_at": "2026-12-22T05:24:22.336Z",
+        "updated_at": "2026-12-22T05:24:22.336Z",
         "deleted_at": null,
         "metadata": null,
         "tax_region": {
-          "id": "txreg_01M7ZCGA0KWB38GM3NS0BCVZ5H",
+          "id": "txreg_01MAE3AD21ZW6HCYSHD9GBHGF3",
           "country_code": "gb",
           "province_code": null,
           "metadata": {
@@ -672,31 +672,31 @@
           },
           "parent_id": null,
           "parent": null,
-          "created_at": "2026-11-21T15:44:52.755Z",
-          "updated_at": "2026-11-21T15:44:52.755Z",
+          "created_at": "2026-12-22T05:24:22.209Z",
+          "updated_at": "2026-12-22T05:24:22.209Z",
           "deleted_at": null
         },
         "rules": [
           {
-            "id": "txrule_01M7ZCGA5JN58SGHA5JT8J24SQ",
+            "id": "txrule_01MAE3AD60B93CYFPB4VC7VEJJ",
             "metadata": null,
             "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-            "tax_rate_id": "txr_01M7ZCGA5HKNPE3KX6056Z49Z8",
+            "tax_rate_id": "txr_01MAE3AD60TTPFMDKD5EY7BQJ3",
             "reference": "product",
             "reference_id": "prod_a",
-            "created_at": "2026-11-21T15:44:52.914Z",
-            "updated_at": "2026-11-21T15:44:52.914Z",
+            "created_at": "2026-12-22T05:24:22.336Z",
+            "updated_at": "2026-12-22T05:24:22.336Z",
             "deleted_at": null
           },
           {
-            "id": "txrule_01M7ZCGA5JZPPNA5KTG6JCDMB9",
+            "id": "txrule_01MAE3AD60M6QE15EDP3KFNJ58",
             "metadata": null,
             "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-            "tax_rate_id": "txr_01M7ZCGA5HKNPE3KX6056Z49Z8",
+            "tax_rate_id": "txr_01MAE3AD60TTPFMDKD5EY7BQJ3",
             "reference": "product_type",
             "reference_id": "ptyp_food",
-            "created_at": "2026-11-21T15:44:52.914Z",
-            "updated_at": "2026-11-21T15:44:52.914Z",
+            "created_at": "2026-12-22T05:24:22.336Z",
+            "updated_at": "2026-12-22T05:24:22.336Z",
             "deleted_at": null
           }
         ]
@@ -716,13 +716,13 @@
         {
           "name": "tax.tax-rate.created",
           "data": {
-            "id": "txr_01M7ZCGA5HKNPE3KX6056Z49Z8"
+            "id": "txr_01MAE3AD60TTPFMDKD5EY7BQJ3"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_rate",
             "action": "created",
-            "eventGroupId": "01M7ZCGA5FERZ5Y4TSNM72VBVV"
+            "eventGroupId": "01MAE3AD5X8MNGQD6B50E8RK7X"
           },
           "options": {
             "internal": true
@@ -731,13 +731,13 @@
         {
           "name": "tax.tax-rate-rule.created",
           "data": {
-            "id": "txrule_01M7ZCGA5JZPPNA5KTG6JCDMB9"
+            "id": "txrule_01MAE3AD60M6QE15EDP3KFNJ58"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_rate_rule",
             "action": "created",
-            "eventGroupId": "01M7ZCGA5FERZ5Y4TSNM72VBVV"
+            "eventGroupId": "01MAE3AD5X8MNGQD6B50E8RK7X"
           },
           "options": {
             "internal": true
@@ -746,13 +746,13 @@
         {
           "name": "tax.tax-rate-rule.created",
           "data": {
-            "id": "txrule_01M7ZCGA5JN58SGHA5JT8J24SQ"
+            "id": "txrule_01MAE3AD60B93CYFPB4VC7VEJJ"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_rate_rule",
             "action": "created",
-            "eventGroupId": "01M7ZCGA5FERZ5Y4TSNM72VBVV"
+            "eventGroupId": "01MAE3AD5X8MNGQD6B50E8RK7X"
           },
           "options": {
             "internal": true
@@ -824,7 +824,7 @@
     },
     "body": {
       "type": "invalid_data",
-      "message": "Tax rate with tax_region_id: txreg_01M7ZCGA0KWB38GM3NS0BCVZ5H, already exists."
+      "message": "Tax rate with tax_region_id: txreg_01MAE3AD21ZW6HCYSHD9GBHGF3, already exists."
     }
   },
   "events__rate_create_dup_default": {
@@ -863,20 +863,20 @@
     },
     "body": {
       "tax_rate": {
-        "id": "txr_01M7ZCGA5HKNPE3KX6056Z49Z8",
+        "id": "txr_01MAE3AD60TTPFMDKD5EY7BQJ3",
         "name": "Reduced",
         "code": "RED",
         "rate": 5,
-        "tax_region_id": "txreg_01M7ZCGA0KWB38GM3NS0BCVZ5H",
+        "tax_region_id": "txreg_01MAE3AD21ZW6HCYSHD9GBHGF3",
         "is_default": false,
         "is_combinable": false,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-        "created_at": "2026-11-21T15:44:52.914Z",
-        "updated_at": "2026-11-21T15:44:52.914Z",
+        "created_at": "2026-12-22T05:24:22.336Z",
+        "updated_at": "2026-12-22T05:24:22.336Z",
         "deleted_at": null,
         "metadata": null,
         "tax_region": {
-          "id": "txreg_01M7ZCGA0KWB38GM3NS0BCVZ5H",
+          "id": "txreg_01MAE3AD21ZW6HCYSHD9GBHGF3",
           "country_code": "gb",
           "province_code": null,
           "metadata": {
@@ -889,31 +889,31 @@
           },
           "parent_id": null,
           "parent": null,
-          "created_at": "2026-11-21T15:44:52.755Z",
-          "updated_at": "2026-11-21T15:44:52.755Z",
+          "created_at": "2026-12-22T05:24:22.209Z",
+          "updated_at": "2026-12-22T05:24:22.209Z",
           "deleted_at": null
         },
         "rules": [
           {
-            "id": "txrule_01M7ZCGA5JN58SGHA5JT8J24SQ",
+            "id": "txrule_01MAE3AD60B93CYFPB4VC7VEJJ",
             "metadata": null,
             "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-            "tax_rate_id": "txr_01M7ZCGA5HKNPE3KX6056Z49Z8",
+            "tax_rate_id": "txr_01MAE3AD60TTPFMDKD5EY7BQJ3",
             "reference": "product",
             "reference_id": "prod_a",
-            "created_at": "2026-11-21T15:44:52.914Z",
-            "updated_at": "2026-11-21T15:44:52.914Z",
+            "created_at": "2026-12-22T05:24:22.336Z",
+            "updated_at": "2026-12-22T05:24:22.336Z",
             "deleted_at": null
           },
           {
-            "id": "txrule_01M7ZCGA5JZPPNA5KTG6JCDMB9",
+            "id": "txrule_01MAE3AD60M6QE15EDP3KFNJ58",
             "metadata": null,
             "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-            "tax_rate_id": "txr_01M7ZCGA5HKNPE3KX6056Z49Z8",
+            "tax_rate_id": "txr_01MAE3AD60TTPFMDKD5EY7BQJ3",
             "reference": "product_type",
             "reference_id": "ptyp_food",
-            "created_at": "2026-11-21T15:44:52.914Z",
-            "updated_at": "2026-11-21T15:44:52.914Z",
+            "created_at": "2026-12-22T05:24:22.336Z",
+            "updated_at": "2026-12-22T05:24:22.336Z",
             "deleted_at": null
           }
         ]
@@ -948,28 +948,28 @@
           "code": "RED",
           "rate": 5,
           "is_default": false,
-          "id": "txr_01M7ZCGA5HKNPE3KX6056Z49Z8",
+          "id": "txr_01MAE3AD60TTPFMDKD5EY7BQJ3",
           "rules": [
             {
-              "id": "txrule_01M7ZCGA5JZPPNA5KTG6JCDMB9",
+              "id": "txrule_01MAE3AD60M6QE15EDP3KFNJ58",
               "metadata": null,
               "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-              "tax_rate_id": "txr_01M7ZCGA5HKNPE3KX6056Z49Z8",
+              "tax_rate_id": "txr_01MAE3AD60TTPFMDKD5EY7BQJ3",
               "reference": "product_type",
               "reference_id": "ptyp_food",
-              "created_at": "2026-11-21T15:44:52.914Z",
-              "updated_at": "2026-11-21T15:44:52.914Z",
+              "created_at": "2026-12-22T05:24:22.336Z",
+              "updated_at": "2026-12-22T05:24:22.336Z",
               "deleted_at": null
             },
             {
-              "id": "txrule_01M7ZCGA5JN58SGHA5JT8J24SQ",
+              "id": "txrule_01MAE3AD60B93CYFPB4VC7VEJJ",
               "metadata": null,
               "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-              "tax_rate_id": "txr_01M7ZCGA5HKNPE3KX6056Z49Z8",
+              "tax_rate_id": "txr_01MAE3AD60TTPFMDKD5EY7BQJ3",
               "reference": "product",
               "reference_id": "prod_a",
-              "created_at": "2026-11-21T15:44:52.914Z",
-              "updated_at": "2026-11-21T15:44:52.914Z",
+              "created_at": "2026-12-22T05:24:22.336Z",
+              "updated_at": "2026-12-22T05:24:22.336Z",
               "deleted_at": null
             }
           ]
@@ -978,7 +978,7 @@
           "code": "VAT",
           "rate": 20,
           "is_default": true,
-          "id": "txr_01M7ZCGA0SMCAXJ8FMMF0YC6GV",
+          "id": "txr_01MAE3AD2ABSA2294RDQ1E6B5K",
           "rules": []
         }
       ],
@@ -1001,11 +1001,11 @@
       "tax_rates": [
         {
           "code": "VAT",
-          "id": "txr_01M7ZCGA0SMCAXJ8FMMF0YC6GV"
+          "id": "txr_01MAE3AD2ABSA2294RDQ1E6B5K"
         },
         {
           "code": "SCT",
-          "id": "txr_01M7ZCGA3MYEH6TE0QWSZ19A4J"
+          "id": "txr_01MAE3AD42MYSXEDFDD9HQ6QQH"
         }
       ],
       "count": 2,
@@ -1025,30 +1025,30 @@
     },
     "body": {
       "tax_rate": {
-        "id": "txr_01M7ZCGA5HKNPE3KX6056Z49Z8",
+        "id": "txr_01MAE3AD60TTPFMDKD5EY7BQJ3",
         "rate": 7.5,
         "name": "Reduced 2",
         "rules": [
           {
-            "id": "txrule_01M7ZCGA5JN58SGHA5JT8J24SQ",
+            "id": "txrule_01MAE3AD60B93CYFPB4VC7VEJJ",
             "metadata": null,
             "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-            "tax_rate_id": "txr_01M7ZCGA5HKNPE3KX6056Z49Z8",
+            "tax_rate_id": "txr_01MAE3AD60TTPFMDKD5EY7BQJ3",
             "reference": "product",
             "reference_id": "prod_a",
-            "created_at": "2026-11-21T15:44:52.914Z",
-            "updated_at": "2026-11-21T15:44:52.914Z",
+            "created_at": "2026-12-22T05:24:22.336Z",
+            "updated_at": "2026-12-22T05:24:22.336Z",
             "deleted_at": null
           },
           {
-            "id": "txrule_01M7ZCGA5JZPPNA5KTG6JCDMB9",
+            "id": "txrule_01MAE3AD60M6QE15EDP3KFNJ58",
             "metadata": null,
             "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-            "tax_rate_id": "txr_01M7ZCGA5HKNPE3KX6056Z49Z8",
+            "tax_rate_id": "txr_01MAE3AD60TTPFMDKD5EY7BQJ3",
             "reference": "product_type",
             "reference_id": "ptyp_food",
-            "created_at": "2026-11-21T15:44:52.914Z",
-            "updated_at": "2026-11-21T15:44:52.914Z",
+            "created_at": "2026-12-22T05:24:22.336Z",
+            "updated_at": "2026-12-22T05:24:22.336Z",
             "deleted_at": null
           }
         ]
@@ -1068,13 +1068,13 @@
         {
           "name": "tax.tax-rate.updated",
           "data": {
-            "id": "txr_01M7ZCGA5HKNPE3KX6056Z49Z8"
+            "id": "txr_01MAE3AD60TTPFMDKD5EY7BQJ3"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_rate",
             "action": "updated",
-            "eventGroupId": "01M7ZCGA6VWJKSY7KC7W0YNFS0"
+            "eventGroupId": "01MAE3AD76RW794KYGX99FBNVD"
           },
           "options": {
             "internal": true
@@ -1107,18 +1107,18 @@
     },
     "body": {
       "tax_rate": {
-        "id": "txr_01M7ZCGA5HKNPE3KX6056Z49Z8",
+        "id": "txr_01MAE3AD60TTPFMDKD5EY7BQJ3",
         "rate": 7.5,
         "rules": [
           {
-            "id": "txrule_01M7ZCGA7TSE7YKK6T1V6202MV",
+            "id": "txrule_01MAE3AD7YE7YV9V9X253PQY11",
             "metadata": null,
             "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-            "tax_rate_id": "txr_01M7ZCGA5HKNPE3KX6056Z49Z8",
+            "tax_rate_id": "txr_01MAE3AD60TTPFMDKD5EY7BQJ3",
             "reference": "product",
             "reference_id": "prod_b",
-            "created_at": "2026-11-21T15:44:52.986Z",
-            "updated_at": "2026-11-21T15:44:52.986Z",
+            "created_at": "2026-12-22T05:24:22.398Z",
+            "updated_at": "2026-12-22T05:24:22.398Z",
             "deleted_at": null
           }
         ]
@@ -1138,13 +1138,13 @@
         {
           "name": "tax.tax-rate-rule.deleted",
           "data": {
-            "id": "txrule_01M7ZCGA5JZPPNA5KTG6JCDMB9"
+            "id": "txrule_01MAE3AD60M6QE15EDP3KFNJ58"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_rate_rule",
             "action": "deleted",
-            "eventGroupId": "01M7ZCGA7EHGMW0Q23WD0XB6ED"
+            "eventGroupId": "01MAE3AD7K657H9AWKRSQRMDQH"
           },
           "options": {
             "internal": true
@@ -1153,13 +1153,13 @@
         {
           "name": "tax.tax-rate-rule.deleted",
           "data": {
-            "id": "txrule_01M7ZCGA5JN58SGHA5JT8J24SQ"
+            "id": "txrule_01MAE3AD60B93CYFPB4VC7VEJJ"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_rate_rule",
             "action": "deleted",
-            "eventGroupId": "01M7ZCGA7EHGMW0Q23WD0XB6ED"
+            "eventGroupId": "01MAE3AD7K657H9AWKRSQRMDQH"
           },
           "options": {
             "internal": true
@@ -1168,13 +1168,13 @@
         {
           "name": "tax.tax-rate-rule.created",
           "data": {
-            "id": "txrule_01M7ZCGA7TSE7YKK6T1V6202MV"
+            "id": "txrule_01MAE3AD7YE7YV9V9X253PQY11"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_rate_rule",
             "action": "created",
-            "eventGroupId": "01M7ZCGA7EHGMW0Q23WD0XB6ED"
+            "eventGroupId": "01MAE3AD7K657H9AWKRSQRMDQH"
           },
           "options": {
             "internal": true
@@ -1207,7 +1207,7 @@
     },
     "body": {
       "tax_rate": {
-        "id": "txr_01M7ZCGA5HKNPE3KX6056Z49Z8",
+        "id": "txr_01MAE3AD60TTPFMDKD5EY7BQJ3",
         "rules": []
       }
     }
@@ -1225,13 +1225,13 @@
         {
           "name": "tax.tax-rate-rule.deleted",
           "data": {
-            "id": "txrule_01M7ZCGA7TSE7YKK6T1V6202MV"
+            "id": "txrule_01MAE3AD7YE7YV9V9X253PQY11"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_rate_rule",
             "action": "deleted",
-            "eventGroupId": "01M7ZCGA84FTB9RC41FPKWJYW4"
+            "eventGroupId": "01MAE3AD85D5M841F1DPEAM85Y"
           },
           "options": {
             "internal": true
@@ -1303,17 +1303,17 @@
     },
     "body": {
       "tax_rate": {
-        "id": "txr_01M7ZCGA5HKNPE3KX6056Z49Z8",
+        "id": "txr_01MAE3AD60TTPFMDKD5EY7BQJ3",
         "rules": [
           {
-            "id": "txrule_01M7ZCGA926B21RKGQH1AHW23E",
+            "id": "txrule_01MAE3AD8RCK227GXB78TX8R2R",
             "metadata": null,
             "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
-            "tax_rate_id": "txr_01M7ZCGA5HKNPE3KX6056Z49Z8",
+            "tax_rate_id": "txr_01MAE3AD60TTPFMDKD5EY7BQJ3",
             "reference": "shipping_option",
             "reference_id": "so_1",
-            "created_at": "2026-11-21T15:44:53.026Z",
-            "updated_at": "2026-11-21T15:44:53.026Z",
+            "created_at": "2026-12-22T05:24:22.424Z",
+            "updated_at": "2026-12-22T05:24:22.424Z",
             "deleted_at": null
           }
         ]
@@ -1333,13 +1333,13 @@
         {
           "name": "tax.tax-rate-rule.created",
           "data": {
-            "id": "txrule_01M7ZCGA926B21RKGQH1AHW23E"
+            "id": "txrule_01MAE3AD8RCK227GXB78TX8R2R"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_rate_rule",
             "action": "created",
-            "eventGroupId": "01M7ZCGA91F56GK2SV0TNKKAKB"
+            "eventGroupId": "01MAE3AD8PQA0E7FWBA3QFEGT2"
           },
           "options": {
             "internal": true
@@ -1372,7 +1372,7 @@
     },
     "body": {
       "type": "invalid_data",
-      "message": "Tax rate rule with tax_rate_id: txr_01M7ZCGA5HKNPE3KX6056Z49Z8, reference_id: so_1, already exists."
+      "message": "Tax rate rule with tax_rate_id: txr_01MAE3AD60TTPFMDKD5EY7BQJ3, reference_id: so_1, already exists."
     }
   },
   "events__rule_add_dup": {
@@ -1449,11 +1449,11 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "txrule_01M7ZCGA926B21RKGQH1AHW23E",
+      "id": "txrule_01MAE3AD8RCK227GXB78TX8R2R",
       "object": "tax_rate_rule",
       "deleted": true,
       "parent": {
-        "id": "txr_01M7ZCGA5HKNPE3KX6056Z49Z8",
+        "id": "txr_01MAE3AD60TTPFMDKD5EY7BQJ3",
         "rules": []
       }
     }
@@ -1471,13 +1471,13 @@
         {
           "name": "tax.tax-rate-rule.deleted",
           "data": {
-            "id": "txrule_01M7ZCGA926B21RKGQH1AHW23E"
+            "id": "txrule_01MAE3AD8RCK227GXB78TX8R2R"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_rate_rule",
             "action": "deleted",
-            "eventGroupId": "01M7ZCGA9M0SEYYGJPACG8ABGF"
+            "eventGroupId": "01MAE3AD983C3C2B6HQXVWAH9F"
           },
           "options": {
             "internal": true
@@ -1513,7 +1513,7 @@
       "object": "tax_rate_rule",
       "deleted": true,
       "parent": {
-        "id": "txr_01M7ZCGA5HKNPE3KX6056Z49Z8"
+        "id": "txr_01MAE3AD60TTPFMDKD5EY7BQJ3"
       }
     }
   },
@@ -1552,7 +1552,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "txr_01M7ZCGA5HKNPE3KX6056Z49Z8",
+      "id": "txr_01MAE3AD60TTPFMDKD5EY7BQJ3",
       "object": "tax_rate",
       "deleted": true
     }
@@ -1570,13 +1570,13 @@
         {
           "name": "tax.tax-rate.deleted",
           "data": {
-            "id": "txr_01M7ZCGA5HKNPE3KX6056Z49Z8"
+            "id": "txr_01MAE3AD60TTPFMDKD5EY7BQJ3"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_rate",
             "action": "deleted",
-            "eventGroupId": "01M7ZCGAA6NMQZNQD6WAK0WRVE"
+            "eventGroupId": "01MAE3AD9PSX2JW64FB1GNK29F"
           },
           "options": {
             "internal": true
@@ -1585,13 +1585,13 @@
         {
           "name": "tax.tax-rate-rule.updated",
           "data": {
-            "id": "txrule_01M7ZCGA5JZPPNA5KTG6JCDMB9"
+            "id": "txrule_01MAE3AD60M6QE15EDP3KFNJ58"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_rate_rule",
             "action": "updated",
-            "eventGroupId": "01M7ZCGAA6NMQZNQD6WAK0WRVE"
+            "eventGroupId": "01MAE3AD9PSX2JW64FB1GNK29F"
           },
           "options": {
             "internal": true
@@ -1600,13 +1600,13 @@
         {
           "name": "tax.tax-rate-rule.updated",
           "data": {
-            "id": "txrule_01M7ZCGA5JN58SGHA5JT8J24SQ"
+            "id": "txrule_01MAE3AD60B93CYFPB4VC7VEJJ"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_rate_rule",
             "action": "updated",
-            "eventGroupId": "01M7ZCGAA6NMQZNQD6WAK0WRVE"
+            "eventGroupId": "01MAE3AD9PSX2JW64FB1GNK29F"
           },
           "options": {
             "internal": true
@@ -1615,13 +1615,13 @@
         {
           "name": "tax.tax-rate-rule.updated",
           "data": {
-            "id": "txrule_01M7ZCGA7TSE7YKK6T1V6202MV"
+            "id": "txrule_01MAE3AD7YE7YV9V9X253PQY11"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_rate_rule",
             "action": "updated",
-            "eventGroupId": "01M7ZCGAA6NMQZNQD6WAK0WRVE"
+            "eventGroupId": "01MAE3AD9PSX2JW64FB1GNK29F"
           },
           "options": {
             "internal": true
@@ -1630,13 +1630,13 @@
         {
           "name": "tax.tax-rate-rule.updated",
           "data": {
-            "id": "txrule_01M7ZCGA926B21RKGQH1AHW23E"
+            "id": "txrule_01MAE3AD8RCK227GXB78TX8R2R"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_rate_rule",
             "action": "updated",
-            "eventGroupId": "01M7ZCGAA6NMQZNQD6WAK0WRVE"
+            "eventGroupId": "01MAE3AD9PSX2JW64FB1GNK29F"
           },
           "options": {
             "internal": true
@@ -1680,7 +1680,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "txreg_01M7ZCGA0KWB38GM3NS0BCVZ5H",
+      "id": "txreg_01MAE3AD21ZW6HCYSHD9GBHGF3",
       "object": "tax_region",
       "deleted": true
     }
@@ -1698,13 +1698,13 @@
         {
           "name": "tax.tax-region.deleted",
           "data": {
-            "id": "txreg_01M7ZCGA0KWB38GM3NS0BCVZ5H"
+            "id": "txreg_01MAE3AD21ZW6HCYSHD9GBHGF3"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_region",
             "action": "deleted",
-            "eventGroupId": "01M7ZCGAANMH37E38TY7H2DKPN"
+            "eventGroupId": "01MAE3ADA10EN2VFG7SNBVC4JW"
           },
           "options": {
             "internal": true
@@ -1713,13 +1713,13 @@
         {
           "name": "tax.tax-region.deleted",
           "data": {
-            "id": "txreg_01M7ZCGA3HFT4WZNDJ5CVB06FW"
+            "id": "txreg_01MAE3AD3PA1QZGR2F3AK4HYW3"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_region",
             "action": "deleted",
-            "eventGroupId": "01M7ZCGAANMH37E38TY7H2DKPN"
+            "eventGroupId": "01MAE3ADA10EN2VFG7SNBVC4JW"
           },
           "options": {
             "internal": true
@@ -1728,13 +1728,13 @@
         {
           "name": "tax.tax-rate.deleted",
           "data": {
-            "id": "txr_01M7ZCGA0SMCAXJ8FMMF0YC6GV"
+            "id": "txr_01MAE3AD2ABSA2294RDQ1E6B5K"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_rate",
             "action": "deleted",
-            "eventGroupId": "01M7ZCGAANMH37E38TY7H2DKPN"
+            "eventGroupId": "01MAE3ADA10EN2VFG7SNBVC4JW"
           },
           "options": {
             "internal": true
@@ -1743,13 +1743,13 @@
         {
           "name": "tax.tax-rate.updated",
           "data": {
-            "id": "txr_01M7ZCGA5HKNPE3KX6056Z49Z8"
+            "id": "txr_01MAE3AD60TTPFMDKD5EY7BQJ3"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_rate",
             "action": "updated",
-            "eventGroupId": "01M7ZCGAANMH37E38TY7H2DKPN"
+            "eventGroupId": "01MAE3ADA10EN2VFG7SNBVC4JW"
           },
           "options": {
             "internal": true
@@ -1758,13 +1758,13 @@
         {
           "name": "tax.tax-rate.deleted",
           "data": {
-            "id": "txr_01M7ZCGA3MYEH6TE0QWSZ19A4J"
+            "id": "txr_01MAE3AD42MYSXEDFDD9HQ6QQH"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_rate",
             "action": "deleted",
-            "eventGroupId": "01M7ZCGAANMH37E38TY7H2DKPN"
+            "eventGroupId": "01MAE3ADA10EN2VFG7SNBVC4JW"
           },
           "options": {
             "internal": true
@@ -1773,13 +1773,13 @@
         {
           "name": "tax.tax-rate-rule.updated",
           "data": {
-            "id": "txrule_01M7ZCGA5JZPPNA5KTG6JCDMB9"
+            "id": "txrule_01MAE3AD60M6QE15EDP3KFNJ58"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_rate_rule",
             "action": "updated",
-            "eventGroupId": "01M7ZCGAANMH37E38TY7H2DKPN"
+            "eventGroupId": "01MAE3ADA10EN2VFG7SNBVC4JW"
           },
           "options": {
             "internal": true
@@ -1788,13 +1788,13 @@
         {
           "name": "tax.tax-rate-rule.updated",
           "data": {
-            "id": "txrule_01M7ZCGA5JN58SGHA5JT8J24SQ"
+            "id": "txrule_01MAE3AD60B93CYFPB4VC7VEJJ"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_rate_rule",
             "action": "updated",
-            "eventGroupId": "01M7ZCGAANMH37E38TY7H2DKPN"
+            "eventGroupId": "01MAE3ADA10EN2VFG7SNBVC4JW"
           },
           "options": {
             "internal": true
@@ -1803,13 +1803,13 @@
         {
           "name": "tax.tax-rate-rule.updated",
           "data": {
-            "id": "txrule_01M7ZCGA7TSE7YKK6T1V6202MV"
+            "id": "txrule_01MAE3AD7YE7YV9V9X253PQY11"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_rate_rule",
             "action": "updated",
-            "eventGroupId": "01M7ZCGAANMH37E38TY7H2DKPN"
+            "eventGroupId": "01MAE3ADA10EN2VFG7SNBVC4JW"
           },
           "options": {
             "internal": true
@@ -1818,13 +1818,13 @@
         {
           "name": "tax.tax-rate-rule.updated",
           "data": {
-            "id": "txrule_01M7ZCGA926B21RKGQH1AHW23E"
+            "id": "txrule_01MAE3AD8RCK227GXB78TX8R2R"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_rate_rule",
             "action": "updated",
-            "eventGroupId": "01M7ZCGAANMH37E38TY7H2DKPN"
+            "eventGroupId": "01MAE3ADA10EN2VFG7SNBVC4JW"
           },
           "options": {
             "internal": true
@@ -1871,7 +1871,7 @@
       "tax_region": {
         "country_code": "gb",
         "province_code": null,
-        "id": "txreg_01M7ZCGABFCPHTS6MJZRMAPGJG",
+        "id": "txreg_01MAE3ADAP5ZNMWPKQV079T16K",
         "tax_rates": []
       }
     }
@@ -1889,13 +1889,13 @@
         {
           "name": "tax.tax-region.created",
           "data": {
-            "id": "txreg_01M7ZCGABFCPHTS6MJZRMAPGJG"
+            "id": "txreg_01MAE3ADAP5ZNMWPKQV079T16K"
           },
           "metadata": {
             "source": "tax",
             "object": "tax_region",
             "action": "created",
-            "eventGroupId": "01M7ZCGABDS6BX85JHZ4BQBZW8"
+            "eventGroupId": "01MAE3ADAKQTMM6C0CWH7C9NZH"
           },
           "options": {
             "internal": true
@@ -1944,7 +1944,7 @@
           "country_code": "gb",
           "province_code": null,
           "provider_id": "tp_system",
-          "id": "txreg_01M7ZCGABFCPHTS6MJZRMAPGJG"
+          "id": "txreg_01MAE3ADAP5ZNMWPKQV079T16K"
         },
         {
           "country_code": "it",

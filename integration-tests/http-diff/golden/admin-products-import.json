@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUyMjgsImV4cCI6MTc5NTM2MTYyOH0.Md0apqIUkBmtHztWvyk5DJrRHCI3tv1seOMlW0YuD3E"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY4ODMsImV4cCI6MTc5ODAwMzI4M30.PDmuKWA6nR60t7cDXzXx3RKUMoRU36lzi3j6WsFqAVo"
     }
   },
   "up_good": {
@@ -26,8 +26,8 @@
     "body": {
       "files": [
         {
-          "id": "1795275228381-up_good.csv",
-          "url": "http://localhost:9000/static/1795275228381-up_good.csv"
+          "id": "1797916883425-up_good.csv",
+          "url": "http://localhost:9000/static/1797916883425-up_good.csv"
         }
       ]
     }
@@ -43,7 +43,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "transaction_id": "auto-01M7ZBW171B1081W4C5AZZC5JR",
+      "transaction_id": "auto-01MAE34YF4R0TEHEKPBWFYV1ZD",
       "summary": {
         "toCreate": 1,
         "toUpdate": 1
@@ -90,7 +90,7 @@
     "body": {
       "notifications": [
         {
-          "id": "noti_01M7ZBW1D9A4WQFC6EVYHNTDP6",
+          "id": "noti_01MAE34YN4DHND2QYPPTKR6A26",
           "to": "user_01M70Y01SPRY6AWYTJKZK9YEES",
           "channel": "feed",
           "template": "admin-ui",
@@ -119,7 +119,7 @@
     "body": {
       "products": [
         {
-          "id": "prod_01M7ZBW1A0JQTY4W3VZFQ42GHZ",
+          "id": "prod_01MAE34YHKK45T2GZXYXZXZ31G",
           "title": "Import Cap",
           "status": "published",
           "description": "A cap, imported",
@@ -128,7 +128,7 @@
           },
           "variants": [
             {
-              "id": "variant_01M7ZBW1BE45P602Z6RC11HMCP",
+              "id": "variant_01MAE34YJXT1TT1YZM2SGBB7PK",
               "title": "One Size",
               "sku": "IMP-CAP-1",
               "barcode": null,
@@ -147,9 +147,9 @@
               "metadata": null,
               "variant_rank": 0,
               "thumbnail": null,
-              "product_id": "prod_01M7ZBW1A0JQTY4W3VZFQ42GHZ",
-              "created_at": "2026-11-21T15:33:48.527Z",
-              "updated_at": "2026-11-21T15:33:48.527Z",
+              "product_id": "prod_01MAE34YHKK45T2GZXYXZXZ31G",
+              "created_at": "2026-12-22T05:21:23.549Z",
+              "updated_at": "2026-12-22T05:21:23.549Z",
               "deleted_at": null,
               "options": [
                 {
@@ -158,17 +158,17 @@
               ],
               "prices": [
                 {
-                  "id": "price_01M7ZBW1C01FG7TT33C8TV63BC",
+                  "id": "price_01MAE34YKHZ11PEE27X4C5DM8Z",
                   "amount": 15,
                   "currency_code": "eur",
-                  "variant_id": "variant_01M7ZBW1BE45P602Z6RC11HMCP",
+                  "variant_id": "variant_01MAE34YJXT1TT1YZM2SGBB7PK",
                   "rules": {}
                 },
                 {
-                  "id": "price_01M7ZBW1C0CK1JNSXQP1226Z2K",
+                  "id": "price_01MAE34YKHV58TDJ2PTBKX4AGR",
                   "amount": 14,
                   "currency_code": "eur",
-                  "variant_id": "variant_01M7ZBW1BE45P602Z6RC11HMCP",
+                  "variant_id": "variant_01MAE34YJXT1TT1YZM2SGBB7PK",
                   "rules": {}
                 }
               ]
@@ -176,12 +176,12 @@
           ],
           "options": [
             {
-              "id": "opt_01M7ZBW1A0YPZKV8SEG8MJXNMT",
+              "id": "opt_01MAE34YHKV8WBCXZ7MCF0VM4B",
               "title": "Size",
               "is_exclusive": true,
               "metadata": null,
-              "created_at": "2026-11-21T15:33:48.481Z",
-              "updated_at": "2026-11-21T15:33:48.481Z",
+              "created_at": "2026-12-22T05:21:23.508Z",
+              "updated_at": "2026-12-22T05:21:23.508Z",
               "deleted_at": null,
               "values": [
                 {
@@ -235,11 +235,11 @@
             "thumbnail": null,
             "product_id": "prod_01M70XZZZ49MK9W0NV0YSF74CE",
             "created_at": "2026-11-09T19:54:05.200Z",
-            "updated_at": "2026-11-21T15:33:48.537Z",
+            "updated_at": "2026-12-22T05:21:23.579Z",
             "deleted_at": null,
             "prices": [
               {
-                "id": "price_01M7ZBW1CJ2FC026HW3PFMNVQP",
+                "id": "price_01MAE34YMJXAP52RHVGPZZA0P0",
                 "amount": 30,
                 "currency_code": "eur",
                 "variant_id": "variant_01M70Y000G904MD1KJ0SDSRS44",
@@ -264,8 +264,8 @@
     "body": {
       "files": [
         {
-          "id": "1795275228703-up_bad_col.csv",
-          "url": "http://localhost:9000/static/1795275228703-up_bad_col.csv"
+          "id": "1797916883748-up_bad_col.csv",
+          "url": "http://localhost:9000/static/1797916883748-up_bad_col.csv"
         }
       ]
     }
@@ -298,8 +298,8 @@
     "body": {
       "files": [
         {
-          "id": "1795275228753-up_bad_quote.csv",
-          "url": "http://localhost:9000/static/1795275228753-up_bad_quote.csv"
+          "id": "1797916883767-up_bad_quote.csv",
+          "url": "http://localhost:9000/static/1797916883767-up_bad_quote.csv"
         }
       ]
     }
@@ -332,8 +332,8 @@
     "body": {
       "files": [
         {
-          "id": "1795275228788-up_no_title.csv",
-          "url": "http://localhost:9000/static/1795275228788-up_no_title.csv"
+          "id": "1797916883782-up_no_title.csv",
+          "url": "http://localhost:9000/static/1797916883782-up_no_title.csv"
         }
       ]
     }
@@ -379,7 +379,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "transaction_id": "auto-01M7ZBW1MSHY4GGQW6H23EKK06",
+      "transaction_id": "auto-01MAE34YTWJ1VXWPFG8K10V7HA",
       "summary": {
         "toCreate": 1,
         "toUpdate": 0
@@ -411,14 +411,14 @@
     "body": {
       "notifications": [
         {
-          "id": "noti_01M7ZBW1D9A4WQFC6EVYHNTDP6",
+          "id": "noti_01MAE34YN4DHND2QYPPTKR6A26",
           "data": {
             "title": "Product import",
             "description": "Product import of file up_good.csv completed successfully!"
           }
         },
         {
-          "id": "noti_01M7ZBW1RVTP84JY180VDGR96G",
+          "id": "noti_01MAE34YYFXKZZ1JY8GGGQ0JYM",
           "data": {
             "title": "Product import",
             "description": "Product import of file legacy.csv completed successfully!"
@@ -443,12 +443,12 @@
     "body": {
       "products": [
         {
-          "id": "prod_01M7ZBW1P6PX3X2P33G4K6N6KP",
+          "id": "prod_01MAE34YWFX2N3YHEVVAB5P3VA",
           "title": "Legacy Mug",
           "status": "published",
           "variants": [
             {
-              "id": "variant_01M7ZBW1Q2HHZ0Y7WJQGK8YX6H",
+              "id": "variant_01MAE34YXBWJXHBWWFJHAWDWSS",
               "title": "Standard",
               "sku": "MUG-1",
               "barcode": null,
@@ -467,16 +467,16 @@
               "metadata": null,
               "variant_rank": 0,
               "thumbnail": null,
-              "product_id": "prod_01M7ZBW1P6PX3X2P33G4K6N6KP",
-              "created_at": "2026-11-21T15:33:48.899Z",
-              "updated_at": "2026-11-21T15:33:48.899Z",
+              "product_id": "prod_01MAE34YWFX2N3YHEVVAB5P3VA",
+              "created_at": "2026-12-22T05:21:23.883Z",
+              "updated_at": "2026-12-22T05:21:23.883Z",
               "deleted_at": null,
               "prices": [
                 {
-                  "id": "price_01M7ZBW1QVCTZDYGPQEK0DD0XG",
+                  "id": "price_01MAE34YXXTJSJANZZQBB7MS5S",
                   "amount": 9,
                   "currency_code": "eur",
-                  "variant_id": "variant_01M7ZBW1Q2HHZ0Y7WJQGK8YX6H",
+                  "variant_id": "variant_01MAE34YXBWJXHBWWFJHAWDWSS",
                   "rules": {}
                 }
               ]

@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzU0OTEsImV4cCI6MTc5NTM2MTg5MX0.i4kKlgCweA_Wh2C4pDaI4DMtdI5qqEWklyU-wPBvE_c"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTczOTQsImV4cCI6MTc5ODAwMzc5NH0.xnse0Ux8v2MeUyLmTf8tQgxveWgRxinxfoRn6u2JnHA"
     }
   },
   "factors_empty": {
@@ -39,7 +39,7 @@
     },
     "body": {
       "mfa_factor": {
-        "id": "authmfa_01M7ZC42N0Q7H57K878QH4YS6T",
+        "id": "authmfa_01MAE3MHSCH4TBQ1M63Q2CRSNP",
         "auth_identity_id": "authid_01M70Y01VANH9W8XESKQM685FJ",
         "provider": "totp",
         "status": "pending",
@@ -48,8 +48,8 @@
           "label": "Admin device"
         }
       },
-      "secret": "BXVDFIJEEU2N4MDAY552JOWI45FOVJRP",
-      "otpauth_url": "otpauth://totp/Medusa:Admin%20device?secret=BXVDFIJEEU2N4MDAY552JOWI45FOVJRP&issuer=Medusa"
+      "secret": "XX7DGH766UBF5OKFFLYGHWHFDJQY3ACI",
+      "otpauth_url": "otpauth://totp/Medusa:Admin%20device?secret=XX7DGH766UBF5OKFFLYGHWHFDJQY3ACI&issuer=Medusa"
     }
   },
   "enroll_duplicate": {
@@ -109,8 +109,8 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "type": "not_allowed",
-      "message": "Recovery codes require an enabled MFA factor"
+      "type": "invalid_data",
+      "message": "Invalid request: Field 'method' is required; Field 'code' is required"
     }
   },
   "verify": {
@@ -125,7 +125,7 @@
     },
     "body": {
       "mfa_factor": {
-        "id": "authmfa_01M7ZC42N0Q7H57K878QH4YS6T",
+        "id": "authmfa_01MAE3MHSCH4TBQ1M63Q2CRSNP",
         "auth_identity_id": "authid_01M70Y01VANH9W8XESKQM685FJ",
         "auth_identity": {
           "id": "authid_01M70Y01VANH9W8XESKQM685FJ"
@@ -136,10 +136,52 @@
           "label": "Admin device",
           "device": "phone"
         },
-        "created_at": "2026-11-21T15:38:12.000Z",
-        "updated_at": "2026-11-21T15:38:12.000Z",
+        "created_at": "2026-12-22T05:29:54.732Z",
+        "updated_at": "2026-12-22T05:29:54.802Z",
         "deleted_at": null
-      }
+      },
+      "recovery_codes": [
+        "0889-b08a-7a73-078e-b57e-0756-a172-f2e2",
+        "deab-d2cc-733b-01ed-96fb-97f5-9519-fc46",
+        "64df-4c3b-fc81-8a14-058a-dcb2-24ac-d823",
+        "6525-9e31-9239-91f2-b2c3-145b-387d-388f",
+        "051d-60af-f4f8-da6c-3dc3-f955-abb1-5d6c",
+        "f61b-4e55-377a-22ab-4127-e4ad-1466-c9a9",
+        "0889-ede7-259b-3e6c-ae90-8d65-33d2-a46d",
+        "eb15-70b3-35bc-59d3-ee61-f912-81b5-3d35",
+        "94d4-6a3a-bc79-fe1b-28f5-3de3-66d1-46aa",
+        "9cd0-0c68-14c4-45a4-9f56-0b42-254f-8645"
+      ]
+    }
+  },
+  "recovery_no_code": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "invalid_data",
+      "message": "Invalid request: Field 'method' is required; Field 'code' is required"
+    }
+  },
+  "recovery_used_code": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "not_allowed",
+      "message": "Invalid MFA verification code"
     }
   },
   "recovery": {
@@ -154,9 +196,9 @@
     },
     "body": {
       "recovery_codes": [
-        "1187-58f5-0a8b-9814-6304-d1e3-99f5-6ce5",
-        "e3fe-5b69-d9ae-eaa2-3011-ba2b-5e45-460f",
-        "6fc6-0348-0a20-7eb1-da3b-f155-9828-0ded"
+        "7c9c-cbd7-64c9-4d85-6af8-369f-2b64-937f",
+        "450b-c2b3-f992-5259-898a-c0a6-ead6-95ab",
+        "a39e-dca4-b37a-a4b2-a149-6730-0a1a-bf0a"
       ]
     }
   },
@@ -188,7 +230,7 @@
     "body": {
       "mfa_factors": [
         {
-          "id": "authmfa_01M7ZC42N0Q7H57K878QH4YS6T",
+          "id": "authmfa_01MAE3MHSCH4TBQ1M63Q2CRSNP",
           "auth_identity_id": "authid_01M70Y01VANH9W8XESKQM685FJ",
           "auth_identity": {
             "id": "authid_01M70Y01VANH9W8XESKQM685FJ"
@@ -199,8 +241,8 @@
             "label": "Admin device",
             "device": "phone"
           },
-          "created_at": "2026-11-21T15:38:12.000Z",
-          "updated_at": "2026-11-21T15:38:12.075Z",
+          "created_at": "2026-12-22T05:29:54.732Z",
+          "updated_at": "2026-12-22T05:29:55.640Z",
           "deleted_at": null
         }
       ]
@@ -219,20 +261,20 @@
     "body": {
       "mfa_required": true,
       "mfa_challenge": {
-        "id": "authmfachal_01M7ZC42VQ26S5SXS58VMRPGJT",
+        "id": "authmfachal_01MAE3MJY8N58HB25XC3JG8YE5",
         "auth_identity_id": "authid_01M70Y01VANH9W8XESKQM685FJ",
         "auth_provider": "emailpass",
         "methods": [
           "totp",
           "recovery_code"
         ],
-        "expires_at": "2026-11-21T15:43:12.215Z",
+        "expires_at": "2026-12-22T05:34:55.912Z",
         "attempts": 0,
         "max_attempts": 5,
         "completed_at": null,
         "metadata": null
       },
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJ1c2VyIiwiYXV0aF9pZGVudGl0eV9pZCI6ImF1dGhpZF8wMU03MFkwMVZBTkg5VzhYRVNLUU02ODVGSiIsImF1dGhfcHJvdmlkZXIiOiJlbWFpbHBhc3MiLCJtZmFfZW5hYmxlZCI6dHJ1ZSwibWZhX2NoYWxsZW5nZV9jb21wbGV0ZWRfYXQiOm51bGwsImFwcF9tZXRhZGF0YSI6e30sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzU0OTIsImV4cCI6MTc5NTM2MTg5Mn0.ICKStre423gztHRI1cxyMKhZbLtwQAz6EQ701CZXzWE"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJ1c2VyIiwiYXV0aF9pZGVudGl0eV9pZCI6ImF1dGhpZF8wMU03MFkwMVZBTkg5VzhYRVNLUU02ODVGSiIsImF1dGhfcHJvdmlkZXIiOiJlbWFpbHBhc3MiLCJtZmFfZW5hYmxlZCI6dHJ1ZSwibWZhX2NoYWxsZW5nZV9jb21wbGV0ZWRfYXQiOm51bGwsIm1mYV9jaGFsbGVuZ2VfaWQiOiJhdXRobWZhY2hhbF8wMU1BRTNNSlk4TjU4SEIyNVhDM0pHOFlFNSIsImFwcF9tZXRhZGF0YSI6e30sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTczOTUsImV4cCI6MTc5ODAwMzc5NX0.LxJZSzRlOEsj0YuhyJobBEitu8LogKFPHIAFVOwJjGI"
     }
   },
   "me_partial": {
@@ -290,7 +332,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOnRydWUsIm1mYV9jaGFsbGVuZ2VfY29tcGxldGVkX2F0IjoiMjAyNi0xMS0yMVQxNTozODoxMi4yODJaIiwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzU0OTIsImV4cCI6MTc5NTM2MTg5Mn0.RceRA0ItlVa_alDUAkuj8D2PjH-TbXpu-tKHsZG8jRk"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOnRydWUsIm1mYV9jaGFsbGVuZ2VfY29tcGxldGVkX2F0IjoiMjAyNi0xMi0yMlQwNToyOTo1Ni4wMTNaIiwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTczOTYsImV4cCI6MTc5ODAwMzc5Nn0.SiwNI33idGSeWCZ4APKT3S-OkXbsVgaF2jCbd_da4To"
     }
   },
   "challenge_again": {
@@ -337,20 +379,35 @@
     "body": {
       "mfa_required": true,
       "mfa_challenge": {
-        "id": "authmfachal_01M7ZC42ZK4NEKFN6JHYJAGS9P",
+        "id": "authmfachal_01MAE3MK5FZXFY297HVN8VZ1AM",
         "auth_identity_id": "authid_01M70Y01VANH9W8XESKQM685FJ",
         "auth_provider": "emailpass",
         "methods": [
           "totp",
           "recovery_code"
         ],
-        "expires_at": "2026-11-21T15:43:12.339Z",
+        "expires_at": "2026-12-22T05:34:56.144Z",
         "attempts": 0,
         "max_attempts": 5,
         "completed_at": null,
         "metadata": null
       },
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJ1c2VyIiwiYXV0aF9pZGVudGl0eV9pZCI6ImF1dGhpZF8wMU03MFkwMVZBTkg5VzhYRVNLUU02ODVGSiIsImF1dGhfcHJvdmlkZXIiOiJlbWFpbHBhc3MiLCJtZmFfZW5hYmxlZCI6dHJ1ZSwibWZhX2NoYWxsZW5nZV9jb21wbGV0ZWRfYXQiOm51bGwsImFwcF9tZXRhZGF0YSI6e30sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzU0OTIsImV4cCI6MTc5NTM2MTg5Mn0.ICKStre423gztHRI1cxyMKhZbLtwQAz6EQ701CZXzWE"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJ1c2VyIiwiYXV0aF9pZGVudGl0eV9pZCI6ImF1dGhpZF8wMU03MFkwMVZBTkg5VzhYRVNLUU02ODVGSiIsImF1dGhfcHJvdmlkZXIiOiJlbWFpbHBhc3MiLCJtZmFfZW5hYmxlZCI6dHJ1ZSwibWZhX2NoYWxsZW5nZV9jb21wbGV0ZWRfYXQiOm51bGwsIm1mYV9jaGFsbGVuZ2VfaWQiOiJhdXRobWZhY2hhbF8wMU1BRTNNSzVGWlhGWTI5N0hWTjhWWjFBTSIsImFwcF9tZXRhZGF0YSI6e30sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTczOTYsImV4cCI6MTc5ODAwMzc5Nn0.ff25OaqUmgBuSWeCYdpMuoV-Hdzteb8EuTc0Z2vJhWU"
+    }
+  },
+  "challenge_other_token": {
+    "status": 404,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "not_found",
+      "message": "MFA challenge with id \"authmfachal_01MAE3MK5FZXFY297HVN8VZ1AM\" was not found"
     }
   },
   "challenge_totp": {
@@ -364,7 +421,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOnRydWUsIm1mYV9jaGFsbGVuZ2VfY29tcGxldGVkX2F0IjoiMjAyNi0xMS0yMVQxNTozODoxMi4zNDJaIiwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzU0OTIsImV4cCI6MTc5NTM2MTg5Mn0.T36aXyE087UdwIVVyk81qt8PP8oX0tB9dZ38fhTXWeo"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOnRydWUsIm1mYV9jaGFsbGVuZ2VfY29tcGxldGVkX2F0IjoiMjAyNi0xMi0yMlQwNToyOTo1Ni4yMzFaIiwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTczOTYsImV4cCI6MTc5ODAwMzc5Nn0.LH_BtT_YSoyU-6vAVd6MP1Z8-fFmUHJqAFxeWb-jONU"
     }
   },
   "challenge_missing": {
@@ -394,7 +451,7 @@
     },
     "body": {
       "mfa_factor": {
-        "id": "authmfa_01M7ZC42N0Q7H57K878QH4YS6T",
+        "id": "authmfa_01MAE3MHSCH4TBQ1M63Q2CRSNP",
         "auth_identity_id": "authid_01M70Y01VANH9W8XESKQM685FJ",
         "auth_identity": {
           "id": "authid_01M70Y01VANH9W8XESKQM685FJ"
@@ -405,8 +462,8 @@
           "label": "Admin device",
           "device": "phone"
         },
-        "created_at": "2026-11-21T15:38:12.000Z",
-        "updated_at": "2026-11-21T15:38:12.348Z",
+        "created_at": "2026-12-22T05:29:54.732Z",
+        "updated_at": "2026-12-22T05:29:56.241Z",
         "deleted_at": null
       }
     }
@@ -437,7 +494,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzU0OTIsImV4cCI6MTc5NTM2MTg5Mn0.rYfbgTeiJJLbgbdV0oivFojBbFm_dZiDWSaiqbhrZ74"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTczOTYsImV4cCI6MTc5ODAwMzc5Nn0.ah65q-p4hSnnqRRu-vc7Zbm-XxE3lHOfW-1Q2fqM8_Y"
     }
   },
   "verification_request": {
@@ -457,15 +514,15 @@
         "entity_type": "email",
         "code_provider": "token",
         "verified_at": null,
-        "requested_at": "2026-11-21T15:38:12.426Z",
+        "requested_at": "2026-12-22T05:29:56.301Z",
         "provider_metadata": {
-          "token_hash": "62dcfa030bd765de70fc3577b1bcdd3ffe5813bd031fb88ce6465886665537f1"
+          "token_hash": "aa27d2c8c4edaf553b95adacb8fc4415b8536f5fc1c454c584440c1f6a47f6b6"
         },
         "metadata": {},
-        "created_at": "2026-11-21T15:38:12.426Z",
-        "updated_at": "2026-11-21T15:38:12.426Z",
+        "created_at": "2026-12-22T05:29:56.302Z",
+        "updated_at": "2026-12-22T05:29:56.302Z",
         "deleted_at": null,
-        "id": "authver_01M7ZC432ADXNGHP4HND9SNCKF"
+        "id": "authver_01MAE3MKAEP7GMRGDSEDE289CN"
       }
     }
   },
@@ -489,15 +546,15 @@
         "entity_type": "email",
         "code_provider": "token",
         "verified_at": null,
-        "requested_at": "2026-11-21T15:38:12.455Z",
+        "requested_at": "2026-12-22T05:29:56.308Z",
         "provider_metadata": {
-          "token_hash": "8e44157cdea728b6f8bf3f635b347e48e75ac0a0d8df4d1fed319d0e9fc28a3d"
+          "token_hash": "5581a3f4e3e3fb9a9dbb7e1766500fadefb99fac80420ec5c39fae734bf164d3"
         },
         "metadata": {},
-        "created_at": "2026-11-21T15:38:12.426Z",
-        "updated_at": "2026-11-21T15:38:12.456Z",
+        "created_at": "2026-12-22T05:29:56.302Z",
+        "updated_at": "2026-12-22T05:29:56.309Z",
         "deleted_at": null,
-        "id": "authver_01M7ZC432ADXNGHP4HND9SNCKF"
+        "id": "authver_01MAE3MKAEP7GMRGDSEDE289CN"
       }
     }
   },

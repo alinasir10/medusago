@@ -373,6 +373,23 @@
   "path": "/admin/orders/{{complete.order.id}}/changes?status=requested&fields=id,status,change_type,description,requested_by,actions.action,actions.reference,actions.reference_id,actions.details"
  },
  {
+  "name": "token_changes",
+  "method": "POST",
+  "path": "/index-query",
+  "body": {
+   "mode": "graph",
+   "entity": "order_change",
+   "fields": [
+    "id",
+    "actions.details"
+   ],
+   "filters": {
+    "order_id": "{{complete.order.id}}",
+    "status": "requested"
+   }
+  }
+ },
+ {
   "name": "preview",
   "method": "GET",
   "bearer": "login",
@@ -436,7 +453,7 @@
    "x-publishable-api-key": "{{pk.api_key.token}}"
   },
   "body": {
-   "token": "{{changes.order_changes.0.actions.0.details.token}}"
+   "token": "{{token_changes.data.0.actions.0.details.token}}"
   }
  },
  {
@@ -482,6 +499,23 @@
   "path": "/admin/orders/{{complete.order.id}}/changes?status=requested&fields=id,status,actions.details"
  },
  {
+  "name": "token_changes2",
+  "method": "POST",
+  "path": "/index-query",
+  "body": {
+   "mode": "graph",
+   "entity": "order_change",
+   "fields": [
+    "id",
+    "actions.details"
+   ],
+   "filters": {
+    "order_id": "{{complete.order.id}}",
+    "status": "requested"
+   }
+  }
+ },
+ {
   "name": "decline",
   "method": "POST",
   "path": "/store/orders/{{complete.order.id}}/transfer/decline?fields=id,customer_id",
@@ -489,7 +523,7 @@
    "x-publishable-api-key": "{{pk.api_key.token}}"
   },
   "body": {
-   "token": "{{changes2.order_changes.0.actions.0.details.token}}"
+   "token": "{{token_changes2.data.0.actions.0.details.token}}"
   }
  },
  {

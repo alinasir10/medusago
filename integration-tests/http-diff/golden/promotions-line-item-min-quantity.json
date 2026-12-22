@@ -1,0 +1,612 @@
+{
+  "login": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTczNTYsImV4cCI6MTc5ODAwMzc1Nn0.puS42E47DtqFpVEN1_iRJle8gjfIHQSrdhf-1V7c-tg"
+    }
+  },
+  "pk": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "api_key": {
+        "id": "apk_01MAE3KCR82SQCA42J2PM2GQ2X",
+        "token": "pk_d22ff2cbe674da3dc7a2d174fc9d0c9925739592b2205d45e0085fed62328901",
+        "redacted": "pk_d22***901",
+        "title": "Store",
+        "type": "publishable",
+        "last_used_at": null,
+        "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
+        "revoked_by": null,
+        "revoked_at": null,
+        "created_at": "2026-12-22T05:29:16.808Z",
+        "updated_at": "2026-12-22T05:29:16.808Z",
+        "deleted_at": null
+      }
+    }
+  },
+  "channels": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "sales_channels": [
+        {
+          "id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
+          "name": "Default Sales Channel"
+        },
+        {
+          "id": "sc_01M70XZZXA6H8R3VPGTTWJMHK3",
+          "name": "Webshop"
+        }
+      ],
+      "count": 2,
+      "offset": 0,
+      "limit": 20
+    }
+  },
+  "link": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "api_key": {
+        "id": "apk_01MAE3KCR82SQCA42J2PM2GQ2X"
+      }
+    }
+  },
+  "regions": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "regions": [
+        {
+          "id": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9",
+          "name": "Europe"
+        },
+        {
+          "id": "reg_01M70XZZXEVGVSAJJZV0JE97QY",
+          "name": "United States"
+        }
+      ],
+      "count": 2,
+      "offset": 0,
+      "limit": 50
+    }
+  },
+  "products": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "products": [
+        {
+          "id": "prod_01M70XZZZ4QCEP179PD336GCSV",
+          "title": "Medusa Sweatpants",
+          "variants": [
+            {
+              "id": "variant_01M70Y000GM1QZKX7G9P8G7G1S",
+              "sku": "PANTS-L"
+            },
+            {
+              "id": "variant_01M70Y000GVS02WWBRV8TTXVZ4",
+              "sku": "PANTS-M"
+            }
+          ]
+        },
+        {
+          "id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
+          "title": "Medusa T-Shirt",
+          "variants": [
+            {
+              "id": "variant_01M70Y000GD1GFQ2A5BCFM4S8Q",
+              "sku": "SHIRT-S-BLACK"
+            },
+            {
+              "id": "variant_01M70Y000GR2HDG6AHJXMDD8MS",
+              "sku": "SHIRT-M-WHITE"
+            }
+          ]
+        }
+      ],
+      "count": 2,
+      "offset": 0,
+      "limit": 50
+    }
+  },
+  "create": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "promotion": {
+        "id": "promo_01MAE3KCT0JECFYNX2AJG9AM3Y",
+        "code": "MIN3",
+        "application_method": {
+          "id": "proappmet_01MAE3KCT18S86TXRWYZW70WSE",
+          "currency_code": null,
+          "max_quantity": null,
+          "line_item_min_quantity": 3,
+          "apply_to_quantity": null,
+          "buy_rules_min_quantity": null,
+          "type": "percentage",
+          "target_type": "items",
+          "allocation": "across",
+          "target_selection_strategy": "most_expensive_first",
+          "raw_value": {
+            "value": "10",
+            "precision": 20
+          },
+          "created_at": "2026-12-22T05:29:16.865Z",
+          "updated_at": "2026-12-22T05:29:16.865Z",
+          "deleted_at": null,
+          "promotion_id": "promo_01MAE3KCT0JECFYNX2AJG9AM3Y",
+          "value": 10
+        }
+      }
+    }
+  },
+  "zero": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "invalid_data",
+      "message": "Invalid request: Value for field 'application_method, line_item_min_quantity' too small, expected at least: '1'"
+    }
+  },
+  "decimal": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "invalid_data",
+      "message": "Invalid request: Expected type: 'int' for field 'application_method, line_item_min_quantity', got: '1.5'"
+    }
+  },
+  "order_target": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "invalid_data",
+      "message": "application_method.line_item_min_quantity is only allowed when application_method.target_type is 'items'"
+    }
+  },
+  "buyget": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "invalid_data",
+      "message": "application_method.line_item_min_quantity is not allowed for Promotion type of buyget, use buy_rules_min_quantity instead"
+    }
+  },
+  "cart": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "cart": {
+        "id": "cart_01MAE3KCWPPHVF05EWWH9ZFE33",
+        "total": 55,
+        "discount_total": 0,
+        "items": [
+          {
+            "id": "cali_01MAE3KCWQ3BJ2ZN8H5YD0HRZT",
+            "quantity": 2,
+            "adjustments": []
+          },
+          {
+            "id": "cali_01MAE3KCWQA6ZG3NFA5WJ1V9C3",
+            "quantity": 3,
+            "adjustments": []
+          }
+        ],
+        "promotions": []
+      }
+    }
+  },
+  "apply": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "cart": {
+        "id": "cart_01MAE3KCWPPHVF05EWWH9ZFE33",
+        "total": 51.4,
+        "discount_total": 3.6,
+        "items": [
+          {
+            "id": "cali_01MAE3KCWQ3BJ2ZN8H5YD0HRZT",
+            "quantity": 2,
+            "adjustments": []
+          },
+          {
+            "id": "cali_01MAE3KCWQA6ZG3NFA5WJ1V9C3",
+            "quantity": 3,
+            "adjustments": [
+              {
+                "code": "MIN3",
+                "amount": 3.6
+              }
+            ]
+          }
+        ],
+        "promotions": [
+          {
+            "code": "MIN3",
+            "id": "promo_01MAE3KCT0JECFYNX2AJG9AM3Y"
+          }
+        ]
+      }
+    }
+  },
+  "unset": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "promotion": {
+        "id": "promo_01MAE3KCT0JECFYNX2AJG9AM3Y",
+        "code": "MIN3",
+        "application_method": {
+          "id": "proappmet_01MAE3KCT18S86TXRWYZW70WSE",
+          "currency_code": null,
+          "max_quantity": null,
+          "line_item_min_quantity": null,
+          "apply_to_quantity": null,
+          "buy_rules_min_quantity": null,
+          "type": "percentage",
+          "target_type": "items",
+          "allocation": "across",
+          "target_selection_strategy": "most_expensive_first",
+          "raw_value": {
+            "value": "10",
+            "precision": 20
+          },
+          "created_at": "2026-12-22T05:29:16.865Z",
+          "updated_at": "2026-12-22T05:29:17.079Z",
+          "deleted_at": null,
+          "promotion_id": "promo_01MAE3KCT0JECFYNX2AJG9AM3Y",
+          "value": 10
+        }
+      }
+    }
+  },
+  "apply_unset": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "cart": {
+        "id": "cart_01MAE3KCWPPHVF05EWWH9ZFE33",
+        "total": 49.5,
+        "discount_total": 5.5,
+        "items": [
+          {
+            "id": "cali_01MAE3KCWQ3BJ2ZN8H5YD0HRZT",
+            "quantity": 2,
+            "adjustments": [
+              {
+                "code": "MIN3",
+                "amount": 1.9
+              }
+            ]
+          },
+          {
+            "id": "cali_01MAE3KCWQA6ZG3NFA5WJ1V9C3",
+            "quantity": 3,
+            "adjustments": [
+              {
+                "code": "MIN3",
+                "amount": 3.6
+              }
+            ]
+          }
+        ],
+        "promotions": [
+          {
+            "code": "MIN3",
+            "id": "promo_01MAE3KCT0JECFYNX2AJG9AM3Y"
+          }
+        ]
+      }
+    }
+  },
+  "set_again": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "promotion": {
+        "id": "promo_01MAE3KCT0JECFYNX2AJG9AM3Y",
+        "code": "MIN3",
+        "application_method": {
+          "id": "proappmet_01MAE3KCT18S86TXRWYZW70WSE",
+          "currency_code": null,
+          "max_quantity": null,
+          "line_item_min_quantity": 2,
+          "apply_to_quantity": null,
+          "buy_rules_min_quantity": null,
+          "type": "percentage",
+          "target_type": "items",
+          "allocation": "across",
+          "target_selection_strategy": "most_expensive_first",
+          "raw_value": {
+            "value": "10",
+            "precision": 20
+          },
+          "created_at": "2026-12-22T05:29:16.865Z",
+          "updated_at": "2026-12-22T05:29:17.161Z",
+          "deleted_at": null,
+          "promotion_id": "promo_01MAE3KCT0JECFYNX2AJG9AM3Y",
+          "value": 10
+        }
+      }
+    }
+  },
+  "retarget": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "promotion": {
+        "id": "promo_01MAE3KCT0JECFYNX2AJG9AM3Y",
+        "code": "MIN3",
+        "application_method": {
+          "id": "proappmet_01MAE3KCT18S86TXRWYZW70WSE",
+          "currency_code": null,
+          "max_quantity": null,
+          "line_item_min_quantity": null,
+          "apply_to_quantity": null,
+          "buy_rules_min_quantity": null,
+          "type": "percentage",
+          "target_type": "shipping_methods",
+          "allocation": "across",
+          "target_selection_strategy": "most_expensive_first",
+          "raw_value": {
+            "value": "10",
+            "precision": 20
+          },
+          "created_at": "2026-12-22T05:29:16.865Z",
+          "updated_at": "2026-12-22T05:29:17.188Z",
+          "deleted_at": null,
+          "promotion_id": "promo_01MAE3KCT0JECFYNX2AJG9AM3Y",
+          "value": 10
+        }
+      }
+    }
+  },
+  "each": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "promotion": {
+        "id": "promo_01MAE3KD4M7QMH4G5K0TA5GQQ1",
+        "code": "EACH2",
+        "application_method": {
+          "id": "proappmet_01MAE3KD4MR1SYP3XADZXJ11HS",
+          "currency_code": "eur",
+          "max_quantity": 2,
+          "line_item_min_quantity": null,
+          "apply_to_quantity": null,
+          "buy_rules_min_quantity": null,
+          "type": "fixed",
+          "target_type": "items",
+          "allocation": "each",
+          "target_selection_strategy": "most_expensive_first",
+          "raw_value": {
+            "value": "1",
+            "precision": 20
+          },
+          "created_at": "2026-12-22T05:29:17.204Z",
+          "updated_at": "2026-12-22T05:29:17.204Z",
+          "deleted_at": null,
+          "promotion_id": "promo_01MAE3KD4M7QMH4G5K0TA5GQQ1",
+          "value": 1
+        }
+      }
+    }
+  },
+  "each_same_variant": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "cart": {
+        "id": "cart_01MAE3KCWPPHVF05EWWH9ZFE33",
+        "total": 74,
+        "discount_total": 0,
+        "items": [
+          {
+            "id": "cali_01MAE3KCWQ3BJ2ZN8H5YD0HRZT",
+            "quantity": 2,
+            "adjustments": []
+          },
+          {
+            "id": "cali_01MAE3KCWQA6ZG3NFA5WJ1V9C3",
+            "quantity": 3,
+            "adjustments": []
+          },
+          {
+            "id": "cali_01MAE3KD6GNRG76CWGFJK66AD8",
+            "quantity": 2,
+            "adjustments": []
+          }
+        ],
+        "promotions": []
+      }
+    }
+  },
+  "apply_each": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "cart": {
+        "id": "cart_01MAE3KCWPPHVF05EWWH9ZFE33",
+        "total": 70,
+        "discount_total": 4,
+        "items": [
+          {
+            "id": "cali_01MAE3KCWQ3BJ2ZN8H5YD0HRZT",
+            "quantity": 2,
+            "adjustments": [
+              {
+                "code": "EACH2",
+                "amount": 2
+              }
+            ]
+          },
+          {
+            "id": "cali_01MAE3KCWQA6ZG3NFA5WJ1V9C3",
+            "quantity": 3,
+            "adjustments": [
+              {
+                "code": "EACH2",
+                "amount": 2
+              }
+            ]
+          },
+          {
+            "id": "cali_01MAE3KD6GNRG76CWGFJK66AD8",
+            "quantity": 2,
+            "adjustments": []
+          }
+        ],
+        "promotions": [
+          {
+            "code": "EACH2",
+            "id": "promo_01MAE3KD4M7QMH4G5K0TA5GQQ1"
+          }
+        ]
+      }
+    }
+  }
+}

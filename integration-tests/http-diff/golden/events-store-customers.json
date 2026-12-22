@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzU5NDYsImV4cCI6MTc5NTM2MjM0Nn0.CI-YmurZeCq7A1L_xqUPVODfGT3TCQ5Vm0piR7xFAv0"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcwNzgsImV4cCI6MTc5ODAwMzQ3OH0._5QKsUXS46C5m_28aLPHFQUO9ah4aR8Vm1CPtN81bEg"
     }
   },
   "events_start": {
@@ -37,17 +37,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZCHYXKN7C5H6B32PPD476X",
-        "token": "pk_793fcb2d0c7b8b12a073d5fd434a549aabef4bd2abc318cc1899bf797668152c",
-        "redacted": "pk_793***52c",
+        "id": "apk_01MAE3AWVQ0YK0X26TW7CW3QXA",
+        "token": "pk_dc56e251d97aefda7c64cbd2d2d2f30234fe9b18898c97b821b827d4211026c3",
+        "redacted": "pk_dc5***6c3",
         "title": "Store",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-11-21T15:45:46.931Z",
-        "updated_at": "2026-11-21T15:45:46.931Z",
+        "created_at": "2026-12-22T05:24:38.391Z",
+        "updated_at": "2026-12-22T05:24:38.391Z",
         "deleted_at": null
       }
     }
@@ -65,13 +65,13 @@
         {
           "name": "api_key.api-key.created",
           "data": {
-            "id": "apk_01M7ZCHYXKN7C5H6B32PPD476X"
+            "id": "apk_01MAE3AWVQ0YK0X26TW7CW3QXA"
           },
           "metadata": {
             "source": "api_key",
             "object": "api_key",
             "action": "created",
-            "eventGroupId": "01M7ZCHYXGAPJQKKY6EHSEGDT0"
+            "eventGroupId": "01MAE3AWVK63KCFYSSB65K0BZ0"
           },
           "options": {
             "internal": true
@@ -130,7 +130,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZCHYXKN7C5H6B32PPD476X"
+        "id": "apk_01MAE3AWVQ0YK0X26TW7CW3QXA"
       }
     }
   },
@@ -147,13 +147,13 @@
         {
           "name": "LinkPublishableApiKeySalesChannel.attached",
           "data": {
-            "id": "pksc_01M7ZCHYYTHJW4VZ2CV3HAZMJX"
+            "id": "pksc_01MAE3AWWVRCRHF1V4ZXN5JDVR"
           },
           "metadata": {
             "source": "ApiKeyApiKeySalesChannelSalesChannelLink",
             "object": "LinkPublishableApiKeySalesChannel",
             "action": "attached",
-            "eventGroupId": "01M7ZCHYYN970A2EHBDDTHPGJJ"
+            "eventGroupId": "01MAE3AWWFSZMZH3VH2WC301BE"
           },
           "options": {
             "internal": true
@@ -338,7 +338,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNN1pDSFoxWlRCMFZFWU1IU0QySDAzRjAiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7fSwidXNlcl9tZXRhZGF0YSI6e30sImlhdCI6MTc5NTI3NTk0NywiZXhwIjoxNzk1MzYyMzQ3fQ.KJUb0FPcmpKQa9YrD1GGEsYMJ5h4HPF9cqn0FXbqszo"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQUUzQVgwUUMxREhXWUdGNDgxQlJONzIiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7fSwidXNlcl9tZXRhZGF0YSI6e30sImlhdCI6MTc5NzkxNzA3OCwiZXhwIjoxNzk4MDAzNDc4fQ.mNa1-aH8OdDxfY-UY09NrkzGIBGc58uBsYewGi4CGbo"
     }
   },
   "create_no_email": {
@@ -509,7 +509,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZCHZ3N9V1EQVTZYKRRRSC5",
+        "id": "cus_01MAE3AX5MQF60Z9G2TY17X734",
         "email": "shopper@example.test",
         "company_name": null,
         "first_name": "Sam",
@@ -520,8 +520,8 @@
         },
         "has_account": true,
         "deleted_at": null,
-        "created_at": "2026-11-21T15:45:47.125Z",
-        "updated_at": "2026-11-21T15:45:47.125Z",
+        "created_at": "2026-12-22T05:24:38.708Z",
+        "updated_at": "2026-12-22T05:24:38.708Z",
         "addresses": []
       }
     }
@@ -539,13 +539,13 @@
         {
           "name": "customer.customer.created",
           "data": {
-            "id": "cus_01M7ZCHZ3N9V1EQVTZYKRRRSC5"
+            "id": "cus_01MAE3AX5MQF60Z9G2TY17X734"
           },
           "metadata": {
             "source": "customer",
             "object": "customer",
             "action": "created",
-            "eventGroupId": "01M7ZCHZ3C9VGB9MZ8Z60T5BEN"
+            "eventGroupId": "01MAE3AX5B92WMR0DE2K747MKE"
           },
           "options": {
             "internal": true
@@ -554,10 +554,10 @@
         {
           "name": "customer.created",
           "data": {
-            "id": "cus_01M7ZCHZ3N9V1EQVTZYKRRRSC5"
+            "id": "cus_01MAE3AX5MQF60Z9G2TY17X734"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCHZ3C9VGB9MZ8Z60T5BEN"
+            "eventGroupId": "01MAE3AX5B92WMR0DE2K747MKE"
           },
           "options": {}
         }
@@ -587,7 +587,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMU03WkNIWjNOOVYxRVFWVFpZS1JSUlNDNSIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNN1pDSFoxWlRCMFZFWU1IU0QySDAzRjAiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxTTdaQ0haM045VjFFUVZUWllLUlJSU0M1In0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzU5NDcsImV4cCI6MTc5NTM2MjM0N30.BER1o0x4Itxy8NCrbgKFO7mUslxrft9bx7Tuwr7tfUU"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMU1BRTNBWDVNUUY2MFo5RzJUWTE3WDczNCIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQUUzQVgwUUMxREhXWUdGNDgxQlJONzIiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxTUFFM0FYNU1RRjYwWjlHMlRZMTdYNzM0In0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcwNzgsImV4cCI6MTc5ODAwMzQ3OH0.TK90gl9YQz7XMHGYjTqjVE050_E67nFRea_nPFC-VIU"
     }
   },
   "create_again": {
@@ -655,7 +655,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNN1pDSFo3TVQ4WEJSWVdIMjVDMU4yVEIiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7fSwidXNlcl9tZXRhZGF0YSI6e30sImlhdCI6MTc5NTI3NTk0NywiZXhwIjoxNzk1MzYyMzQ3fQ.-Fo28uV5OuGYSrr_Izsb7pAN5v0E3zalWrZ5YSCCkj4"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6IiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNQUUzQVg5R0hBWjhaSEpXVEVBRkNGSlkiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7fSwidXNlcl9tZXRhZGF0YSI6e30sImlhdCI6MTc5NzkxNzA3OCwiZXhwIjoxNzk4MDAzNDc4fQ.LltOeJSo6-3lyVsR23PRcbEohvx39XM33mFw-yl3DRs"
     }
   },
   "create_duplicate": {
@@ -670,7 +670,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZCHZ8D7WH36MPZHV3MMJG5",
+        "id": "cus_01MAE3AXA65PFK6RGA96AT8K0G",
         "email": "Second@Example.test",
         "company_name": null,
         "first_name": null,
@@ -679,8 +679,8 @@
         "metadata": null,
         "has_account": true,
         "deleted_at": null,
-        "created_at": "2026-11-21T15:45:47.277Z",
-        "updated_at": "2026-11-21T15:45:47.277Z",
+        "created_at": "2026-12-22T05:24:38.854Z",
+        "updated_at": "2026-12-22T05:24:38.854Z",
         "addresses": []
       }
     }
@@ -698,13 +698,13 @@
         {
           "name": "customer.customer.created",
           "data": {
-            "id": "cus_01M7ZCHZ8D7WH36MPZHV3MMJG5"
+            "id": "cus_01MAE3AXA65PFK6RGA96AT8K0G"
           },
           "metadata": {
             "source": "customer",
             "object": "customer",
             "action": "created",
-            "eventGroupId": "01M7ZCHZ88DFWJ8E4DHVH5J00P"
+            "eventGroupId": "01MAE3AX9X5RY6Y8EN5KV2S8WR"
           },
           "options": {
             "internal": true
@@ -713,10 +713,10 @@
         {
           "name": "customer.created",
           "data": {
-            "id": "cus_01M7ZCHZ8D7WH36MPZHV3MMJG5"
+            "id": "cus_01MAE3AXA65PFK6RGA96AT8K0G"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCHZ88DFWJ8E4DHVH5J00P"
+            "eventGroupId": "01MAE3AX9X5RY6Y8EN5KV2S8WR"
           },
           "options": {}
         }
@@ -747,7 +747,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZCHZ3N9V1EQVTZYKRRRSC5",
+        "id": "cus_01MAE3AX5MQF60Z9G2TY17X734",
         "email": "shopper@example.test",
         "company_name": null,
         "first_name": "Sam",
@@ -758,8 +758,8 @@
         },
         "has_account": true,
         "deleted_at": null,
-        "created_at": "2026-11-21T15:45:47.125Z",
-        "updated_at": "2026-11-21T15:45:47.125Z",
+        "created_at": "2026-12-22T05:24:38.708Z",
+        "updated_at": "2026-12-22T05:24:38.708Z",
         "addresses": []
       }
     }
@@ -776,7 +776,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZCHZ3N9V1EQVTZYKRRRSC5",
+        "id": "cus_01MAE3AX5MQF60Z9G2TY17X734",
         "email": "shopper@example.test",
         "addresses": []
       }
@@ -794,7 +794,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZCHZ3N9V1EQVTZYKRRRSC5"
+        "id": "cus_01MAE3AX5MQF60Z9G2TY17X734"
       }
     }
   },
@@ -810,7 +810,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZCHZ3N9V1EQVTZYKRRRSC5",
+        "id": "cus_01MAE3AX5MQF60Z9G2TY17X734",
         "email": "shopper@example.test",
         "company_name": null,
         "first_name": "Samantha",
@@ -819,8 +819,8 @@
         "metadata": {},
         "has_account": true,
         "deleted_at": null,
-        "created_at": "2026-11-21T15:45:47.125Z",
-        "updated_at": "2026-11-21T15:45:47.314Z",
+        "created_at": "2026-12-22T05:24:38.708Z",
+        "updated_at": "2026-12-22T05:24:38.894Z",
         "addresses": []
       }
     }
@@ -838,13 +838,13 @@
         {
           "name": "customer.customer.updated",
           "data": {
-            "id": "cus_01M7ZCHZ3N9V1EQVTZYKRRRSC5"
+            "id": "cus_01MAE3AX5MQF60Z9G2TY17X734"
           },
           "metadata": {
             "source": "customer",
             "object": "customer",
             "action": "updated",
-            "eventGroupId": "01M7ZCHZ9ABC9B1YV7V5G987SX"
+            "eventGroupId": "01MAE3AXBAB0RFRA6X86V5BV64"
           },
           "options": {
             "internal": true
@@ -853,10 +853,10 @@
         {
           "name": "customer.updated",
           "data": {
-            "id": "cus_01M7ZCHZ3N9V1EQVTZYKRRRSC5"
+            "id": "cus_01MAE3AX5MQF60Z9G2TY17X734"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCHZ9ABC9B1YV7V5G987SX"
+            "eventGroupId": "01MAE3AXBAB0RFRA6X86V5BV64"
           },
           "options": {}
         }
@@ -926,7 +926,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZCHZ3N9V1EQVTZYKRRRSC5",
+        "id": "cus_01MAE3AX5MQF60Z9G2TY17X734",
         "email": "shopper@example.test",
         "company_name": null,
         "first_name": "Samantha",
@@ -935,11 +935,11 @@
         "metadata": {},
         "has_account": true,
         "deleted_at": null,
-        "created_at": "2026-11-21T15:45:47.125Z",
-        "updated_at": "2026-11-21T15:45:47.314Z",
+        "created_at": "2026-12-22T05:24:38.708Z",
+        "updated_at": "2026-12-22T05:24:38.894Z",
         "addresses": [
           {
-            "id": "cuaddr_01M7ZCHZA65THZT781GZ8KAMCY",
+            "id": "cuaddr_01MAE3AXC8F6QAQM937MB7FZM3",
             "address_name": "Home",
             "is_default_shipping": true,
             "is_default_billing": false,
@@ -954,9 +954,9 @@
             "postal_code": "10115",
             "phone": null,
             "metadata": null,
-            "customer_id": "cus_01M7ZCHZ3N9V1EQVTZYKRRRSC5",
-            "created_at": "2026-11-21T15:45:47.334Z",
-            "updated_at": "2026-11-21T15:45:47.334Z",
+            "customer_id": "cus_01MAE3AX5MQF60Z9G2TY17X734",
+            "created_at": "2026-12-22T05:24:38.920Z",
+            "updated_at": "2026-12-22T05:24:38.920Z",
             "deleted_at": null
           }
         ]
@@ -976,13 +976,13 @@
         {
           "name": "customer.customer-address.created",
           "data": {
-            "id": "cuaddr_01M7ZCHZA65THZT781GZ8KAMCY"
+            "id": "cuaddr_01MAE3AXC8F6QAQM937MB7FZM3"
           },
           "metadata": {
             "source": "customer",
             "object": "customer_address",
             "action": "created",
-            "eventGroupId": "01M7ZCHZ9Z8398B9DMJ8SR0DQ6"
+            "eventGroupId": "01MAE3AXBZ8HW1KQDXR34AT33B"
           },
           "options": {
             "internal": true
@@ -1015,7 +1015,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZCHZ3N9V1EQVTZYKRRRSC5",
+        "id": "cus_01MAE3AX5MQF60Z9G2TY17X734",
         "addresses": [
           {
             "city": "Berlin"
@@ -1040,13 +1040,13 @@
         {
           "name": "customer.customer-address.updated",
           "data": {
-            "id": "cuaddr_01M7ZCHZA65THZT781GZ8KAMCY"
+            "id": "cuaddr_01MAE3AXC8F6QAQM937MB7FZM3"
           },
           "metadata": {
             "source": "customer",
             "object": "customer_address",
             "action": "updated",
-            "eventGroupId": "01M7ZCHZAJC9SKVK4R753XCJ66"
+            "eventGroupId": "01MAE3AXCPVDZ2EFCDDV94SFMC"
           },
           "options": {
             "internal": true
@@ -1055,13 +1055,13 @@
         {
           "name": "customer.customer-address.created",
           "data": {
-            "id": "cuaddr_01M7ZCHZATPANVD74YK2GM2JD3"
+            "id": "cuaddr_01MAE3AXD3JJKDCQJEGZ43R0F8"
           },
           "metadata": {
             "source": "customer",
             "object": "customer_address",
             "action": "created",
-            "eventGroupId": "01M7ZCHZAJC9SKVK4R753XCJ66"
+            "eventGroupId": "01MAE3AXCPVDZ2EFCDDV94SFMC"
           },
           "options": {
             "internal": true
@@ -1095,10 +1095,10 @@
     "body": {
       "addresses": [
         {
-          "id": "cuaddr_01M7ZCHZA65THZT781GZ8KAMCY",
+          "id": "cuaddr_01MAE3AXC8F6QAQM937MB7FZM3",
           "address_name": "Home",
           "company": null,
-          "customer_id": "cus_01M7ZCHZ3N9V1EQVTZYKRRRSC5",
+          "customer_id": "cus_01MAE3AX5MQF60Z9G2TY17X734",
           "first_name": "Sam",
           "last_name": null,
           "address_1": "Test street 1",
@@ -1111,14 +1111,14 @@
           "metadata": null,
           "is_default_shipping": false,
           "is_default_billing": false,
-          "created_at": "2026-11-21T15:45:47.334Z",
-          "updated_at": "2026-11-21T15:45:47.351Z"
+          "created_at": "2026-12-22T05:24:38.920Z",
+          "updated_at": "2026-12-22T05:24:38.942Z"
         },
         {
-          "id": "cuaddr_01M7ZCHZATPANVD74YK2GM2JD3",
+          "id": "cuaddr_01MAE3AXD3JJKDCQJEGZ43R0F8",
           "address_name": null,
           "company": null,
-          "customer_id": "cus_01M7ZCHZ3N9V1EQVTZYKRRRSC5",
+          "customer_id": "cus_01MAE3AX5MQF60Z9G2TY17X734",
           "first_name": null,
           "last_name": null,
           "address_1": null,
@@ -1131,8 +1131,8 @@
           "metadata": null,
           "is_default_shipping": true,
           "is_default_billing": false,
-          "created_at": "2026-11-21T15:45:47.354Z",
-          "updated_at": "2026-11-21T15:45:47.354Z"
+          "created_at": "2026-12-22T05:24:38.947Z",
+          "updated_at": "2026-12-22T05:24:38.947Z"
         }
       ],
       "count": 2,
@@ -1153,7 +1153,7 @@
     "body": {
       "addresses": [
         {
-          "id": "cuaddr_01M7ZCHZATPANVD74YK2GM2JD3",
+          "id": "cuaddr_01MAE3AXD3JJKDCQJEGZ43R0F8",
           "city": "Paris",
           "is_default_shipping": true
         }
@@ -1176,7 +1176,7 @@
     "body": {
       "addresses": [
         {
-          "id": "cuaddr_01M7ZCHZA65THZT781GZ8KAMCY",
+          "id": "cuaddr_01MAE3AXC8F6QAQM937MB7FZM3",
           "city": "Berlin"
         }
       ],
@@ -1197,10 +1197,10 @@
     },
     "body": {
       "address": {
-        "id": "cuaddr_01M7ZCHZA65THZT781GZ8KAMCY",
+        "id": "cuaddr_01MAE3AXC8F6QAQM937MB7FZM3",
         "address_name": "Home",
         "company": null,
-        "customer_id": "cus_01M7ZCHZ3N9V1EQVTZYKRRRSC5",
+        "customer_id": "cus_01MAE3AX5MQF60Z9G2TY17X734",
         "first_name": "Sam",
         "last_name": null,
         "address_1": "Test street 1",
@@ -1213,8 +1213,8 @@
         "metadata": null,
         "is_default_shipping": false,
         "is_default_billing": false,
-        "created_at": "2026-11-21T15:45:47.334Z",
-        "updated_at": "2026-11-21T15:45:47.351Z"
+        "created_at": "2026-12-22T05:24:38.920Z",
+        "updated_at": "2026-12-22T05:24:38.942Z"
       }
     }
   },
@@ -1245,7 +1245,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZCHZ3N9V1EQVTZYKRRRSC5",
+        "id": "cus_01MAE3AX5MQF60Z9G2TY17X734",
         "addresses": [
           {
             "city": "Paris",
@@ -1272,13 +1272,13 @@
         {
           "name": "customer.customer-address.updated",
           "data": {
-            "id": "cuaddr_01M7ZCHZA65THZT781GZ8KAMCY"
+            "id": "cuaddr_01MAE3AXC8F6QAQM937MB7FZM3"
           },
           "metadata": {
             "source": "customer",
             "object": "customer_address",
             "action": "updated",
-            "eventGroupId": "01M7ZCHZBZE7WG98AP2E54SXSD"
+            "eventGroupId": "01MAE3AXEEC6QGK01M4Q8D09BZ"
           },
           "options": {
             "internal": true
@@ -1349,11 +1349,11 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "cus_01M7ZCHZ3N9V1EQVTZYKRRRSC5",
+      "id": "cus_01MAE3AX5MQF60Z9G2TY17X734",
       "object": "address",
       "deleted": true,
       "parent": {
-        "id": "cus_01M7ZCHZ3N9V1EQVTZYKRRRSC5",
+        "id": "cus_01MAE3AX5MQF60Z9G2TY17X734",
         "addresses": [
           {
             "city": "Munich"
@@ -1375,13 +1375,13 @@
         {
           "name": "customer.customer-address.deleted",
           "data": {
-            "id": "cuaddr_01M7ZCHZATPANVD74YK2GM2JD3"
+            "id": "cuaddr_01MAE3AXD3JJKDCQJEGZ43R0F8"
           },
           "metadata": {
             "source": "customer",
             "object": "customer_address",
             "action": "deleted",
-            "eventGroupId": "01M7ZCHZCSXJ1YV37TH7BW48T4"
+            "eventGroupId": "01MAE3AXFCXDGYB2YZV73B7WGM"
           },
           "options": {
             "internal": true
@@ -1414,7 +1414,7 @@
     },
     "body": {
       "type": "not_found",
-      "message": "Address with id: cuaddr_01M7ZCHZATPANVD74YK2GM2JD3 was not found"
+      "message": "Address with id: cuaddr_01MAE3AXD3JJKDCQJEGZ43R0F8 was not found"
     }
   },
   "events__address_delete_missing": {
@@ -1453,7 +1453,7 @@
     },
     "body": {
       "customer": {
-        "id": "cus_01M7ZCHZ3N9V1EQVTZYKRRRSC5",
+        "id": "cus_01MAE3AX5MQF60Z9G2TY17X734",
         "email": "shopper@example.test",
         "company_name": null,
         "first_name": "Samantha",
@@ -1462,11 +1462,11 @@
         "metadata": {},
         "has_account": true,
         "deleted_at": null,
-        "created_at": "2026-11-21T15:45:47.125Z",
-        "updated_at": "2026-11-21T15:45:47.314Z",
+        "created_at": "2026-12-22T05:24:38.708Z",
+        "updated_at": "2026-12-22T05:24:38.894Z",
         "addresses": [
           {
-            "id": "cuaddr_01M7ZCHZA65THZT781GZ8KAMCY",
+            "id": "cuaddr_01MAE3AXC8F6QAQM937MB7FZM3",
             "address_name": "Home",
             "is_default_shipping": false,
             "is_default_billing": true,
@@ -1481,9 +1481,9 @@
             "postal_code": "10115",
             "phone": null,
             "metadata": null,
-            "customer_id": "cus_01M7ZCHZ3N9V1EQVTZYKRRRSC5",
-            "created_at": "2026-11-21T15:45:47.334Z",
-            "updated_at": "2026-11-21T15:45:47.399Z",
+            "customer_id": "cus_01MAE3AX5MQF60Z9G2TY17X734",
+            "created_at": "2026-12-22T05:24:38.920Z",
+            "updated_at": "2026-12-22T05:24:39.001Z",
             "deleted_at": null
           }
         ]

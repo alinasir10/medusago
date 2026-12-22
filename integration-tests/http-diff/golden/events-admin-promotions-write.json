@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzU4MTQsImV4cCI6MTc5NTM2MjIxNH0.he4hVqpUbm9S9QRhL7woN6q1AsuLSgwGEUIt89wVPoo"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcwMzgsImV4cCI6MTc5ODAwMzQzOH0.9f9KsNg7uZLsw1uej9kxwIpR7hXFe5rtVeb0pRVlfRc"
     }
   },
   "campaigns": {
@@ -80,7 +80,7 @@
     },
     "body": {
       "promotion": {
-        "id": "promo_01M7ZCDXHWXTBXDJ7W2PC37JVP",
+        "id": "promo_01MAE39PAPPKVZDHVSG3BXA314",
         "code": "SUMMER15",
         "is_automatic": false,
         "is_tax_inclusive": false,
@@ -88,17 +88,18 @@
         "limit": null,
         "used": 0,
         "status": "active",
-        "created_at": "2026-11-21T15:43:34.462Z",
-        "updated_at": "2026-11-21T15:43:34.462Z",
+        "created_at": "2026-12-22T05:23:58.939Z",
+        "updated_at": "2026-12-22T05:23:58.939Z",
         "deleted_at": null,
         "metadata": {
           "a": 1
         },
         "campaign_id": null,
         "application_method": {
-          "id": "proappmet_01M7ZCDXHY8NCBGAV4FV85W6AV",
+          "id": "proappmet_01MAE39PAS3WNRXDVHYZEYVQPE",
           "currency_code": null,
           "max_quantity": 3,
+          "line_item_min_quantity": null,
           "apply_to_quantity": null,
           "buy_rules_min_quantity": null,
           "type": "percentage",
@@ -109,18 +110,18 @@
             "value": "15",
             "precision": 20
           },
-          "created_at": "2026-11-21T15:43:34.462Z",
-          "updated_at": "2026-11-21T15:43:34.462Z",
+          "created_at": "2026-12-22T05:23:58.938Z",
+          "updated_at": "2026-12-22T05:23:58.938Z",
           "deleted_at": null,
-          "promotion_id": "promo_01M7ZCDXHWXTBXDJ7W2PC37JVP",
+          "promotion_id": "promo_01MAE39PAPPKVZDHVSG3BXA314",
           "target_rules": [
             {
-              "id": "prorul_01M7ZCDXHY5DNFPQNGQYVFY4GN",
+              "id": "prorul_01MAE39PAS8PDCT25FJTHDK12F",
               "description": null,
               "attribute": "items.product.id",
               "operator": "in",
-              "created_at": "2026-11-21T15:43:34.462Z",
-              "updated_at": "2026-11-21T15:43:34.462Z",
+              "created_at": "2026-12-22T05:23:58.938Z",
+              "updated_at": "2026-12-22T05:23:58.938Z",
               "deleted_at": null,
               "values": [
                 {
@@ -134,7 +135,7 @@
         },
         "rules": [
           {
-            "id": "prorul_01M7ZCDXHXQT88GGZ98TG5PSVV",
+            "id": "prorul_01MAE39PAQQZ4JVMJ4803442R7",
             "attribute": "customer.groups.id",
             "operator": "eq",
             "values": [
@@ -161,13 +162,13 @@
         {
           "name": "promotion.promotion.created",
           "data": {
-            "id": "promo_01M7ZCDXHWXTBXDJ7W2PC37JVP"
+            "id": "promo_01MAE39PAPPKVZDHVSG3BXA314"
           },
           "metadata": {
             "source": "promotion",
             "object": "promotion",
             "action": "created",
-            "eventGroupId": "01M7ZCDXHS3FDTN15KFRMC7WDJ"
+            "eventGroupId": "01MAE39PAFM8D63058DDWX22PJ"
           },
           "options": {
             "internal": true
@@ -176,13 +177,13 @@
         {
           "name": "promotion.application-method.created",
           "data": {
-            "id": "proappmet_01M7ZCDXHY8NCBGAV4FV85W6AV"
+            "id": "proappmet_01MAE39PAS3WNRXDVHYZEYVQPE"
           },
           "metadata": {
             "source": "promotion",
             "object": "application_method",
             "action": "created",
-            "eventGroupId": "01M7ZCDXHS3FDTN15KFRMC7WDJ"
+            "eventGroupId": "01MAE39PAFM8D63058DDWX22PJ"
           },
           "options": {
             "internal": true
@@ -191,13 +192,13 @@
         {
           "name": "promotion.promotion-rule.created",
           "data": {
-            "id": "prorul_01M7ZCDXHY5DNFPQNGQYVFY4GN"
+            "id": "prorul_01MAE39PAS8PDCT25FJTHDK12F"
           },
           "metadata": {
             "source": "promotion",
             "object": "promotion_rule",
             "action": "created",
-            "eventGroupId": "01M7ZCDXHS3FDTN15KFRMC7WDJ"
+            "eventGroupId": "01MAE39PAFM8D63058DDWX22PJ"
           },
           "options": {
             "internal": true
@@ -206,13 +207,13 @@
         {
           "name": "promotion.promotion-rule.created",
           "data": {
-            "id": "prorul_01M7ZCDXHXQT88GGZ98TG5PSVV"
+            "id": "prorul_01MAE39PAQQZ4JVMJ4803442R7"
           },
           "metadata": {
             "source": "promotion",
             "object": "promotion_rule",
             "action": "created",
-            "eventGroupId": "01M7ZCDXHS3FDTN15KFRMC7WDJ"
+            "eventGroupId": "01MAE39PAFM8D63058DDWX22PJ"
           },
           "options": {
             "internal": true
@@ -221,13 +222,13 @@
         {
           "name": "promotion.promotion-rule-value.created",
           "data": {
-            "id": "prorulval_01M7ZCDXHXVYQVYFDJRPZJC4H1"
+            "id": "prorulval_01MAE39PAR385JR5ETP70TME68"
           },
           "metadata": {
             "source": "promotion",
             "object": "promotion_rule_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDXHS3FDTN15KFRMC7WDJ"
+            "eventGroupId": "01MAE39PAFM8D63058DDWX22PJ"
           },
           "options": {
             "internal": true
@@ -236,13 +237,13 @@
         {
           "name": "promotion.promotion-rule-value.created",
           "data": {
-            "id": "prorulval_01M7ZCDXHYY8H2J69DNKDWPNC0"
+            "id": "prorulval_01MAE39PASNGS08EF6F5557CQD"
           },
           "metadata": {
             "source": "promotion",
             "object": "promotion_rule_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDXHS3FDTN15KFRMC7WDJ"
+            "eventGroupId": "01MAE39PAFM8D63058DDWX22PJ"
           },
           "options": {
             "internal": true
@@ -251,10 +252,10 @@
         {
           "name": "promotion.created",
           "data": {
-            "id": "promo_01M7ZCDXHWXTBXDJ7W2PC37JVP"
+            "id": "promo_01MAE39PAPPKVZDHVSG3BXA314"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDXHS3FDTN15KFRMC7WDJ"
+            "eventGroupId": "01MAE39PAFM8D63058DDWX22PJ"
           },
           "options": {}
         }
@@ -285,7 +286,7 @@
     },
     "body": {
       "promotion": {
-        "id": "promo_01M7ZCDXKFZWBWMCJ65XHR0X7M",
+        "id": "promo_01MAE39PJA6202QY0TE6AK8P6E",
         "code": "ORDER5",
         "is_automatic": false,
         "is_tax_inclusive": false,
@@ -293,15 +294,16 @@
         "limit": null,
         "used": 0,
         "status": "draft",
-        "created_at": "2026-11-21T15:43:34.511Z",
-        "updated_at": "2026-11-21T15:43:34.511Z",
+        "created_at": "2026-12-22T05:23:59.179Z",
+        "updated_at": "2026-12-22T05:23:59.179Z",
         "deleted_at": null,
         "metadata": null,
         "campaign_id": null,
         "application_method": {
-          "id": "proappmet_01M7ZCDXKFC3VD0Q5CYK2EZ9B9",
+          "id": "proappmet_01MAE39PJACGY70QV0R7BACM4A",
           "currency_code": "eur",
           "max_quantity": null,
+          "line_item_min_quantity": null,
           "apply_to_quantity": null,
           "buy_rules_min_quantity": null,
           "type": "fixed",
@@ -312,10 +314,10 @@
             "value": "5",
             "precision": 20
           },
-          "created_at": "2026-11-21T15:43:34.511Z",
-          "updated_at": "2026-11-21T15:43:34.511Z",
+          "created_at": "2026-12-22T05:23:59.179Z",
+          "updated_at": "2026-12-22T05:23:59.179Z",
           "deleted_at": null,
-          "promotion_id": "promo_01M7ZCDXKFZWBWMCJ65XHR0X7M",
+          "promotion_id": "promo_01MAE39PJA6202QY0TE6AK8P6E",
           "target_rules": [],
           "buy_rules": [],
           "value": 5
@@ -338,13 +340,13 @@
         {
           "name": "promotion.promotion.created",
           "data": {
-            "id": "promo_01M7ZCDXKFZWBWMCJ65XHR0X7M"
+            "id": "promo_01MAE39PJA6202QY0TE6AK8P6E"
           },
           "metadata": {
             "source": "promotion",
             "object": "promotion",
             "action": "created",
-            "eventGroupId": "01M7ZCDXKD6CE9MCSAVYJSSR65"
+            "eventGroupId": "01MAE39PHXJJY7NP039JKRZ0R2"
           },
           "options": {
             "internal": true
@@ -353,13 +355,13 @@
         {
           "name": "promotion.application-method.created",
           "data": {
-            "id": "proappmet_01M7ZCDXKFC3VD0Q5CYK2EZ9B9"
+            "id": "proappmet_01MAE39PJACGY70QV0R7BACM4A"
           },
           "metadata": {
             "source": "promotion",
             "object": "application_method",
             "action": "created",
-            "eventGroupId": "01M7ZCDXKD6CE9MCSAVYJSSR65"
+            "eventGroupId": "01MAE39PHXJJY7NP039JKRZ0R2"
           },
           "options": {
             "internal": true
@@ -368,10 +370,10 @@
         {
           "name": "promotion.created",
           "data": {
-            "id": "promo_01M7ZCDXKFZWBWMCJ65XHR0X7M"
+            "id": "promo_01MAE39PJA6202QY0TE6AK8P6E"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDXKD6CE9MCSAVYJSSR65"
+            "eventGroupId": "01MAE39PHXJJY7NP039JKRZ0R2"
           },
           "options": {}
         }
@@ -441,7 +443,7 @@
     },
     "body": {
       "promotion": {
-        "id": "promo_01M7ZCDXMDVKC4ERH176YN0VPA",
+        "id": "promo_01MAE39PK8K0J1Q3CHBS8G4B7R",
         "code": "B2G1",
         "is_automatic": false,
         "is_tax_inclusive": false,
@@ -449,15 +451,16 @@
         "limit": null,
         "used": 0,
         "status": "draft",
-        "created_at": "2026-11-21T15:43:34.542Z",
-        "updated_at": "2026-11-21T15:43:34.542Z",
+        "created_at": "2026-12-22T05:23:59.209Z",
+        "updated_at": "2026-12-22T05:23:59.209Z",
         "deleted_at": null,
         "metadata": null,
         "campaign_id": null,
         "application_method": {
-          "id": "proappmet_01M7ZCDXMEN81H8TXXFYG811FZ",
+          "id": "proappmet_01MAE39PK8EZG2WKJNAD1JGXFK",
           "currency_code": null,
           "max_quantity": 1,
+          "line_item_min_quantity": null,
           "apply_to_quantity": 1,
           "buy_rules_min_quantity": 2,
           "type": "percentage",
@@ -468,18 +471,18 @@
             "value": "100",
             "precision": 20
           },
-          "created_at": "2026-11-21T15:43:34.542Z",
-          "updated_at": "2026-11-21T15:43:34.542Z",
+          "created_at": "2026-12-22T05:23:59.209Z",
+          "updated_at": "2026-12-22T05:23:59.209Z",
           "deleted_at": null,
-          "promotion_id": "promo_01M7ZCDXMDVKC4ERH176YN0VPA",
+          "promotion_id": "promo_01MAE39PK8K0J1Q3CHBS8G4B7R",
           "target_rules": [
             {
-              "id": "prorul_01M7ZCDXME1KJM8KYRWSSCDBJ6",
+              "id": "prorul_01MAE39PK9NDD60W7Q15Y0WXME",
               "description": null,
               "attribute": "items.product.id",
               "operator": "in",
-              "created_at": "2026-11-21T15:43:34.542Z",
-              "updated_at": "2026-11-21T15:43:34.542Z",
+              "created_at": "2026-12-22T05:23:59.209Z",
+              "updated_at": "2026-12-22T05:23:59.209Z",
               "deleted_at": null,
               "values": [
                 {
@@ -490,12 +493,12 @@
           ],
           "buy_rules": [
             {
-              "id": "prorul_01M7ZCDXMERMANNB96NJ2KZV6B",
+              "id": "prorul_01MAE39PK9ZVQ5P7CTQS07JR9F",
               "description": null,
               "attribute": "items.product.id",
               "operator": "in",
-              "created_at": "2026-11-21T15:43:34.542Z",
-              "updated_at": "2026-11-21T15:43:34.542Z",
+              "created_at": "2026-12-22T05:23:59.209Z",
+              "updated_at": "2026-12-22T05:23:59.209Z",
               "deleted_at": null,
               "values": [
                 {
@@ -524,13 +527,13 @@
         {
           "name": "promotion.promotion.created",
           "data": {
-            "id": "promo_01M7ZCDXMDVKC4ERH176YN0VPA"
+            "id": "promo_01MAE39PK8K0J1Q3CHBS8G4B7R"
           },
           "metadata": {
             "source": "promotion",
             "object": "promotion",
             "action": "created",
-            "eventGroupId": "01M7ZCDXMC6NJ1WAZ32S6RPSHP"
+            "eventGroupId": "01MAE39PK6RF2BYQ75WEH0NSRM"
           },
           "options": {
             "internal": true
@@ -539,13 +542,13 @@
         {
           "name": "promotion.application-method.created",
           "data": {
-            "id": "proappmet_01M7ZCDXMEN81H8TXXFYG811FZ"
+            "id": "proappmet_01MAE39PK8EZG2WKJNAD1JGXFK"
           },
           "metadata": {
             "source": "promotion",
             "object": "application_method",
             "action": "created",
-            "eventGroupId": "01M7ZCDXMC6NJ1WAZ32S6RPSHP"
+            "eventGroupId": "01MAE39PK6RF2BYQ75WEH0NSRM"
           },
           "options": {
             "internal": true
@@ -554,13 +557,13 @@
         {
           "name": "promotion.promotion-rule.created",
           "data": {
-            "id": "prorul_01M7ZCDXME1KJM8KYRWSSCDBJ6"
+            "id": "prorul_01MAE39PK9NDD60W7Q15Y0WXME"
           },
           "metadata": {
             "source": "promotion",
             "object": "promotion_rule",
             "action": "created",
-            "eventGroupId": "01M7ZCDXMC6NJ1WAZ32S6RPSHP"
+            "eventGroupId": "01MAE39PK6RF2BYQ75WEH0NSRM"
           },
           "options": {
             "internal": true
@@ -569,13 +572,13 @@
         {
           "name": "promotion.promotion-rule.created",
           "data": {
-            "id": "prorul_01M7ZCDXMERMANNB96NJ2KZV6B"
+            "id": "prorul_01MAE39PK9ZVQ5P7CTQS07JR9F"
           },
           "metadata": {
             "source": "promotion",
             "object": "promotion_rule",
             "action": "created",
-            "eventGroupId": "01M7ZCDXMC6NJ1WAZ32S6RPSHP"
+            "eventGroupId": "01MAE39PK6RF2BYQ75WEH0NSRM"
           },
           "options": {
             "internal": true
@@ -584,13 +587,13 @@
         {
           "name": "promotion.promotion-rule-value.created",
           "data": {
-            "id": "prorulval_01M7ZCDXMEV819V18YW5XVX5FK"
+            "id": "prorulval_01MAE39PK9CDZXD2CBMWH8HMKW"
           },
           "metadata": {
             "source": "promotion",
             "object": "promotion_rule_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDXMC6NJ1WAZ32S6RPSHP"
+            "eventGroupId": "01MAE39PK6RF2BYQ75WEH0NSRM"
           },
           "options": {
             "internal": true
@@ -599,13 +602,13 @@
         {
           "name": "promotion.promotion-rule-value.created",
           "data": {
-            "id": "prorulval_01M7ZCDXMESVC2XCZVM68ZXB83"
+            "id": "prorulval_01MAE39PK9H6DT3SM6JJ079329"
           },
           "metadata": {
             "source": "promotion",
             "object": "promotion_rule_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDXMC6NJ1WAZ32S6RPSHP"
+            "eventGroupId": "01MAE39PK6RF2BYQ75WEH0NSRM"
           },
           "options": {
             "internal": true
@@ -614,10 +617,10 @@
         {
           "name": "promotion.created",
           "data": {
-            "id": "promo_01M7ZCDXMDVKC4ERH176YN0VPA"
+            "id": "promo_01MAE39PK8K0J1Q3CHBS8G4B7R"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDXMC6NJ1WAZ32S6RPSHP"
+            "eventGroupId": "01MAE39PK6RF2BYQ75WEH0NSRM"
           },
           "options": {}
         }
@@ -921,7 +924,7 @@
     },
     "body": {
       "promotion": {
-        "id": "promo_01M7ZCDXPAVKZ7Z21J5ZDVYFAS",
+        "id": "promo_01MAE39PNA3BAP7S7377WTQSXF",
         "code": "CAMP1",
         "is_automatic": false,
         "is_tax_inclusive": false,
@@ -929,15 +932,16 @@
         "limit": null,
         "used": 0,
         "status": "draft",
-        "created_at": "2026-11-21T15:43:34.603Z",
-        "updated_at": "2026-11-21T15:43:34.603Z",
+        "created_at": "2026-12-22T05:23:59.275Z",
+        "updated_at": "2026-12-22T05:23:59.275Z",
         "deleted_at": null,
         "metadata": null,
-        "campaign_id": "procamp_01M7ZCDXPBSEYNHCMXZQV6JQJT",
+        "campaign_id": "procamp_01MAE39PNB67NQFWAWH60WNB8Q",
         "application_method": {
-          "id": "proappmet_01M7ZCDXPAS4JVXAAZG57NGXEV",
+          "id": "proappmet_01MAE39PNARBW4MV4KKJZ5ZZYS",
           "currency_code": "eur",
           "max_quantity": null,
+          "line_item_min_quantity": null,
           "apply_to_quantity": null,
           "buy_rules_min_quantity": null,
           "type": "fixed",
@@ -948,24 +952,24 @@
             "value": "5",
             "precision": 20
           },
-          "created_at": "2026-11-21T15:43:34.603Z",
-          "updated_at": "2026-11-21T15:43:34.603Z",
+          "created_at": "2026-12-22T05:23:59.275Z",
+          "updated_at": "2026-12-22T05:23:59.275Z",
           "deleted_at": null,
-          "promotion_id": "promo_01M7ZCDXPAVKZ7Z21J5ZDVYFAS",
+          "promotion_id": "promo_01MAE39PNA3BAP7S7377WTQSXF",
           "target_rules": [],
           "buy_rules": [],
           "value": 5
         },
         "rules": [],
         "campaign": {
-          "id": "procamp_01M7ZCDXPBSEYNHCMXZQV6JQJT",
+          "id": "procamp_01MAE39PNB67NQFWAWH60WNB8Q",
           "name": "Promo camp",
           "description": null,
           "campaign_identifier": "PCAMP",
           "starts_at": null,
           "ends_at": null,
           "budget": {
-            "id": "probudg_01M7ZCDXPBTRPRT3MGA84EYQQH",
+            "id": "probudg_01MAE39PNBEAWA1PCD117E2V93",
             "type": "usage",
             "currency_code": null,
             "attribute": null,
@@ -977,15 +981,15 @@
               "value": "0",
               "precision": 20
             },
-            "created_at": "2026-11-21T15:43:34.603Z",
-            "updated_at": "2026-11-21T15:43:34.603Z",
+            "created_at": "2026-12-22T05:23:59.275Z",
+            "updated_at": "2026-12-22T05:23:59.275Z",
             "deleted_at": null,
-            "campaign_id": "procamp_01M7ZCDXPBSEYNHCMXZQV6JQJT",
+            "campaign_id": "procamp_01MAE39PNB67NQFWAWH60WNB8Q",
             "limit": 10,
             "used": 0
           },
-          "created_at": "2026-11-21T15:43:34.603Z",
-          "updated_at": "2026-11-21T15:43:34.603Z",
+          "created_at": "2026-12-22T05:23:59.275Z",
+          "updated_at": "2026-12-22T05:23:59.275Z",
           "deleted_at": null
         }
       }
@@ -1004,13 +1008,13 @@
         {
           "name": "promotion.campaign.created",
           "data": {
-            "id": "procamp_01M7ZCDXPBSEYNHCMXZQV6JQJT"
+            "id": "procamp_01MAE39PNB67NQFWAWH60WNB8Q"
           },
           "metadata": {
             "source": "promotion",
             "object": "campaign",
             "action": "created",
-            "eventGroupId": "01M7ZCDXP8ZYYSJJSDFBQGCT73"
+            "eventGroupId": "01MAE39PN9CG9FKYB7HRJRAAVR"
           },
           "options": {
             "internal": true
@@ -1019,13 +1023,13 @@
         {
           "name": "promotion.promotion.created",
           "data": {
-            "id": "promo_01M7ZCDXPAVKZ7Z21J5ZDVYFAS"
+            "id": "promo_01MAE39PNA3BAP7S7377WTQSXF"
           },
           "metadata": {
             "source": "promotion",
             "object": "promotion",
             "action": "created",
-            "eventGroupId": "01M7ZCDXP8ZYYSJJSDFBQGCT73"
+            "eventGroupId": "01MAE39PN9CG9FKYB7HRJRAAVR"
           },
           "options": {
             "internal": true
@@ -1034,13 +1038,13 @@
         {
           "name": "promotion.application-method.created",
           "data": {
-            "id": "proappmet_01M7ZCDXPAS4JVXAAZG57NGXEV"
+            "id": "proappmet_01MAE39PNARBW4MV4KKJZ5ZZYS"
           },
           "metadata": {
             "source": "promotion",
             "object": "application_method",
             "action": "created",
-            "eventGroupId": "01M7ZCDXP8ZYYSJJSDFBQGCT73"
+            "eventGroupId": "01MAE39PN9CG9FKYB7HRJRAAVR"
           },
           "options": {
             "internal": true
@@ -1049,13 +1053,13 @@
         {
           "name": "promotion.campaign-budget.created",
           "data": {
-            "id": "probudg_01M7ZCDXPBTRPRT3MGA84EYQQH"
+            "id": "probudg_01MAE39PNBEAWA1PCD117E2V93"
           },
           "metadata": {
             "source": "promotion",
             "object": "campaign_budget",
             "action": "created",
-            "eventGroupId": "01M7ZCDXP8ZYYSJJSDFBQGCT73"
+            "eventGroupId": "01MAE39PN9CG9FKYB7HRJRAAVR"
           },
           "options": {
             "internal": true
@@ -1064,10 +1068,10 @@
         {
           "name": "promotion.created",
           "data": {
-            "id": "promo_01M7ZCDXPAVKZ7Z21J5ZDVYFAS"
+            "id": "promo_01MAE39PNA3BAP7S7377WTQSXF"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDXP8ZYYSJJSDFBQGCT73"
+            "eventGroupId": "01MAE39PN9CG9FKYB7HRJRAAVR"
           },
           "options": {}
         }
@@ -1332,7 +1336,7 @@
     },
     "body": {
       "promotion": {
-        "id": "promo_01M7ZCDXHWXTBXDJ7W2PC37JVP",
+        "id": "promo_01MAE39PAPPKVZDHVSG3BXA314",
         "code": "SUMMER15",
         "is_automatic": false,
         "is_tax_inclusive": false,
@@ -1340,17 +1344,18 @@
         "limit": null,
         "used": 0,
         "status": "active",
-        "created_at": "2026-11-21T15:43:34.462Z",
-        "updated_at": "2026-11-21T15:43:34.462Z",
+        "created_at": "2026-12-22T05:23:58.939Z",
+        "updated_at": "2026-12-22T05:23:58.939Z",
         "deleted_at": null,
         "metadata": {
           "a": 1
         },
         "campaign_id": null,
         "application_method": {
-          "id": "proappmet_01M7ZCDXHY8NCBGAV4FV85W6AV",
+          "id": "proappmet_01MAE39PAS3WNRXDVHYZEYVQPE",
           "currency_code": null,
           "max_quantity": 3,
+          "line_item_min_quantity": null,
           "apply_to_quantity": null,
           "buy_rules_min_quantity": null,
           "type": "percentage",
@@ -1361,18 +1366,18 @@
             "value": "15",
             "precision": 20
           },
-          "created_at": "2026-11-21T15:43:34.462Z",
-          "updated_at": "2026-11-21T15:43:34.462Z",
+          "created_at": "2026-12-22T05:23:58.938Z",
+          "updated_at": "2026-12-22T05:23:58.938Z",
           "deleted_at": null,
-          "promotion_id": "promo_01M7ZCDXHWXTBXDJ7W2PC37JVP",
+          "promotion_id": "promo_01MAE39PAPPKVZDHVSG3BXA314",
           "target_rules": [
             {
-              "id": "prorul_01M7ZCDXHY5DNFPQNGQYVFY4GN",
+              "id": "prorul_01MAE39PAS8PDCT25FJTHDK12F",
               "description": null,
               "attribute": "items.product.id",
               "operator": "in",
-              "created_at": "2026-11-21T15:43:34.462Z",
-              "updated_at": "2026-11-21T15:43:34.462Z",
+              "created_at": "2026-12-22T05:23:58.938Z",
+              "updated_at": "2026-12-22T05:23:58.938Z",
               "deleted_at": null,
               "values": [
                 {
@@ -1386,7 +1391,7 @@
         },
         "rules": [
           {
-            "id": "prorul_01M7ZCDXHXQT88GGZ98TG5PSVV",
+            "id": "prorul_01MAE39PAQQZ4JVMJ4803442R7",
             "attribute": "customer.groups.id",
             "operator": "eq",
             "values": [
@@ -1412,7 +1417,7 @@
     },
     "body": {
       "promotion": {
-        "id": "promo_01M7ZCDXHWXTBXDJ7W2PC37JVP",
+        "id": "promo_01MAE39PAPPKVZDHVSG3BXA314",
         "code": "SUMMER15",
         "status": "active"
       }
@@ -1430,7 +1435,7 @@
     },
     "body": {
       "promotion": {
-        "id": "promo_01M7ZCDXHWXTBXDJ7W2PC37JVP",
+        "id": "promo_01MAE39PAPPKVZDHVSG3BXA314",
         "code": "SUMMER20",
         "is_automatic": false,
         "is_tax_inclusive": false,
@@ -1438,8 +1443,8 @@
         "limit": 10,
         "used": 0,
         "status": "inactive",
-        "created_at": "2026-11-21T15:43:34.462Z",
-        "updated_at": "2026-11-21T15:43:34.706Z",
+        "created_at": "2026-12-22T05:23:58.939Z",
+        "updated_at": "2026-12-22T05:23:59.360Z",
         "deleted_at": null,
         "metadata": {
           "a": 1,
@@ -1447,9 +1452,10 @@
         },
         "campaign_id": null,
         "application_method": {
-          "id": "proappmet_01M7ZCDXHY8NCBGAV4FV85W6AV",
+          "id": "proappmet_01MAE39PAS3WNRXDVHYZEYVQPE",
           "currency_code": null,
           "max_quantity": 3,
+          "line_item_min_quantity": null,
           "apply_to_quantity": null,
           "buy_rules_min_quantity": null,
           "type": "percentage",
@@ -1460,18 +1466,18 @@
             "value": "20",
             "precision": 20
           },
-          "created_at": "2026-11-21T15:43:34.462Z",
-          "updated_at": "2026-11-21T15:43:34.684Z",
+          "created_at": "2026-12-22T05:23:58.938Z",
+          "updated_at": "2026-12-22T05:23:59.346Z",
           "deleted_at": null,
-          "promotion_id": "promo_01M7ZCDXHWXTBXDJ7W2PC37JVP",
+          "promotion_id": "promo_01MAE39PAPPKVZDHVSG3BXA314",
           "target_rules": [
             {
-              "id": "prorul_01M7ZCDXHY5DNFPQNGQYVFY4GN",
+              "id": "prorul_01MAE39PAS8PDCT25FJTHDK12F",
               "description": null,
               "attribute": "items.product.id",
               "operator": "in",
-              "created_at": "2026-11-21T15:43:34.462Z",
-              "updated_at": "2026-11-21T15:43:34.462Z",
+              "created_at": "2026-12-22T05:23:58.938Z",
+              "updated_at": "2026-12-22T05:23:58.938Z",
               "deleted_at": null,
               "values": [
                 {
@@ -1485,7 +1491,7 @@
         },
         "rules": [
           {
-            "id": "prorul_01M7ZCDXHXQT88GGZ98TG5PSVV",
+            "id": "prorul_01MAE39PAQQZ4JVMJ4803442R7",
             "attribute": "customer.groups.id",
             "operator": "eq",
             "values": [
@@ -1512,13 +1518,13 @@
         {
           "name": "promotion.promotion.updated",
           "data": {
-            "id": "promo_01M7ZCDXHWXTBXDJ7W2PC37JVP"
+            "id": "promo_01MAE39PAPPKVZDHVSG3BXA314"
           },
           "metadata": {
             "source": "promotion",
             "object": "promotion",
             "action": "updated",
-            "eventGroupId": "01M7ZCDXRHP4VXEGBJ0MMSB1SH"
+            "eventGroupId": "01MAE39PQ6357RZBKZ20SFWM8J"
           },
           "options": {
             "internal": true
@@ -1527,13 +1533,13 @@
         {
           "name": "promotion.application-method.updated",
           "data": {
-            "id": "proappmet_01M7ZCDXHY8NCBGAV4FV85W6AV"
+            "id": "proappmet_01MAE39PAS3WNRXDVHYZEYVQPE"
           },
           "metadata": {
             "source": "promotion",
             "object": "application_method",
             "action": "updated",
-            "eventGroupId": "01M7ZCDXRHP4VXEGBJ0MMSB1SH"
+            "eventGroupId": "01MAE39PQ6357RZBKZ20SFWM8J"
           },
           "options": {
             "internal": true
@@ -1542,13 +1548,13 @@
         {
           "name": "promotion.promotion.updated",
           "data": {
-            "id": "promo_01M7ZCDXHWXTBXDJ7W2PC37JVP"
+            "id": "promo_01MAE39PAPPKVZDHVSG3BXA314"
           },
           "metadata": {
             "source": "promotion",
             "object": "promotion",
             "action": "updated",
-            "eventGroupId": "01M7ZCDXRHP4VXEGBJ0MMSB1SH"
+            "eventGroupId": "01MAE39PQ6357RZBKZ20SFWM8J"
           },
           "options": {
             "internal": true
@@ -1557,10 +1563,10 @@
         {
           "name": "promotion.updated",
           "data": {
-            "id": "promo_01M7ZCDXHWXTBXDJ7W2PC37JVP"
+            "id": "promo_01MAE39PAPPKVZDHVSG3BXA314"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDXRHP4VXEGBJ0MMSB1SH"
+            "eventGroupId": "01MAE39PQ6357RZBKZ20SFWM8J"
           },
           "options": {}
         }
@@ -1591,11 +1597,12 @@
     },
     "body": {
       "promotion": {
-        "id": "promo_01M7ZCDXHWXTBXDJ7W2PC37JVP",
+        "id": "promo_01MAE39PAPPKVZDHVSG3BXA314",
         "application_method": {
-          "id": "proappmet_01M7ZCDXHY8NCBGAV4FV85W6AV",
+          "id": "proappmet_01MAE39PAS3WNRXDVHYZEYVQPE",
           "currency_code": null,
           "max_quantity": null,
+          "line_item_min_quantity": null,
           "apply_to_quantity": null,
           "buy_rules_min_quantity": null,
           "type": "percentage",
@@ -1606,10 +1613,10 @@
             "value": "20",
             "precision": 20
           },
-          "created_at": "2026-11-21T15:43:34.462Z",
-          "updated_at": "2026-11-21T15:43:34.731Z",
+          "created_at": "2026-12-22T05:23:58.938Z",
+          "updated_at": "2026-12-22T05:23:59.385Z",
           "deleted_at": null,
-          "promotion_id": "promo_01M7ZCDXHWXTBXDJ7W2PC37JVP",
+          "promotion_id": "promo_01MAE39PAPPKVZDHVSG3BXA314",
           "value": 20
         }
       }
@@ -1628,13 +1635,13 @@
         {
           "name": "promotion.application-method.updated",
           "data": {
-            "id": "proappmet_01M7ZCDXHY8NCBGAV4FV85W6AV"
+            "id": "proappmet_01MAE39PAS3WNRXDVHYZEYVQPE"
           },
           "metadata": {
             "source": "promotion",
             "object": "application_method",
             "action": "updated",
-            "eventGroupId": "01M7ZCDXT3CF5Y5FR0S05DYMHB"
+            "eventGroupId": "01MAE39PRHQSDW7DJBM8TDHHE7"
           },
           "options": {
             "internal": true
@@ -1643,10 +1650,10 @@
         {
           "name": "promotion.updated",
           "data": {
-            "id": "promo_01M7ZCDXHWXTBXDJ7W2PC37JVP"
+            "id": "promo_01MAE39PAPPKVZDHVSG3BXA314"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDXT3CF5Y5FR0S05DYMHB"
+            "eventGroupId": "01MAE39PRHQSDW7DJBM8TDHHE7"
           },
           "options": {}
         }
@@ -1677,7 +1684,7 @@
     },
     "body": {
       "type": "invalid_data",
-      "message": "Currency code doesn't match for campaign (procamp_01M70Y004B3CNPZ9961HB1CXH6) and promotion (promo_01M7ZCDXHWXTBXDJ7W2PC37JVP)"
+      "message": "Currency code doesn't match for campaign (procamp_01M70Y004B3CNPZ9961HB1CXH6) and promotion (promo_01MAE39PAPPKVZDHVSG3BXA314)"
     }
   },
   "events__update_campaign_mismatch": {
@@ -1716,7 +1723,7 @@
     },
     "body": {
       "promotion": {
-        "id": "promo_01M7ZCDXKFZWBWMCJ65XHR0X7M",
+        "id": "promo_01MAE39PJA6202QY0TE6AK8P6E",
         "campaign_id": "procamp_01M70Y004B3CNPZ9961HB1CXH6",
         "campaign": {
           "name": "Spring campaign",
@@ -1738,13 +1745,13 @@
         {
           "name": "promotion.promotion.updated",
           "data": {
-            "id": "promo_01M7ZCDXKFZWBWMCJ65XHR0X7M"
+            "id": "promo_01MAE39PJA6202QY0TE6AK8P6E"
           },
           "metadata": {
             "source": "promotion",
             "object": "promotion",
             "action": "updated",
-            "eventGroupId": "01M7ZCDXVDEFM0SD5C7D3CNWBG"
+            "eventGroupId": "01MAE39PSDDZAXMVCS7QXYV1RZ"
           },
           "options": {
             "internal": true
@@ -1753,10 +1760,10 @@
         {
           "name": "promotion.updated",
           "data": {
-            "id": "promo_01M7ZCDXKFZWBWMCJ65XHR0X7M"
+            "id": "promo_01MAE39PJA6202QY0TE6AK8P6E"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDXVDEFM0SD5C7D3CNWBG"
+            "eventGroupId": "01MAE39PSDDZAXMVCS7QXYV1RZ"
           },
           "options": {}
         }
@@ -1826,7 +1833,7 @@
     },
     "body": {
       "promotion": {
-        "id": "promo_01M7ZCDXKFZWBWMCJ65XHR0X7M",
+        "id": "promo_01MAE39PJA6202QY0TE6AK8P6E",
         "campaign_id": null
       }
     }
@@ -1844,13 +1851,13 @@
         {
           "name": "promotion.promotion.updated",
           "data": {
-            "id": "promo_01M7ZCDXKFZWBWMCJ65XHR0X7M"
+            "id": "promo_01MAE39PJA6202QY0TE6AK8P6E"
           },
           "metadata": {
             "source": "promotion",
             "object": "promotion",
             "action": "updated",
-            "eventGroupId": "01M7ZCDXWKD0RWV9KY2EYJR290"
+            "eventGroupId": "01MAE39PT52FRQAS373ZAK3NKV"
           },
           "options": {
             "internal": true
@@ -1859,10 +1866,10 @@
         {
           "name": "promotion.updated",
           "data": {
-            "id": "promo_01M7ZCDXKFZWBWMCJ65XHR0X7M"
+            "id": "promo_01MAE39PJA6202QY0TE6AK8P6E"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDXWKD0RWV9KY2EYJR290"
+            "eventGroupId": "01MAE39PT52FRQAS373ZAK3NKV"
           },
           "options": {}
         }
@@ -1972,7 +1979,7 @@
     "body": {
       "created": [
         {
-          "id": "prorul_01M7ZCDXY2PER3Q6MV0XDSWVYK",
+          "id": "prorul_01MAE39PV3KX6GDBR1E7CM12CH",
           "description": "Euro only",
           "attribute": "currency_code",
           "operator": "eq",
@@ -1985,7 +1992,7 @@
       ],
       "updated": [
         {
-          "id": "prorul_01M7ZCDXHXQT88GGZ98TG5PSVV",
+          "id": "prorul_01MAE39PAQQZ4JVMJ4803442R7",
           "description": null,
           "attribute": "customer.groups.id",
           "operator": "eq",
@@ -2019,13 +2026,13 @@
         {
           "name": "promotion.promotion-rule.created",
           "data": {
-            "id": "prorul_01M7ZCDXY2PER3Q6MV0XDSWVYK"
+            "id": "prorul_01MAE39PV3KX6GDBR1E7CM12CH"
           },
           "metadata": {
             "source": "promotion",
             "object": "promotion_rule",
             "action": "created",
-            "eventGroupId": "01M7ZCDXXVY2PWXWZ9MCAW32QB"
+            "eventGroupId": "01MAE39PTY2D5Z5RK2V7PHF0P9"
           },
           "options": {
             "internal": true
@@ -2034,13 +2041,13 @@
         {
           "name": "promotion.promotion-rule-value.created",
           "data": {
-            "id": "prorulval_01M7ZCDXY2SAXHK3R44HW2C4W2"
+            "id": "prorulval_01MAE39PV3TVECG2GF9KRHVJ0Z"
           },
           "metadata": {
             "source": "promotion",
             "object": "promotion_rule_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDXXVY2PWXWZ9MCAW32QB"
+            "eventGroupId": "01MAE39PTY2D5Z5RK2V7PHF0P9"
           },
           "options": {
             "internal": true
@@ -2049,13 +2056,13 @@
         {
           "name": "promotion.promotion-rule-value.deleted",
           "data": {
-            "id": "prorulval_01M7ZCDXHXVYQVYFDJRPZJC4H1"
+            "id": "prorulval_01MAE39PAR385JR5ETP70TME68"
           },
           "metadata": {
             "source": "promotion",
             "object": "promotion_rule_value",
             "action": "deleted",
-            "eventGroupId": "01M7ZCDXXVY2PWXWZ9MCAW32QB"
+            "eventGroupId": "01MAE39PTY2D5Z5RK2V7PHF0P9"
           },
           "options": {
             "internal": true
@@ -2064,13 +2071,13 @@
         {
           "name": "promotion.promotion-rule-value.created",
           "data": {
-            "id": "prorulval_01M7ZCDXY84J6Y7CZS67S3TD44"
+            "id": "prorulval_01MAE39PVAN7K1T3GNFKFD0SQP"
           },
           "metadata": {
             "source": "promotion",
             "object": "promotion_rule_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDXXVY2PWXWZ9MCAW32QB"
+            "eventGroupId": "01MAE39PTY2D5Z5RK2V7PHF0P9"
           },
           "options": {
             "internal": true
@@ -2079,13 +2086,13 @@
         {
           "name": "promotion.promotion-rule-value.created",
           "data": {
-            "id": "prorulval_01M7ZCDXY9VY6ZC3YGSXNW118F"
+            "id": "prorulval_01MAE39PVA0EXCRK12ZJ2GG5AN"
           },
           "metadata": {
             "source": "promotion",
             "object": "promotion_rule_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDXXVY2PWXWZ9MCAW32QB"
+            "eventGroupId": "01MAE39PTY2D5Z5RK2V7PHF0P9"
           },
           "options": {
             "internal": true
@@ -2094,18 +2101,18 @@
         {
           "name": "promotion.rules_updated",
           "data": {
-            "id": "promo_01M7ZCDXHWXTBXDJ7W2PC37JVP",
+            "id": "promo_01MAE39PAPPKVZDHVSG3BXA314",
             "rule_type": "rules",
             "created": [
-              "prorul_01M7ZCDXY2PER3Q6MV0XDSWVYK"
+              "prorul_01MAE39PV3KX6GDBR1E7CM12CH"
             ],
             "updated": [
-              "prorul_01M7ZCDXHXQT88GGZ98TG5PSVV"
+              "prorul_01MAE39PAQQZ4JVMJ4803442R7"
             ],
             "deleted": []
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDXXVY2PWXWZ9MCAW32QB"
+            "eventGroupId": "01MAE39PTY2D5Z5RK2V7PHF0P9"
           },
           "options": {}
         }
@@ -2178,7 +2185,7 @@
       "updated": [],
       "deleted": {
         "ids": [
-          "prorul_01M7ZCDXHY5DNFPQNGQYVFY4GN"
+          "prorul_01MAE39PAS8PDCT25FJTHDK12F"
         ],
         "object": "promotion-rule",
         "deleted": true
@@ -2198,13 +2205,13 @@
         {
           "name": "promotion.promotion-rule.deleted",
           "data": {
-            "id": "prorul_01M7ZCDXHY5DNFPQNGQYVFY4GN"
+            "id": "prorul_01MAE39PAS8PDCT25FJTHDK12F"
           },
           "metadata": {
             "source": "promotion",
             "object": "promotion_rule",
             "action": "deleted",
-            "eventGroupId": "01M7ZCDXZPYJZD7B9DQH522VAC"
+            "eventGroupId": "01MAE39PWB7A70ZQQP31QERNRN"
           },
           "options": {
             "internal": true
@@ -2213,16 +2220,16 @@
         {
           "name": "promotion.rules_updated",
           "data": {
-            "id": "promo_01M7ZCDXHWXTBXDJ7W2PC37JVP",
+            "id": "promo_01MAE39PAPPKVZDHVSG3BXA314",
             "rule_type": "target_rules",
             "created": [],
             "updated": [],
             "deleted": [
-              "prorul_01M7ZCDXHY5DNFPQNGQYVFY4GN"
+              "prorul_01MAE39PAS8PDCT25FJTHDK12F"
             ]
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDXZMSB1DMD92D7N5H6JF"
+            "eventGroupId": "01MAE39PWAAKKHYH8HXXVC699C"
           },
           "options": {}
         }
@@ -2293,7 +2300,7 @@
     "body": {
       "created": [
         {
-          "id": "prorul_01M7ZCDY1B5A0RD1QDYJ7C8KH0",
+          "id": "prorul_01MAE39PXFH7PGBDTNVAN1PSG7",
           "description": null,
           "attribute": "items.variant.id",
           "operator": "in",
@@ -2325,13 +2332,13 @@
         {
           "name": "promotion.promotion-rule.created",
           "data": {
-            "id": "prorul_01M7ZCDY1B5A0RD1QDYJ7C8KH0"
+            "id": "prorul_01MAE39PXFH7PGBDTNVAN1PSG7"
           },
           "metadata": {
             "source": "promotion",
             "object": "promotion_rule",
             "action": "created",
-            "eventGroupId": "01M7ZCDY14SJP3MEW4VK47WET0"
+            "eventGroupId": "01MAE39PXANEQ64RXX1XKY5QTB"
           },
           "options": {
             "internal": true
@@ -2340,13 +2347,13 @@
         {
           "name": "promotion.promotion-rule-value.created",
           "data": {
-            "id": "prorulval_01M7ZCDY1BR2RC922C137HF4XX"
+            "id": "prorulval_01MAE39PXFC3HWTM90P179C7RX"
           },
           "metadata": {
             "source": "promotion",
             "object": "promotion_rule_value",
             "action": "created",
-            "eventGroupId": "01M7ZCDY14SJP3MEW4VK47WET0"
+            "eventGroupId": "01MAE39PXANEQ64RXX1XKY5QTB"
           },
           "options": {
             "internal": true
@@ -2355,16 +2362,16 @@
         {
           "name": "promotion.rules_updated",
           "data": {
-            "id": "promo_01M7ZCDXMDVKC4ERH176YN0VPA",
+            "id": "promo_01MAE39PK8K0J1Q3CHBS8G4B7R",
             "rule_type": "buy_rules",
             "created": [
-              "prorul_01M7ZCDY1B5A0RD1QDYJ7C8KH0"
+              "prorul_01MAE39PXFH7PGBDTNVAN1PSG7"
             ],
             "updated": [],
             "deleted": []
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDY14SJP3MEW4VK47WET0"
+            "eventGroupId": "01MAE39PXANEQ64RXX1XKY5QTB"
           },
           "options": {}
         }
@@ -2434,7 +2441,7 @@
     },
     "body": {
       "promotion": {
-        "id": "promo_01M7ZCDXHWXTBXDJ7W2PC37JVP",
+        "id": "promo_01MAE39PAPPKVZDHVSG3BXA314",
         "code": "SUMMER20",
         "is_automatic": false,
         "is_tax_inclusive": false,
@@ -2442,8 +2449,8 @@
         "limit": 10,
         "used": 0,
         "status": "inactive",
-        "created_at": "2026-11-21T15:43:34.462Z",
-        "updated_at": "2026-11-21T15:43:34.706Z",
+        "created_at": "2026-12-22T05:23:58.939Z",
+        "updated_at": "2026-12-22T05:23:59.360Z",
         "deleted_at": null,
         "metadata": {
           "a": 1,
@@ -2451,9 +2458,10 @@
         },
         "campaign_id": null,
         "application_method": {
-          "id": "proappmet_01M7ZCDXHY8NCBGAV4FV85W6AV",
+          "id": "proappmet_01MAE39PAS3WNRXDVHYZEYVQPE",
           "currency_code": null,
           "max_quantity": null,
+          "line_item_min_quantity": null,
           "apply_to_quantity": null,
           "buy_rules_min_quantity": null,
           "type": "percentage",
@@ -2464,17 +2472,17 @@
             "value": "20",
             "precision": 20
           },
-          "created_at": "2026-11-21T15:43:34.462Z",
-          "updated_at": "2026-11-21T15:43:34.731Z",
+          "created_at": "2026-12-22T05:23:58.938Z",
+          "updated_at": "2026-12-22T05:23:59.385Z",
           "deleted_at": null,
-          "promotion_id": "promo_01M7ZCDXHWXTBXDJ7W2PC37JVP",
+          "promotion_id": "promo_01MAE39PAPPKVZDHVSG3BXA314",
           "target_rules": [],
           "buy_rules": [],
           "value": 20
         },
         "rules": [
           {
-            "id": "prorul_01M7ZCDXHXQT88GGZ98TG5PSVV",
+            "id": "prorul_01MAE39PAQQZ4JVMJ4803442R7",
             "attribute": "customer.groups.id",
             "operator": "eq",
             "values": [
@@ -2487,7 +2495,7 @@
             ]
           },
           {
-            "id": "prorul_01M7ZCDXY2PER3Q6MV0XDSWVYK",
+            "id": "prorul_01MAE39PV3KX6GDBR1E7CM12CH",
             "attribute": "currency_code",
             "operator": "eq",
             "values": [
@@ -2497,7 +2505,7 @@
             ]
           },
           {
-            "id": "prorul_01M7ZCDXZAAWJ9J9VKJ5329850",
+            "id": "prorul_01MAE39PW3SQJZFH9DJ7D5JRE2",
             "attribute": "customer.groups.id",
             "operator": "eq",
             "values": [
@@ -2510,7 +2518,7 @@
             ]
           },
           {
-            "id": "prorul_01M7ZCDXZA2GT20TBZG8XRXHB3",
+            "id": "prorul_01MAE39PW3A1DV1N3NKBHAAPHD",
             "attribute": "currency_code",
             "operator": "eq",
             "values": [
@@ -2536,7 +2544,7 @@
     },
     "body": {
       "promotion": {
-        "id": "promo_01M7ZCDXMDVKC4ERH176YN0VPA",
+        "id": "promo_01MAE39PK8K0J1Q3CHBS8G4B7R",
         "code": "B2G1",
         "is_automatic": false,
         "is_tax_inclusive": false,
@@ -2544,15 +2552,16 @@
         "limit": null,
         "used": 0,
         "status": "draft",
-        "created_at": "2026-11-21T15:43:34.542Z",
-        "updated_at": "2026-11-21T15:43:34.542Z",
+        "created_at": "2026-12-22T05:23:59.209Z",
+        "updated_at": "2026-12-22T05:23:59.209Z",
         "deleted_at": null,
         "metadata": null,
         "campaign_id": null,
         "application_method": {
-          "id": "proappmet_01M7ZCDXMEN81H8TXXFYG811FZ",
+          "id": "proappmet_01MAE39PK8EZG2WKJNAD1JGXFK",
           "currency_code": null,
           "max_quantity": 1,
+          "line_item_min_quantity": null,
           "apply_to_quantity": 1,
           "buy_rules_min_quantity": 2,
           "type": "percentage",
@@ -2563,18 +2572,18 @@
             "value": "100",
             "precision": 20
           },
-          "created_at": "2026-11-21T15:43:34.542Z",
-          "updated_at": "2026-11-21T15:43:34.542Z",
+          "created_at": "2026-12-22T05:23:59.209Z",
+          "updated_at": "2026-12-22T05:23:59.209Z",
           "deleted_at": null,
-          "promotion_id": "promo_01M7ZCDXMDVKC4ERH176YN0VPA",
+          "promotion_id": "promo_01MAE39PK8K0J1Q3CHBS8G4B7R",
           "target_rules": [
             {
-              "id": "prorul_01M7ZCDXME1KJM8KYRWSSCDBJ6",
+              "id": "prorul_01MAE39PK9NDD60W7Q15Y0WXME",
               "description": null,
               "attribute": "items.product.id",
               "operator": "in",
-              "created_at": "2026-11-21T15:43:34.542Z",
-              "updated_at": "2026-11-21T15:43:34.542Z",
+              "created_at": "2026-12-22T05:23:59.209Z",
+              "updated_at": "2026-12-22T05:23:59.209Z",
               "deleted_at": null,
               "values": [
                 {
@@ -2585,12 +2594,12 @@
           ],
           "buy_rules": [
             {
-              "id": "prorul_01M7ZCDXMERMANNB96NJ2KZV6B",
+              "id": "prorul_01MAE39PK9ZVQ5P7CTQS07JR9F",
               "description": null,
               "attribute": "items.product.id",
               "operator": "in",
-              "created_at": "2026-11-21T15:43:34.542Z",
-              "updated_at": "2026-11-21T15:43:34.542Z",
+              "created_at": "2026-12-22T05:23:59.209Z",
+              "updated_at": "2026-12-22T05:23:59.209Z",
               "deleted_at": null,
               "values": [
                 {
@@ -2599,12 +2608,12 @@
               ]
             },
             {
-              "id": "prorul_01M7ZCDY1B5A0RD1QDYJ7C8KH0",
+              "id": "prorul_01MAE39PXFH7PGBDTNVAN1PSG7",
               "description": null,
               "attribute": "items.variant.id",
               "operator": "in",
-              "created_at": "2026-11-21T15:43:34.955Z",
-              "updated_at": "2026-11-21T15:43:34.955Z",
+              "created_at": "2026-12-22T05:23:59.535Z",
+              "updated_at": "2026-12-22T05:23:59.535Z",
               "deleted_at": null,
               "values": [
                 {
@@ -2632,12 +2641,12 @@
     },
     "body": {
       "promotion": {
-        "id": "promo_01M7ZCDXPAVKZ7Z21J5ZDVYFAS",
+        "id": "promo_01MAE39PNA3BAP7S7377WTQSXF",
         "code": "CAMP1",
-        "campaign_id": "procamp_01M7ZCDXPBSEYNHCMXZQV6JQJT",
+        "campaign_id": "procamp_01MAE39PNB67NQFWAWH60WNB8Q",
         "campaign": {
           "name": "Promo camp",
-          "id": "procamp_01M7ZCDXPBSEYNHCMXZQV6JQJT",
+          "id": "procamp_01MAE39PNB67NQFWAWH60WNB8Q",
           "budget": {
             "limit": 10
           }
@@ -2656,7 +2665,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "promo_01M7ZCDXHWXTBXDJ7W2PC37JVP",
+      "id": "promo_01MAE39PAPPKVZDHVSG3BXA314",
       "object": "promotion",
       "deleted": true
     }
@@ -2674,13 +2683,13 @@
         {
           "name": "promotion.promotion.deleted",
           "data": {
-            "id": "promo_01M7ZCDXHWXTBXDJ7W2PC37JVP"
+            "id": "promo_01MAE39PAPPKVZDHVSG3BXA314"
           },
           "metadata": {
             "source": "promotion",
             "object": "promotion",
             "action": "deleted",
-            "eventGroupId": "01M7ZCDY32JWG9PJ94TQ1ZJDF5"
+            "eventGroupId": "01MAE39PYMRX299R3NJ6RQYSQR"
           },
           "options": {
             "internal": true
@@ -2689,10 +2698,10 @@
         {
           "name": "promotion.deleted",
           "data": {
-            "id": "promo_01M7ZCDXHWXTBXDJ7W2PC37JVP"
+            "id": "promo_01MAE39PAPPKVZDHVSG3BXA314"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCDY32JWG9PJ94TQ1ZJDF5"
+            "eventGroupId": "01MAE39PYMRX299R3NJ6RQYSQR"
           },
           "options": {}
         }
@@ -2723,7 +2732,7 @@
     },
     "body": {
       "type": "not_found",
-      "message": "Promotion with id or code: promo_01M7ZCDXHWXTBXDJ7W2PC37JVP was not found"
+      "message": "Promotion with id or code: promo_01MAE39PAPPKVZDHVSG3BXA314 was not found"
     }
   },
   "list": {
@@ -2743,14 +2752,14 @@
           "status": "draft",
           "campaign_id": null,
           "is_automatic": false,
-          "id": "promo_01M7ZCDXMDVKC4ERH176YN0VPA"
+          "id": "promo_01MAE39PK8K0J1Q3CHBS8G4B7R"
         },
         {
           "code": "CAMP1",
           "status": "draft",
-          "campaign_id": "procamp_01M7ZCDXPBSEYNHCMXZQV6JQJT",
+          "campaign_id": "procamp_01MAE39PNB67NQFWAWH60WNB8Q",
           "is_automatic": false,
-          "id": "promo_01M7ZCDXPAVKZ7Z21J5ZDVYFAS"
+          "id": "promo_01MAE39PNA3BAP7S7377WTQSXF"
         },
         {
           "code": "FREESHIP",
@@ -2764,7 +2773,7 @@
           "status": "draft",
           "campaign_id": null,
           "is_automatic": false,
-          "id": "promo_01M7ZCDXKFZWBWMCJ65XHR0X7M"
+          "id": "promo_01MAE39PJA6202QY0TE6AK8P6E"
         },
         {
           "code": "SPRING10",

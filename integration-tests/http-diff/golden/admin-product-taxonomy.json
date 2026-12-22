@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUxNzcsImV4cCI6MTc5NTM2MTU3N30.0aHfLsZap9BUasz6ZKxlVzqhF5LcwPojDfoG-7kmY28"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY4NzAsImV4cCI6MTc5ODAwMzI3MH0.pa4VnP_SGIT6a8juLOq6XTIf_bzKulHZ0hLtBHMhZ-M"
     }
   },
   "type_create": {
@@ -25,11 +25,11 @@
     },
     "body": {
       "product_type": {
-        "id": "ptyp_01M7ZBTF8S8WDKFJXJ5YSSGV85",
+        "id": "ptyp_01MAE34J14CCM80DCM6891FP8S",
         "value": "Outerwear",
         "external_id": null,
-        "created_at": "2026-11-21T15:32:57.241Z",
-        "updated_at": "2026-11-21T15:32:57.241Z",
+        "created_at": "2026-12-22T05:21:10.692Z",
+        "updated_at": "2026-12-22T05:21:10.692Z",
         "metadata": {
           "a": 1
         }
@@ -49,7 +49,7 @@
     "body": {
       "product_type": {
         "value": "Footwear",
-        "id": "ptyp_01M7ZBTF95H8TRNFQSXZRG2E6A"
+        "id": "ptyp_01MAE34J1DN7H5H5FEP7ADYXPK"
       }
     }
   },
@@ -95,11 +95,11 @@
     },
     "body": {
       "product_type": {
-        "id": "ptyp_01M7ZBTF8S8WDKFJXJ5YSSGV85",
+        "id": "ptyp_01MAE34J14CCM80DCM6891FP8S",
         "value": "Outerwear",
         "external_id": null,
-        "created_at": "2026-11-21T15:32:57.241Z",
-        "updated_at": "2026-11-21T15:32:57.241Z",
+        "created_at": "2026-12-22T05:21:10.692Z",
+        "updated_at": "2026-12-22T05:21:10.692Z",
         "metadata": {
           "a": 1
         }
@@ -130,11 +130,11 @@
     },
     "body": {
       "product_type": {
-        "id": "ptyp_01M7ZBTF8S8WDKFJXJ5YSSGV85",
+        "id": "ptyp_01MAE34J14CCM80DCM6891FP8S",
         "value": "Outer",
         "external_id": null,
-        "created_at": "2026-11-21T15:32:57.241Z",
-        "updated_at": "2026-11-21T15:32:57.282Z",
+        "created_at": "2026-12-22T05:21:10.692Z",
+        "updated_at": "2026-12-22T05:21:10.721Z",
         "metadata": {
           "a": 1,
           "b": 2
@@ -168,7 +168,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "ptyp_01M7ZBTF8S8WDKFJXJ5YSSGV85",
+      "id": "ptyp_01MAE34J14CCM80DCM6891FP8S",
       "object": "product_type",
       "deleted": true
     }
@@ -222,11 +222,11 @@
           "metadata": null
         },
         {
-          "id": "ptyp_01M7ZBTF95H8TRNFQSXZRG2E6A",
+          "id": "ptyp_01MAE34J1DN7H5H5FEP7ADYXPK",
           "value": "Footwear",
           "external_id": "ext-1",
-          "created_at": "2026-11-21T15:32:57.253Z",
-          "updated_at": "2026-11-21T15:32:57.253Z",
+          "created_at": "2026-12-22T05:21:10.701Z",
+          "updated_at": "2026-12-22T05:21:10.701Z",
           "metadata": null
         }
       ],
@@ -247,11 +247,11 @@
     },
     "body": {
       "product_tag": {
-        "id": "ptag_01M7ZBTFB8MAF50N8WWJ6EWWG4",
+        "id": "ptag_01MAE34J34Z1PDKD84VC2D3GXQ",
         "value": "eco",
         "external_id": null,
-        "created_at": "2026-11-21T15:32:57.320Z",
-        "updated_at": "2026-11-21T15:32:57.320Z",
+        "created_at": "2026-12-22T05:21:10.756Z",
+        "updated_at": "2026-12-22T05:21:10.756Z",
         "metadata": null
       }
     }
@@ -268,11 +268,11 @@
     },
     "body": {
       "product_tag": {
-        "id": "ptag_01M7ZBTFB8MAF50N8WWJ6EWWG4",
+        "id": "ptag_01MAE34J34Z1PDKD84VC2D3GXQ",
         "value": "eco",
         "external_id": null,
-        "created_at": "2026-11-21T15:32:57.320Z",
-        "updated_at": "2026-11-21T15:32:57.320Z",
+        "created_at": "2026-12-22T05:21:10.756Z",
+        "updated_at": "2026-12-22T05:21:10.756Z",
         "metadata": null
       }
     }
@@ -301,11 +301,11 @@
     },
     "body": {
       "product_tag": {
-        "id": "ptag_01M7ZBTFB8MAF50N8WWJ6EWWG4",
+        "id": "ptag_01MAE34J34Z1PDKD84VC2D3GXQ",
         "value": "eco-friendly",
         "external_id": null,
-        "created_at": "2026-11-21T15:32:57.320Z",
-        "updated_at": "2026-11-21T15:32:57.340Z",
+        "created_at": "2026-12-22T05:21:10.756Z",
+        "updated_at": "2026-12-22T05:21:10.772Z",
         "metadata": null
       }
     }
@@ -336,7 +336,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "ptag_01M7ZBTFB8MAF50N8WWJ6EWWG4",
+      "id": "ptag_01MAE34J34Z1PDKD84VC2D3GXQ",
       "object": "product_tag",
       "deleted": true
     }
@@ -417,12 +417,12 @@
     },
     "body": {
       "collection": {
-        "id": "pcol_01M7ZBTFCSBZNRQJ2PZNZWJCNM",
+        "id": "pcol_01MAE34J4847AAKZ1NAANFAAMH",
         "title": "Spring Sale_2026 Big",
         "handle": "spring-sale-2026-big",
         "external_id": null,
-        "created_at": "2026-11-21T15:32:57.368Z",
-        "updated_at": "2026-11-21T15:32:57.368Z",
+        "created_at": "2026-12-22T05:21:10.804Z",
+        "updated_at": "2026-12-22T05:21:10.804Z",
         "metadata": null
       }
     }
@@ -439,12 +439,12 @@
     },
     "body": {
       "collection": {
-        "id": "pcol_01M7ZBTFD3AMK53PTQ3V2Z78RR",
+        "id": "pcol_01MAE34J4FP22KEQNBDGP8JJHC",
         "title": "Autumn",
         "handle": "autumn-26",
         "external_id": null,
-        "created_at": "2026-11-21T15:32:57.379Z",
-        "updated_at": "2026-11-21T15:32:57.379Z",
+        "created_at": "2026-12-22T05:21:10.811Z",
+        "updated_at": "2026-12-22T05:21:10.811Z",
         "metadata": {
           "x": true
         }
@@ -493,12 +493,12 @@
     },
     "body": {
       "collection": {
-        "id": "pcol_01M7ZBTFCSBZNRQJ2PZNZWJCNM",
+        "id": "pcol_01MAE34J4847AAKZ1NAANFAAMH",
         "title": "Spring Sale_2026 Big",
         "handle": "spring-sale-2026-big",
         "external_id": null,
-        "created_at": "2026-11-21T15:32:57.368Z",
-        "updated_at": "2026-11-21T15:32:57.368Z",
+        "created_at": "2026-12-22T05:21:10.804Z",
+        "updated_at": "2026-12-22T05:21:10.804Z",
         "metadata": null,
         "products": []
       }
@@ -528,12 +528,12 @@
     },
     "body": {
       "collection": {
-        "id": "pcol_01M7ZBTFCSBZNRQJ2PZNZWJCNM",
+        "id": "pcol_01MAE34J4847AAKZ1NAANFAAMH",
         "title": "Spring",
         "handle": "spring",
         "external_id": null,
-        "created_at": "2026-11-21T15:32:57.368Z",
-        "updated_at": "2026-11-21T15:32:57.413Z",
+        "created_at": "2026-12-22T05:21:10.804Z",
+        "updated_at": "2026-12-22T05:21:10.821Z",
         "metadata": null
       }
     }
@@ -564,7 +564,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "pcol_01M7ZBTFD3AMK53PTQ3V2Z78RR",
+      "id": "pcol_01MAE34J4FP22KEQNBDGP8JJHC",
       "object": "collection",
       "deleted": true
     }
@@ -582,12 +582,12 @@
     "body": {
       "collections": [
         {
-          "id": "pcol_01M7ZBTFCSBZNRQJ2PZNZWJCNM",
+          "id": "pcol_01MAE34J4847AAKZ1NAANFAAMH",
           "title": "Spring",
           "handle": "spring",
           "external_id": null,
-          "created_at": "2026-11-21T15:32:57.368Z",
-          "updated_at": "2026-11-21T15:32:57.413Z",
+          "created_at": "2026-12-22T05:21:10.804Z",
+          "updated_at": "2026-12-22T05:21:10.821Z",
           "metadata": null,
           "products": []
         },

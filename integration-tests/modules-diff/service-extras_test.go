@@ -94,7 +94,7 @@ func TestUseAuthMfaRecoveryCode(t *testing.T) {
 		t.Fatalf("err = %v", err)
 	}
 	two := 2
-	codes, err := svc.GenerateAuthMfaRecoveryCodes(ctx, id, &two)
+	codes, err := svc.GenerateAuthMfaRecoveryCodes(ctx, id, &two, "", "")
 	if err != nil {
 		t.Fatal(err)
 	}

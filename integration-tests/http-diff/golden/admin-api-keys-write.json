@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzQ2NzYsImV4cCI6MTc5NTM2MTA3Nn0.z1ffKh3MLBhJUzDLzqePpmYX6550dWtRNKVK8AlJIpo"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY3NjIsImV4cCI6MTc5ODAwMzE2Mn0.yRb1Z25kHM2Ydd-fv2eo_Z91HLFN_YdDsD8Ykel7r8g"
     }
   },
   "create_pk": {
@@ -25,17 +25,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZBB62K3XR5ZSK41WB4Q9Y4",
-        "token": "pk_2a7c336d9d5476f9e006af9b57b7b2f42065690693fec59764f57e3fbda98b09",
-        "redacted": "pk_2a7***b09",
+        "id": "apk_01MAE318AFQ74NNYX0HPWSK6DQ",
+        "token": "pk_2e7933e3109dbb3a69ff8ca4977a0924799faf88259f4ac28987eede9b8a0cb9",
+        "redacted": "pk_2e7***cb9",
         "title": "Storefront",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-11-21T15:24:36.308Z",
-        "updated_at": "2026-11-21T15:24:36.308Z",
+        "created_at": "2026-12-22T05:19:22.447Z",
+        "updated_at": "2026-12-22T05:19:22.447Z",
         "deleted_at": null
       }
     }
@@ -52,17 +52,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZBB65VBJF1KP3TKBZMQM79",
-        "token": "sk_f40445349f80405ccc76198ea875300e69c8b6b32bbcbae36d246410629b2359",
-        "redacted": "sk_f40***359",
+        "id": "apk_01MAE318BE3XJ4PT0JGER210FV",
+        "token": "sk_05e329f451bb67be4d42ffa085de8a0fccd783d17ae068324b1e65d025d80ffc",
+        "redacted": "sk_05e***ffc",
         "title": "Backend",
         "type": "secret",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-11-21T15:24:36.411Z",
-        "updated_at": "2026-11-21T15:24:36.411Z",
+        "created_at": "2026-12-22T05:19:22.478Z",
+        "updated_at": "2026-12-22T05:19:22.478Z",
         "deleted_at": null
       }
     }
@@ -94,14 +94,14 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZBB62K3XR5ZSK41WB4Q9Y4",
+        "id": "apk_01MAE318AFQ74NNYX0HPWSK6DQ",
         "title": "Storefront",
-        "token": "pk_2a7c336d9d5476f9e006af9b57b7b2f42065690693fec59764f57e3fbda98b09",
-        "redacted": "pk_2a7***b09",
+        "token": "pk_2e7933e3109dbb3a69ff8ca4977a0924799faf88259f4ac28987eede9b8a0cb9",
+        "redacted": "pk_2e7***cb9",
         "type": "publishable",
         "last_used_at": null,
-        "updated_at": "2026-11-21T15:24:36.308Z",
-        "created_at": "2026-11-21T15:24:36.308Z",
+        "updated_at": "2026-12-22T05:19:22.447Z",
+        "created_at": "2026-12-22T05:19:22.447Z",
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_at": null,
         "revoked_by": null,
@@ -121,14 +121,14 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZBB65VBJF1KP3TKBZMQM79",
+        "id": "apk_01MAE318BE3XJ4PT0JGER210FV",
         "title": "Backend",
         "token": "",
-        "redacted": "sk_f40***359",
+        "redacted": "sk_05e***ffc",
         "type": "secret",
         "last_used_at": null,
-        "updated_at": "2026-11-21T15:24:36.411Z",
-        "created_at": "2026-11-21T15:24:36.411Z",
+        "updated_at": "2026-12-22T05:19:22.478Z",
+        "created_at": "2026-12-22T05:19:22.478Z",
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_at": null,
         "revoked_by": null,
@@ -152,8 +152,8 @@
           "title": "Backend",
           "type": "secret",
           "token": "",
-          "redacted": "sk_f40***359",
-          "id": "apk_01M7ZBB65VBJF1KP3TKBZMQM79"
+          "redacted": "sk_05e***ffc",
+          "id": "apk_01MAE318BE3XJ4PT0JGER210FV"
         },
         {
           "title": "Default Publishable API Key",
@@ -165,9 +165,9 @@
         {
           "title": "Storefront",
           "type": "publishable",
-          "token": "pk_2a7c336d9d5476f9e006af9b57b7b2f42065690693fec59764f57e3fbda98b09",
-          "redacted": "pk_2a7***b09",
-          "id": "apk_01M7ZBB62K3XR5ZSK41WB4Q9Y4"
+          "token": "pk_2e7933e3109dbb3a69ff8ca4977a0924799faf88259f4ac28987eede9b8a0cb9",
+          "redacted": "pk_2e7***cb9",
+          "id": "apk_01MAE318AFQ74NNYX0HPWSK6DQ"
         }
       ],
       "count": 3,
@@ -187,7 +187,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZBB62K3XR5ZSK41WB4Q9Y4",
+        "id": "apk_01MAE318AFQ74NNYX0HPWSK6DQ",
         "title": "Web store"
       }
     }
@@ -204,7 +204,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZBB62K3XR5ZSK41WB4Q9Y4",
+        "id": "apk_01MAE318AFQ74NNYX0HPWSK6DQ",
         "sales_channels": [
           {
             "name": "Default Sales Channel",
@@ -272,7 +272,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZBB62K3XR5ZSK41WB4Q9Y4",
+        "id": "apk_01MAE318AFQ74NNYX0HPWSK6DQ",
         "sales_channels": []
       }
     }
@@ -289,7 +289,7 @@
     },
     "body": {
       "type": "not_allowed",
-      "message": "Cannot delete api keys that are not revoked - apk_01M7ZBB62K3XR5ZSK41WB4Q9Y4"
+      "message": "Cannot delete api keys that are not revoked - apk_01MAE318AFQ74NNYX0HPWSK6DQ"
     }
   },
   "revoke": {
@@ -304,7 +304,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZBB65VBJF1KP3TKBZMQM79",
+        "id": "apk_01MAE318BE3XJ4PT0JGER210FV",
         "revoked_by": "user_01M70Y01SPRY6AWYTJKZK9YEES"
       }
     }
@@ -336,7 +336,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZBB62K3XR5ZSK41WB4Q9Y4",
+        "id": "apk_01MAE318AFQ74NNYX0HPWSK6DQ",
         "revoked_by": "user_01M70Y01SPRY6AWYTJKZK9YEES"
       }
     }
@@ -352,7 +352,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "apk_01M7ZBB65VBJF1KP3TKBZMQM79",
+      "id": "apk_01MAE318BE3XJ4PT0JGER210FV",
       "object": "api_key",
       "deleted": true
     }
@@ -369,7 +369,7 @@
     },
     "body": {
       "type": "not_found",
-      "message": "API Key with id: apk_01M7ZBB65VBJF1KP3TKBZMQM79 was not found"
+      "message": "API Key with id: apk_01MAE318BE3XJ4PT0JGER210FV was not found"
     }
   },
   "list_after": {
@@ -392,7 +392,7 @@
         {
           "title": "Web store",
           "type": "publishable",
-          "id": "apk_01M7ZBB62K3XR5ZSK41WB4Q9Y4"
+          "id": "apk_01MAE318AFQ74NNYX0HPWSK6DQ"
         }
       ],
       "count": 2,

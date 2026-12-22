@@ -255,6 +255,12 @@ func graphInput(arg any) query.GraphInput {
 	return in
 }
 
+// productLister is the product module service (its list overrides the generic
+// one).
+type productLister interface {
+	ListBySuffix(ctx context.Context, suffix string, filters *dal.Record, config modulessdk.FindConfig) ([]*dal.Record, error)
+}
+
 // run executes one case and returns it encoded like run-calls.js does.
 func run(ctx context.Context, svc *modulessdk.MedusaService, custom any, q *query.Query, c testCase, outputs map[string]any) ([]byte, error) {
 	decoded, err := dal.DecodeOrderedJSON(c.Args)
@@ -269,6 +275,16 @@ func run(ctx context.Context, svc *modulessdk.MedusaService, custom any, q *quer
 			arg = args[0]
 		}
 		result, err = q.Graph(ctx, graphInput(arg), joiner.Options{})
+	} else if lister, ok := custom.(productLister); ok && c.Method == "listProducts" {
+		// the options are sorted by the overridden list of the product module
+		filters, _ := args[0].(*dal.Record)
+		config := modulessdk.FindConfig{}
+		if len(args) > 1 {
+			if config, err = modulessdk.ParseFindConfig(args[1]); err != nil {
+				return nil, err
+			}
+		}
+		result, err = lister.ListBySuffix(ctx, "Products", filters, config)
 	} else if custom != nil {
 		result, err = callService(ctx, custom, c.Method, args)
 	} else {
@@ -444,7 +460,7 @@ func TestModulesMatchUpstream(t *testing.T) {
 					}
 				}
 				var custom any
-				if c.Service {
+				if c.Service || c.Module == "product" && c.Method == "listProducts" {
 					if custom, err = moduleServiceInstance(pool, c.Module); err != nil {
 						t.Fatal(err)
 					}

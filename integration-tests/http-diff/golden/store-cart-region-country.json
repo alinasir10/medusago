@@ -1,0 +1,448 @@
+{
+  "login": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTczNzEsImV4cCI6MTc5ODAwMzc3MX0._thhcr0qVyv8m3nZ7yMR9ZoGhqeKw1BLOmLwNEbutq0"
+    }
+  },
+  "pk": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "api_key": {
+        "id": "apk_01MAE3KV16EWHTGPFWW0CCV9QR",
+        "token": "pk_ea4228fc594cc4c6b06373f164660c4b3904cb7c2439758b083a1699f39edd17",
+        "redacted": "pk_ea4***d17",
+        "title": "Store",
+        "type": "publishable",
+        "last_used_at": null,
+        "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
+        "revoked_by": null,
+        "revoked_at": null,
+        "created_at": "2026-12-22T05:29:31.430Z",
+        "updated_at": "2026-12-22T05:29:31.430Z",
+        "deleted_at": null
+      }
+    }
+  },
+  "channels": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "sales_channels": [
+        {
+          "id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
+          "name": "Default Sales Channel"
+        },
+        {
+          "id": "sc_01M70XZZXA6H8R3VPGTTWJMHK3",
+          "name": "Webshop"
+        }
+      ],
+      "count": 2,
+      "offset": 0,
+      "limit": 20
+    }
+  },
+  "link": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "api_key": {
+        "id": "apk_01MAE3KV16EWHTGPFWW0CCV9QR"
+      }
+    }
+  },
+  "regions": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "regions": [
+        {
+          "id": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9",
+          "name": "Europe"
+        },
+        {
+          "id": "reg_01M70XZZXEVGVSAJJZV0JE97QY",
+          "name": "United States"
+        }
+      ],
+      "count": 2,
+      "offset": 0,
+      "limit": 50
+    }
+  },
+  "products": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "products": [
+        {
+          "id": "prod_01M70XZZZ4QCEP179PD336GCSV",
+          "title": "Medusa Sweatpants",
+          "variants": [
+            {
+              "id": "variant_01M70Y000GM1QZKX7G9P8G7G1S",
+              "sku": "PANTS-L"
+            },
+            {
+              "id": "variant_01M70Y000GVS02WWBRV8TTXVZ4",
+              "sku": "PANTS-M"
+            }
+          ]
+        },
+        {
+          "id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
+          "title": "Medusa T-Shirt",
+          "variants": [
+            {
+              "id": "variant_01M70Y000GD1GFQ2A5BCFM4S8Q",
+              "sku": "SHIRT-S-BLACK"
+            },
+            {
+              "id": "variant_01M70Y000GR2HDG6AHJXMDD8MS",
+              "sku": "SHIRT-M-WHITE"
+            }
+          ]
+        }
+      ],
+      "count": 2,
+      "offset": 0,
+      "limit": 50
+    }
+  },
+  "create_outside": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "invalid_data",
+      "message": "Country with code us is not within region Europe"
+    }
+  },
+  "create_upper": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "cart": {
+        "id": "cart_01MAE3KV78YDBCWV4P90F4E690",
+        "region_id": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9",
+        "shipping_address": {
+          "country_code": "DE"
+        },
+        "billing_address": null,
+        "items": [
+          {
+            "quantity": 1
+          }
+        ]
+      }
+    }
+  },
+  "cart": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "cart": {
+        "id": "cart_01MAE3KVAFX9JM3H3EM67J38ZK",
+        "region_id": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9",
+        "shipping_address": null,
+        "billing_address": null,
+        "items": [
+          {
+            "quantity": 1
+          }
+        ]
+      }
+    }
+  },
+  "update_outside": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "invalid_data",
+      "message": "Country with code us is not within region Europe"
+    }
+  },
+  "update_unknown": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "invalid_data",
+      "message": "Country with code zz is not within region Europe"
+    }
+  },
+  "update_upper": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "cart": {
+        "id": "cart_01MAE3KVAFX9JM3H3EM67J38ZK",
+        "region_id": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9",
+        "shipping_address": {
+          "country_code": "fr"
+        },
+        "billing_address": null,
+        "items": [
+          {
+            "quantity": 1
+          }
+        ]
+      }
+    }
+  },
+  "billing_outside": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "cart": {
+        "id": "cart_01MAE3KVAFX9JM3H3EM67J38ZK",
+        "region_id": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9",
+        "shipping_address": {
+          "country_code": "fr"
+        },
+        "billing_address": {
+          "country_code": "us"
+        },
+        "items": [
+          {
+            "quantity": 1
+          }
+        ]
+      }
+    }
+  },
+  "region_change": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "cart": {
+        "id": "cart_01MAE3KVAFX9JM3H3EM67J38ZK",
+        "region_id": "reg_01M70XZZXEVGVSAJJZV0JE97QY",
+        "shipping_address": {
+          "country_code": "us"
+        },
+        "billing_address": {
+          "country_code": "us"
+        },
+        "items": [
+          {
+            "quantity": 1
+          }
+        ]
+      }
+    }
+  },
+  "region_and_address": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "cart": {
+        "id": "cart_01MAE3KVAFX9JM3H3EM67J38ZK",
+        "region_id": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9",
+        "shipping_address": {
+          "country_code": "it"
+        },
+        "billing_address": {
+          "country_code": "us"
+        },
+        "items": [
+          {
+            "quantity": 1
+          }
+        ]
+      }
+    }
+  },
+  "region_and_address_outside": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "type": "invalid_data",
+      "message": "Country with code it is not within region United States"
+    }
+  },
+  "region_empty": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "region": {
+        "id": "reg_01MAE3KVQ39RJV9509P1FKY3AW",
+        "name": "Anywhere"
+      }
+    }
+  },
+  "no_countries": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "cart": {
+        "id": "cart_01MAE3KVRBZFSGV9NBCNJX7YJ4",
+        "region_id": "reg_01MAE3KVQ39RJV9509P1FKY3AW",
+        "shipping_address": {
+          "country_code": "dk"
+        },
+        "billing_address": null,
+        "items": [
+          {
+            "quantity": 1
+          }
+        ]
+      }
+    }
+  },
+  "cart_after": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Credentials": "true",
+      "Vary": "Origin",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Content-Security-Policy": "frame-ancestors 'self'"
+    },
+    "body": {
+      "cart": {
+        "id": "cart_01MAE3KVAFX9JM3H3EM67J38ZK",
+        "region_id": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9",
+        "shipping_address": {
+          "country_code": "it"
+        },
+        "billing_address": {
+          "country_code": "us"
+        },
+        "items": [
+          {
+            "quantity": 1
+          }
+        ]
+      }
+    }
+  }
+}

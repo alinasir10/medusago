@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUxMzYsImV4cCI6MTc5NTM2MTUzNn0.5qxSWfchFjxpFPDahwpW0gUG6lJUPdNs4likHYFykx0"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY4NjEsImV4cCI6MTc5ODAwMzI2MX0.NiUpzWNUzVVbPXMbYs7t5A9yN5QToGfxzq2XJGfM3O4"
     }
   },
   "root": {
@@ -25,10 +25,10 @@
     },
     "body": {
       "product_category": {
-        "id": "pcat_01M7ZBS7FME3J274APCJFHC81C",
+        "id": "pcat_01MAE349G9BW9D8SF79BYFW54J",
         "name": "Outdoor Gear",
         "rank": 1,
-        "mpath": "pcat_01M7ZBS7FME3J274APCJFHC81C",
+        "mpath": "pcat_01MAE349G9BW9D8SF79BYFW54J",
         "parent_category_id": null
       }
     }
@@ -45,11 +45,11 @@
     },
     "body": {
       "product_category": {
-        "id": "pcat_01M7ZBS7GBQQ0G0CGS3Z18QZ0J",
+        "id": "pcat_01MAE349GN8Y6DMPWE840F1F06",
         "name": "Tents",
         "rank": 0,
-        "mpath": "pcat_01M7ZBS7FME3J274APCJFHC81C.pcat_01M7ZBS7GBQQ0G0CGS3Z18QZ0J",
-        "parent_category_id": "pcat_01M7ZBS7FME3J274APCJFHC81C"
+        "mpath": "pcat_01MAE349G9BW9D8SF79BYFW54J.pcat_01MAE349GN8Y6DMPWE840F1F06",
+        "parent_category_id": "pcat_01MAE349G9BW9D8SF79BYFW54J"
       }
     }
   },
@@ -65,11 +65,11 @@
     },
     "body": {
       "product_category": {
-        "id": "pcat_01M7ZBS7GNED1ZG7HD2QDH18Z9",
+        "id": "pcat_01MAE349GZ0G5ZYWFQH1DF058Z",
         "name": "Dome tents",
         "rank": 0,
-        "mpath": "pcat_01M7ZBS7FME3J274APCJFHC81C.pcat_01M7ZBS7GBQQ0G0CGS3Z18QZ0J.pcat_01M7ZBS7GNED1ZG7HD2QDH18Z9",
-        "parent_category_id": "pcat_01M7ZBS7GBQQ0G0CGS3Z18QZ0J"
+        "mpath": "pcat_01MAE349G9BW9D8SF79BYFW54J.pcat_01MAE349GN8Y6DMPWE840F1F06.pcat_01MAE349GZ0G5ZYWFQH1DF058Z",
+        "parent_category_id": "pcat_01MAE349GN8Y6DMPWE840F1F06"
       }
     }
   },
@@ -85,11 +85,11 @@
     },
     "body": {
       "product_category": {
-        "id": "pcat_01M7ZBS7H0QF29700R8NPK5D6A",
+        "id": "pcat_01MAE349H8Z0SK53E0PR15A7XB",
         "name": "Two person",
         "rank": 0,
-        "mpath": "pcat_01M7ZBS7FME3J274APCJFHC81C.pcat_01M7ZBS7GBQQ0G0CGS3Z18QZ0J.pcat_01M7ZBS7GNED1ZG7HD2QDH18Z9.pcat_01M7ZBS7H0QF29700R8NPK5D6A",
-        "parent_category_id": "pcat_01M7ZBS7GNED1ZG7HD2QDH18Z9"
+        "mpath": "pcat_01MAE349G9BW9D8SF79BYFW54J.pcat_01MAE349GN8Y6DMPWE840F1F06.pcat_01MAE349GZ0G5ZYWFQH1DF058Z.pcat_01MAE349H8Z0SK53E0PR15A7XB",
+        "parent_category_id": "pcat_01MAE349GZ0G5ZYWFQH1DF058Z"
       }
     }
   },
@@ -105,10 +105,10 @@
     },
     "body": {
       "product_category": {
-        "id": "pcat_01M7ZBS7GBQQ0G0CGS3Z18QZ0J",
+        "id": "pcat_01MAE349GN8Y6DMPWE840F1F06",
         "name": "Tents",
         "rank": 2,
-        "mpath": "pcat_01M7ZBS7GBQQ0G0CGS3Z18QZ0J",
+        "mpath": "pcat_01MAE349GN8Y6DMPWE840F1F06",
         "parent_category_id": null
       }
     }
@@ -133,17 +133,17 @@
           "parent_category_id": null
         },
         {
-          "id": "pcat_01M7ZBS7GNED1ZG7HD2QDH18Z9",
+          "id": "pcat_01MAE349GZ0G5ZYWFQH1DF058Z",
           "name": "Dome tents",
           "rank": 0,
-          "mpath": "pcat_01M7ZBS7GBQQ0G0CGS3Z18QZ0J.pcat_01M7ZBS7GNED1ZG7HD2QDH18Z9",
-          "parent_category_id": "pcat_01M7ZBS7GBQQ0G0CGS3Z18QZ0J"
+          "mpath": "pcat_01MAE349GN8Y6DMPWE840F1F06.pcat_01MAE349GZ0G5ZYWFQH1DF058Z",
+          "parent_category_id": "pcat_01MAE349GN8Y6DMPWE840F1F06"
         },
         {
-          "id": "pcat_01M7ZBS7FME3J274APCJFHC81C",
+          "id": "pcat_01MAE349G9BW9D8SF79BYFW54J",
           "name": "Outdoor Gear",
           "rank": 1,
-          "mpath": "pcat_01M7ZBS7FME3J274APCJFHC81C",
+          "mpath": "pcat_01MAE349G9BW9D8SF79BYFW54J",
           "parent_category_id": null
         },
         {
@@ -154,18 +154,18 @@
           "parent_category_id": "pcat_01M70XZZYR1AEAYH942Q4KFQG5"
         },
         {
-          "id": "pcat_01M7ZBS7GBQQ0G0CGS3Z18QZ0J",
+          "id": "pcat_01MAE349GN8Y6DMPWE840F1F06",
           "name": "Tents",
           "rank": 2,
-          "mpath": "pcat_01M7ZBS7GBQQ0G0CGS3Z18QZ0J",
+          "mpath": "pcat_01MAE349GN8Y6DMPWE840F1F06",
           "parent_category_id": null
         },
         {
-          "id": "pcat_01M7ZBS7H0QF29700R8NPK5D6A",
+          "id": "pcat_01MAE349H8Z0SK53E0PR15A7XB",
           "name": "Two person",
           "rank": 0,
-          "mpath": "pcat_01M7ZBS7GBQQ0G0CGS3Z18QZ0J.pcat_01M7ZBS7GNED1ZG7HD2QDH18Z9.pcat_01M7ZBS7H0QF29700R8NPK5D6A",
-          "parent_category_id": "pcat_01M7ZBS7GNED1ZG7HD2QDH18Z9"
+          "mpath": "pcat_01MAE349GN8Y6DMPWE840F1F06.pcat_01MAE349GZ0G5ZYWFQH1DF058Z.pcat_01MAE349H8Z0SK53E0PR15A7XB",
+          "parent_category_id": "pcat_01MAE349GZ0G5ZYWFQH1DF058Z"
         }
       ],
       "count": 6,
@@ -185,24 +185,24 @@
     },
     "body": {
       "product_category": {
-        "id": "pcat_01M7ZBS7GNED1ZG7HD2QDH18Z9",
+        "id": "pcat_01MAE349GZ0G5ZYWFQH1DF058Z",
         "name": "Dome tents",
-        "mpath": "pcat_01M7ZBS7GBQQ0G0CGS3Z18QZ0J.pcat_01M7ZBS7GNED1ZG7HD2QDH18Z9",
+        "mpath": "pcat_01MAE349GN8Y6DMPWE840F1F06.pcat_01MAE349GZ0G5ZYWFQH1DF058Z",
         "category_children": [
           {
-            "id": "pcat_01M7ZBS7H0QF29700R8NPK5D6A",
+            "id": "pcat_01MAE349H8Z0SK53E0PR15A7XB",
             "name": "Two person",
             "description": "",
             "handle": "two-person",
-            "mpath": "pcat_01M7ZBS7GBQQ0G0CGS3Z18QZ0J.pcat_01M7ZBS7GNED1ZG7HD2QDH18Z9.pcat_01M7ZBS7H0QF29700R8NPK5D6A",
+            "mpath": "pcat_01MAE349GN8Y6DMPWE840F1F06.pcat_01MAE349GZ0G5ZYWFQH1DF058Z.pcat_01MAE349H8Z0SK53E0PR15A7XB",
             "is_active": false,
             "is_internal": false,
             "rank": 0,
             "external_id": null,
             "metadata": null,
-            "parent_category_id": "pcat_01M7ZBS7GNED1ZG7HD2QDH18Z9",
-            "created_at": "2026-11-21T15:32:16.544Z",
-            "updated_at": "2026-11-21T15:32:16.560Z",
+            "parent_category_id": "pcat_01MAE349GZ0G5ZYWFQH1DF058Z",
+            "created_at": "2026-12-22T05:21:01.992Z",
+            "updated_at": "2026-12-22T05:21:02.007Z",
             "deleted_at": null,
             "category_children": []
           }
@@ -222,15 +222,15 @@
     },
     "body": {
       "product_category": {
-        "id": "pcat_01M7ZBS7GNED1ZG7HD2QDH18Z9",
+        "id": "pcat_01MAE349GZ0G5ZYWFQH1DF058Z",
         "name": "Dome tents",
-        "mpath": "pcat_01M7ZBS7GBQQ0G0CGS3Z18QZ0J.pcat_01M7ZBS7GNED1ZG7HD2QDH18Z9",
+        "mpath": "pcat_01MAE349GN8Y6DMPWE840F1F06.pcat_01MAE349GZ0G5ZYWFQH1DF058Z",
         "parent_category": {
-          "id": "pcat_01M7ZBS7GBQQ0G0CGS3Z18QZ0J",
+          "id": "pcat_01MAE349GN8Y6DMPWE840F1F06",
           "name": "Tents",
           "description": "",
           "handle": "tents",
-          "mpath": "pcat_01M7ZBS7GBQQ0G0CGS3Z18QZ0J",
+          "mpath": "pcat_01MAE349GN8Y6DMPWE840F1F06",
           "is_active": false,
           "is_internal": false,
           "rank": 2,
@@ -238,8 +238,8 @@
           "metadata": null,
           "parent_category_id": null,
           "parent_category": null,
-          "created_at": "2026-11-21T15:32:16.523Z",
-          "updated_at": "2026-11-21T15:32:16.563Z",
+          "created_at": "2026-12-22T05:21:01.973Z",
+          "updated_at": "2026-12-22T05:21:02.012Z",
           "deleted_at": null
         }
       }
@@ -257,11 +257,11 @@
     },
     "body": {
       "product_category": {
-        "id": "pcat_01M7ZBS7GBQQ0G0CGS3Z18QZ0J",
+        "id": "pcat_01MAE349GN8Y6DMPWE840F1F06",
         "name": "Tents",
         "rank": 0,
-        "mpath": "pcat_01M7ZBS7FME3J274APCJFHC81C.pcat_01M7ZBS7GBQQ0G0CGS3Z18QZ0J",
-        "parent_category_id": "pcat_01M7ZBS7FME3J274APCJFHC81C"
+        "mpath": "pcat_01MAE349G9BW9D8SF79BYFW54J.pcat_01MAE349GN8Y6DMPWE840F1F06",
+        "parent_category_id": "pcat_01MAE349G9BW9D8SF79BYFW54J"
       }
     }
   },
@@ -285,17 +285,17 @@
           "parent_category_id": null
         },
         {
-          "id": "pcat_01M7ZBS7GNED1ZG7HD2QDH18Z9",
+          "id": "pcat_01MAE349GZ0G5ZYWFQH1DF058Z",
           "name": "Dome tents",
           "rank": 0,
-          "mpath": "pcat_01M7ZBS7FME3J274APCJFHC81C.pcat_01M7ZBS7GBQQ0G0CGS3Z18QZ0J.pcat_01M7ZBS7GNED1ZG7HD2QDH18Z9",
-          "parent_category_id": "pcat_01M7ZBS7GBQQ0G0CGS3Z18QZ0J"
+          "mpath": "pcat_01MAE349G9BW9D8SF79BYFW54J.pcat_01MAE349GN8Y6DMPWE840F1F06.pcat_01MAE349GZ0G5ZYWFQH1DF058Z",
+          "parent_category_id": "pcat_01MAE349GN8Y6DMPWE840F1F06"
         },
         {
-          "id": "pcat_01M7ZBS7FME3J274APCJFHC81C",
+          "id": "pcat_01MAE349G9BW9D8SF79BYFW54J",
           "name": "Outdoor Gear",
           "rank": 1,
-          "mpath": "pcat_01M7ZBS7FME3J274APCJFHC81C",
+          "mpath": "pcat_01MAE349G9BW9D8SF79BYFW54J",
           "parent_category_id": null
         },
         {
@@ -306,18 +306,18 @@
           "parent_category_id": "pcat_01M70XZZYR1AEAYH942Q4KFQG5"
         },
         {
-          "id": "pcat_01M7ZBS7GBQQ0G0CGS3Z18QZ0J",
+          "id": "pcat_01MAE349GN8Y6DMPWE840F1F06",
           "name": "Tents",
           "rank": 0,
-          "mpath": "pcat_01M7ZBS7FME3J274APCJFHC81C.pcat_01M7ZBS7GBQQ0G0CGS3Z18QZ0J",
-          "parent_category_id": "pcat_01M7ZBS7FME3J274APCJFHC81C"
+          "mpath": "pcat_01MAE349G9BW9D8SF79BYFW54J.pcat_01MAE349GN8Y6DMPWE840F1F06",
+          "parent_category_id": "pcat_01MAE349G9BW9D8SF79BYFW54J"
         },
         {
-          "id": "pcat_01M7ZBS7H0QF29700R8NPK5D6A",
+          "id": "pcat_01MAE349H8Z0SK53E0PR15A7XB",
           "name": "Two person",
           "rank": 0,
-          "mpath": "pcat_01M7ZBS7FME3J274APCJFHC81C.pcat_01M7ZBS7GBQQ0G0CGS3Z18QZ0J.pcat_01M7ZBS7GNED1ZG7HD2QDH18Z9.pcat_01M7ZBS7H0QF29700R8NPK5D6A",
-          "parent_category_id": "pcat_01M7ZBS7GNED1ZG7HD2QDH18Z9"
+          "mpath": "pcat_01MAE349G9BW9D8SF79BYFW54J.pcat_01MAE349GN8Y6DMPWE840F1F06.pcat_01MAE349GZ0G5ZYWFQH1DF058Z.pcat_01MAE349H8Z0SK53E0PR15A7XB",
+          "parent_category_id": "pcat_01MAE349GZ0G5ZYWFQH1DF058Z"
         }
       ],
       "count": 6,

@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzU3NjksImV4cCI6MTc5NTM2MjE2OX0.XtkbvfnQ2m_9i1eqATQYjHe4Sybab0ntoi38lFhpSWc"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcwMzMsImV4cCI6MTc5ODAwMzQzM30.ckDK3BZSZ0aP9TPYn18krya_6qVgI_wmHKpMb3FBFbM"
     }
   },
   "v1": {
@@ -102,15 +102,15 @@
     },
     "body": {
       "price_list": {
-        "id": "plist_01M7ZCCH6FKS8HNA43SJ5HK0E9",
+        "id": "plist_01MAE39H2R8121E32WTS839771",
         "type": "sale",
         "description": "Seasonal",
         "title": "Summer sale",
         "status": "active",
         "starts_at": "2026-06-01T00:00:00.000Z",
         "ends_at": "2026-08-31T23:59:59.000Z",
-        "created_at": "2026-11-21T15:42:49.039Z",
-        "updated_at": "2026-11-21T15:42:49.039Z",
+        "created_at": "2026-12-22T05:23:53.560Z",
+        "updated_at": "2026-12-22T05:23:53.560Z",
         "deleted_at": null,
         "metadata": {
           "keep": true,
@@ -137,13 +137,13 @@
         {
           "name": "pricing.price-list.created",
           "data": {
-            "id": "plist_01M7ZCCH6FKS8HNA43SJ5HK0E9"
+            "id": "plist_01MAE39H2R8121E32WTS839771"
           },
           "metadata": {
             "source": "pricing",
             "object": "price_list",
             "action": "created",
-            "eventGroupId": "01M7ZCCH68RD4H2DJ1MYXFN3X9"
+            "eventGroupId": "01MAE39H1QEQTT7YZG2Q8QVDZA"
           },
           "options": {
             "internal": true
@@ -152,13 +152,13 @@
         {
           "name": "pricing.price-list-rule.created",
           "data": {
-            "id": "prule_01M7ZCCH6FVZ93T60FK7H1Q4SP"
+            "id": "prule_01MAE39H2RX84QJC7WMF6T4YSV"
           },
           "metadata": {
             "source": "pricing",
             "object": "price_list_rule",
             "action": "created",
-            "eventGroupId": "01M7ZCCH68RD4H2DJ1MYXFN3X9"
+            "eventGroupId": "01MAE39H1QEQTT7YZG2Q8QVDZA"
           },
           "options": {
             "internal": true
@@ -167,13 +167,13 @@
         {
           "name": "pricing.price.created",
           "data": {
-            "id": "price_01M7ZCCH6EKEH1HRSBVPPT8SBT"
+            "id": "price_01MAE39H2Q7HB6PVC747FBXQ3C"
           },
           "metadata": {
             "source": "pricing",
             "object": "price",
             "action": "created",
-            "eventGroupId": "01M7ZCCH68RD4H2DJ1MYXFN3X9"
+            "eventGroupId": "01MAE39H1QEQTT7YZG2Q8QVDZA"
           },
           "options": {
             "internal": true
@@ -182,13 +182,13 @@
         {
           "name": "pricing.price.created",
           "data": {
-            "id": "price_01M7ZCCH6EX6DGPV1E3ABNNKCN"
+            "id": "price_01MAE39H2QYYTHY3VRT8BWF9KM"
           },
           "metadata": {
             "source": "pricing",
             "object": "price",
             "action": "created",
-            "eventGroupId": "01M7ZCCH68RD4H2DJ1MYXFN3X9"
+            "eventGroupId": "01MAE39H1QEQTT7YZG2Q8QVDZA"
           },
           "options": {
             "internal": true
@@ -197,13 +197,13 @@
         {
           "name": "pricing.price-rule.created",
           "data": {
-            "id": "prule_01M7ZCCH6EA8480VB4RXF0AM1Y"
+            "id": "prule_01MAE39H2Q8A0YQ5AR5SBE404M"
           },
           "metadata": {
             "source": "pricing",
             "object": "price_rule",
             "action": "created",
-            "eventGroupId": "01M7ZCCH68RD4H2DJ1MYXFN3X9"
+            "eventGroupId": "01MAE39H1QEQTT7YZG2Q8QVDZA"
           },
           "options": {
             "internal": true
@@ -212,10 +212,10 @@
         {
           "name": "price-list.created",
           "data": {
-            "id": "plist_01M7ZCCH6FKS8HNA43SJ5HK0E9"
+            "id": "plist_01MAE39H2R8121E32WTS839771"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCCH68RD4H2DJ1MYXFN3X9"
+            "eventGroupId": "01MAE39H1QEQTT7YZG2Q8QVDZA"
           },
           "options": {}
         }
@@ -363,19 +363,19 @@
     },
     "body": {
       "price_list": {
-        "id": "plist_01M7ZCCH6FKS8HNA43SJ5HK0E9",
+        "id": "plist_01MAE39H2R8121E32WTS839771",
         "prices": [
           {
             "amount": 8,
             "currency_code": "eur",
             "min_quantity": null,
-            "id": "price_01M7ZCCH6EKEH1HRSBVPPT8SBT"
+            "id": "price_01MAE39H2Q7HB6PVC747FBXQ3C"
           },
           {
             "amount": 25,
             "currency_code": "eur",
             "min_quantity": 2,
-            "id": "price_01M7ZCCH6EX6DGPV1E3ABNNKCN"
+            "id": "price_01MAE39H2QYYTHY3VRT8BWF9KM"
           }
         ],
         "rules": {
@@ -399,14 +399,14 @@
     "body": {
       "prices": [
         {
-          "id": "price_01M7ZCCH6EKEH1HRSBVPPT8SBT",
+          "id": "price_01MAE39H2Q7HB6PVC747FBXQ3C",
           "currency_code": "eur",
           "amount": 8,
           "min_quantity": null,
           "max_quantity": null,
-          "created_at": "2026-11-21T15:42:49.039Z",
+          "created_at": "2026-12-22T05:23:53.560Z",
           "deleted_at": null,
-          "updated_at": "2026-11-21T15:42:49.039Z",
+          "updated_at": "2026-12-22T05:23:53.560Z",
           "price_set_id": "pset_01M70Y0015MA0SFAPP1T4VPVDE",
           "price_set": {
             "id": "pset_01M70Y0015MA0SFAPP1T4VPVDE",
@@ -417,14 +417,14 @@
           "price_rules": []
         },
         {
-          "id": "price_01M7ZCCH6EX6DGPV1E3ABNNKCN",
+          "id": "price_01MAE39H2QYYTHY3VRT8BWF9KM",
           "currency_code": "eur",
           "amount": 25,
           "min_quantity": 2,
           "max_quantity": null,
-          "created_at": "2026-11-21T15:42:49.039Z",
+          "created_at": "2026-12-22T05:23:53.560Z",
           "deleted_at": null,
-          "updated_at": "2026-11-21T15:42:49.039Z",
+          "updated_at": "2026-12-22T05:23:53.560Z",
           "price_set_id": "pset_01M70Y0015HRZFCV05DZTCSW7X",
           "price_set": {
             "id": "pset_01M70Y0015HRZFCV05DZTCSW7X",
@@ -457,15 +457,15 @@
     },
     "body": {
       "price_list": {
-        "id": "plist_01M7ZCCH6FKS8HNA43SJ5HK0E9",
+        "id": "plist_01MAE39H2R8121E32WTS839771",
         "type": "sale",
         "description": "Seasonal",
         "title": "Summer sale 2",
         "status": "active",
         "starts_at": "2026-06-01T00:00:00.000Z",
         "ends_at": "2026-08-31T23:59:59.000Z",
-        "created_at": "2026-11-21T15:42:49.039Z",
-        "updated_at": "2026-11-21T15:42:49.116Z",
+        "created_at": "2026-12-22T05:23:53.560Z",
+        "updated_at": "2026-12-22T05:23:53.838Z",
         "deleted_at": null,
         "metadata": {
           "keep": true,
@@ -494,10 +494,10 @@
         {
           "name": "price-list.updated",
           "data": {
-            "id": "plist_01M7ZCCH6FKS8HNA43SJ5HK0E9"
+            "id": "plist_01MAE39H2R8121E32WTS839771"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCCH8GN8TV6TZPJ5HB1F41"
+            "eventGroupId": "01MAE39HB27K0K6ZJSWJM8GDRZ"
           },
           "options": {}
         }
@@ -646,14 +646,14 @@
     "body": {
       "created": [
         {
-          "id": "price_01M7ZCCHASRXJSZVQXFA6ENYJA",
+          "id": "price_01MAE39HCTYC04TKBYTZ2HABSE",
           "currency_code": "usd",
           "amount": 30,
           "min_quantity": null,
           "max_quantity": null,
-          "created_at": "2026-11-21T15:42:49.176Z",
+          "created_at": "2026-12-22T05:23:53.895Z",
           "deleted_at": null,
-          "updated_at": "2026-11-21T15:42:49.176Z",
+          "updated_at": "2026-12-22T05:23:53.895Z",
           "price_set_id": "pset_01M70Y0015HRZFCV05DZTCSW7X",
           "price_set": {
             "id": "pset_01M70Y0015HRZFCV05DZTCSW7X",
@@ -666,14 +666,14 @@
       ],
       "updated": [
         {
-          "id": "price_01M7ZCCH6EKEH1HRSBVPPT8SBT",
+          "id": "price_01MAE39H2Q7HB6PVC747FBXQ3C",
           "currency_code": "eur",
           "amount": 7,
           "min_quantity": null,
           "max_quantity": null,
-          "created_at": "2026-11-21T15:42:49.039Z",
+          "created_at": "2026-12-22T05:23:53.560Z",
           "deleted_at": null,
-          "updated_at": "2026-11-21T15:42:49.183Z",
+          "updated_at": "2026-12-22T05:23:53.889Z",
           "price_set_id": "pset_01M70Y0015MA0SFAPP1T4VPVDE",
           "price_set": {
             "id": "pset_01M70Y0015MA0SFAPP1T4VPVDE",
@@ -704,13 +704,13 @@
         {
           "name": "pricing.price.created",
           "data": {
-            "id": "price_01M7ZCCHASRXJSZVQXFA6ENYJA"
+            "id": "price_01MAE39HCTYC04TKBYTZ2HABSE"
           },
           "metadata": {
             "source": "pricing",
             "object": "price",
             "action": "created",
-            "eventGroupId": "01M7ZCCHADZB8ZF7H6HM9TDYPV"
+            "eventGroupId": "01MAE39HCHPXQGXDXFAGHKVCQW"
           },
           "options": {
             "internal": true
@@ -719,26 +719,26 @@
         {
           "name": "price-list.prices_added",
           "data": {
-            "id": "plist_01M7ZCCH6FKS8HNA43SJ5HK0E9",
+            "id": "plist_01MAE39H2R8121E32WTS839771",
             "price_set_ids": [
               "pset_01M70Y0015HRZFCV05DZTCSW7X"
             ]
           },
           "metadata": {
-            "eventGroupId": "01M7ZCCHADZB8ZF7H6HM9TDYPV"
+            "eventGroupId": "01MAE39HCHPXQGXDXFAGHKVCQW"
           },
           "options": {}
         },
         {
           "name": "pricing.price.updated",
           "data": {
-            "id": "price_01M7ZCCH6EKEH1HRSBVPPT8SBT"
+            "id": "price_01MAE39H2Q7HB6PVC747FBXQ3C"
           },
           "metadata": {
             "source": "pricing",
             "object": "price",
             "action": "updated",
-            "eventGroupId": "01M7ZCCHADZB8ZF7H6HM9TDYPV"
+            "eventGroupId": "01MAE39HCHPXQGXDXFAGHKVCQW"
           },
           "options": {
             "internal": true
@@ -747,13 +747,13 @@
         {
           "name": "price-list.prices_updated",
           "data": {
-            "id": "plist_01M7ZCCH6FKS8HNA43SJ5HK0E9",
+            "id": "plist_01MAE39H2R8121E32WTS839771",
             "price_set_ids": [
               "pset_01M70Y0015MA0SFAPP1T4VPVDE"
             ]
           },
           "metadata": {
-            "eventGroupId": "01M7ZCCHADZB8ZF7H6HM9TDYPV"
+            "eventGroupId": "01MAE39HCHPXQGXDXFAGHKVCQW"
           },
           "options": {}
         }
@@ -787,7 +787,7 @@
       "updated": [],
       "deleted": {
         "ids": [
-          "price_01M7ZCCH6EX6DGPV1E3ABNNKCN"
+          "price_01MAE39H2QYYTHY3VRT8BWF9KM"
         ],
         "object": "price",
         "deleted": true
@@ -807,13 +807,13 @@
         {
           "name": "pricing.price.deleted",
           "data": {
-            "id": "price_01M7ZCCH6EX6DGPV1E3ABNNKCN"
+            "id": "price_01MAE39H2QYYTHY3VRT8BWF9KM"
           },
           "metadata": {
             "source": "pricing",
             "object": "price",
             "action": "deleted",
-            "eventGroupId": "01M7ZCCHBCDG2GVXXPGTRETMRM"
+            "eventGroupId": "01MAE39HDCPGAE62ESKWZQH68A"
           },
           "options": {
             "internal": true
@@ -822,13 +822,13 @@
         {
           "name": "pricing.price-rule.deleted",
           "data": {
-            "id": "prule_01M7ZCCH6EA8480VB4RXF0AM1Y"
+            "id": "prule_01MAE39H2Q8A0YQ5AR5SBE404M"
           },
           "metadata": {
             "source": "pricing",
             "object": "price_rule",
             "action": "deleted",
-            "eventGroupId": "01M7ZCCHBCDG2GVXXPGTRETMRM"
+            "eventGroupId": "01MAE39HDCPGAE62ESKWZQH68A"
           },
           "options": {
             "internal": true
@@ -837,13 +837,13 @@
         {
           "name": "price-list.prices_removed",
           "data": {
-            "id": "plist_01M7ZCCH6FKS8HNA43SJ5HK0E9",
+            "id": "plist_01MAE39H2R8121E32WTS839771",
             "price_set_ids": [
               "pset_01M70Y0015HRZFCV05DZTCSW7X"
             ]
           },
           "metadata": {
-            "eventGroupId": "01M7ZCCHBCDG2GVXXPGTRETMRM"
+            "eventGroupId": "01MAE39HDCPGAE62ESKWZQH68A"
           },
           "options": {}
         }
@@ -953,14 +953,14 @@
     "body": {
       "prices": [
         {
-          "id": "price_01M7ZCCH6EKEH1HRSBVPPT8SBT",
+          "id": "price_01MAE39H2Q7HB6PVC747FBXQ3C",
           "currency_code": "eur",
           "amount": 7,
           "min_quantity": null,
           "max_quantity": null,
-          "created_at": "2026-11-21T15:42:49.039Z",
+          "created_at": "2026-12-22T05:23:53.560Z",
           "deleted_at": null,
-          "updated_at": "2026-11-21T15:42:49.183Z",
+          "updated_at": "2026-12-22T05:23:53.889Z",
           "price_set_id": "pset_01M70Y0015MA0SFAPP1T4VPVDE",
           "price_set": {
             "id": "pset_01M70Y0015MA0SFAPP1T4VPVDE",
@@ -971,14 +971,14 @@
           "price_rules": []
         },
         {
-          "id": "price_01M7ZCCHASRXJSZVQXFA6ENYJA",
+          "id": "price_01MAE39HCTYC04TKBYTZ2HABSE",
           "currency_code": "usd",
           "amount": 30,
           "min_quantity": null,
           "max_quantity": null,
-          "created_at": "2026-11-21T15:42:49.176Z",
+          "created_at": "2026-12-22T05:23:53.895Z",
           "deleted_at": null,
-          "updated_at": "2026-11-21T15:42:49.176Z",
+          "updated_at": "2026-12-22T05:23:53.895Z",
           "price_set_id": "pset_01M70Y0015HRZFCV05DZTCSW7X",
           "price_set": {
             "id": "pset_01M70Y0015HRZFCV05DZTCSW7X",
@@ -1045,15 +1045,15 @@
     },
     "body": {
       "price_list": {
-        "id": "plist_01M7ZCCH6FKS8HNA43SJ5HK0E9",
+        "id": "plist_01MAE39H2R8121E32WTS839771",
         "type": "sale",
         "description": "Seasonal",
         "title": "Summer sale 2",
         "status": "active",
         "starts_at": "2026-06-01T00:00:00.000Z",
         "ends_at": "2026-08-31T23:59:59.000Z",
-        "created_at": "2026-11-21T15:42:49.039Z",
-        "updated_at": "2026-11-21T15:42:49.116Z",
+        "created_at": "2026-12-22T05:23:53.560Z",
+        "updated_at": "2026-12-22T05:23:53.838Z",
         "deleted_at": null,
         "metadata": {
           "keep": true,
@@ -1082,13 +1082,13 @@
         {
           "name": "pricing.price.deleted",
           "data": {
-            "id": "price_01M7ZCCH6EKEH1HRSBVPPT8SBT"
+            "id": "price_01MAE39H2Q7HB6PVC747FBXQ3C"
           },
           "metadata": {
             "source": "pricing",
             "object": "price",
             "action": "deleted",
-            "eventGroupId": "01M7ZCCHDD5QTX9AG94GNR4K7F"
+            "eventGroupId": "01MAE39HEY4Z6YMYZ4WH6T5G4K"
           },
           "options": {
             "internal": true
@@ -1097,13 +1097,13 @@
         {
           "name": "price-list.prices_removed",
           "data": {
-            "id": "plist_01M7ZCCH6FKS8HNA43SJ5HK0E9",
+            "id": "plist_01MAE39H2R8121E32WTS839771",
             "price_set_ids": [
               "pset_01M70Y0015MA0SFAPP1T4VPVDE"
             ]
           },
           "metadata": {
-            "eventGroupId": "01M7ZCCHDD5QTX9AG94GNR4K7F"
+            "eventGroupId": "01MAE39HEY4Z6YMYZ4WH6T5G4K"
           },
           "options": {}
         }
@@ -1137,7 +1137,7 @@
         {
           "amount": 30,
           "currency_code": "usd",
-          "id": "price_01M7ZCCHASRXJSZVQXFA6ENYJA"
+          "id": "price_01MAE39HCTYC04TKBYTZ2HABSE"
         }
       ],
       "count": 1,
@@ -1168,11 +1168,11 @@
           "title": "Summer sale 2",
           "status": "active",
           "rules_count": 2,
-          "id": "plist_01M7ZCCH6FKS8HNA43SJ5HK0E9",
+          "id": "plist_01MAE39H2R8121E32WTS839771",
           "prices": [
             {
               "amount": 30,
-              "id": "price_01M7ZCCHASRXJSZVQXFA6ENYJA"
+              "id": "price_01MAE39HCTYC04TKBYTZ2HABSE"
             }
           ]
         },
@@ -1209,7 +1209,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "plist_01M7ZCCH6FKS8HNA43SJ5HK0E9",
+      "id": "plist_01MAE39H2R8121E32WTS839771",
       "object": "price_list",
       "deleted": true
     }
@@ -1227,13 +1227,13 @@
         {
           "name": "pricing.price-list.deleted",
           "data": {
-            "id": "plist_01M7ZCCH6FKS8HNA43SJ5HK0E9"
+            "id": "plist_01MAE39H2R8121E32WTS839771"
           },
           "metadata": {
             "source": "pricing",
             "object": "price_list",
             "action": "deleted",
-            "eventGroupId": "01M7ZCCHE82MM89KCM9JZSC0HF"
+            "eventGroupId": "01MAE39HFM2CGRWQPAET22XC98"
           },
           "options": {
             "internal": true
@@ -1242,13 +1242,13 @@
         {
           "name": "pricing.price.deleted",
           "data": {
-            "id": "price_01M7ZCCHASRXJSZVQXFA6ENYJA"
+            "id": "price_01MAE39HCTYC04TKBYTZ2HABSE"
           },
           "metadata": {
             "source": "pricing",
             "object": "price",
             "action": "deleted",
-            "eventGroupId": "01M7ZCCHE82MM89KCM9JZSC0HF"
+            "eventGroupId": "01MAE39HFM2CGRWQPAET22XC98"
           },
           "options": {
             "internal": true
@@ -1257,13 +1257,13 @@
         {
           "name": "pricing.price.updated",
           "data": {
-            "id": "price_01M7ZCCH6EX6DGPV1E3ABNNKCN"
+            "id": "price_01MAE39H2QYYTHY3VRT8BWF9KM"
           },
           "metadata": {
             "source": "pricing",
             "object": "price",
             "action": "updated",
-            "eventGroupId": "01M7ZCCHE82MM89KCM9JZSC0HF"
+            "eventGroupId": "01MAE39HFM2CGRWQPAET22XC98"
           },
           "options": {
             "internal": true
@@ -1272,13 +1272,13 @@
         {
           "name": "pricing.price.updated",
           "data": {
-            "id": "price_01M7ZCCH6EKEH1HRSBVPPT8SBT"
+            "id": "price_01MAE39H2Q7HB6PVC747FBXQ3C"
           },
           "metadata": {
             "source": "pricing",
             "object": "price",
             "action": "updated",
-            "eventGroupId": "01M7ZCCHE82MM89KCM9JZSC0HF"
+            "eventGroupId": "01MAE39HFM2CGRWQPAET22XC98"
           },
           "options": {
             "internal": true
@@ -1287,13 +1287,13 @@
         {
           "name": "pricing.price-list-rule.deleted",
           "data": {
-            "id": "prule_01M7ZCCH8Y4K93V5PXGEE31YNT"
+            "id": "prule_01MAE39HBFWNJ6JQ22R4QQ6SMC"
           },
           "metadata": {
             "source": "pricing",
             "object": "price_list_rule",
             "action": "deleted",
-            "eventGroupId": "01M7ZCCHE82MM89KCM9JZSC0HF"
+            "eventGroupId": "01MAE39HFM2CGRWQPAET22XC98"
           },
           "options": {
             "internal": true
@@ -1302,13 +1302,13 @@
         {
           "name": "pricing.price-list-rule.deleted",
           "data": {
-            "id": "prule_01M7ZCCH8YTQHFMNNYNHAJD88N"
+            "id": "prule_01MAE39HBG6SXXFZ3VRQBCHV47"
           },
           "metadata": {
             "source": "pricing",
             "object": "price_list_rule",
             "action": "deleted",
-            "eventGroupId": "01M7ZCCHE82MM89KCM9JZSC0HF"
+            "eventGroupId": "01MAE39HFM2CGRWQPAET22XC98"
           },
           "options": {
             "internal": true
@@ -1317,13 +1317,13 @@
         {
           "name": "pricing.price-rule.updated",
           "data": {
-            "id": "prule_01M7ZCCH6EA8480VB4RXF0AM1Y"
+            "id": "prule_01MAE39H2Q8A0YQ5AR5SBE404M"
           },
           "metadata": {
             "source": "pricing",
             "object": "price_rule",
             "action": "updated",
-            "eventGroupId": "01M7ZCCHE82MM89KCM9JZSC0HF"
+            "eventGroupId": "01MAE39HFM2CGRWQPAET22XC98"
           },
           "options": {
             "internal": true
@@ -1332,10 +1332,10 @@
         {
           "name": "price-list.deleted",
           "data": {
-            "id": "plist_01M7ZCCH6FKS8HNA43SJ5HK0E9"
+            "id": "plist_01MAE39H2R8121E32WTS839771"
           },
           "metadata": {
-            "eventGroupId": "01M7ZCCHE82MM89KCM9JZSC0HF"
+            "eventGroupId": "01MAE39HFM2CGRWQPAET22XC98"
           },
           "options": {}
         }
@@ -1366,7 +1366,7 @@
     },
     "body": {
       "type": "not_found",
-      "message": "Price list with id: plist_01M7ZCCH6FKS8HNA43SJ5HK0E9 was not found"
+      "message": "Price list with id: plist_01MAE39H2R8121E32WTS839771 was not found"
     }
   },
   "prices_deleted": {

@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUyODEsImV4cCI6MTc5NTM2MTY4MX0.A3HLrVnWoGxXFM6bLneyoLWy1N8MdDSLjEfip6wQtKY"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcwNTIsImV4cCI6MTc5ODAwMzQ1Mn0.mht7T5PZp-1ENgiHRZt6bOoR9jPpNTthhG5OhtQx0jE"
     }
   },
   "stores": {
@@ -160,7 +160,7 @@
     "body": {
       "created": [
         {
-          "id": "trans_01M7ZBXN383XPYG2S8JST6DQEZ",
+          "id": "trans_01MAE3A3FBKFQ8S7PGBKQDQ94N",
           "reference_id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
           "reference": "product",
           "locale_code": "fr-FR",
@@ -191,13 +191,13 @@
         {
           "name": "translation.translation.created",
           "data": {
-            "id": "trans_01M7ZBXN383XPYG2S8JST6DQEZ"
+            "id": "trans_01MAE3A3FBKFQ8S7PGBKQDQ94N"
           },
           "metadata": {
             "source": "translation",
             "object": "translation",
             "action": "created",
-            "eventGroupId": "01M7ZBXN324SPVNZX84070VBQT"
+            "eventGroupId": "01MAE3A3EXFGZ0SH2X7KJW0C53"
           },
           "options": {
             "internal": true
@@ -206,10 +206,10 @@
         {
           "name": "translation.created",
           "data": {
-            "id": "trans_01M7ZBXN383XPYG2S8JST6DQEZ"
+            "id": "trans_01MAE3A3FBKFQ8S7PGBKQDQ94N"
           },
           "metadata": {
-            "eventGroupId": "01M7ZBXN324SPVNZX84070VBQT"
+            "eventGroupId": "01MAE3A3EXFGZ0SH2X7KJW0C53"
           },
           "options": {}
         }
@@ -337,10 +337,10 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZBXN4V3Q1ZS22SP2WCEA67",
+        "id": "prod_01MAE3A3GYWYY9T0ZY1AG9MZ5K",
         "variants": [
           {
-            "id": "variant_01M7ZBXN6DE8RPV60T9HSMVCCM"
+            "id": "variant_01MAE3A3JS7TV8BMF4PGBQ9BKV"
           }
         ]
       }
@@ -359,8 +359,8 @@
     "body": {
       "created": [
         {
-          "id": "trans_01M7ZBXN81EJSXT3682CNQ33P6",
-          "reference_id": "prod_01M7ZBXN4V3Q1ZS22SP2WCEA67",
+          "id": "trans_01MAE3A3N00GJ0F0CEW1R52DAG",
+          "reference_id": "prod_01MAE3A3GYWYY9T0ZY1AG9MZ5K",
           "reference": "product",
           "locale_code": "fr-FR",
           "translations": {
@@ -389,8 +389,8 @@
     "body": {
       "created": [
         {
-          "id": "trans_01M7ZBXN8GWDRN40T7GZ211RQ9",
-          "reference_id": "variant_01M7ZBXN6DE8RPV60T9HSMVCCM",
+          "id": "trans_01MAE3A3NBHD1A0ANDNBSRKQH1",
+          "reference_id": "variant_01MAE3A3JS7TV8BMF4PGBQ9BKV",
           "reference": "product_variant",
           "locale_code": "fr-FR",
           "translations": {
@@ -419,12 +419,12 @@
     "body": {
       "products": [
         {
-          "id": "prod_01M7ZBXN4V3Q1ZS22SP2WCEA67",
+          "id": "prod_01MAE3A3GYWYY9T0ZY1AG9MZ5K",
           "title": "Chemise Vivante",
           "variants": [
             {
               "title": "Petit",
-              "id": "variant_01M7ZBXN6DE8RPV60T9HSMVCCM"
+              "id": "variant_01MAE3A3JS7TV8BMF4PGBQ9BKV"
             }
           ]
         }
@@ -448,12 +448,12 @@
     "body": {
       "products": [
         {
-          "id": "prod_01M7ZBXN4V3Q1ZS22SP2WCEA67",
+          "id": "prod_01MAE3A3GYWYY9T0ZY1AG9MZ5K",
           "title": "Live Locale Shirt",
           "variants": [
             {
               "title": "Small",
-              "id": "variant_01M7ZBXN6DE8RPV60T9HSMVCCM"
+              "id": "variant_01MAE3A3JS7TV8BMF4PGBQ9BKV"
             }
           ]
         }
@@ -477,7 +477,7 @@
     "body": {
       "products": [
         {
-          "id": "prod_01M7ZBXN4V3Q1ZS22SP2WCEA67",
+          "id": "prod_01MAE3A3GYWYY9T0ZY1AG9MZ5K",
           "title": "Chemise Vivante"
         },
         {
@@ -508,13 +508,13 @@
         {
           "name": "product.product-option.created",
           "data": {
-            "id": "opt_01M7ZBXN4VVN5GMNJFMX7FYYT4"
+            "id": "opt_01MAE3A3GYDJWRT9S3VBVMHX1M"
           },
           "metadata": {
             "source": "product",
             "object": "product_option",
             "action": "created",
-            "eventGroupId": "01M7ZBXN4PAWKMYQCZBD98D0X1"
+            "eventGroupId": "01MAE3A3GTW8X537KBJ0GDXDW6"
           },
           "options": {
             "internal": true
@@ -523,13 +523,13 @@
         {
           "name": "product.product-option-value.created",
           "data": {
-            "id": "optval_01M7ZBXN4W6R086EKJSY738GK3"
+            "id": "optval_01MAE3A3GZDZ54CPKT1GAQ6YSJ"
           },
           "metadata": {
             "source": "product",
             "object": "product_option_value",
             "action": "created",
-            "eventGroupId": "01M7ZBXN4PAWKMYQCZBD98D0X1"
+            "eventGroupId": "01MAE3A3GTW8X537KBJ0GDXDW6"
           },
           "options": {
             "internal": true
@@ -538,13 +538,13 @@
         {
           "name": "product.product.created",
           "data": {
-            "id": "prod_01M7ZBXN4V3Q1ZS22SP2WCEA67"
+            "id": "prod_01MAE3A3GYWYY9T0ZY1AG9MZ5K"
           },
           "metadata": {
             "source": "product",
             "object": "product",
             "action": "created",
-            "eventGroupId": "01M7ZBXN4PAWKMYQCZBD98D0X1"
+            "eventGroupId": "01MAE3A3GTW8X537KBJ0GDXDW6"
           },
           "options": {
             "internal": true
@@ -553,13 +553,13 @@
         {
           "name": "product.product-product-option.created",
           "data": {
-            "id": "prodopt_01M7ZBXN54HXYQV56X56WFD5M0"
+            "id": "prodopt_01MAE3A3H9VHSE2Y3BWYBRE297"
           },
           "metadata": {
             "source": "product",
             "object": "product_product_option",
             "action": "created",
-            "eventGroupId": "01M7ZBXN4PAWKMYQCZBD98D0X1"
+            "eventGroupId": "01MAE3A3GTW8X537KBJ0GDXDW6"
           },
           "options": {
             "internal": true
@@ -568,13 +568,13 @@
         {
           "name": "product.product-product-option-value.created",
           "data": {
-            "id": "prodoptval_01M7ZBXN54YSMKQXXV20G4FCCZ"
+            "id": "prodoptval_01MAE3A3H9SQH3635ZT9MW2Z0C"
           },
           "metadata": {
             "source": "product",
             "object": "product_product_option_value",
             "action": "created",
-            "eventGroupId": "01M7ZBXN4PAWKMYQCZBD98D0X1"
+            "eventGroupId": "01MAE3A3GTW8X537KBJ0GDXDW6"
           },
           "options": {
             "internal": true
@@ -583,13 +583,13 @@
         {
           "name": "LinkProductSalesChannel.attached",
           "data": {
-            "id": "prodsc_01M7ZBXN5S04WADV94M60JKDVS"
+            "id": "prodsc_01MAE3A3J20VF3VMWXNVTBMFFJ"
           },
           "metadata": {
             "source": "ProductProductSalesChannelSalesChannelLink",
             "object": "LinkProductSalesChannel",
             "action": "attached",
-            "eventGroupId": "01M7ZBXN4PAWKMYQCZBD98D0X1"
+            "eventGroupId": "01MAE3A3GTW8X537KBJ0GDXDW6"
           },
           "options": {
             "internal": true
@@ -598,13 +598,13 @@
         {
           "name": "LinkProductShippingProfile.attached",
           "data": {
-            "id": "prodsp_01M7ZBXN5Z7DKWJCMD18SB397S"
+            "id": "prodsp_01MAE3A3JAYF0H8XNV7NGCPN1K"
           },
           "metadata": {
             "source": "ProductProductFulfillmentShippingProfileLink",
             "object": "LinkProductShippingProfile",
             "action": "attached",
-            "eventGroupId": "01M7ZBXN4PAWKMYQCZBD98D0X1"
+            "eventGroupId": "01MAE3A3GTW8X537KBJ0GDXDW6"
           },
           "options": {
             "internal": true
@@ -613,13 +613,13 @@
         {
           "name": "product.product-variant.created",
           "data": {
-            "id": "variant_01M7ZBXN6DE8RPV60T9HSMVCCM"
+            "id": "variant_01MAE3A3JS7TV8BMF4PGBQ9BKV"
           },
           "metadata": {
             "source": "product",
             "object": "product_variant",
             "action": "created",
-            "eventGroupId": "01M7ZBXN4PAWKMYQCZBD98D0X1"
+            "eventGroupId": "01MAE3A3GTW8X537KBJ0GDXDW6"
           },
           "options": {
             "internal": true
@@ -628,13 +628,13 @@
         {
           "name": "pricing.price-set.created",
           "data": {
-            "id": "pset_01M7ZBXN6XKGR8612W15XVJ1J6"
+            "id": "pset_01MAE3A3KFZQA1RRH72EW9ND6Y"
           },
           "metadata": {
             "source": "pricing",
             "object": "price_set",
             "action": "created",
-            "eventGroupId": "01M7ZBXN4PAWKMYQCZBD98D0X1"
+            "eventGroupId": "01MAE3A3GTW8X537KBJ0GDXDW6"
           },
           "options": {
             "internal": true
@@ -643,13 +643,13 @@
         {
           "name": "pricing.price.created",
           "data": {
-            "id": "price_01M7ZBXN6X75K4V4XCGXR620EB"
+            "id": "price_01MAE3A3KE7WFCES2S5B2NTBGE"
           },
           "metadata": {
             "source": "pricing",
             "object": "price",
             "action": "created",
-            "eventGroupId": "01M7ZBXN4PAWKMYQCZBD98D0X1"
+            "eventGroupId": "01MAE3A3GTW8X537KBJ0GDXDW6"
           },
           "options": {
             "internal": true
@@ -658,13 +658,13 @@
         {
           "name": "LinkProductVariantPriceSet.attached",
           "data": {
-            "id": "pvps_01M7ZBXN77JAYXBGK9V89K9M64"
+            "id": "pvps_01MAE3A3M150ARD3H5Q9SPV1PC"
           },
           "metadata": {
             "source": "ProductVariantPricingPriceSetLink",
             "object": "LinkProductVariantPriceSet",
             "action": "attached",
-            "eventGroupId": "01M7ZBXN4PAWKMYQCZBD98D0X1"
+            "eventGroupId": "01MAE3A3GTW8X537KBJ0GDXDW6"
           },
           "options": {
             "internal": true
@@ -673,33 +673,33 @@
         {
           "name": "product-variant.created",
           "data": {
-            "id": "variant_01M7ZBXN6DE8RPV60T9HSMVCCM"
+            "id": "variant_01MAE3A3JS7TV8BMF4PGBQ9BKV"
           },
           "metadata": {
-            "eventGroupId": "01M7ZBXN4PAWKMYQCZBD98D0X1"
+            "eventGroupId": "01MAE3A3GTW8X537KBJ0GDXDW6"
           },
           "options": {}
         },
         {
           "name": "product.created",
           "data": {
-            "id": "prod_01M7ZBXN4V3Q1ZS22SP2WCEA67"
+            "id": "prod_01MAE3A3GYWYY9T0ZY1AG9MZ5K"
           },
           "metadata": {
-            "eventGroupId": "01M7ZBXN4PAWKMYQCZBD98D0X1"
+            "eventGroupId": "01MAE3A3GTW8X537KBJ0GDXDW6"
           },
           "options": {}
         },
         {
           "name": "translation.translation.created",
           "data": {
-            "id": "trans_01M7ZBXN81EJSXT3682CNQ33P6"
+            "id": "trans_01MAE3A3N00GJ0F0CEW1R52DAG"
           },
           "metadata": {
             "source": "translation",
             "object": "translation",
             "action": "created",
-            "eventGroupId": "01M7ZBXN7TTCTHSN5190W6MYR9"
+            "eventGroupId": "01MAE3A3MQ0QVG8Y0QBYYGXPRX"
           },
           "options": {
             "internal": true
@@ -708,23 +708,23 @@
         {
           "name": "translation.created",
           "data": {
-            "id": "trans_01M7ZBXN81EJSXT3682CNQ33P6"
+            "id": "trans_01MAE3A3N00GJ0F0CEW1R52DAG"
           },
           "metadata": {
-            "eventGroupId": "01M7ZBXN7TTCTHSN5190W6MYR9"
+            "eventGroupId": "01MAE3A3MQ0QVG8Y0QBYYGXPRX"
           },
           "options": {}
         },
         {
           "name": "translation.translation.created",
           "data": {
-            "id": "trans_01M7ZBXN8GWDRN40T7GZ211RQ9"
+            "id": "trans_01MAE3A3NBHD1A0ANDNBSRKQH1"
           },
           "metadata": {
             "source": "translation",
             "object": "translation",
             "action": "created",
-            "eventGroupId": "01M7ZBXN8BBRRH904N038HHMHJ"
+            "eventGroupId": "01MAE3A3N69Y4N6Z59AR8AGY62"
           },
           "options": {
             "internal": true
@@ -733,10 +733,10 @@
         {
           "name": "translation.created",
           "data": {
-            "id": "trans_01M7ZBXN8GWDRN40T7GZ211RQ9"
+            "id": "trans_01MAE3A3NBHD1A0ANDNBSRKQH1"
           },
           "metadata": {
-            "eventGroupId": "01M7ZBXN8BBRRH904N038HHMHJ"
+            "eventGroupId": "01MAE3A3N69Y4N6Z59AR8AGY62"
           },
           "options": {}
         }

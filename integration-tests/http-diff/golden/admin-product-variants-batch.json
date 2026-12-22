@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUxNzcsImV4cCI6MTc5NTM2MTU3N30.0aHfLsZap9BUasz6ZKxlVzqhF5LcwPojDfoG-7kmY28"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY4NzMsImV4cCI6MTc5ODAwMzI3M30.xMQGNgrx2MhnH3IshIOuvlvoWC9FVFgkzxrRwcD9OqM"
     }
   },
   "create_p": {
@@ -25,7 +25,7 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZBTF8JJJ9PY5YG1Z9CVTXF"
+        "id": "prod_01MAE34N78S3V3J8DE9P9C8871"
       }
     }
   },
@@ -42,35 +42,35 @@
     "body": {
       "variants": [
         {
-          "id": "variant_01M7ZBTF9V9MC44GSR9BYVZPN4",
+          "id": "variant_01MAE34N8RSD190QC2336HD3DG",
           "title": "M",
           "prices": [
             {
-              "id": "price_01M7ZBTFAN3KPJNNB8P6YEP5F6",
+              "id": "price_01MAE34N9E0X1G6F7JA006KZQ4",
               "amount": 20,
               "currency_code": "eur",
               "min_quantity": null,
               "max_quantity": null,
-              "variant_id": "variant_01M7ZBTF9V9MC44GSR9BYVZPN4",
-              "created_at": "2026-11-21T15:32:57.301Z",
-              "updated_at": "2026-11-21T15:32:57.301Z",
+              "variant_id": "variant_01MAE34N8RSD190QC2336HD3DG",
+              "created_at": "2026-12-22T05:21:14.031Z",
+              "updated_at": "2026-12-22T05:21:14.031Z",
               "rules": {}
             }
           ]
         },
         {
-          "id": "variant_01M7ZBTF9VXH3JQW6ZDPAXSWSE",
+          "id": "variant_01MAE34N8RJVNWTCMVKR6BDGG7",
           "title": "S",
           "prices": [
             {
-              "id": "price_01M7ZBTFAN71WXXC07D8298KA3",
+              "id": "price_01MAE34N9EE5RYFKKPP31AFHR3",
               "amount": 10,
               "currency_code": "eur",
               "min_quantity": null,
               "max_quantity": null,
-              "variant_id": "variant_01M7ZBTF9VXH3JQW6ZDPAXSWSE",
-              "created_at": "2026-11-21T15:32:57.301Z",
-              "updated_at": "2026-11-21T15:32:57.301Z",
+              "variant_id": "variant_01MAE34N8RJVNWTCMVKR6BDGG7",
+              "created_at": "2026-12-22T05:21:14.030Z",
+              "updated_at": "2026-12-22T05:21:14.030Z",
               "rules": {}
             }
           ]
@@ -94,7 +94,7 @@
     "body": {
       "created": [
         {
-          "id": "variant_01M7ZBTFC95MQNH80RKFNXVMFQ",
+          "id": "variant_01MAE34NB9YNPTWSQMSTJS5V20",
           "title": "L",
           "sku": "B-L",
           "thumbnail": null,
@@ -113,35 +113,35 @@
           "width": null,
           "metadata": null,
           "variant_rank": 0,
-          "product_id": "prod_01M7ZBTF8JJJ9PY5YG1Z9CVTXF",
-          "created_at": "2026-11-21T15:32:57.353Z",
-          "updated_at": "2026-11-21T15:32:57.353Z",
+          "product_id": "prod_01MAE34N78S3V3J8DE9P9C8871",
+          "created_at": "2026-12-22T05:21:14.089Z",
+          "updated_at": "2026-12-22T05:21:14.089Z",
           "deleted_at": null,
           "options": [
             {
-              "id": "optval_01M7ZBTF8KEV9H3WK0MS8JFNNY",
+              "id": "optval_01MAE34N79164MPKV46ARV6788",
               "value": "L",
-              "rank": null,
+              "rank": 2,
               "metadata": null,
-              "option_id": "opt_01M7ZBTF8JGMD4JRC8DQBR1TQK",
+              "option_id": "opt_01MAE34N78DWCK2A7F9VQ1TQV6",
               "option": {
-                "id": "opt_01M7ZBTF8JGMD4JRC8DQBR1TQK"
+                "id": "opt_01MAE34N78DWCK2A7F9VQ1TQV6"
               },
-              "created_at": "2026-11-21T15:32:57.236Z",
-              "updated_at": "2026-11-21T15:32:57.236Z",
+              "created_at": "2026-12-22T05:21:13.961Z",
+              "updated_at": "2026-12-22T05:21:13.961Z",
               "deleted_at": null
             }
           ],
           "prices": [
             {
-              "id": "price_01M7ZBTFD85FVYA83HDEV5V086",
+              "id": "price_01MAE34NBXV2N1FDGVD4YGXCW5",
               "amount": 30,
               "currency_code": "eur",
               "min_quantity": null,
               "max_quantity": null,
-              "variant_id": "variant_01M7ZBTFC95MQNH80RKFNXVMFQ",
-              "created_at": "2026-11-21T15:32:57.384Z",
-              "updated_at": "2026-11-21T15:32:57.384Z",
+              "variant_id": "variant_01MAE34NB9YNPTWSQMSTJS5V20",
+              "created_at": "2026-12-22T05:21:14.110Z",
+              "updated_at": "2026-12-22T05:21:14.110Z",
               "rules": {}
             }
           ]
@@ -149,7 +149,7 @@
       ],
       "updated": [
         {
-          "id": "variant_01M7ZBTF9V9MC44GSR9BYVZPN4",
+          "id": "variant_01MAE34N8RSD190QC2336HD3DG",
           "title": "Small",
           "sku": "B-M",
           "thumbnail": null,
@@ -168,46 +168,46 @@
           "width": null,
           "metadata": null,
           "variant_rank": 0,
-          "product_id": "prod_01M7ZBTF8JJJ9PY5YG1Z9CVTXF",
-          "created_at": "2026-11-21T15:32:57.275Z",
-          "updated_at": "2026-11-21T15:32:57.352Z",
+          "product_id": "prod_01MAE34N78S3V3J8DE9P9C8871",
+          "created_at": "2026-12-22T05:21:14.009Z",
+          "updated_at": "2026-12-22T05:21:14.083Z",
           "deleted_at": null,
           "options": [
             {
-              "id": "optval_01M7ZBTF8KCR6ZW6SSCW0Q502B",
+              "id": "optval_01MAE34N79QYBZJJ6RR643FJMG",
               "value": "M",
-              "rank": null,
+              "rank": 1,
               "metadata": null,
-              "option_id": "opt_01M7ZBTF8JGMD4JRC8DQBR1TQK",
+              "option_id": "opt_01MAE34N78DWCK2A7F9VQ1TQV6",
               "option": {
-                "id": "opt_01M7ZBTF8JGMD4JRC8DQBR1TQK"
+                "id": "opt_01MAE34N78DWCK2A7F9VQ1TQV6"
               },
-              "created_at": "2026-11-21T15:32:57.236Z",
-              "updated_at": "2026-11-21T15:32:57.236Z",
+              "created_at": "2026-12-22T05:21:13.961Z",
+              "updated_at": "2026-12-22T05:21:13.961Z",
               "deleted_at": null
             }
           ],
           "prices": [
             {
-              "id": "price_01M7ZBTFAN3KPJNNB8P6YEP5F6",
+              "id": "price_01MAE34N9E0X1G6F7JA006KZQ4",
               "amount": 11,
               "currency_code": "eur",
               "min_quantity": null,
               "max_quantity": null,
-              "variant_id": "variant_01M7ZBTF9V9MC44GSR9BYVZPN4",
-              "created_at": "2026-11-21T15:32:57.301Z",
-              "updated_at": "2026-11-21T15:32:57.372Z",
+              "variant_id": "variant_01MAE34N8RSD190QC2336HD3DG",
+              "created_at": "2026-12-22T05:21:14.031Z",
+              "updated_at": "2026-12-22T05:21:14.099Z",
               "rules": {}
             },
             {
-              "id": "price_01M7ZBTFCQK0JNEA4CR3HCX7RM",
+              "id": "price_01MAE34NBE8ADFVAPA239EG0Q7",
               "amount": 13,
               "currency_code": "usd",
               "min_quantity": null,
               "max_quantity": null,
-              "variant_id": "variant_01M7ZBTF9V9MC44GSR9BYVZPN4",
-              "created_at": "2026-11-21T15:32:57.367Z",
-              "updated_at": "2026-11-21T15:32:57.367Z",
+              "variant_id": "variant_01MAE34N8RSD190QC2336HD3DG",
+              "created_at": "2026-12-22T05:21:14.095Z",
+              "updated_at": "2026-12-22T05:21:14.095Z",
               "rules": {}
             }
           ]
@@ -215,7 +215,7 @@
       ],
       "deleted": {
         "ids": [
-          "variant_01M7ZBTF9VXH3JQW6ZDPAXSWSE"
+          "variant_01MAE34N8RJVNWTCMVKR6BDGG7"
         ],
         "object": "variant",
         "deleted": true
@@ -236,7 +236,7 @@
       "created": [],
       "updated": [
         {
-          "id": "variant_01M7ZBTF9V9MC44GSR9BYVZPN4",
+          "id": "variant_01MAE34N8RSD190QC2336HD3DG",
           "title": "Small"
         }
       ],
@@ -310,81 +310,81 @@
     "body": {
       "variants": [
         {
-          "id": "variant_01M7ZBTFC95MQNH80RKFNXVMFQ",
+          "id": "variant_01MAE34NB9YNPTWSQMSTJS5V20",
           "title": "L",
           "sku": "B-L",
           "manage_inventory": true,
           "options": [
             {
-              "id": "optval_01M7ZBTF8KEV9H3WK0MS8JFNNY",
+              "id": "optval_01MAE34N79164MPKV46ARV6788",
               "value": "L",
-              "rank": null,
+              "rank": 2,
               "metadata": null,
-              "option_id": "opt_01M7ZBTF8JGMD4JRC8DQBR1TQK",
+              "option_id": "opt_01MAE34N78DWCK2A7F9VQ1TQV6",
               "option": {
-                "id": "opt_01M7ZBTF8JGMD4JRC8DQBR1TQK"
+                "id": "opt_01MAE34N78DWCK2A7F9VQ1TQV6"
               },
-              "created_at": "2026-11-21T15:32:57.236Z",
-              "updated_at": "2026-11-21T15:32:57.236Z",
+              "created_at": "2026-12-22T05:21:13.961Z",
+              "updated_at": "2026-12-22T05:21:13.961Z",
               "deleted_at": null
             }
           ],
           "inventory_quantity": 0,
           "prices": [
             {
-              "id": "price_01M7ZBTFD85FVYA83HDEV5V086",
+              "id": "price_01MAE34NBXV2N1FDGVD4YGXCW5",
               "amount": 30,
               "currency_code": "eur",
               "min_quantity": null,
               "max_quantity": null,
-              "variant_id": "variant_01M7ZBTFC95MQNH80RKFNXVMFQ",
-              "created_at": "2026-11-21T15:32:57.384Z",
-              "updated_at": "2026-11-21T15:32:57.384Z",
+              "variant_id": "variant_01MAE34NB9YNPTWSQMSTJS5V20",
+              "created_at": "2026-12-22T05:21:14.110Z",
+              "updated_at": "2026-12-22T05:21:14.110Z",
               "rules": {}
             }
           ]
         },
         {
-          "id": "variant_01M7ZBTF9V9MC44GSR9BYVZPN4",
+          "id": "variant_01MAE34N8RSD190QC2336HD3DG",
           "title": "Small",
           "sku": "B-M",
           "manage_inventory": false,
           "options": [
             {
-              "id": "optval_01M7ZBTF8KCR6ZW6SSCW0Q502B",
+              "id": "optval_01MAE34N79QYBZJJ6RR643FJMG",
               "value": "M",
-              "rank": null,
+              "rank": 1,
               "metadata": null,
-              "option_id": "opt_01M7ZBTF8JGMD4JRC8DQBR1TQK",
+              "option_id": "opt_01MAE34N78DWCK2A7F9VQ1TQV6",
               "option": {
-                "id": "opt_01M7ZBTF8JGMD4JRC8DQBR1TQK"
+                "id": "opt_01MAE34N78DWCK2A7F9VQ1TQV6"
               },
-              "created_at": "2026-11-21T15:32:57.236Z",
-              "updated_at": "2026-11-21T15:32:57.236Z",
+              "created_at": "2026-12-22T05:21:13.961Z",
+              "updated_at": "2026-12-22T05:21:13.961Z",
               "deleted_at": null
             }
           ],
           "prices": [
             {
-              "id": "price_01M7ZBTFAN3KPJNNB8P6YEP5F6",
+              "id": "price_01MAE34N9E0X1G6F7JA006KZQ4",
               "amount": 11,
               "currency_code": "eur",
               "min_quantity": null,
               "max_quantity": null,
-              "variant_id": "variant_01M7ZBTF9V9MC44GSR9BYVZPN4",
-              "created_at": "2026-11-21T15:32:57.301Z",
-              "updated_at": "2026-11-21T15:32:57.372Z",
+              "variant_id": "variant_01MAE34N8RSD190QC2336HD3DG",
+              "created_at": "2026-12-22T05:21:14.031Z",
+              "updated_at": "2026-12-22T05:21:14.099Z",
               "rules": {}
             },
             {
-              "id": "price_01M7ZBTFCQK0JNEA4CR3HCX7RM",
+              "id": "price_01MAE34NBE8ADFVAPA239EG0Q7",
               "amount": 13,
               "currency_code": "usd",
               "min_quantity": null,
               "max_quantity": null,
-              "variant_id": "variant_01M7ZBTF9V9MC44GSR9BYVZPN4",
-              "created_at": "2026-11-21T15:32:57.367Z",
-              "updated_at": "2026-11-21T15:32:57.367Z",
+              "variant_id": "variant_01MAE34N8RSD190QC2336HD3DG",
+              "created_at": "2026-12-22T05:21:14.095Z",
+              "updated_at": "2026-12-22T05:21:14.095Z",
               "rules": {}
             }
           ]

@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUxMTEsImV4cCI6MTc5NTM2MTUxMX0.4UQUwoS5QzvnFYoMy_vGD_uUf3CvxPGx3wHmo2oicFQ"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcwODcsImV4cCI6MTc5ODAwMzQ4N30.af4gZJQy4U6pcQ8pSVDlGrgsnvJ6HJFjOGdFCEefklU"
     }
   },
   "pk": {
@@ -25,17 +25,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZBRF1VM8GCN6CD6JZ41TKV",
-        "token": "pk_d756903ff707c136367df4adcca7f14765f2054a77060b9ead4e28e3b7ad21b1",
-        "redacted": "pk_d75***1b1",
+        "id": "apk_01MAE3B5NVS28NR4D9MYD5PABN",
+        "token": "pk_1e61b5a38fff2c124e6a24a1dcbbfe62bcdce08c7dcb68d4710618fa0239619f",
+        "redacted": "pk_1e6***19f",
         "title": "Store",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-11-21T15:31:51.483Z",
-        "updated_at": "2026-11-21T15:31:51.483Z",
+        "created_at": "2026-12-22T05:24:47.419Z",
+        "updated_at": "2026-12-22T05:24:47.419Z",
         "deleted_at": null
       }
     }
@@ -52,17 +52,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZBRF35EYPMAWFE5S4TW9BM",
-        "token": "pk_28f31e9b75e649b93b22da42941107d2009598c34bfe11677c29a3f56bdbb6d7",
-        "redacted": "pk_28f***6d7",
+        "id": "apk_01MAE3B5P2HXAG29D7FKSMJ1A1",
+        "token": "pk_a27ee3dd0f02d593f884f98ee33d0405c39e6dae151d4f990bd703683e16dd9c",
+        "redacted": "pk_a27***d9c",
         "title": "Two channels",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-11-21T15:31:51.525Z",
-        "updated_at": "2026-11-21T15:31:51.525Z",
+        "created_at": "2026-12-22T05:24:47.426Z",
+        "updated_at": "2026-12-22T05:24:47.426Z",
         "deleted_at": null
       }
     }
@@ -79,17 +79,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZBRF3DJAKDGTD9TERY1B7M",
-        "token": "pk_9efffdb32b066b70da02f90f46fc94b3eadb23c53c49faf9ee323b33eb875a34",
-        "redacted": "pk_9ef***a34",
+        "id": "apk_01MAE3B5P7DFEJR7D9VXQTJKC8",
+        "token": "pk_407dbe48ae934d63b05c75b820a381ebf9deec3312c06dd359f6851a958cb1d3",
+        "redacted": "pk_407***1d3",
         "title": "No channels",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-11-21T15:31:51.533Z",
-        "updated_at": "2026-11-21T15:31:51.533Z",
+        "created_at": "2026-12-22T05:24:47.431Z",
+        "updated_at": "2026-12-22T05:24:47.431Z",
         "deleted_at": null
       }
     }
@@ -132,7 +132,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZBRF1VM8GCN6CD6JZ41TKV"
+        "id": "apk_01MAE3B5NVS28NR4D9MYD5PABN"
       }
     }
   },
@@ -148,7 +148,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZBRF35EYPMAWFE5S4TW9BM"
+        "id": "apk_01MAE3B5P2HXAG29D7FKSMJ1A1"
       }
     }
   },
@@ -346,8 +346,8 @@
               "deleted_at": null,
               "values": [
                 {
-                  "id": "optval_01M70XZZZ5FRYNZQFJET8FF6S7",
-                  "value": "Black",
+                  "id": "optval_01M70XZZZ57SGF5PDPJ2JG6EJN",
+                  "value": "White",
                   "rank": null,
                   "metadata": null,
                   "option_id": "opt_01M70XZZZ4S5Y9QDKWGS85RWED",
@@ -356,8 +356,8 @@
                   "deleted_at": null
                 },
                 {
-                  "id": "optval_01M70XZZZ57SGF5PDPJ2JG6EJN",
-                  "value": "White",
+                  "id": "optval_01M70XZZZ5FRYNZQFJET8FF6S7",
+                  "value": "Black",
                   "rank": null,
                   "metadata": null,
                   "option_id": "opt_01M70XZZZ4S5Y9QDKWGS85RWED",
@@ -1094,8 +1094,8 @@
               "deleted_at": null,
               "values": [
                 {
-                  "id": "optval_01M70XZZZ5FRYNZQFJET8FF6S7",
-                  "value": "Black",
+                  "id": "optval_01M70XZZZ57SGF5PDPJ2JG6EJN",
+                  "value": "White",
                   "rank": null,
                   "metadata": null,
                   "option_id": "opt_01M70XZZZ4S5Y9QDKWGS85RWED",
@@ -1104,8 +1104,8 @@
                   "deleted_at": null
                 },
                 {
-                  "id": "optval_01M70XZZZ57SGF5PDPJ2JG6EJN",
-                  "value": "White",
+                  "id": "optval_01M70XZZZ5FRYNZQFJET8FF6S7",
+                  "value": "Black",
                   "rank": null,
                   "metadata": null,
                   "option_id": "opt_01M70XZZZ4S5Y9QDKWGS85RWED",
@@ -1516,7 +1516,7 @@
     },
     "body": {
       "tax_rate": {
-        "id": "txr_01M7ZBRF9QZXSFZE0S0C64WPQK"
+        "id": "txr_01MAE3B5VB46CACRTR4T8B26TW"
       }
     }
   },
@@ -1532,7 +1532,7 @@
     },
     "body": {
       "tax_rate": {
-        "id": "txr_01M7ZBRFA4AJM8S5JXMSD93D16"
+        "id": "txr_01MAE3B5VJZ2X3P0XG365JN5GR"
       }
     }
   },
@@ -2421,8 +2421,8 @@
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M70XZZZ5FRYNZQFJET8FF6S7",
-                "value": "Black",
+                "id": "optval_01M70XZZZ57SGF5PDPJ2JG6EJN",
+                "value": "White",
                 "rank": null,
                 "metadata": null,
                 "option_id": "opt_01M70XZZZ4S5Y9QDKWGS85RWED",
@@ -2431,8 +2431,8 @@
                 "deleted_at": null
               },
               {
-                "id": "optval_01M70XZZZ57SGF5PDPJ2JG6EJN",
-                "value": "White",
+                "id": "optval_01M70XZZZ5FRYNZQFJET8FF6S7",
+                "value": "Black",
                 "rank": null,
                 "metadata": null,
                 "option_id": "opt_01M70XZZZ4S5Y9QDKWGS85RWED",

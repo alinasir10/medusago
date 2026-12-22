@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUxNTQsImV4cCI6MTc5NTM2MTU1NH0.p-D2v07pdYEx9yXGDPYpT3MMKF_U9i1vlfyNI71tiyk"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcwOTcsImV4cCI6MTc5ODAwMzQ5N30.R9qRO5_EzGnSCSyyZLbKMsBKBlqgHzSS2S-BQFogysM"
     }
   },
   "pk": {
@@ -25,17 +25,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZBSSHZR49XRMSBC7WD5T6D",
-        "token": "pk_635932a6be27fb3f54992c29a19404db7f2dada58613c966ede5c3e04ffeba81",
-        "redacted": "pk_635***a81",
+        "id": "apk_01MAE3BF3CHHGJQTRK59MTD8MB",
+        "token": "pk_473fcefa221d2c54a2d7813c562b9ab927875e631708306b63ad0d15573bebcb",
+        "redacted": "pk_473***bcb",
         "title": "Cached locale store",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-11-21T15:32:35.007Z",
-        "updated_at": "2026-11-21T15:32:35.007Z",
+        "created_at": "2026-12-22T05:24:57.068Z",
+        "updated_at": "2026-12-22T05:24:57.068Z",
         "deleted_at": null
       }
     }
@@ -78,7 +78,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZBSSHZR49XRMSBC7WD5T6D"
+        "id": "apk_01MAE3BF3CHHGJQTRK59MTD8MB"
       }
     }
   },
@@ -197,7 +197,7 @@
     "body": {
       "created": [
         {
-          "id": "trans_01M7ZBSSN7W43KHXE3GV3PR6X7",
+          "id": "trans_01MAE3BF5PB34VNHEEPFTYVG41",
           "reference_id": "prod_01M70XZZZ4QCEP179PD336GCSV",
           "reference": "product",
           "locale_code": "fr-FR",
@@ -227,7 +227,7 @@
     "body": {
       "created": [
         {
-          "id": "trans_01M7ZBSSNP5737JZ5TV5CVERQV",
+          "id": "trans_01MAE3BF65Z3S3AD8MBCCF936N",
           "reference_id": "variant_01M70Y000GM1QZKX7G9P8G7G1S",
           "reference": "product_variant",
           "locale_code": "fr-FR",
@@ -321,7 +321,7 @@
     "body": {
       "translations": [
         {
-          "id": "trans_01M7ZBSSN7W43KHXE3GV3PR6X7",
+          "id": "trans_01MAE3BF5PB34VNHEEPFTYVG41",
           "locale_code": "fr-FR",
           "translations": {
             "title": "Titre A"
@@ -346,7 +346,7 @@
     "body": {
       "translations": [
         {
-          "id": "trans_01M7ZBSSN7W43KHXE3GV3PR6X7",
+          "id": "trans_01MAE3BF5PB34VNHEEPFTYVG41",
           "locale_code": "fr-FR",
           "translations": {
             "title": "Titre A"
@@ -388,7 +388,7 @@
     "body": {
       "created": [
         {
-          "id": "trans_01M7ZBST6WBH5SWEXH8TN3NN9P",
+          "id": "trans_01MAE3BFQ2SE0DQ35DVCVW2PPY",
           "reference_id": "variant_01M70Y000GVS02WWBRV8TTXVZ4",
           "reference": "product_variant",
           "locale_code": "fr-FR",
@@ -450,7 +450,7 @@
     "body": {
       "translations": [
         {
-          "id": "trans_01M7ZBST6WBH5SWEXH8TN3NN9P",
+          "id": "trans_01MAE3BFQ2SE0DQ35DVCVW2PPY",
           "locale_code": "fr-FR",
           "translations": {
             "title": "Moyen"
@@ -474,7 +474,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZBSTRB0PDYNEKRHRV40DWD",
+        "id": "cart_01MAE3BG8SBQ54QWVRSJVP8GY5",
         "locale": "fr-FR"
       }
     }
@@ -491,7 +491,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZBSTRB0PDYNEKRHRV40DWD",
+        "id": "cart_01MAE3BG8SBQ54QWVRSJVP8GY5",
         "items": [
           {
             "product_title": "Titre A",
@@ -516,7 +516,7 @@
       "created": [],
       "updated": [
         {
-          "id": "trans_01M7ZBSSN7W43KHXE3GV3PR6X7",
+          "id": "trans_01MAE3BF5PB34VNHEEPFTYVG41",
           "reference_id": "prod_01M70XZZZ4QCEP179PD336GCSV",
           "reference": "product",
           "locale_code": "fr-FR",
@@ -546,7 +546,7 @@
       "created": [],
       "updated": [
         {
-          "id": "trans_01M7ZBSSNP5737JZ5TV5CVERQV",
+          "id": "trans_01MAE3BF65Z3S3AD8MBCCF936N",
           "reference_id": "variant_01M70Y000GM1QZKX7G9P8G7G1S",
           "reference": "product_variant",
           "locale_code": "fr-FR",
@@ -607,7 +607,7 @@
     "body": {
       "translations": [
         {
-          "id": "trans_01M7ZBSSN7W43KHXE3GV3PR6X7",
+          "id": "trans_01MAE3BF5PB34VNHEEPFTYVG41",
           "locale_code": "fr-FR",
           "translations": {
             "title": "Titre B"
@@ -631,7 +631,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZBSVERRCQQVMP12BNN7K71",
+        "id": "cart_01MAE3BGYAFDTDNHTHY5JH7MV6",
         "locale": "fr-FR"
       }
     }
@@ -648,7 +648,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZBSVERRCQQVMP12BNN7K71",
+        "id": "cart_01MAE3BGYAFDTDNHTHY5JH7MV6",
         "items": [
           {
             "product_title": "Titre B",
@@ -674,7 +674,7 @@
       "updated": [],
       "deleted": {
         "ids": [
-          "trans_01M7ZBSSN7W43KHXE3GV3PR6X7"
+          "trans_01MAE3BF5PB34VNHEEPFTYVG41"
         ],
         "object": "translation",
         "deleted": true
@@ -742,7 +742,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZBSTRB0PDYNEKRHRV40DWD",
+        "id": "cart_01MAE3BG8SBQ54QWVRSJVP8GY5",
         "locale": "fr-FR",
         "items": [
           {

@@ -16,7 +16,7 @@ import (
 // indexQueryRoutes is the test-only /index-query route of the reference
 // application (index-query-route.js, copied by record.sh): POST runs
 // query.index(body), or the index module's query(body) with
-// "mode": "module".
+// "mode": "module", or query.graph(body) with "mode": "graph".
 func indexQueryRoutes() []medusahttp.RouteFile {
 	return []medusahttp.RouteFile{{Path: "/index-query", Route: medusahttp.Route{POST: indexQueryRoute}}}
 }
@@ -62,6 +62,18 @@ func indexQueryRoute(req *medusahttp.MedusaRequest, res *medusahttp.MedusaRespon
 		return res.JSON(out)
 	}
 	entity, _ := body.Get("entity")
+	if mode, _ := body.Get("mode"); mode == "graph" {
+		r, err := httputils.QueryOf(req.Scope).Graph(req.Ctx(), query.GraphInput{
+			Entity:  fmt.Sprint(entity),
+			Fields:  fields,
+			Filters: record("filters"),
+		}, joiner.Options{})
+		if err != nil {
+			return err
+		}
+		out.Set("data", r.Data)
+		return res.JSON(out)
+	}
 	r, err := httputils.QueryOf(req.Scope).Index(req.Ctx(), query.GraphInput{
 		Entity:     fmt.Sprint(entity),
 		Fields:     fields,

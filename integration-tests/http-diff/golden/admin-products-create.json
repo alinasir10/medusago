@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUyMDQsImV4cCI6MTc5NTM2MTYwNH0.5CzGLXm5RFqvdk9dMEDuzBzHF3psJNw_eKlWinMiyB4"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY4ODAsImV4cCI6MTc5ODAwMzI4MH0.r3paNLud2-n2zdb96YoaDBiO2lwo0fQgs_5lK6GBfy0"
     }
   },
   "refs": {
@@ -144,7 +144,7 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZBV9KF3RHD4S7G2ZCRMGP2",
+        "id": "prod_01MAE34VEQ1AW3AYNE624Q30XK",
         "title": "Linen Shirt",
         "subtitle": "Summer edition",
         "status": "published",
@@ -164,8 +164,8 @@
         "origin_country": null,
         "mid_code": null,
         "material": "linen",
-        "created_at": "2026-11-21T15:33:24.209Z",
-        "updated_at": "2026-11-21T15:33:24.209Z",
+        "created_at": "2026-12-22T05:21:20.344Z",
+        "updated_at": "2026-12-22T05:21:20.344Z",
         "deleted_at": null,
         "metadata": {
           "season": "summer"
@@ -174,42 +174,42 @@
         "collection": null,
         "options": [
           {
-            "id": "opt_01M7ZBV9KF75RQXHDBTWBJS246",
+            "id": "opt_01MAE34VEQZXYE7BJMQE0MHJN7",
             "title": "Size",
             "is_exclusive": true,
             "metadata": null,
-            "created_at": "2026-11-21T15:33:24.209Z",
-            "updated_at": "2026-11-21T15:33:24.209Z",
+            "created_at": "2026-12-22T05:21:20.345Z",
+            "updated_at": "2026-12-22T05:21:20.345Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7ZBV9KH5X9FRQF14KMFCM3F",
-                "value": "L",
-                "rank": null,
-                "metadata": null,
-                "option_id": "opt_01M7ZBV9KF75RQXHDBTWBJS246",
-                "created_at": "2026-11-21T15:33:24.210Z",
-                "updated_at": "2026-11-21T15:33:24.210Z",
-                "deleted_at": null
-              },
-              {
-                "id": "optval_01M7ZBV9KHGYXRXCEH36JRNMFE",
-                "value": "M",
-                "rank": null,
-                "metadata": null,
-                "option_id": "opt_01M7ZBV9KF75RQXHDBTWBJS246",
-                "created_at": "2026-11-21T15:33:24.210Z",
-                "updated_at": "2026-11-21T15:33:24.210Z",
-                "deleted_at": null
-              },
-              {
-                "id": "optval_01M7ZBV9KHVRVSRV5V754AP7EJ",
+                "id": "optval_01MAE34VER54ZSRSTT0BAAJ5H8",
                 "value": "S",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZBV9KF75RQXHDBTWBJS246",
-                "created_at": "2026-11-21T15:33:24.210Z",
-                "updated_at": "2026-11-21T15:33:24.210Z",
+                "option_id": "opt_01MAE34VEQZXYE7BJMQE0MHJN7",
+                "created_at": "2026-12-22T05:21:20.345Z",
+                "updated_at": "2026-12-22T05:21:20.345Z",
+                "deleted_at": null
+              },
+              {
+                "id": "optval_01MAE34VERAMWH2GCKCVRKFGNM",
+                "value": "M",
+                "rank": 1,
+                "metadata": null,
+                "option_id": "opt_01MAE34VEQZXYE7BJMQE0MHJN7",
+                "created_at": "2026-12-22T05:21:20.345Z",
+                "updated_at": "2026-12-22T05:21:20.345Z",
+                "deleted_at": null
+              },
+              {
+                "id": "optval_01MAE34VERZ2FZK5V03H4JT88X",
+                "value": "L",
+                "rank": 2,
+                "metadata": null,
+                "option_id": "opt_01MAE34VEQZXYE7BJMQE0MHJN7",
+                "created_at": "2026-12-22T05:21:20.345Z",
+                "updated_at": "2026-12-22T05:21:20.345Z",
                 "deleted_at": null
               }
             ]
@@ -228,29 +228,29 @@
         ],
         "images": [
           {
-            "id": "img_01M7ZBV9KGVXG5P9PG6HGVHQ1G",
+            "id": "img_01MAE34VERXGRNG23R4A0GK1EN",
             "url": "https://example.com/linen-1.png",
             "metadata": null,
             "rank": 0,
-            "product_id": "prod_01M7ZBV9KF3RHD4S7G2ZCRMGP2",
-            "created_at": "2026-11-21T15:33:24.209Z",
-            "updated_at": "2026-11-21T15:33:24.209Z",
+            "product_id": "prod_01MAE34VEQ1AW3AYNE624Q30XK",
+            "created_at": "2026-12-22T05:21:20.345Z",
+            "updated_at": "2026-12-22T05:21:20.345Z",
             "deleted_at": null
           },
           {
-            "id": "img_01M7ZBV9KGAAP7WDNPNDRARN1R",
+            "id": "img_01MAE34VERBY2GBX380SN04VNG",
             "url": "https://example.com/linen-2.png",
             "metadata": null,
             "rank": 1,
-            "product_id": "prod_01M7ZBV9KF3RHD4S7G2ZCRMGP2",
-            "created_at": "2026-11-21T15:33:24.210Z",
-            "updated_at": "2026-11-21T15:33:24.210Z",
+            "product_id": "prod_01MAE34VEQ1AW3AYNE624Q30XK",
+            "created_at": "2026-12-22T05:21:20.345Z",
+            "updated_at": "2026-12-22T05:21:20.345Z",
             "deleted_at": null
           }
         ],
         "variants": [
           {
-            "id": "variant_01M7ZBV9RZ4AZ14KQB8NVP4B0Z",
+            "id": "variant_01MAE34VGNXV04M1GQ0JBHRJAH",
             "title": "S / Blue",
             "sku": "LINEN-S-BLUE",
             "barcode": null,
@@ -269,87 +269,87 @@
             "metadata": null,
             "variant_rank": 0,
             "thumbnail": null,
-            "product_id": "prod_01M7ZBV9KF3RHD4S7G2ZCRMGP2",
-            "created_at": "2026-11-21T15:33:24.383Z",
-            "updated_at": "2026-11-21T15:33:24.383Z",
+            "product_id": "prod_01MAE34VEQ1AW3AYNE624Q30XK",
+            "created_at": "2026-12-22T05:21:20.405Z",
+            "updated_at": "2026-12-22T05:21:20.405Z",
             "deleted_at": null,
             "images": [
               {
-                "id": "img_01M7ZBV9KGVXG5P9PG6HGVHQ1G",
+                "id": "img_01MAE34VERXGRNG23R4A0GK1EN",
                 "url": "https://example.com/linen-1.png",
                 "metadata": null,
                 "rank": 0,
-                "product_id": "prod_01M7ZBV9KF3RHD4S7G2ZCRMGP2",
-                "created_at": "2026-11-21T15:33:24.209Z",
-                "updated_at": "2026-11-21T15:33:24.209Z",
+                "product_id": "prod_01MAE34VEQ1AW3AYNE624Q30XK",
+                "created_at": "2026-12-22T05:21:20.345Z",
+                "updated_at": "2026-12-22T05:21:20.345Z",
                 "deleted_at": null
               },
               {
-                "id": "img_01M7ZBV9KGAAP7WDNPNDRARN1R",
+                "id": "img_01MAE34VERBY2GBX380SN04VNG",
                 "url": "https://example.com/linen-2.png",
                 "metadata": null,
                 "rank": 1,
-                "product_id": "prod_01M7ZBV9KF3RHD4S7G2ZCRMGP2",
-                "created_at": "2026-11-21T15:33:24.210Z",
-                "updated_at": "2026-11-21T15:33:24.210Z",
+                "product_id": "prod_01MAE34VEQ1AW3AYNE624Q30XK",
+                "created_at": "2026-12-22T05:21:20.345Z",
+                "updated_at": "2026-12-22T05:21:20.345Z",
                 "deleted_at": null
               }
             ],
             "options": [
               {
-                "id": "optval_01M7ZBV9KHVRVSRV5V754AP7EJ",
+                "id": "optval_01MAE34VER54ZSRSTT0BAAJ5H8",
                 "value": "S",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZBV9KF75RQXHDBTWBJS246",
+                "option_id": "opt_01MAE34VEQZXYE7BJMQE0MHJN7",
                 "option": {
-                  "id": "opt_01M7ZBV9KF75RQXHDBTWBJS246",
+                  "id": "opt_01MAE34VEQZXYE7BJMQE0MHJN7",
                   "title": "Size",
                   "is_exclusive": true,
                   "metadata": null,
-                  "created_at": "2026-11-21T15:33:24.209Z",
-                  "updated_at": "2026-11-21T15:33:24.209Z",
+                  "created_at": "2026-12-22T05:21:20.345Z",
+                  "updated_at": "2026-12-22T05:21:20.345Z",
                   "deleted_at": null
                 },
-                "created_at": "2026-11-21T15:33:24.210Z",
-                "updated_at": "2026-11-21T15:33:24.210Z",
+                "created_at": "2026-12-22T05:21:20.345Z",
+                "updated_at": "2026-12-22T05:21:20.345Z",
                 "deleted_at": null
               }
             ],
             "prices": [
               {
-                "id": "price_01M7ZBV9TFK2X0BCNNW552R5WQ",
+                "id": "price_01MAE34VH8AV204NRTKC6H5X39",
                 "amount": 49.5,
                 "currency_code": "eur",
                 "min_quantity": null,
                 "max_quantity": null,
-                "variant_id": "variant_01M7ZBV9RZ4AZ14KQB8NVP4B0Z",
-                "created_at": "2026-11-21T15:33:24.432Z",
-                "updated_at": "2026-11-21T15:33:24.432Z",
+                "variant_id": "variant_01MAE34VGNXV04M1GQ0JBHRJAH",
+                "created_at": "2026-12-22T05:21:20.424Z",
+                "updated_at": "2026-12-22T05:21:20.424Z",
                 "rules": {}
               },
               {
-                "id": "price_01M7ZBV9TGX140SW05253GT56H",
+                "id": "price_01MAE34VH8PVCETNT84YPJW501",
                 "amount": 45,
                 "currency_code": "eur",
                 "min_quantity": null,
                 "max_quantity": null,
-                "variant_id": "variant_01M7ZBV9RZ4AZ14KQB8NVP4B0Z",
-                "created_at": "2026-11-21T15:33:24.432Z",
-                "updated_at": "2026-11-21T15:33:24.432Z",
+                "variant_id": "variant_01MAE34VGNXV04M1GQ0JBHRJAH",
+                "created_at": "2026-12-22T05:21:20.424Z",
+                "updated_at": "2026-12-22T05:21:20.424Z",
                 "rules": {
                   "region_id": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9"
                 }
               },
               {
-                "id": "price_01M7ZBV9TFM39G6R2J5ZZ0KBE0",
+                "id": "price_01MAE34VH8644ZWGMRH8MGPP1K",
                 "amount": 55,
                 "currency_code": "usd",
                 "min_quantity": null,
                 "max_quantity": null,
-                "variant_id": "variant_01M7ZBV9RZ4AZ14KQB8NVP4B0Z",
-                "created_at": "2026-11-21T15:33:24.432Z",
-                "updated_at": "2026-11-21T15:33:24.432Z",
+                "variant_id": "variant_01MAE34VGNXV04M1GQ0JBHRJAH",
+                "created_at": "2026-12-22T05:21:20.424Z",
+                "updated_at": "2026-12-22T05:21:20.424Z",
                 "rules": {}
               }
             ]
@@ -382,7 +382,7 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZBV9KF3RHD4S7G2ZCRMGP2"
+        "id": "prod_01MAE34VEQ1AW3AYNE624Q30XK"
       }
     }
   },
@@ -398,7 +398,7 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZBV9KF3RHD4S7G2ZCRMGP2",
+        "id": "prod_01MAE34VEQ1AW3AYNE624Q30XK",
         "title": "Linen Shirt",
         "subtitle": "Summer edition",
         "status": "published",
@@ -418,8 +418,8 @@
         "origin_country": null,
         "mid_code": null,
         "material": "linen",
-        "created_at": "2026-11-21T15:33:24.209Z",
-        "updated_at": "2026-11-21T15:33:24.209Z",
+        "created_at": "2026-12-22T05:21:20.344Z",
+        "updated_at": "2026-12-22T05:21:20.344Z",
         "deleted_at": null,
         "metadata": {
           "season": "summer"
@@ -428,42 +428,42 @@
         "collection": null,
         "options": [
           {
-            "id": "opt_01M7ZBV9KF75RQXHDBTWBJS246",
+            "id": "opt_01MAE34VEQZXYE7BJMQE0MHJN7",
             "title": "Size",
             "is_exclusive": true,
             "metadata": null,
-            "created_at": "2026-11-21T15:33:24.209Z",
-            "updated_at": "2026-11-21T15:33:24.209Z",
+            "created_at": "2026-12-22T05:21:20.345Z",
+            "updated_at": "2026-12-22T05:21:20.345Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7ZBV9KH5X9FRQF14KMFCM3F",
-                "value": "L",
-                "rank": null,
-                "metadata": null,
-                "option_id": "opt_01M7ZBV9KF75RQXHDBTWBJS246",
-                "created_at": "2026-11-21T15:33:24.210Z",
-                "updated_at": "2026-11-21T15:33:24.210Z",
-                "deleted_at": null
-              },
-              {
-                "id": "optval_01M7ZBV9KHGYXRXCEH36JRNMFE",
-                "value": "M",
-                "rank": null,
-                "metadata": null,
-                "option_id": "opt_01M7ZBV9KF75RQXHDBTWBJS246",
-                "created_at": "2026-11-21T15:33:24.210Z",
-                "updated_at": "2026-11-21T15:33:24.210Z",
-                "deleted_at": null
-              },
-              {
-                "id": "optval_01M7ZBV9KHVRVSRV5V754AP7EJ",
+                "id": "optval_01MAE34VER54ZSRSTT0BAAJ5H8",
                 "value": "S",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZBV9KF75RQXHDBTWBJS246",
-                "created_at": "2026-11-21T15:33:24.210Z",
-                "updated_at": "2026-11-21T15:33:24.210Z",
+                "option_id": "opt_01MAE34VEQZXYE7BJMQE0MHJN7",
+                "created_at": "2026-12-22T05:21:20.345Z",
+                "updated_at": "2026-12-22T05:21:20.345Z",
+                "deleted_at": null
+              },
+              {
+                "id": "optval_01MAE34VERAMWH2GCKCVRKFGNM",
+                "value": "M",
+                "rank": 1,
+                "metadata": null,
+                "option_id": "opt_01MAE34VEQZXYE7BJMQE0MHJN7",
+                "created_at": "2026-12-22T05:21:20.345Z",
+                "updated_at": "2026-12-22T05:21:20.345Z",
+                "deleted_at": null
+              },
+              {
+                "id": "optval_01MAE34VERZ2FZK5V03H4JT88X",
+                "value": "L",
+                "rank": 2,
+                "metadata": null,
+                "option_id": "opt_01MAE34VEQZXYE7BJMQE0MHJN7",
+                "created_at": "2026-12-22T05:21:20.345Z",
+                "updated_at": "2026-12-22T05:21:20.345Z",
                 "deleted_at": null
               }
             ]
@@ -482,29 +482,29 @@
         ],
         "images": [
           {
-            "id": "img_01M7ZBV9KGVXG5P9PG6HGVHQ1G",
+            "id": "img_01MAE34VERXGRNG23R4A0GK1EN",
             "url": "https://example.com/linen-1.png",
             "metadata": null,
             "rank": 0,
-            "product_id": "prod_01M7ZBV9KF3RHD4S7G2ZCRMGP2",
-            "created_at": "2026-11-21T15:33:24.209Z",
-            "updated_at": "2026-11-21T15:33:24.209Z",
+            "product_id": "prod_01MAE34VEQ1AW3AYNE624Q30XK",
+            "created_at": "2026-12-22T05:21:20.345Z",
+            "updated_at": "2026-12-22T05:21:20.345Z",
             "deleted_at": null
           },
           {
-            "id": "img_01M7ZBV9KGAAP7WDNPNDRARN1R",
+            "id": "img_01MAE34VERBY2GBX380SN04VNG",
             "url": "https://example.com/linen-2.png",
             "metadata": null,
             "rank": 1,
-            "product_id": "prod_01M7ZBV9KF3RHD4S7G2ZCRMGP2",
-            "created_at": "2026-11-21T15:33:24.210Z",
-            "updated_at": "2026-11-21T15:33:24.210Z",
+            "product_id": "prod_01MAE34VEQ1AW3AYNE624Q30XK",
+            "created_at": "2026-12-22T05:21:20.345Z",
+            "updated_at": "2026-12-22T05:21:20.345Z",
             "deleted_at": null
           }
         ],
         "variants": [
           {
-            "id": "variant_01M7ZBV9RZ4AZ14KQB8NVP4B0Z",
+            "id": "variant_01MAE34VGNXV04M1GQ0JBHRJAH",
             "title": "S / Blue",
             "sku": "LINEN-S-BLUE",
             "barcode": null,
@@ -523,93 +523,93 @@
             "metadata": null,
             "variant_rank": 0,
             "thumbnail": null,
-            "product_id": "prod_01M7ZBV9KF3RHD4S7G2ZCRMGP2",
-            "created_at": "2026-11-21T15:33:24.383Z",
-            "updated_at": "2026-11-21T15:33:24.383Z",
+            "product_id": "prod_01MAE34VEQ1AW3AYNE624Q30XK",
+            "created_at": "2026-12-22T05:21:20.405Z",
+            "updated_at": "2026-12-22T05:21:20.405Z",
             "deleted_at": null,
             "images": [
               {
-                "id": "img_01M7ZBV9KGVXG5P9PG6HGVHQ1G",
+                "id": "img_01MAE34VERXGRNG23R4A0GK1EN",
                 "url": "https://example.com/linen-1.png",
                 "metadata": null,
                 "rank": 0,
-                "product_id": "prod_01M7ZBV9KF3RHD4S7G2ZCRMGP2",
-                "created_at": "2026-11-21T15:33:24.209Z",
-                "updated_at": "2026-11-21T15:33:24.209Z",
+                "product_id": "prod_01MAE34VEQ1AW3AYNE624Q30XK",
+                "created_at": "2026-12-22T05:21:20.345Z",
+                "updated_at": "2026-12-22T05:21:20.345Z",
                 "deleted_at": null
               },
               {
-                "id": "img_01M7ZBV9KGAAP7WDNPNDRARN1R",
+                "id": "img_01MAE34VERBY2GBX380SN04VNG",
                 "url": "https://example.com/linen-2.png",
                 "metadata": null,
                 "rank": 1,
-                "product_id": "prod_01M7ZBV9KF3RHD4S7G2ZCRMGP2",
-                "created_at": "2026-11-21T15:33:24.210Z",
-                "updated_at": "2026-11-21T15:33:24.210Z",
+                "product_id": "prod_01MAE34VEQ1AW3AYNE624Q30XK",
+                "created_at": "2026-12-22T05:21:20.345Z",
+                "updated_at": "2026-12-22T05:21:20.345Z",
                 "deleted_at": null
               }
             ],
             "options": [
               {
-                "id": "optval_01M7ZBV9KHVRVSRV5V754AP7EJ",
+                "id": "optval_01MAE34VER54ZSRSTT0BAAJ5H8",
                 "value": "S",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZBV9KF75RQXHDBTWBJS246",
+                "option_id": "opt_01MAE34VEQZXYE7BJMQE0MHJN7",
                 "option": {
-                  "id": "opt_01M7ZBV9KF75RQXHDBTWBJS246",
+                  "id": "opt_01MAE34VEQZXYE7BJMQE0MHJN7",
                   "title": "Size",
                   "is_exclusive": true,
                   "metadata": null,
-                  "created_at": "2026-11-21T15:33:24.209Z",
-                  "updated_at": "2026-11-21T15:33:24.209Z",
+                  "created_at": "2026-12-22T05:21:20.345Z",
+                  "updated_at": "2026-12-22T05:21:20.345Z",
                   "deleted_at": null
                 },
-                "created_at": "2026-11-21T15:33:24.210Z",
-                "updated_at": "2026-11-21T15:33:24.210Z",
+                "created_at": "2026-12-22T05:21:20.345Z",
+                "updated_at": "2026-12-22T05:21:20.345Z",
                 "deleted_at": null
               }
             ],
             "prices": [
               {
-                "id": "price_01M7ZBV9TFK2X0BCNNW552R5WQ",
+                "id": "price_01MAE34VH8AV204NRTKC6H5X39",
                 "amount": 49.5,
                 "currency_code": "eur",
                 "min_quantity": null,
                 "max_quantity": null,
-                "variant_id": "variant_01M7ZBV9RZ4AZ14KQB8NVP4B0Z",
-                "created_at": "2026-11-21T15:33:24.432Z",
-                "updated_at": "2026-11-21T15:33:24.432Z",
+                "variant_id": "variant_01MAE34VGNXV04M1GQ0JBHRJAH",
+                "created_at": "2026-12-22T05:21:20.424Z",
+                "updated_at": "2026-12-22T05:21:20.424Z",
                 "rules": {}
               },
               {
-                "id": "price_01M7ZBV9TGX140SW05253GT56H",
+                "id": "price_01MAE34VH8PVCETNT84YPJW501",
                 "amount": 45,
                 "currency_code": "eur",
                 "min_quantity": null,
                 "max_quantity": null,
-                "variant_id": "variant_01M7ZBV9RZ4AZ14KQB8NVP4B0Z",
-                "created_at": "2026-11-21T15:33:24.432Z",
-                "updated_at": "2026-11-21T15:33:24.432Z",
+                "variant_id": "variant_01MAE34VGNXV04M1GQ0JBHRJAH",
+                "created_at": "2026-12-22T05:21:20.424Z",
+                "updated_at": "2026-12-22T05:21:20.424Z",
                 "rules": {
                   "region_id": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9"
                 }
               },
               {
-                "id": "price_01M7ZBV9TFM39G6R2J5ZZ0KBE0",
+                "id": "price_01MAE34VH8644ZWGMRH8MGPP1K",
                 "amount": 55,
                 "currency_code": "usd",
                 "min_quantity": null,
                 "max_quantity": null,
-                "variant_id": "variant_01M7ZBV9RZ4AZ14KQB8NVP4B0Z",
-                "created_at": "2026-11-21T15:33:24.432Z",
-                "updated_at": "2026-11-21T15:33:24.432Z",
+                "variant_id": "variant_01MAE34VGNXV04M1GQ0JBHRJAH",
+                "created_at": "2026-12-22T05:21:20.424Z",
+                "updated_at": "2026-12-22T05:21:20.424Z",
                 "rules": {}
               }
             ]
           },
           {
-            "id": "variant_01M7ZBV9X84PXZD76Q67AQQWB4",
+            "id": "variant_01MAE34VK95N0QRT95VV2SD9G0",
             "title": "M / White",
             "sku": "LINEN-M-WHITE",
             "barcode": null,
@@ -628,63 +628,63 @@
             "metadata": null,
             "variant_rank": 0,
             "thumbnail": null,
-            "product_id": "prod_01M7ZBV9KF3RHD4S7G2ZCRMGP2",
-            "created_at": "2026-11-21T15:33:24.520Z",
-            "updated_at": "2026-11-21T15:33:24.520Z",
+            "product_id": "prod_01MAE34VEQ1AW3AYNE624Q30XK",
+            "created_at": "2026-12-22T05:21:20.489Z",
+            "updated_at": "2026-12-22T05:21:20.489Z",
             "deleted_at": null,
             "images": [
               {
-                "id": "img_01M7ZBV9KGVXG5P9PG6HGVHQ1G",
+                "id": "img_01MAE34VERXGRNG23R4A0GK1EN",
                 "url": "https://example.com/linen-1.png",
                 "metadata": null,
                 "rank": 0,
-                "product_id": "prod_01M7ZBV9KF3RHD4S7G2ZCRMGP2",
-                "created_at": "2026-11-21T15:33:24.209Z",
-                "updated_at": "2026-11-21T15:33:24.209Z",
+                "product_id": "prod_01MAE34VEQ1AW3AYNE624Q30XK",
+                "created_at": "2026-12-22T05:21:20.345Z",
+                "updated_at": "2026-12-22T05:21:20.345Z",
                 "deleted_at": null
               },
               {
-                "id": "img_01M7ZBV9KGAAP7WDNPNDRARN1R",
+                "id": "img_01MAE34VERBY2GBX380SN04VNG",
                 "url": "https://example.com/linen-2.png",
                 "metadata": null,
                 "rank": 1,
-                "product_id": "prod_01M7ZBV9KF3RHD4S7G2ZCRMGP2",
-                "created_at": "2026-11-21T15:33:24.210Z",
-                "updated_at": "2026-11-21T15:33:24.210Z",
+                "product_id": "prod_01MAE34VEQ1AW3AYNE624Q30XK",
+                "created_at": "2026-12-22T05:21:20.345Z",
+                "updated_at": "2026-12-22T05:21:20.345Z",
                 "deleted_at": null
               }
             ],
             "options": [
               {
-                "id": "optval_01M7ZBV9KHGYXRXCEH36JRNMFE",
+                "id": "optval_01MAE34VERAMWH2GCKCVRKFGNM",
                 "value": "M",
-                "rank": null,
+                "rank": 1,
                 "metadata": null,
-                "option_id": "opt_01M7ZBV9KF75RQXHDBTWBJS246",
+                "option_id": "opt_01MAE34VEQZXYE7BJMQE0MHJN7",
                 "option": {
-                  "id": "opt_01M7ZBV9KF75RQXHDBTWBJS246",
+                  "id": "opt_01MAE34VEQZXYE7BJMQE0MHJN7",
                   "title": "Size",
                   "is_exclusive": true,
                   "metadata": null,
-                  "created_at": "2026-11-21T15:33:24.209Z",
-                  "updated_at": "2026-11-21T15:33:24.209Z",
+                  "created_at": "2026-12-22T05:21:20.345Z",
+                  "updated_at": "2026-12-22T05:21:20.345Z",
                   "deleted_at": null
                 },
-                "created_at": "2026-11-21T15:33:24.210Z",
-                "updated_at": "2026-11-21T15:33:24.210Z",
+                "created_at": "2026-12-22T05:21:20.345Z",
+                "updated_at": "2026-12-22T05:21:20.345Z",
                 "deleted_at": null
               }
             ],
             "prices": [
               {
-                "id": "price_01M7ZBV9XVXM9G93QHCQMV0186",
+                "id": "price_01MAE34VKHMC19ZX9N6XKSQ538",
                 "amount": 52,
                 "currency_code": "eur",
                 "min_quantity": 2,
                 "max_quantity": 10,
-                "variant_id": "variant_01M7ZBV9X84PXZD76Q67AQQWB4",
-                "created_at": "2026-11-21T15:33:24.540Z",
-                "updated_at": "2026-11-21T15:33:24.540Z",
+                "variant_id": "variant_01MAE34VK95N0QRT95VV2SD9G0",
+                "created_at": "2026-12-22T05:21:20.497Z",
+                "updated_at": "2026-12-22T05:21:20.497Z",
                 "rules": {}
               }
             ]
@@ -721,30 +721,30 @@
           "title": "S / Blue",
           "sku": "LINEN-S-BLUE",
           "manage_inventory": true,
-          "id": "variant_01M7ZBV9RZ4AZ14KQB8NVP4B0Z",
+          "id": "variant_01MAE34VGNXV04M1GQ0JBHRJAH",
           "options": [
             {
-              "id": "optval_01M7ZBV9KHVRVSRV5V754AP7EJ",
+              "id": "optval_01MAE34VER54ZSRSTT0BAAJ5H8",
               "value": "S",
-              "rank": null,
+              "rank": 0,
               "metadata": null,
-              "option_id": "opt_01M7ZBV9KF75RQXHDBTWBJS246",
+              "option_id": "opt_01MAE34VEQZXYE7BJMQE0MHJN7",
               "option": {
-                "id": "opt_01M7ZBV9KF75RQXHDBTWBJS246"
+                "id": "opt_01MAE34VEQZXYE7BJMQE0MHJN7"
               },
-              "created_at": "2026-11-21T15:33:24.210Z",
-              "updated_at": "2026-11-21T15:33:24.210Z",
+              "created_at": "2026-12-22T05:21:20.345Z",
+              "updated_at": "2026-12-22T05:21:20.345Z",
               "deleted_at": null
             }
           ],
           "inventory_items": [
             {
-              "variant_id": "variant_01M7ZBV9RZ4AZ14KQB8NVP4B0Z",
-              "inventory_item_id": "iitem_01M7ZBV9SAQAVEFX7E77RT3F79",
-              "id": "pvitem_01M7ZBV9T18KEWFW6R0XEVE3G5",
+              "variant_id": "variant_01MAE34VGNXV04M1GQ0JBHRJAH",
+              "inventory_item_id": "iitem_01MAE34VGW7Y0A4H4RFEM2K16B",
+              "id": "pvitem_01MAE34VH4W8C293ET9BCC0BKA",
               "required_quantity": 1,
-              "created_at": "2026-11-21T15:33:24.417Z",
-              "updated_at": "2026-11-21T15:33:24.417Z",
+              "created_at": "2026-12-22T05:21:20.432Z",
+              "updated_at": "2026-12-22T05:21:20.432Z",
               "deleted_at": null
             }
           ],
@@ -754,19 +754,19 @@
           "title": "M / White",
           "sku": "LINEN-M-WHITE",
           "manage_inventory": false,
-          "id": "variant_01M7ZBV9X84PXZD76Q67AQQWB4",
+          "id": "variant_01MAE34VK95N0QRT95VV2SD9G0",
           "options": [
             {
-              "id": "optval_01M7ZBV9KHGYXRXCEH36JRNMFE",
+              "id": "optval_01MAE34VERAMWH2GCKCVRKFGNM",
               "value": "M",
-              "rank": null,
+              "rank": 1,
               "metadata": null,
-              "option_id": "opt_01M7ZBV9KF75RQXHDBTWBJS246",
+              "option_id": "opt_01MAE34VEQZXYE7BJMQE0MHJN7",
               "option": {
-                "id": "opt_01M7ZBV9KF75RQXHDBTWBJS246"
+                "id": "opt_01MAE34VEQZXYE7BJMQE0MHJN7"
               },
-              "created_at": "2026-11-21T15:33:24.210Z",
-              "updated_at": "2026-11-21T15:33:24.210Z",
+              "created_at": "2026-12-22T05:21:20.345Z",
+              "updated_at": "2026-12-22T05:21:20.345Z",
               "deleted_at": null
             }
           ],
@@ -790,29 +790,29 @@
     },
     "body": {
       "product": {
-        "id": "prod_01M7ZBVA19JZ8BKWPJQ8Q8NVGE",
+        "id": "prod_01MAE34VN8X3HX7EZ7X1JK6QHM",
         "title": "Café Crème Mug!",
         "handle": "café-crème-mug",
         "status": "draft",
         "thumbnail": null,
         "options": [
           {
-            "id": "opt_01M7ZBVA19FPHEMVGZ9VG0M251",
+            "id": "opt_01MAE34VN824TEJEXRW1ZW7EQP",
             "title": "Default",
             "is_exclusive": true,
             "metadata": null,
-            "created_at": "2026-11-21T15:33:24.649Z",
-            "updated_at": "2026-11-21T15:33:24.649Z",
+            "created_at": "2026-12-22T05:21:20.553Z",
+            "updated_at": "2026-12-22T05:21:20.553Z",
             "deleted_at": null,
             "values": [
               {
-                "id": "optval_01M7ZBVA19CM53P6D36BHBY6ZP",
+                "id": "optval_01MAE34VN994P1EN5DZ8771NDW",
                 "value": "Default",
-                "rank": null,
+                "rank": 0,
                 "metadata": null,
-                "option_id": "opt_01M7ZBVA19FPHEMVGZ9VG0M251",
-                "created_at": "2026-11-21T15:33:24.649Z",
-                "updated_at": "2026-11-21T15:33:24.649Z",
+                "option_id": "opt_01MAE34VN824TEJEXRW1ZW7EQP",
+                "created_at": "2026-12-22T05:21:20.553Z",
+                "updated_at": "2026-12-22T05:21:20.553Z",
                 "deleted_at": null
               }
             ]
@@ -970,7 +970,7 @@
     "body": {
       "products": [
         {
-          "id": "prod_01M7ZBVA19JZ8BKWPJQ8Q8NVGE",
+          "id": "prod_01MAE34VN8X3HX7EZ7X1JK6QHM",
           "title": "Café Crème Mug!",
           "handle": "café-crème-mug",
           "status": "draft"
@@ -982,7 +982,7 @@
           "status": "draft"
         },
         {
-          "id": "prod_01M7ZBV9KF3RHD4S7G2ZCRMGP2",
+          "id": "prod_01MAE34VEQ1AW3AYNE624Q30XK",
           "title": "Linen Shirt",
           "handle": "linen-shirt",
           "status": "published"

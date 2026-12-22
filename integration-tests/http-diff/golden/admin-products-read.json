@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUyMjgsImV4cCI6MTc5NTM2MTYyOH0.Md0apqIUkBmtHztWvyk5DJrRHCI3tv1seOMlW0YuD3E"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY4ODYsImV4cCI6MTc5ODAwMzI4Nn0.lHXBMl2okDpBmcAuxsIICI9FIL73ig_BTqul7_zi68U"
     }
   },
   "list_dashboard": {
@@ -350,8 +350,8 @@
               "deleted_at": null,
               "values": [
                 {
-                  "id": "optval_01M70XZZZ5FRYNZQFJET8FF6S7",
-                  "value": "Black",
+                  "id": "optval_01M70XZZZ57SGF5PDPJ2JG6EJN",
+                  "value": "White",
                   "rank": null,
                   "metadata": null,
                   "option_id": "opt_01M70XZZZ4S5Y9QDKWGS85RWED",
@@ -360,8 +360,8 @@
                   "deleted_at": null
                 },
                 {
-                  "id": "optval_01M70XZZZ57SGF5PDPJ2JG6EJN",
-                  "value": "White",
+                  "id": "optval_01M70XZZZ5FRYNZQFJET8FF6S7",
+                  "value": "Black",
                   "rank": null,
                   "metadata": null,
                   "option_id": "opt_01M70XZZZ4S5Y9QDKWGS85RWED",
@@ -1288,8 +1288,8 @@
               "deleted_at": null,
               "values": [
                 {
-                  "id": "optval_01M70XZZZ5FRYNZQFJET8FF6S7",
-                  "value": "Black",
+                  "id": "optval_01M70XZZZ57SGF5PDPJ2JG6EJN",
+                  "value": "White",
                   "rank": null,
                   "metadata": null,
                   "option_id": "opt_01M70XZZZ4S5Y9QDKWGS85RWED",
@@ -1298,8 +1298,8 @@
                   "deleted_at": null
                 },
                 {
-                  "id": "optval_01M70XZZZ57SGF5PDPJ2JG6EJN",
-                  "value": "White",
+                  "id": "optval_01M70XZZZ5FRYNZQFJET8FF6S7",
+                  "value": "Black",
                   "rank": null,
                   "metadata": null,
                   "option_id": "opt_01M70XZZZ4S5Y9QDKWGS85RWED",

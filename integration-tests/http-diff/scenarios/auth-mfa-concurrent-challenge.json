@@ -29,7 +29,8 @@
   "body": {
    "code": "__TOTP__"
   },
-  "totp": "enroll.secret"
+  "totp": "enroll.secret",
+  "totp_step": -1
  },
  {
   "name": "login_mfa",

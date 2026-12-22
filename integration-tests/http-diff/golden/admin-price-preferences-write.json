@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUxMzYsImV4cCI6MTc5NTM2MTUzNn0.5qxSWfchFjxpFPDahwpW0gUG6lJUPdNs4likHYFykx0"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY4NTksImV4cCI6MTc5ODAwMzI1OX0.O8dVzpsXIG3eH0s2opZD9i4U8Ok6IPXQ_oTBCItIWbE"
     }
   },
   "create": {
@@ -25,13 +25,13 @@
     },
     "body": {
       "price_preference": {
-        "id": "prpref_01M7ZBS7FE57QS72V0YJ7WBBP8",
+        "id": "prpref_01MAE346RWNEP08S3K6FDP8X9M",
         "attribute": "currency_code",
         "value": "gbp",
         "is_tax_inclusive": true,
-        "created_at": "2026-11-21T15:32:16.494Z",
+        "created_at": "2026-12-22T05:20:59.164Z",
         "deleted_at": null,
-        "updated_at": "2026-11-21T15:32:16.494Z"
+        "updated_at": "2026-12-22T05:20:59.164Z"
       }
     }
   },
@@ -49,7 +49,7 @@
       "price_preference": {
         "is_tax_inclusive": false,
         "value": "chf",
-        "id": "prpref_01M7ZBS7G8R0RXVXZ2WAAG7WHC"
+        "id": "prpref_01MAE346S6B2PEMS506659YRYF"
       }
     }
   },
@@ -110,13 +110,13 @@
     },
     "body": {
       "price_preference": {
-        "id": "prpref_01M7ZBS7FE57QS72V0YJ7WBBP8",
+        "id": "prpref_01MAE346RWNEP08S3K6FDP8X9M",
         "attribute": "currency_code",
         "value": "gbp",
         "is_tax_inclusive": true,
-        "created_at": "2026-11-21T15:32:16.494Z",
+        "created_at": "2026-12-22T05:20:59.164Z",
         "deleted_at": null,
-        "updated_at": "2026-11-21T15:32:16.494Z"
+        "updated_at": "2026-12-22T05:20:59.164Z"
       }
     }
   },
@@ -144,13 +144,13 @@
     },
     "body": {
       "price_preference": {
-        "id": "prpref_01M7ZBS7FE57QS72V0YJ7WBBP8",
+        "id": "prpref_01MAE346RWNEP08S3K6FDP8X9M",
         "attribute": "currency_code",
         "value": "gbp",
         "is_tax_inclusive": false,
-        "created_at": "2026-11-21T15:32:16.494Z",
+        "created_at": "2026-12-22T05:20:59.164Z",
         "deleted_at": null,
-        "updated_at": "2026-11-21T15:32:16.554Z"
+        "updated_at": "2026-12-22T05:20:59.205Z"
       }
     }
   },
@@ -207,7 +207,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "id": "prpref_01M7ZBS7FE57QS72V0YJ7WBBP8",
+      "id": "prpref_01MAE346RWNEP08S3K6FDP8X9M",
       "object": "price_preference",
       "deleted": true
     }
@@ -256,7 +256,7 @@
           "attribute": "currency_code",
           "value": "chf",
           "is_tax_inclusive": false,
-          "id": "prpref_01M7ZBS7G8R0RXVXZ2WAAG7WHC"
+          "id": "prpref_01MAE346S6B2PEMS506659YRYF"
         },
         {
           "attribute": "currency_code",

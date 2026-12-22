@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzQ5MzgsImV4cCI6MTc5NTM2MTMzOH0.xHVo23MVcdKvh4vtMaWmtaA6e4nMSUTXcyJSLDrrXkM"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTY4MDUsImV4cCI6MTc5ODAwMzIwNX0.K0B3Q3fcLZyBh7MPk3_gaWIfw_GbKqpewi0igLZ9mF4"
     }
   },
   "initial": {
@@ -41,7 +41,7 @@
     },
     "body": {
       "personal_configuration": {
-        "id": "lyconf_01M7ZBK69306YCQ1TTWXNV92QV",
+        "id": "lyconf_01MAE32JV41SJBM3Q1QYQJQ2PW",
         "zone": "product.details",
         "user_id": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "is_system_default": false,
@@ -56,8 +56,8 @@
             }
           }
         },
-        "created_at": "2026-11-21T15:28:58.658Z",
-        "updated_at": "2026-11-21T15:28:58.658Z",
+        "created_at": "2026-12-22T05:20:05.999Z",
+        "updated_at": "2026-12-22T05:20:05.999Z",
         "deleted_at": null
       },
       "default_configuration": null,
@@ -76,7 +76,7 @@
     },
     "body": {
       "personal_configuration": {
-        "id": "lyconf_01M7ZBK69306YCQ1TTWXNV92QV",
+        "id": "lyconf_01MAE32JV41SJBM3Q1QYQJQ2PW",
         "zone": "product.details",
         "user_id": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "is_system_default": false,
@@ -87,8 +87,8 @@
             }
           }
         },
-        "created_at": "2026-11-21T15:28:58.658Z",
-        "updated_at": "2026-11-21T15:28:58.692Z",
+        "created_at": "2026-12-22T05:20:05.999Z",
+        "updated_at": "2026-12-22T05:20:06.003Z",
         "deleted_at": null
       },
       "default_configuration": null,
@@ -107,7 +107,7 @@
     },
     "body": {
       "personal_configuration": {
-        "id": "lyconf_01M7ZBK69306YCQ1TTWXNV92QV",
+        "id": "lyconf_01MAE32JV41SJBM3Q1QYQJQ2PW",
         "zone": "product.details",
         "user_id": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "is_system_default": false,
@@ -118,12 +118,12 @@
             }
           }
         },
-        "created_at": "2026-11-21T15:28:58.658Z",
-        "updated_at": "2026-11-21T15:28:58.692Z",
+        "created_at": "2026-12-22T05:20:05.999Z",
+        "updated_at": "2026-12-22T05:20:06.003Z",
         "deleted_at": null
       },
       "default_configuration": {
-        "id": "lyconf_01M7ZBK6AV86J7TTD0R3F950C9",
+        "id": "lyconf_01MAE32JVYH6VAXA5E2TTDHK72",
         "zone": "product.details",
         "user_id": null,
         "is_system_default": true,
@@ -134,8 +134,8 @@
             }
           }
         },
-        "created_at": "2026-11-21T15:28:58.714Z",
-        "updated_at": "2026-11-21T15:28:58.714Z",
+        "created_at": "2026-12-22T05:20:06.026Z",
+        "updated_at": "2026-12-22T05:20:06.026Z",
         "deleted_at": null
       },
       "active_scope": "default"
@@ -153,7 +153,7 @@
     },
     "body": {
       "personal_configuration": {
-        "id": "lyconf_01M7ZBK69306YCQ1TTWXNV92QV",
+        "id": "lyconf_01MAE32JV41SJBM3Q1QYQJQ2PW",
         "zone": "product.details",
         "user_id": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "is_system_default": false,
@@ -164,12 +164,12 @@
             }
           }
         },
-        "created_at": "2026-11-21T15:28:58.658Z",
-        "updated_at": "2026-11-21T15:28:58.692Z",
+        "created_at": "2026-12-22T05:20:05.999Z",
+        "updated_at": "2026-12-22T05:20:06.003Z",
         "deleted_at": null
       },
       "default_configuration": {
-        "id": "lyconf_01M7ZBK6AV86J7TTD0R3F950C9",
+        "id": "lyconf_01MAE32JVYH6VAXA5E2TTDHK72",
         "zone": "product.details",
         "user_id": null,
         "is_system_default": true,
@@ -180,8 +180,8 @@
             }
           }
         },
-        "created_at": "2026-11-21T15:28:58.714Z",
-        "updated_at": "2026-11-21T15:28:58.714Z",
+        "created_at": "2026-12-22T05:20:06.026Z",
+        "updated_at": "2026-12-22T05:20:06.026Z",
         "deleted_at": null
       },
       "active_scope": "default"
@@ -214,7 +214,7 @@
     "body": {
       "personal_configuration": null,
       "default_configuration": {
-        "id": "lyconf_01M7ZBK6AV86J7TTD0R3F950C9",
+        "id": "lyconf_01MAE32JVYH6VAXA5E2TTDHK72",
         "zone": "product.details",
         "user_id": null,
         "is_system_default": true,
@@ -225,8 +225,8 @@
             }
           }
         },
-        "created_at": "2026-11-21T15:28:58.714Z",
-        "updated_at": "2026-11-21T15:28:58.714Z",
+        "created_at": "2026-12-22T05:20:06.026Z",
+        "updated_at": "2026-12-22T05:20:06.026Z",
         "deleted_at": null
       },
       "active_scope": "default"
@@ -275,7 +275,7 @@
     "body": {
       "layout_configurations": [
         {
-          "id": "lyconf_01M7ZBK6AV86J7TTD0R3F950C9",
+          "id": "lyconf_01MAE32JVYH6VAXA5E2TTDHK72",
           "zone": "product.details",
           "user_id": null,
           "is_system_default": true,
@@ -286,8 +286,8 @@
               }
             }
           },
-          "created_at": "2026-11-21T15:28:58.714Z",
-          "updated_at": "2026-11-21T15:28:58.714Z"
+          "created_at": "2026-12-22T05:20:06.026Z",
+          "updated_at": "2026-12-22T05:20:06.026Z"
         }
       ],
       "count": 1,

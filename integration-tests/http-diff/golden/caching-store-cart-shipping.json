@@ -10,7 +10,7 @@
       "Content-Security-Policy": "frame-ancestors 'self'"
     },
     "body": {
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTUyNzUwODQsImV4cCI6MTc5NTM2MTQ4NH0.dpkd8_grHWmfMaStG82Wy0xh88CqZkoUtuUqImgxsPo"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6InVzZXJfMDFNNzBZMDFTUFJZNkFXWVRKS1pLOVlFRVMiLCJhY3Rvcl90eXBlIjoidXNlciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFNNzBZMDFWQU5IOVc4WEVTS1FNNjg1RkoiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwibWZhX2VuYWJsZWQiOmZhbHNlLCJtZmFfY2hhbGxlbmdlX2NvbXBsZXRlZF9hdCI6bnVsbCwiYXBwX21ldGFkYXRhIjp7InVzZXJfaWQiOiJ1c2VyXzAxTTcwWTAxU1BSWTZBV1lUSktaSzlZRUVTIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3OTc5MTcwNzAsImV4cCI6MTc5ODAwMzQ3MH0.qzgObgBjimxr71lJifPfzzDQmEWXKmmgSMUM4rwwK64"
     }
   },
   "pk": {
@@ -25,17 +25,17 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZBQN1AD6QN3C29H6TQ3FTY",
-        "token": "pk_99e3cec62c6054b8b88249370dde2fed045954a5cdf734d0dbe28a595a40cf8c",
-        "redacted": "pk_99e***f8c",
+        "id": "apk_01MAE3AMRD7GBAKJEX8A3BXP95",
+        "token": "pk_12da943409483ee4c1b763e46d770a2efa053ad9778e7ecb176fa5e8529139e8",
+        "redacted": "pk_12d***9e8",
         "title": "Store",
         "type": "publishable",
         "last_used_at": null,
         "created_by": "user_01M70Y01SPRY6AWYTJKZK9YEES",
         "revoked_by": null,
         "revoked_at": null,
-        "created_at": "2026-11-21T15:31:24.842Z",
-        "updated_at": "2026-11-21T15:31:24.842Z",
+        "created_at": "2026-12-22T05:24:30.093Z",
+        "updated_at": "2026-12-22T05:24:30.093Z",
         "deleted_at": null
       }
     }
@@ -78,7 +78,7 @@
     },
     "body": {
       "api_key": {
-        "id": "apk_01M7ZBQN1AD6QN3C29H6TQ3FTY"
+        "id": "apk_01MAE3AMRD7GBAKJEX8A3BXP95"
       }
     }
   },
@@ -139,7 +139,7 @@
         "id": "sloc_01M70XZZY3P5TA8QCJV5KPJCKX",
         "fulfillment_sets": [
           {
-            "id": "fuset_01M7ZBQN2JT1QZSV4F5FBEKZ3M"
+            "id": "fuset_01MAE3AMSXRMNHBHJAV0B4XMBR"
           }
         ]
       }
@@ -157,10 +157,10 @@
     },
     "body": {
       "fulfillment_set": {
-        "id": "fuset_01M7ZBQN2JT1QZSV4F5FBEKZ3M",
+        "id": "fuset_01MAE3AMSXRMNHBHJAV0B4XMBR",
         "service_zones": [
           {
-            "id": "serzo_01M7ZBQN35MQNT3N2D6EBM88MT"
+            "id": "serzo_01MAE3AMTJH0JD8TA6VY6F6FTD"
           }
         ]
       }
@@ -220,7 +220,7 @@
     },
     "body": {
       "shipping_option": {
-        "id": "so_01M7ZBQN4BNWJSVTVJFXHCKTHG"
+        "id": "so_01MAE3AMVY28P5QDH9K56JNHY1"
       }
     }
   },
@@ -236,7 +236,7 @@
     },
     "body": {
       "shipping_option": {
-        "id": "so_01M7ZBQN5GQRSG9QW5J6GZ4AWZ"
+        "id": "so_01MAE3AMX36FMFASEHXTSC55VR"
       }
     }
   },
@@ -252,7 +252,7 @@
     },
     "body": {
       "shipping_option": {
-        "id": "so_01M7ZBQN6A38BM5BZMQ1PQJN2K"
+        "id": "so_01MAE3AMXTHEPD9497ANMNAMHV"
       }
     }
   },
@@ -268,7 +268,7 @@
     },
     "body": {
       "shipping_option": {
-        "id": "so_01M7ZBQN723RB7SX70SAMTA3FD"
+        "id": "so_01MAE3AMYHH93S7NHH9BWS49HE"
       }
     }
   },
@@ -347,7 +347,7 @@
     },
     "body": {
       "tax_rate": {
-        "id": "txr_01M7ZBQN7V4H56XHH2ZC4Y6T9S"
+        "id": "txr_01MAE3AMZPR5K68S9DRM7N13VG"
       }
     }
   },
@@ -363,10 +363,10 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZBQN8PASJPRAKRD6F1RC7G",
+        "id": "cart_01MAE3AN1GCJNJA9YF90XVCE70",
         "items": [
           {
-            "id": "cali_01M7ZBQN8QZBGAMS9VCXGH6NGC"
+            "id": "cali_01MAE3AN1HW7FZMRVDZ219XKZN"
           }
         ]
       }
@@ -384,7 +384,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZBQN8PASJPRAKRD6F1RC7G",
+        "id": "cart_01MAE3AN1GCJNJA9YF90XVCE70",
         "total": 16.66,
         "subtotal": 14,
         "tax_total": 2.66,
@@ -395,10 +395,10 @@
         "discount_total": 0,
         "shipping_methods": [
           {
-            "id": "casm_01M7ZBQND40J8CR6EQGBZCVD6D",
+            "id": "casm_01MAE3AN6BTSYMC7EB3GYWM8CE",
             "name": "Standard",
             "amount": 4.5,
-            "shipping_option_id": "so_01M7ZBQN4BNWJSVTVJFXHCKTHG",
+            "shipping_option_id": "so_01MAE3AMVY28P5QDH9K56JNHY1",
             "data": {
               "note": "door"
             },
@@ -412,7 +412,7 @@
         ],
         "items": [
           {
-            "id": "cali_01M7ZBQN8QZBGAMS9VCXGH6NGC",
+            "id": "cali_01MAE3AN1HW7FZMRVDZ219XKZN",
             "quantity": 1
           }
         ]
@@ -431,7 +431,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZBQN8PASJPRAKRD6F1RC7G",
+        "id": "cart_01MAE3AN1GCJNJA9YF90XVCE70",
         "total": 16.66,
         "subtotal": 14,
         "tax_total": 2.66,
@@ -442,10 +442,10 @@
         "discount_total": 0,
         "shipping_methods": [
           {
-            "id": "casm_01M7ZBQNJ5B1XVGCX39PDH4V1R",
+            "id": "casm_01MAE3AN9MH8A34JYAQSRX2J60",
             "name": "Standard",
             "amount": 4.5,
-            "shipping_option_id": "so_01M7ZBQN4BNWJSVTVJFXHCKTHG",
+            "shipping_option_id": "so_01MAE3AMVY28P5QDH9K56JNHY1",
             "data": {},
             "tax_lines": [
               {
@@ -457,7 +457,7 @@
         ],
         "items": [
           {
-            "id": "cali_01M7ZBQN8QZBGAMS9VCXGH6NGC",
+            "id": "cali_01MAE3AN1HW7FZMRVDZ219XKZN",
             "quantity": 1
           }
         ]
@@ -506,7 +506,7 @@
     },
     "body": {
       "type": "invalid_data",
-      "message": "Shipping options with IDs so_01M7ZBQN723RB7SX70SAMTA3FD do not have a price"
+      "message": "Shipping options with IDs so_01MAE3AMYHH93S7NHH9BWS49HE do not have a price"
     }
   },
   "add_missing": {
@@ -551,7 +551,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZBQN8PASJPRAKRD6F1RC7G",
+        "id": "cart_01MAE3AN1GCJNJA9YF90XVCE70",
         "total": 27.965,
         "subtotal": 23.5,
         "tax_total": 4.465,
@@ -562,10 +562,10 @@
         "discount_total": 0,
         "shipping_methods": [
           {
-            "id": "casm_01M7ZBQNJ5B1XVGCX39PDH4V1R",
+            "id": "casm_01MAE3AN9MH8A34JYAQSRX2J60",
             "name": "Standard",
             "amount": 4.5,
-            "shipping_option_id": "so_01M7ZBQN4BNWJSVTVJFXHCKTHG",
+            "shipping_option_id": "so_01MAE3AMVY28P5QDH9K56JNHY1",
             "data": {},
             "tax_lines": [
               {
@@ -577,7 +577,7 @@
         ],
         "items": [
           {
-            "id": "cali_01M7ZBQN8QZBGAMS9VCXGH6NGC",
+            "id": "cali_01MAE3AN1HW7FZMRVDZ219XKZN",
             "quantity": 2
           }
         ]
@@ -596,7 +596,7 @@
     },
     "body": {
       "promotion": {
-        "id": "promo_01M7ZBQP5H96WG8HYERV9A7007",
+        "id": "promo_01MAE3ANK1XPHY7S7CFFA8TZAG",
         "code": "SHIP5"
       }
     }
@@ -613,7 +613,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZBQN8PASJPRAKRD6F1RC7G",
+        "id": "cart_01MAE3AN1GCJNJA9YF90XVCE70",
         "total": 25.585,
         "subtotal": 23.5,
         "tax_total": 4.085,
@@ -624,10 +624,10 @@
         "discount_total": 2.38,
         "shipping_methods": [
           {
-            "id": "casm_01M7ZBQNJ5B1XVGCX39PDH4V1R",
+            "id": "casm_01MAE3AN9MH8A34JYAQSRX2J60",
             "name": "Standard",
             "amount": 4.5,
-            "shipping_option_id": "so_01M7ZBQN4BNWJSVTVJFXHCKTHG",
+            "shipping_option_id": "so_01MAE3AMVY28P5QDH9K56JNHY1",
             "data": {},
             "tax_lines": [
               {
@@ -644,7 +644,7 @@
         ],
         "items": [
           {
-            "id": "cali_01M7ZBQN8QZBGAMS9VCXGH6NGC",
+            "id": "cali_01MAE3AN1HW7FZMRVDZ219XKZN",
             "quantity": 2
           }
         ]
@@ -663,7 +663,7 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZBQN8PASJPRAKRD6F1RC7G",
+        "id": "cart_01MAE3AN1GCJNJA9YF90XVCE70",
         "total": 19,
         "subtotal": 19,
         "tax_total": 0,
@@ -675,7 +675,7 @@
         "shipping_methods": [],
         "items": [
           {
-            "id": "cali_01M7ZBQN8QZBGAMS9VCXGH6NGC",
+            "id": "cali_01MAE3AN1HW7FZMRVDZ219XKZN",
             "quantity": 2
           }
         ]
@@ -694,13 +694,13 @@
     },
     "body": {
       "cart": {
-        "id": "cart_01M7ZBQN8PASJPRAKRD6F1RC7G",
+        "id": "cart_01MAE3AN1GCJNJA9YF90XVCE70",
         "currency_code": "eur",
         "email": null,
         "locale": null,
         "region_id": "reg_01M70XZZXEGXRXTCSXMSQJ4FC9",
-        "created_at": "2026-11-21T15:31:25.079Z",
-        "updated_at": "2026-11-21T15:31:26.115Z",
+        "created_at": "2026-12-22T05:24:30.385Z",
+        "updated_at": "2026-12-22T05:24:31.049Z",
         "completed_at": null,
         "total": 19,
         "subtotal": 19,
@@ -729,11 +729,11 @@
         "credit_line_total": 0,
         "metadata": null,
         "sales_channel_id": "sc_01M70XZZVJETKWXXT8RHV5DWRZ",
-        "shipping_address_id": "caaddr_01M7ZBQP93VYJ3R6YE4EX9WHSA",
+        "shipping_address_id": "caaddr_01MAE3ANP9KRMWAWVKGED1H8P7",
         "customer_id": null,
         "items": [
           {
-            "id": "cali_01M7ZBQN8QZBGAMS9VCXGH6NGC",
+            "id": "cali_01MAE3AN1HW7FZMRVDZ219XKZN",
             "thumbnail": "https://example.com/shirt-front.png",
             "variant_id": "variant_01M70Y000GD1GFQ2A5BCFM4S8Q",
             "product_id": "prod_01M70XZZZ4FBS8GYD7B7RQYZPR",
@@ -750,8 +750,8 @@
             "variant_title": "S / Black",
             "requires_shipping": true,
             "metadata": {},
-            "created_at": "2026-11-21T15:31:25.079Z",
-            "updated_at": "2026-11-21T15:31:25.885Z",
+            "created_at": "2026-12-22T05:24:30.385Z",
+            "updated_at": "2026-12-22T05:24:30.866Z",
             "title": "Medusa T-Shirt",
             "quantity": 2,
             "unit_price": 9.5,
@@ -781,7 +781,7 @@
         ],
         "shipping_methods": [],
         "shipping_address": {
-          "id": "caaddr_01M7ZBQP93VYJ3R6YE4EX9WHSA",
+          "id": "caaddr_01MAE3ANP9KRMWAWVKGED1H8P7",
           "first_name": null,
           "last_name": null,
           "company": null,
