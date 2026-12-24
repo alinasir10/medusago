@@ -37,6 +37,20 @@ func TestBigNumberMatchesUpstream(t *testing.T) {
 	}
 }
 
+// JSON.stringify writes null for NaN and Infinity.
+func TestBigNumberNotFiniteMarshalsAsNull(t *testing.T) {
+	for name, v := range map[string]*BN{"0/0": Div(0, 0), "1/0": Div(1, 0)} {
+		b, err := NewBigNumber(v)
+		if err != nil {
+			t.Fatalf("%s: %v", name, err)
+		}
+		out, err := json.Marshal(b)
+		if err != nil || string(out) != "null" {
+			t.Fatalf("%s: got %s, %v", name, out, err)
+		}
+	}
+}
+
 func TestJSNumberToPrecision(t *testing.T) {
 	// Values produced by Number(x).toPrecision(20) in Node.js.
 	cases := map[float64]string{

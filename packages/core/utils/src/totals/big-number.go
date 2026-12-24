@@ -117,6 +117,10 @@ func (b *BigNumber) MarshalJSON() ([]byte, error) {
 	if err != nil {
 		f = b.Numeric()
 	}
+	// JSON.stringify writes null, e.g. refundable_total of a line with quantity 0 (0/0)
+	if math.IsNaN(f) || math.IsInf(f, 0) {
+		return []byte("null"), nil
+	}
 	if math.Abs(f) <= MedusaEpsilon {
 		f = 0
 	}
